@@ -1,12 +1,19 @@
 {
   "name": "torch-batteries",
-  "version": "0.3.0",
+  "version": "0.4.0",
   "summary": "A lightweight Python package that supplies batteries-included abstractions for PyTorch workflows",
   "license": null,
+  "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": "Michal Szczygiel, Arkadiusz Paterak, Antoni Zięciak",
-  "author_email": null,
-  "pub_date": 1767189634
+  "pub_date": 1768677612,
+  "project_urls": {
+    "homepage": "https://github.com/michalszc/torch-batteries",
+    "repository": "https://github.com/michalszc/torch-batteries",
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

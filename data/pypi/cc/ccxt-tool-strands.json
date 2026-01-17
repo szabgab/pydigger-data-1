@@ -1,0 +1,19 @@
+{
+  "name": "ccxt-tool-strands",
+  "version": "0.1.8",
+  "summary": "CCXT / CCXT Pro tools for Strands Agents",
+  "license": "MIT",
+  "license_expression": null,
+  "home_page": null,
+  "maintainer": null,
+  "author": "macmert",
+  "pub_date": 1768678346,
+  "project_urls": {
+    "homepage": "https://github.com/mertozbas/ccxt-tool-strands",
+    "repository": "https://github.com/mertozbas/ccxt-tool-strands",
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

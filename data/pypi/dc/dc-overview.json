@@ -1,13 +1,13 @@
 {
   "name": "dc-overview",
-  "version": "1.0.7",
+  "version": "1.0.9",
   "summary": "GPU Datacenter Monitoring Suite - Prometheus, Grafana & Exporters",
   "license": "MIT",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768645140,
+  "pub_date": 1768678187,
   "project_urls": {
     "homepage": "https://github.com/cryptolabsza/dc-overview",
     "repository": "https://github.com/cryptolabsza/dc-overview",

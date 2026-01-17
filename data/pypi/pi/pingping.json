@@ -1,0 +1,19 @@
+{
+  "name": "pingping",
+  "version": "1.3.5",
+  "summary": "pingping is a special library which understands multi linguistic of ping output and translated the result to machine understandable format. Pingping support tcp-ping",
+  "license": "MIT",
+  "license_expression": null,
+  "home_page": null,
+  "maintainer": null,
+  "author": null,
+  "pub_date": 1768677656,
+  "project_urls": {
+    "homepage": "https://github.com/network-tools/pingping",
+    "repository": "https://github.com/network-tools/pingping",
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

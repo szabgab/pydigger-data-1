@@ -1,0 +1,19 @@
+{
+  "name": "jps-nextflow-utils",
+  "version": "0.1.0",
+  "summary": "Offline analysis of Nextflow run artifacts - audit, report, and compare workflow runs",
+  "license": "MIT",
+  "license_expression": null,
+  "home_page": null,
+  "maintainer": null,
+  "author": null,
+  "pub_date": 1768679127,
+  "project_urls": {
+    "homepage": "https://github.com/jai-python3/jps-nextflow-utils",
+    "repository": "https://github.com/jai-python3/jps-nextflow-utils",
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

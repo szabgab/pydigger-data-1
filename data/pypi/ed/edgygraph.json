@@ -1,13 +1,13 @@
 {
   "name": "edgygraph",
-  "version": "0.0.27",
+  "version": "0.0.28",
   "summary": "Graph-based Pipeline Builder",
   "license": null,
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": "Mathis Siebert",
-  "pub_date": 1768611982,
+  "pub_date": 1768678753,
   "project_urls": {
     "homepage": null,
     "repository": null,

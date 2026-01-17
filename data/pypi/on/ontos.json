@@ -1,0 +1,19 @@
+{
+  "name": "ontos",
+  "version": "3.0.0",
+  "summary": "Local-first documentation management for AI-assisted development",
+  "license": "MIT",
+  "license_expression": null,
+  "home_page": null,
+  "maintainer": null,
+  "author": null,
+  "pub_date": 1768678820,
+  "project_urls": {
+    "homepage": "https://github.com/ohjona/Project-Ontos",
+    "repository": "https://github.com/ohjona/Project-Ontos",
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

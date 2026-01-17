@@ -1,12 +1,19 @@
 {
   "name": "rics",
-  "version": "6.1.0",
+  "version": "6.1.1",
   "summary": "My personal Python toolbox.",
   "license": "MIT",
+  "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": "Richard Sundqvist",
-  "author_email": "richard.sundqvist@live.se",
-  "pub_date": 1765227403
+  "pub_date": 1768678822,
+  "project_urls": {
+    "homepage": "https://github.com/rsundqvist/rics",
+    "repository": "https://github.com/rsundqvist/rics",
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": true
 }

@@ -1,20 +1,19 @@
 {
   "name": "certora-cli-alpha-master",
-  "version": "20260116.5.11.144730",
+  "version": "20260117.19.22.773803",
   "summary": "Runner for the Certora Prover",
   "license": "GPL-3.0-only",
   "license_expression": null,
   "home_page": "https://pypi.org/project/certora-cli-alpha-master",
   "maintainer": null,
-  "maintainer_email": null,
   "author": "Certora",
-  "author_email": "support@certora.com",
-  "pub_date": 1768540321,
+  "pub_date": 1768677785,
   "project_urls": {
     "homepage": "https://pypi.org/project/certora-cli-alpha-master",
     "repository": null,
     "github": null
   },
   "has_github_actions": null,
-  "has_gitlab_pipeline": null
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
 }

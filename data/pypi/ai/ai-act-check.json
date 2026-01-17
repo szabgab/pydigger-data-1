@@ -1,20 +1,19 @@
 {
   "name": "ai-act-check",
-  "version": "0.6.1",
+  "version": "1.0.5",
   "summary": "Static scanner and Annex IV drafter for EU AI Act compliance (prototype)",
   "license": "AGPL-3.0",
   "license_expression": null,
   "home_page": "https://github.com/svel26/ai-act-check",
   "maintainer": null,
-  "maintainer_email": null,
   "author": "AnnexFour",
-  "author_email": "noreply@annexfour.com",
-  "pub_date": 1768485838,
+  "pub_date": 1768678417,
   "project_urls": {
     "homepage": "https://annexfour.com",
     "repository": null,
     "github": null
   },
   "has_github_actions": null,
-  "has_gitlab_pipeline": null
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
 }

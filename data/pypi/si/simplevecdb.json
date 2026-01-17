@@ -1,12 +1,19 @@
 {
   "name": "simplevecdb",
-  "version": "2.1.0",
+  "version": "2.2.0",
   "summary": "Dead-simple local vector database powered by usearch HNSW.",
   "license": "MIT",
+  "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": "Dayton Dunbar <coderdayton14@gmail.com>",
-  "pub_date": 1767323427
+  "pub_date": 1768678927,
+  "project_urls": {
+    "homepage": null,
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
 }

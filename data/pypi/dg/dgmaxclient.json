@@ -1,13 +1,13 @@
 {
   "name": "dgmaxclient",
-  "version": "1.0.3",
+  "version": "1.1.2",
   "summary": "Python SDK for DGMax API - Electronic fiscal document processing for Dominican Republic",
   "license": null,
   "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768664382,
+  "pub_date": 1768679041,
   "project_urls": {
     "homepage": "https://dgmax.do",
     "repository": null,

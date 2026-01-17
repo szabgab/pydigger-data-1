@@ -1,0 +1,19 @@
+{
+  "name": "pyspapi",
+  "version": "3.3.0",
+  "summary": "API wrapper for SP servers written in Python.",
+  "license": "MIT",
+  "license_expression": null,
+  "home_page": null,
+  "maintainer": null,
+  "author": "deesiigneer",
+  "pub_date": 1768678909,
+  "project_urls": {
+    "homepage": "https://pyspapi.deesiigneer.ru",
+    "repository": "https://github.com/deesiigneer/pyspapi",
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

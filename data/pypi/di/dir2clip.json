@@ -1,0 +1,19 @@
+{
+  "name": "dir2clip",
+  "version": "0.1.3",
+  "summary": "A CLI tool to flatten directory contents to clipboard for LLM context.",
+  "license": null,
+  "license_expression": null,
+  "home_page": "https://github.com/alextereshyt/Dir2Clip",
+  "maintainer": null,
+  "author": "alextereshyt",
+  "pub_date": 1768678040,
+  "project_urls": {
+    "homepage": "https://github.com/alextereshyt/Dir2Clip",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

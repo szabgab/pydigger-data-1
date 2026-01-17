@@ -1,12 +1,19 @@
 {
   "name": "xcresult",
-  "version": "26.0.0",
+  "version": "26.0.1",
   "summary": "An xcresult parser.",
   "license": "MIT",
+  "license_expression": null,
   "home_page": "https://github.com/dalemyers/xcresult",
   "maintainer": null,
-  "maintainer_email": null,
   "author": "Dale Myers",
-  "author_email": "dale@myers.io",
-  "pub_date": 1764187437
+  "pub_date": 1768678742,
+  "project_urls": {
+    "homepage": "https://github.com/dalemyers/xcresult",
+    "repository": "https://github.com/dalemyers/xcresult",
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

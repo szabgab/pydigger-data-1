@@ -1,0 +1,19 @@
+{
+  "name": "netbox-inventory",
+  "version": "2.5.0",
+  "summary": "Inventory asset management in NetBox",
+  "license": null,
+  "license_expression": "MIT",
+  "home_page": null,
+  "maintainer": null,
+  "author": null,
+  "pub_date": 1768678954,
+  "project_urls": {
+    "homepage": "https://github.com/ArnesSI/netbox-inventory/",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

@@ -1,0 +1,19 @@
+{
+  "name": "amarantos",
+  "version": "0.1.1",
+  "summary": "Tips and tools for personal wellness and longevity",
+  "license": null,
+  "license_expression": "MIT",
+  "home_page": null,
+  "maintainer": null,
+  "author": null,
+  "pub_date": 1768679361,
+  "project_urls": {
+    "homepage": null,
+    "repository": "https://github.com/zkurtz/amarantos",
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

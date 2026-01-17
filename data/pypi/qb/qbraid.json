@@ -1,13 +1,13 @@
 {
   "name": "qbraid",
-  "version": "0.11.0.dev20260116191110",
+  "version": "0.11.0.dev20260117193417",
   "summary": "Platform-agnostic quantum runtime framework.",
   "license": null,
   "license_expression": "Apache-2.0",
   "home_page": null,
   "maintainer": null,
   "author": "qBraid Development Team",
-  "pub_date": 1768590681,
+  "pub_date": 1768678467,
   "project_urls": {
     "homepage": "https://sdk.qbraid.com/",
     "repository": null,

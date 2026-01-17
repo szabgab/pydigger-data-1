@@ -1,13 +1,13 @@
 {
   "name": "baltra-sdk",
-  "version": "1.0.15",
+  "version": "1.0.16",
   "summary": "Internal SDK to share Baltra domain and infrastructure",
   "license": null,
   "license_expression": "LicenseRef-Proprietary",
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768667241,
+  "pub_date": 1768677484,
   "project_urls": {
     "homepage": null,
     "repository": "https://github.com/Baltra-ai/baltra-sdk",

@@ -1,19 +1,19 @@
 {
   "name": "bayinx",
-  "version": "0.6.0",
+  "version": "0.6.2",
   "summary": "Bayesian Inference with JAX",
   "license": null,
   "license_expression": null,
   "home_page": null,
   "maintainer": "Todd Pocuca",
-  "maintainer_email": null,
   "author": "Todd Pocuca",
-  "author_email": null,
-  "pub_date": 1768272437,
+  "pub_date": 1768677641,
   "project_urls": {
     "homepage": null,
     "repository": null,
     "github": null
   },
-  "has_github_actions": null
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
 }

@@ -1,13 +1,13 @@
 {
   "name": "agilicus",
-  "version": "1.403.11",
+  "version": "1.403.15",
   "summary": "Agilicus SDK",
   "license": "MIT",
   "license_expression": null,
   "home_page": "https://www.agilicus.com/",
   "maintainer": null,
   "author": "Agilicus Devs",
-  "pub_date": 1768574241,
+  "pub_date": 1768678401,
   "project_urls": {
     "homepage": "https://www.agilicus.com/",
     "repository": "https://github.com/Agilicus",

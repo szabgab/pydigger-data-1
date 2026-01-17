@@ -1,13 +1,13 @@
 {
   "name": "p8s",
-  "version": "1.4.1",
+  "version": "1.5.2",
   "summary": "A batteries-included async Python framework combining Django's DX with FastAPI's performance",
   "license": null,
   "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
   "author": "Giuseppe Lapietra",
-  "pub_date": 1768656219,
+  "pub_date": 1768678319,
   "project_urls": {
     "homepage": null,
     "repository": "https://github.com/Peppe37/p8s",
