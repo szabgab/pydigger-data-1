@@ -1,0 +1,19 @@
+{
+  "name": "IMAPClient",
+  "version": "3.1.0",
+  "summary": "Easy-to-use, Pythonic and complete IMAP client library",
+  "license": "3-Clause BSD License",
+  "license_expression": null,
+  "home_page": "https://github.com/mjs/imapclient/",
+  "maintainer": "IMAPClient Maintainers",
+  "author": "Menno Finlay-Smits",
+  "pub_date": 1768675749,
+  "project_urls": {
+    "homepage": "https://github.com/mjs/imapclient/",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": true
+}

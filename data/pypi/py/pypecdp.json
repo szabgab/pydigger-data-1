@@ -1,13 +1,13 @@
 {
   "name": "pypecdp",
-  "version": "0.5.0",
+  "version": "0.5.1",
   "summary": "Async Chrome DevTools Protocol over POSIX pipes.",
   "license": "MIT License",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": "sohaib17",
-  "pub_date": 1768660372,
+  "pub_date": 1768675605,
   "project_urls": {
     "homepage": "https://github.com/sohaib17/pypecdp",
     "repository": null,

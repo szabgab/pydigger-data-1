@@ -1,13 +1,13 @@
 {
   "name": "doit-toolkit-cli",
-  "version": "0.1.7",
+  "version": "0.1.8",
   "summary": "Doit CLI - A tool to bootstrap your projects for Spec-Driven Development (SDD).",
   "license": "MIT",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768593995,
+  "pub_date": 1768676626,
   "project_urls": {
     "homepage": "https://github.com/seanbarlow/doit",
     "repository": "https://github.com/seanbarlow/doit.git",

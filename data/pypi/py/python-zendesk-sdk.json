@@ -1,20 +1,19 @@
 {
   "name": "python-zendesk-sdk",
-  "version": "0.7.0",
+  "version": "0.8.0",
   "summary": "Modern Python SDK for Zendesk API",
   "license": "MIT",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": "bormog",
-  "author_email": null,
-  "pub_date": 1768500273,
+  "pub_date": 1768675613,
   "project_urls": {
     "homepage": "https://github.com/bormog/python-zendesk-sdk",
     "repository": "https://github.com/bormog/python-zendesk-sdk",
     "github": null
   },
   "has_github_actions": true,
-  "has_gitlab_pipeline": null
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

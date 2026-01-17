@@ -1,13 +1,13 @@
 {
   "name": "policyengine-uk",
-  "version": "2.71.0",
+  "version": "2.71.1",
   "summary": "PolicyEngine tax and benefit system for the UK.",
   "license": null,
   "license_expression": "AGPL-3.0",
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768675220,
+  "pub_date": 1768676129,
   "project_urls": {
     "homepage": "https://github.com/PolicyEngine/policyengine-uk",
     "repository": "https://github.com/PolicyEngine/policyengine-uk",

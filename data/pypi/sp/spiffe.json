@@ -1,0 +1,19 @@
+{
+  "name": "spiffe",
+  "version": "0.2.3",
+  "summary": "Python library for SPIFFE support",
+  "license": "Apache-2.0",
+  "license_expression": null,
+  "home_page": "https://github.com/HewlettPackard/py-spiffe",
+  "maintainer": null,
+  "author": "Max Lambrecht",
+  "pub_date": 1768676815,
+  "project_urls": {
+    "homepage": "https://github.com/HewlettPackard/py-spiffe",
+    "repository": "https://github.com/HewlettPackard/py-spiffe",
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": true
+}

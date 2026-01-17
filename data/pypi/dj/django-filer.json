@@ -1,19 +1,19 @@
 {
   "name": "django-filer",
-  "version": "3.4.2",
+  "version": "3.4.3",
   "summary": "A file management application for django that makes handling of files and images a breeze.",
   "license": "BSD-3-Clause",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": "Django CMS Association and contributors <info@django-cms.org>",
   "author": null,
-  "author_email": "Divio AG <info@divio.ch>",
-  "pub_date": 1768319425,
+  "pub_date": 1768676081,
   "project_urls": {
     "homepage": "https://github.com/django-cms/django-filer",
     "repository": null,
     "github": null
   },
-  "has_github_actions": true
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

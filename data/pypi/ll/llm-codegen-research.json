@@ -1,12 +1,19 @@
 {
   "name": "llm-codegen-research",
-  "version": "2.5",
+  "version": "2.6",
   "summary": "Useful classes and methods for researching code-generation by LLMs.",
   "license": null,
+  "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": "Lukas Twist <itsluketwist@gmail.com>",
-  "pub_date": 1766146054
+  "pub_date": 1768675901,
+  "project_urls": {
+    "homepage": "https://github.com/itsluketwist/llm-codegen-research",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

@@ -1,0 +1,19 @@
+{
+  "name": "bencode-rs",
+  "version": "0.0.8",
+  "summary": "a bencode parser build with pyo3",
+  "license": null,
+  "license_expression": null,
+  "home_page": null,
+  "maintainer": null,
+  "author": null,
+  "pub_date": 1768676750,
+  "project_urls": {
+    "homepage": "https://github.com/trim21/bencode-rs",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

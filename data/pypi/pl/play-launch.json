@@ -1,12 +1,19 @@
 {
   "name": "play-launch",
-  "version": "0.4.0",
+  "version": "0.5.0",
   "summary": "ROS2 Launch Inspection Tool - Record and replay launch executions for performance analysis",
   "license": null,
+  "license_expression": "BSD-3-Clause",
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": "\"Lin, Hsiang-Jui\" <jerry73204@gmail.com>",
-  "pub_date": 1766349357
+  "pub_date": 1768676037,
+  "project_urls": {
+    "homepage": null,
+    "repository": "https://github.com/NEWSLabNTU/play_launch",
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

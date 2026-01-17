@@ -1,13 +1,13 @@
 {
   "name": "lich",
-  "version": "1.12.8",
+  "version": "1.12.9",
   "summary": "AI-Ready Full-Stack Project Generator",
   "license": "MIT",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768664925,
+  "pub_date": 1768675895,
   "project_urls": {
     "homepage": "https://dotech-fi.github.io/lich/",
     "repository": "https://github.com/DoTech-fi/lich.git",

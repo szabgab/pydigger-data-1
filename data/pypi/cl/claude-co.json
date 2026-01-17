@@ -1,13 +1,13 @@
 {
   "name": "claude-co",
-  "version": "0.1.18",
+  "version": "0.1.19",
   "summary": "Multi-agent coordination for Claude Code - connect multiple AI agents working on the same codebase",
   "license": null,
   "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
   "author": "Jude Hawrani",
-  "pub_date": 1768674771,
+  "pub_date": 1768676069,
   "project_urls": {
     "homepage": "https://github.com/jude-hawrani/Claude-Co",
     "repository": "https://github.com/jude-hawrani/Claude-Co",

@@ -1,13 +1,13 @@
 {
   "name": "fattrace",
-  "version": "0.0.2",
+  "version": "0.0.3",
   "summary": "Informative Stacktrace that shows everything on the stack",
   "license": null,
   "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768674837,
+  "pub_date": 1768675959,
   "project_urls": {
     "homepage": "https://github.com/guicho271828/fattrace",
     "repository": null,

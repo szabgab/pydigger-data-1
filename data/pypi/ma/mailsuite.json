@@ -1,12 +1,19 @@
 {
   "name": "mailsuite",
-  "version": "1.11.1",
+  "version": "1.11.2",
   "summary": "A Python package for retrieving, parsing, and sending emails",
   "license": null,
+  "license_expression": "Apache-2.0",
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": "Sean Whalen <whalenster@gmail.com>",
-  "pub_date": 1767045456
+  "pub_date": 1768676762,
+  "project_urls": {
+    "homepage": "https://github.com/seanthegeek/mailsuite/",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

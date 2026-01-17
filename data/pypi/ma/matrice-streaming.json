@@ -1,17 +1,19 @@
 {
   "name": "matrice-streaming",
-  "version": "0.1.68",
+  "version": "0.1.70",
   "summary": "Common server utilities for Matrice.ai services",
   "license": null,
+  "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": "\"Matrice.ai\" <dipendra@matrice.ai>",
-  "pub_date": 1767904177,
+  "pub_date": 1768676222,
   "project_urls": {
     "homepage": null,
     "repository": null,
     "github": null
-  }
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
 }

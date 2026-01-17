@@ -1,13 +1,13 @@
 {
   "name": "ifcraftcorpus",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "summary": "Interactive fiction craft corpus with search library and MCP server",
   "license": "MIT",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": "pvliesdonk",
-  "pub_date": 1768638730,
+  "pub_date": 1768676227,
   "project_urls": {
     "homepage": "https://pvliesdonk.github.io/if-craft-corpus",
     "repository": "https://github.com/pvliesdonk/if-craft-corpus",
