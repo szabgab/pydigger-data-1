@@ -1,0 +1,19 @@
+{
+  "name": "py4writers",
+  "version": "0.7.0",
+  "summary": "Python library for 4writers.net automation",
+  "license": null,
+  "license_expression": null,
+  "home_page": null,
+  "maintainer": null,
+  "author": "socalmy",
+  "pub_date": 1768689901,
+  "project_urls": {
+    "homepage": null,
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
+}

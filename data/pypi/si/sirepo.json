@@ -1,13 +1,13 @@
 {
   "name": "sirepo",
-  "version": "20260117.205913",
+  "version": "20260117.214835",
   "summary": "Sirepo provides browser access to physics codes like elegant, Warp, SRW, JSPEC, Zgoubi, and more.",
   "license": null,
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768685281,
+  "pub_date": 1768688777,
   "project_urls": {
     "homepage": "https://sirepo.com",
     "repository": null,

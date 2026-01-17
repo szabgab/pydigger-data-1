@@ -1,17 +1,19 @@
 {
   "name": "whatsapp-toolkit",
-  "version": "1.5.6",
+  "version": "1.6.0",
   "summary": "Una biblioteca para interactuar con la API de WhatsApp desde Python usando Evolution API",
   "license": "MIT",
+  "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": "Fernando Leon Franco",
-  "author_email": "Fernando Leon Franco <fernanlee2131@gmail.com>",
-  "pub_date": 1767763119,
+  "pub_date": 1768689248,
   "project_urls": {
     "homepage": "https://github.com/epok200/whatsapp_toolkit",
     "repository": "https://github.com/epok200/whatsapp_toolkit",
     "github": null
-  }
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

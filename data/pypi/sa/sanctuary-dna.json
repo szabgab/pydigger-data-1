@@ -1,0 +1,19 @@
+{
+  "name": "sanctuary-dna",
+  "version": "0.1.1",
+  "summary": "Sanctuary DNA - Gnostic agent workflow DSL. Ariadne (threading) + Poimandres (generation) = SDNA spiral",
+  "license": "MIT",
+  "license_expression": null,
+  "home_page": null,
+  "maintainer": null,
+  "author": null,
+  "pub_date": 1768689945,
+  "project_urls": {
+    "homepage": "https://github.com/sancovp/sdna",
+    "repository": "https://github.com/sancovp/sdna",
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

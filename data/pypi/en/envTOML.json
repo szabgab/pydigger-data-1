@@ -1,13 +1,13 @@
 {
   "name": "envTOML",
-  "version": "0.2.0",
+  "version": "0.3.1",
   "summary": "A simple way of using environment variables in TOML configs (via interpolation)",
   "license": "MIT",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768684256,
+  "pub_date": 1768687968,
   "project_urls": {
     "homepage": null,
     "repository": "https://github.com/mrshu/envtoml",

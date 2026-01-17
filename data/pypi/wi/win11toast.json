@@ -1,0 +1,19 @@
+{
+  "name": "win11toast",
+  "version": "0.36.3",
+  "summary": "Toast notifications for Windows 10 and 11",
+  "license": "MIT",
+  "license_expression": null,
+  "home_page": "https://github.com/GitHub30/win11toast",
+  "maintainer": null,
+  "author": "Tomofumi Inoue",
+  "pub_date": 1768689033,
+  "project_urls": {
+    "homepage": "https://github.com/GitHub30/win11toast",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

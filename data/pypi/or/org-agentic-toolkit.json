@@ -1,0 +1,19 @@
+{
+  "name": "org-agentic-toolkit",
+  "version": "1.0.0",
+  "summary": "Governance infrastructure that compiles and validates organization-level agent rules",
+  "license": "MIT",
+  "license_expression": null,
+  "home_page": null,
+  "maintainer": null,
+  "author": "Alain Prasquier [alain-sv](https://github.com/alain-sv/)",
+  "pub_date": 1768690213,
+  "project_urls": {
+    "homepage": null,
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
+}

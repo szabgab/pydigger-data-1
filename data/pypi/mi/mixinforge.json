@@ -1,13 +1,13 @@
 {
   "name": "mixinforge",
-  "version": "0.224.1",
+  "version": "0.224.2",
   "summary": "A collection of Python mixins, metaclasses, context managers, utility functions, and CLI tools for building robust, configurable classes.",
   "license": "MIT",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768686538,
+  "pub_date": 1768689589,
   "project_urls": {
     "homepage": null,
     "repository": null,

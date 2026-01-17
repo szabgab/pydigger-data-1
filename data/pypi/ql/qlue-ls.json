@@ -1,19 +1,19 @@
 {
   "name": "qlue-ls",
-  "version": "1.1.2",
+  "version": "1.1.7",
   "summary": null,
   "license": null,
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": null,
-  "pub_date": 1768337487,
+  "pub_date": 1768689683,
   "project_urls": {
     "homepage": null,
     "repository": null,
     "github": null
   },
-  "has_github_actions": null
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
 }

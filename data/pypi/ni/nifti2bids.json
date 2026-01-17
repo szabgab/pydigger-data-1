@@ -1,19 +1,19 @@
 {
   "name": "nifti2bids",
-  "version": "0.12.7.post2",
+  "version": "0.13.1",
   "summary": "Post-hoc BIDS conversion for NIfTI datasets and neurobehavioral logs.",
   "license": null,
   "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": "Donisha Smith <dsmit420@jhu.edu>",
-  "pub_date": 1768264862,
+  "pub_date": 1768689617,
   "project_urls": {
     "homepage": "https://nifti2bids.readthedocs.io",
     "repository": null,
     "github": "https://github.com/donishadsmith/nifti2bids"
   },
-  "has_github_actions": true
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

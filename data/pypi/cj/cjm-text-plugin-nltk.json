@@ -1,0 +1,19 @@
+{
+  "name": "cjm-text-plugin-nltk",
+  "version": "0.0.1",
+  "summary": "A local, NLTK-based text processing worker for the cjm-plugin-system that provides sentence splitting and tokenization with character-level span tracking.",
+  "license": "Apache-2.0",
+  "license_expression": null,
+  "home_page": "https://github.com/cj-mills/cjm-text-plugin-nltk",
+  "maintainer": null,
+  "author": "Christian J. Mills",
+  "pub_date": 1768688879,
+  "project_urls": {
+    "homepage": "https://github.com/cj-mills/cjm-text-plugin-nltk",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

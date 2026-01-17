@@ -1,13 +1,13 @@
 {
   "name": "subtitle-generator",
-  "version": "2.0.1",
+  "version": "2.0.2",
   "summary": "Open-source subtitle generation for seamless content translation.",
   "license": "MIT",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768675362,
+  "pub_date": 1768689749,
   "project_urls": {
     "homepage": "https://github.com/innovatorved/subtitle",
     "repository": "https://github.com/innovatorved/subtitle.git",

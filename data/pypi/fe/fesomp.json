@@ -1,0 +1,19 @@
+{
+  "name": "fesomp",
+  "version": "0.1.0",
+  "summary": "A Python library for working with FESOM2 unstructured ocean model data",
+  "license": "MIT",
+  "license_expression": null,
+  "home_page": null,
+  "maintainer": null,
+  "author": "nkolduno",
+  "pub_date": 1768689209,
+  "project_urls": {
+    "homepage": "https://github.com/nkolduno/fesomp",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

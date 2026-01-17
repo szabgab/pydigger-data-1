@@ -1,0 +1,19 @@
+{
+  "name": "git-commit-summary",
+  "version": "1.0.0",
+  "summary": "A powerful CLI tool to summarize git commits with rich visual feedback.",
+  "license": null,
+  "license_expression": null,
+  "home_page": "https://github.com/otaku0304/git-commit-summary",
+  "maintainer": null,
+  "author": "Sai Annam",
+  "pub_date": 1768689592,
+  "project_urls": {
+    "homepage": "https://github.com/otaku0304/git-commit-summary",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}
