@@ -1,0 +1,19 @@
+{
+  "name": "MiLoMerge",
+  "version": "1.0.0",
+  "summary": "A package to take a given distribution and retrieve the best binning to maximize separation",
+  "license": null,
+  "license_expression": null,
+  "home_page": null,
+  "maintainer": null,
+  "author": null,
+  "pub_date": 1768690420,
+  "project_urls": {
+    "homepage": "https://spin.pha.jhu.edu/",
+    "repository": null,
+    "github": "https://github.com/MohitS704/bin_merging"
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

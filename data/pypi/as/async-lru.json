@@ -1,0 +1,19 @@
+{
+  "name": "async-lru",
+  "version": "2.1.0",
+  "summary": "Simple LRU cache for asyncio",
+  "license": "MIT License",
+  "license_expression": null,
+  "home_page": "https://github.com/aio-libs/async-lru",
+  "maintainer": "aiohttp team <team@aiohttp.org>",
+  "author": null,
+  "pub_date": 1768690337,
+  "project_urls": {
+    "homepage": "https://github.com/aio-libs/async-lru",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": true
+}

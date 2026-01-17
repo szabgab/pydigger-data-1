@@ -1,0 +1,19 @@
+{
+  "name": "cebra",
+  "version": "0.6.0",
+  "summary": "Consistent Embeddings of high-dimensional Recordings using Auxiliary variables",
+  "license": "Apache-2.0",
+  "license_expression": null,
+  "home_page": "https://github.com/AdaptiveMotorControlLab/CEBRA",
+  "maintainer": null,
+  "author": "file: AUTHORS.md",
+  "pub_date": 1768690429,
+  "project_urls": {
+    "homepage": "https://github.com/AdaptiveMotorControlLab/CEBRA",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

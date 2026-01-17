@@ -1,18 +1,19 @@
 {
   "name": "pdftl",
-  "version": "0.7.0",
+  "version": "0.8.0",
   "summary": "A capable CLI tool for PDF manipulation inspired by pdftk.",
   "license": null,
   "license_expression": "MPL-2.0",
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": "The pdftl developers <ether-jet-emerald@duck.com>",
-  "pub_date": 1768136286,
+  "pub_date": 1768690425,
   "project_urls": {
     "homepage": "https://github.com/pdftl/pdftl",
     "repository": "https://github.com/pdftl/pdftl",
     "github": null
-  }
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

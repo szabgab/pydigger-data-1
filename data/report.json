@@ -1,6 +1,102 @@
 {
-  "total": 74943,
+  "total": 74949,
   "projects": [
+    {
+      "name": "gtsam-develop",
+      "version": "4.3a1.dev202601171901",
+      "summary": "Georgia Tech Smoothing And Mapping library",
+      "pub_date": 1768690481
+    },
+    {
+      "name": "brdr",
+      "version": "0.15.1",
+      "summary": "BRDR - a Python library to assist in realigning (multi-)polygons (OGC Simple Features) to reference borders ",
+      "pub_date": 1768690450
+    },
+    {
+      "name": "cebra",
+      "version": "0.6.0",
+      "summary": "Consistent Embeddings of high-dimensional Recordings using Auxiliary variables",
+      "pub_date": 1768690429
+    },
+    {
+      "name": "pdftl",
+      "version": "0.8.0",
+      "summary": "A capable CLI tool for PDF manipulation inspired by pdftk.",
+      "pub_date": 1768690425
+    },
+    {
+      "name": "MiLoMerge",
+      "version": "1.0.0",
+      "summary": "A package to take a given distribution and retrieve the best binning to maximize separation",
+      "pub_date": 1768690420
+    },
+    {
+      "name": "emdash-cli",
+      "version": "0.1.54",
+      "summary": "EmDash CLI - Command-line interface for code intelligence",
+      "pub_date": 1768690416
+    },
+    {
+      "name": "exec-sandbox",
+      "version": "0.5.1",
+      "summary": "Secure code execution in microVMs with QEMU",
+      "pub_date": 1768690414
+    },
+    {
+      "name": "emdash-core",
+      "version": "0.1.54",
+      "summary": "EmDash Core - FastAPI server for code intelligence",
+      "pub_date": 1768690402
+    },
+    {
+      "name": "spritepro",
+      "version": "1.2.3",
+      "summary": "A high-level 2D game framework for Python, built on Pygame, designed to simplify and speed up game development.",
+      "pub_date": 1768690375
+    },
+    {
+      "name": "compit-inext-api-beta",
+      "version": "0.4.0b10",
+      "summary": "Compit Inext API - Python client",
+      "pub_date": 1768690366
+    },
+    {
+      "name": "async-lru",
+      "version": "2.1.0",
+      "summary": "Simple LRU cache for asyncio",
+      "pub_date": 1768690337
+    },
+    {
+      "name": "gtg",
+      "version": "0.7.3",
+      "summary": "Deterministic PR readiness detection for AI coding agents",
+      "pub_date": 1768690327
+    },
+    {
+      "name": "vtt-builder",
+      "version": "0.5.0",
+      "summary": "Simple and fast functions for building WebVTT formatted transcripts.",
+      "pub_date": 1768690327
+    },
+    {
+      "name": "bolt-native-macros",
+      "version": "0.2.3",
+      "summary": "Add your description here",
+      "pub_date": 1768690317
+    },
+    {
+      "name": "gnome-sleep",
+      "version": "0.1.0",
+      "summary": "Simple library to lock GNOME and sleep computer",
+      "pub_date": 1768690261
+    },
+    {
+      "name": "tgstorage-cluster",
+      "version": "1.0.1",
+      "summary": "A lightweight, high-performance file storage API using Telegram as a backend.",
+      "pub_date": 1768690259
+    },
     {
       "name": "reasoning-from-scratch",
       "version": "0.1.13",
@@ -26,12 +122,6 @@
       "pub_date": 1768690147
     },
     {
-      "name": "spritepro",
-      "version": "1.2.2",
-      "summary": "A high-level 2D game framework for Python, built on Pygame, designed to simplify and speed up game development.",
-      "pub_date": 1768690129
-    },
-    {
       "name": "agentic-cortex",
       "version": "0.3.4",
       "summary": "Local-first agentic memory architecture for coding agents",
@@ -42,18 +132,6 @@
       "version": "0.4.2",
       "summary": "A CLI tool to discover what's consuming your disk space",
       "pub_date": 1768690102
-    },
-    {
-      "name": "emdash-cli",
-      "version": "0.1.53",
-      "summary": "EmDash CLI - Command-line interface for code intelligence",
-      "pub_date": 1768690016
-    },
-    {
-      "name": "emdash-core",
-      "version": "0.1.53",
-      "summary": "EmDash Core - FastAPI server for code intelligence",
-      "pub_date": 1768690002
     },
     {
       "name": "edgygraph",
@@ -222,182 +300,134 @@
       "version": "1.1.0",
       "summary": "A library for scoring encoded text against a provided regex.",
       "pub_date": 1768688989
-    },
-    {
-      "name": "jbom",
-      "version": "4.6.0",
-      "summary": "Intelligent KiCad Bill of Materials generator with inventory matching",
-      "pub_date": 1768688986
-    },
-    {
-      "name": "pytaxapi",
-      "version": "0.1.2",
-      "summary": "Асинхронная библиотека Python для отправки чеков в приложении Мой Налог",
-      "pub_date": 1768688918
-    },
-    {
-      "name": "indexly",
-      "version": "1.1.2",
-      "summary": "A local file indexing and search tool with FTS5, regex, and CSV analysis support.",
-      "pub_date": 1768688886
-    },
-    {
-      "name": "knowgraph",
-      "version": "1.0.0",
-      "summary": "Knowledge Graph-Powered RAG system with enterprise resilience patterns",
-      "pub_date": 1768688886
-    },
-    {
-      "name": "cjm-text-plugin-nltk",
-      "version": "0.0.1",
-      "summary": "A local, NLTK-based text processing worker for the cjm-plugin-system that provides sentence splitting and tokenization with character-level span tracking.",
-      "pub_date": 1768688879
-    },
-    {
-      "name": "comfy-env",
-      "version": "0.0.23",
-      "summary": "Environment management for ComfyUI custom nodes - CUDA wheel resolution and process isolation",
-      "pub_date": 1768688878
-    },
-    {
-      "name": "claude-co",
-      "version": "0.1.21",
-      "summary": "Multi-agent coordination for Claude Code - connect multiple AI agents working on the same codebase",
-      "pub_date": 1768688844
-    },
-    {
-      "name": "sirepo",
-      "version": "20260117.214835",
-      "summary": "Sirepo provides browser access to physics codes like elegant, Warp, SRW, JSPEC, Zgoubi, and more.",
-      "pub_date": 1768688777
-    },
-    {
-      "name": "npcpy",
-      "version": "1.3.16",
-      "summary": "npcpy is the premier open-source library for integrating LLMs and Agents into python systems.",
-      "pub_date": 1768688740
-    },
-    {
-      "name": "detllm",
-      "version": "0.1.1",
-      "summary": "Deterministic-mode checks for LLM inference: measure run/batch variance, generate repro packs, and explain why outputs differ.",
-      "pub_date": 1768688720
-    },
-    {
-      "name": "coverup-pdf",
-      "version": "0.4.1",
-      "summary": "A tool for redacting PDF files and images",
-      "pub_date": 1768688706
-    },
-    {
-      "name": "smashconfig",
-      "version": "1.0.0",
-      "summary": "Creates config file for configparser module to use within the user's home config dir",
-      "pub_date": 1768688680
-    },
-    {
-      "name": "dermalytics",
-      "version": "0.1.3",
-      "summary": "Python SDK for the Dermalytics API - Skincare Ingredient Analysis",
-      "pub_date": 1768688650
     }
   ],
   "license": {
     "licenses": {
+      "Apache v2.0": 8,
       "ELv2": 14,
-      "LGPL-3": 170,
-      "Apache 2.0 license": 1,
-      "AGPLv3": 28,
-      "GPL3": 32,
+      "MPL-2.0": 178,
       "AGPL-3.0": 160,
-      "Proprietary": 383,
-      "GPLv3": 260,
-      "Apache-2.0 license": 23,
-      "GPL-3.0-only": 167,
-      "MIT OR Apache-2.0": 113,
-      "LGPL 3.0": 3,
-      "GPL 3.0": 6,
-      "Mulan PSL v2": 1,
-      "GNU": 15,
-      "BSD License": 65,
-      "AFL-3.0": 3,
-      "Elastic-2.0": 41,
-      "EUPL 1.1+": 2,
-      "Apache 2.0 License": 20,
-      "Artistic-2.0": 2,
-      "Apache License": 20,
       "GPL License": 22,
-      "Apache 2": 37,
-      "FreeBSD": 3,
-      "Apache-2": 16,
       "gpl": 10,
+      "GPL-3.0-or-later": 645,
+      "BSD-3-Clause-Clear": 13,
+      "GPL3": 32,
+      "GPL version 2": 93,
+      "BSD License": 65,
+      "GPL-2.0-or-later": 145,
+      "GPL": 128,
+      "AGPL-3": 1270,
+      "Proprietary": 383,
+      "Mulan PSL v2": 1,
       "BSD (3-clause)": 10,
-      "MIT license": 81,
-      "BSD 2-CLAUSE": 2,
-      "EUPL-1.2-or-later": 2,
-      "AGPL": 35,
-      "EUPL-1.2": 42,
-      "CC BY-NC-SA 4.0": 16,
-      "LGPL-3.0-only": 31,
+      "MIT OR Apache-2.0": 113,
+      "GPL-2.0-only": 42,
       "AGPL-3.0-only": 107,
+      "Apache License": 20,
+      "Apache 2.0 license": 1,
       "BSD-3-Clause": 858,
-      "GPLv2+": 31,
+      "GNU GPL v3.0": 4,
       "GPL-2+": 2,
+      "ISC": 56,
+      "AGPL 3.0": 16,
+      "BSD-3": 38,
+      "GPL-3.0": 255,
+      "LGPL-3": 170,
       "Elastic License 2.0": 8,
       "ASL": 3,
+      "AGPL": 35,
+      "LGPL 3.0": 3,
+      "EUPL 1.1+": 2,
+      "MPL": 5,
+      "Apache-2.0": 4399,
+      "MIT license": 81,
+      "GPL-3.0-only": 167,
+      "AGPL-3.0-or-later": 167,
+      "GPLv3+": 64,
+      "LGPLv3": 68,
+      "GPL-3": 184,
+      "EUPL-1.2-or-later": 2,
+      "LGPL-3.0-only": 31,
+      "GPL 3.0": 6,
+      "BSD-2-Clause": 98,
+      "GPLv3": 260,
+      "CC BY-NC-SA 4.0": 16,
+      "BSD 2-CLAUSE": 2,
+      "Apache 2": 37,
       "BSD": 238,
       "LGPL-3.0-or-later": 95,
-      "GPL version 2": 93,
-      "GPLv3+": 64,
-      "GPL-2.0-or-later": 145,
       "GPL-2.0": 17,
-      "MPL": 5,
-      "MPL-2.0": 178,
-      "MIT License": 697,
-      "Apache v2.0": 8,
-      "Apache 2.0": 724,
-      "Apache": 107,
-      "GPL-3": 184,
-      "AGPL-3.0-or-later": 167,
-      "GPL-3.0-or-later": 645,
       "Apache License 2.0": 811,
-      "Apache-2.0": 4398,
-      "BSD 3-Clause": 67,
-      "LGPL-2.1-or-later": 22,
-      "AGPL 3.0": 16,
-      "BSD-3-clause": 4,
-      "GPL": 128,
       "MIT": 18746,
-      "LGPLv3": 68,
-      "GPL-3.0": 255,
-      "BSD-3": 38,
+      "Artistic-2.0": 2,
+      "FreeBSD": 3,
+      "LGPL-2.1-or-later": 22,
+      "EUPL-1.2": 42,
+      "Apache 2.0 License": 20,
+      "BSD 3-Clause": 67,
+      "BSD-3-clause": 4,
+      "AFL-3.0": 3,
       "BSD-Clause-2": 2,
-      "GNU GPL v3.0": 4,
-      "GPL-2.0-only": 42,
-      "BSD-2-Clause": 98,
-      "AGPL-3": 1270,
-      "ISC": 56,
-      "BSD-3-Clause-Clear": 13
+      "Apache-2.0 license": 23,
+      "Elastic-2.0": 41,
+      "AGPLv3": 28,
+      "MIT License": 698,
+      "Apache": 107,
+      "GNU": 15,
+      "Apache-2": 16,
+      "Apache 2.0": 724,
+      "GPLv2+": 31
     },
-    "no_license_count": 32671,
+    "no_license_count": 32675,
     "no_license": [
       {
-        "name": "spritepro",
-        "version": "1.2.2",
-        "summary": "A high-level 2D game framework for Python, built on Pygame, designed to simplify and speed up game development.",
-        "pub_date": 1768690129
+        "name": "MiLoMerge",
+        "version": "1.0.0",
+        "summary": "A package to take a given distribution and retrieve the best binning to maximize separation",
+        "pub_date": 1768690420
       },
       {
         "name": "emdash-cli",
-        "version": "0.1.53",
+        "version": "0.1.54",
         "summary": "EmDash CLI - Command-line interface for code intelligence",
-        "pub_date": 1768690016
+        "pub_date": 1768690416
       },
       {
         "name": "emdash-core",
-        "version": "0.1.53",
+        "version": "0.1.54",
         "summary": "EmDash Core - FastAPI server for code intelligence",
-        "pub_date": 1768690002
+        "pub_date": 1768690402
+      },
+      {
+        "name": "spritepro",
+        "version": "1.2.3",
+        "summary": "A high-level 2D game framework for Python, built on Pygame, designed to simplify and speed up game development.",
+        "pub_date": 1768690375
+      },
+      {
+        "name": "vtt-builder",
+        "version": "0.5.0",
+        "summary": "Simple and fast functions for building WebVTT formatted transcripts.",
+        "pub_date": 1768690327
+      },
+      {
+        "name": "bolt-native-macros",
+        "version": "0.2.3",
+        "summary": "Add your description here",
+        "pub_date": 1768690317
+      },
+      {
+        "name": "gnome-sleep",
+        "version": "0.1.0",
+        "summary": "Simple library to lock GNOME and sleep computer",
+        "pub_date": 1768690261
+      },
+      {
+        "name": "tgstorage-cluster",
+        "version": "1.0.1",
+        "summary": "A lightweight, high-performance file storage API using Telegram as a backend.",
+        "pub_date": 1768690259
       },
       {
         "name": "edgygraph",
@@ -476,12 +506,6 @@
         "version": "1.0.0",
         "summary": "IntelliSense-xnei is a Python package that provides a large code input window",
         "pub_date": 1768688574
-      },
-      {
-        "name": "tgstorage-cluster",
-        "version": "1.0.0",
-        "summary": "A lightweight, high-performance file storage API using Telegram as a backend.",
-        "pub_date": 1768688229
       },
       {
         "name": "qsharp-widgets",
@@ -656,30 +680,6 @@
         "version": "0.1.1",
         "summary": "Python librairy for parsing NooJ's dictionary files",
         "pub_date": 1768684517
-      },
-      {
-        "name": "Westerlund",
-        "version": "0.1.1",
-        "summary": "Westerlund: Westerlund ECM Panel Cointegration Test.",
-        "pub_date": 1768684385
-      },
-      {
-        "name": "kaqing",
-        "version": "2.0.218",
-        "summary": null,
-        "pub_date": 1768684382
-      },
-      {
-        "name": "realtimestt-multiclient",
-        "version": "0.1.5",
-        "summary": "Realtime speech-to-text client and server with multi-client support",
-        "pub_date": 1768684231
-      },
-      {
-        "name": "webcrawlerapi",
-        "version": "2.0.10",
-        "summary": "Python SDK for WebCrawler API",
-        "pub_date": 1768683864
       }
     ],
     "bad_license_count": 1941,
@@ -988,6 +988,18 @@
     "long_license_count": 8081,
     "long_license": [
       {
+        "name": "gtsam-develop",
+        "version": "4.3a1.dev202601171901",
+        "summary": "Georgia Tech Smoothing And Mapping library",
+        "pub_date": 1768690481
+      },
+      {
+        "name": "brdr",
+        "version": "0.15.1",
+        "summary": "BRDR - a Python library to assist in realigning (multi-)polygons (OGC Simple Features) to reference borders ",
+        "pub_date": 1768690450
+      },
+      {
         "name": "reasoning-from-scratch",
         "version": "0.1.13",
         "summary": "Reasoning Models From Scratch",
@@ -1112,12 +1124,6 @@
         "version": "0.1.0",
         "summary": "Constitutional Governance & Active Alignment",
         "pub_date": 1768683959
-      },
-      {
-        "name": "gtsam-develop",
-        "version": "4.3a1.dev202601171735",
-        "summary": "Georgia Tech Smoothing And Mapping library",
-        "pub_date": 1768683916
       },
       {
         "name": "coreason-economist",
@@ -1280,23 +1286,53 @@
         "version": "1.1.11",
         "summary": "Simple, battle-tested framework for building reliable AI applications",
         "pub_date": 1768670772
-      },
-      {
-        "name": "hashprep",
-        "version": "0.1.0a3",
-        "summary": "A library for dataset quality checks, preprocessing, and report generation",
-        "pub_date": 1768670264
       }
     ]
   },
   "vcs": {
     "hosts": {
+      "gitlab": 348,
       "other": 112,
-      "github": 22440,
-      "gitlab": 348
+      "github": 22443
     },
-    "no_vcs_count": 47811,
+    "no_vcs_count": 47814,
     "no_vcs": [
+      {
+        "name": "emdash-cli",
+        "version": "0.1.54",
+        "summary": "EmDash CLI - Command-line interface for code intelligence",
+        "pub_date": 1768690416
+      },
+      {
+        "name": "emdash-core",
+        "version": "0.1.54",
+        "summary": "EmDash Core - FastAPI server for code intelligence",
+        "pub_date": 1768690402
+      },
+      {
+        "name": "compit-inext-api-beta",
+        "version": "0.4.0b10",
+        "summary": "Compit Inext API - Python client",
+        "pub_date": 1768690366
+      },
+      {
+        "name": "vtt-builder",
+        "version": "0.5.0",
+        "summary": "Simple and fast functions for building WebVTT formatted transcripts.",
+        "pub_date": 1768690327
+      },
+      {
+        "name": "bolt-native-macros",
+        "version": "0.2.3",
+        "summary": "Add your description here",
+        "pub_date": 1768690317
+      },
+      {
+        "name": "gnome-sleep",
+        "version": "0.1.0",
+        "summary": "Simple library to lock GNOME and sleep computer",
+        "pub_date": 1768690261
+      },
       {
         "name": "reasoning-from-scratch",
         "version": "0.1.13",
@@ -1320,18 +1356,6 @@
         "version": "0.4.2",
         "summary": "A CLI tool to discover what's consuming your disk space",
         "pub_date": 1768690102
-      },
-      {
-        "name": "emdash-cli",
-        "version": "0.1.53",
-        "summary": "EmDash CLI - Command-line interface for code intelligence",
-        "pub_date": 1768690016
-      },
-      {
-        "name": "emdash-core",
-        "version": "0.1.53",
-        "summary": "EmDash Core - FastAPI server for code intelligence",
-        "pub_date": 1768690002
       },
       {
         "name": "edgygraph",
@@ -1434,12 +1458,6 @@
         "version": "2.0.0",
         "summary": "A tool for categorizing text data and images using LLMs and vision models",
         "pub_date": 1768687826
-      },
-      {
-        "name": "compit-inext-api-beta",
-        "version": "0.4.0b9",
-        "summary": "Compit Inext API - Python client",
-        "pub_date": 1768687727
       },
       {
         "name": "fid-ffmpeg",
@@ -1578,28 +1596,16 @@
         "version": "1.5.0b10",
         "summary": "ucapi framework that provides core functionality for building integrations.",
         "pub_date": 1768684992
-      },
-      {
-        "name": "graph-generator-assistant",
-        "version": "0.1.4",
-        "summary": "Program that assists in generating professional graphs.",
-        "pub_date": 1768684976
-      },
-      {
-        "name": "NeuralNetworks",
-        "version": "0.2.5",
-        "summary": "Multi-Layer Perceptrons with multi-Fourier encoding, variable learning rate, visualization and PyTorch compilation",
-        "pub_date": 1768684658
-      },
-      {
-        "name": "slackfm",
-        "version": "0.1.0",
-        "summary": "Slack integration with Spotify that shows the currently playing song in the user's status",
-        "pub_date": 1768684610
       }
     ],
     "bad_vcs_count": 4232,
     "bad_vcs": [
+      {
+        "name": "gtsam-develop",
+        "version": "4.3a1.dev202601171901",
+        "summary": "Georgia Tech Smoothing And Mapping library",
+        "pub_date": 1768690481
+      },
       {
         "name": "transformations",
         "version": "2026.1.18",
@@ -1707,12 +1713,6 @@
         "version": "0.1.5",
         "summary": "Realtime speech-to-text client and server with multi-client support",
         "pub_date": 1768684231
-      },
-      {
-        "name": "gtsam-develop",
-        "version": "4.3a1.dev202601171735",
-        "summary": "Georgia Tech Smoothing And Mapping library",
-        "pub_date": 1768683916
       },
       {
         "name": "PCILeechFWGenerator",
@@ -1901,13 +1901,61 @@
         "pub_date": 1768661618
       }
     ],
-    "github_count": 22440,
+    "github_count": 22443,
     "github_projects": [
       {
+        "name": "brdr",
+        "version": "0.15.1",
+        "summary": "BRDR - a Python library to assist in realigning (multi-)polygons (OGC Simple Features) to reference borders ",
+        "pub_date": 1768690450
+      },
+      {
+        "name": "cebra",
+        "version": "0.6.0",
+        "summary": "Consistent Embeddings of high-dimensional Recordings using Auxiliary variables",
+        "pub_date": 1768690429
+      },
+      {
+        "name": "pdftl",
+        "version": "0.8.0",
+        "summary": "A capable CLI tool for PDF manipulation inspired by pdftk.",
+        "pub_date": 1768690425
+      },
+      {
+        "name": "MiLoMerge",
+        "version": "1.0.0",
+        "summary": "A package to take a given distribution and retrieve the best binning to maximize separation",
+        "pub_date": 1768690420
+      },
+      {
+        "name": "exec-sandbox",
+        "version": "0.5.1",
+        "summary": "Secure code execution in microVMs with QEMU",
+        "pub_date": 1768690414
+      },
+      {
         "name": "spritepro",
-        "version": "1.2.2",
+        "version": "1.2.3",
         "summary": "A high-level 2D game framework for Python, built on Pygame, designed to simplify and speed up game development.",
-        "pub_date": 1768690129
+        "pub_date": 1768690375
+      },
+      {
+        "name": "async-lru",
+        "version": "2.1.0",
+        "summary": "Simple LRU cache for asyncio",
+        "pub_date": 1768690337
+      },
+      {
+        "name": "gtg",
+        "version": "0.7.3",
+        "summary": "Deterministic PR readiness detection for AI coding agents",
+        "pub_date": 1768690327
+      },
+      {
+        "name": "tgstorage-cluster",
+        "version": "1.0.1",
+        "summary": "A lightweight, high-performance file storage API using Telegram as a backend.",
+        "pub_date": 1768690259
       },
       {
         "name": "agentic-cortex",
@@ -2096,12 +2144,6 @@
         "pub_date": 1768688245
       },
       {
-        "name": "tgstorage-cluster",
-        "version": "1.0.0",
-        "summary": "A lightweight, high-performance file storage API using Telegram as a backend.",
-        "pub_date": 1768688229
-      },
-      {
         "name": "wavetrainer",
         "version": "0.3.6",
         "summary": "A library for automatically finding the optimal model within feature and hyperparameter space.",
@@ -2160,48 +2202,6 @@
         "version": "1.23.2.dev0",
         "summary": "Q# Python Bindings",
         "pub_date": 1768687862
-      },
-      {
-        "name": "sudosu",
-        "version": "0.1.0",
-        "summary": "Your AI Coworker - AI teammates that can read files, write code, and connect to all your tools (Gmail, Calendar, GitHub, Linear, Slack)",
-        "pub_date": 1768687846
-      },
-      {
-        "name": "neuropipeline",
-        "version": "0.1.5",
-        "summary": "A short description of your package",
-        "pub_date": 1768687805
-      },
-      {
-        "name": "jps-slurm-utils",
-        "version": "0.3.0",
-        "summary": "Audit/evaluate SLURM HPC jobs by parsing static artifacts (stdout/stderr/log/config files) and producing human- and machine-readable reports.",
-        "pub_date": 1768687782
-      },
-      {
-        "name": "victron-vrm",
-        "version": "0.1.11",
-        "summary": "Async Python client for the Victron Energy VRM API and MQTT client for VRM",
-        "pub_date": 1768687779
-      },
-      {
-        "name": "rtfunicode",
-        "version": "2.3",
-        "summary": "Encoder for unicode to RTF 1.5 command sequences",
-        "pub_date": 1768687690
-      },
-      {
-        "name": "JenkinsfileGenerator",
-        "version": "1.6.1",
-        "summary": "Module that generates Jenkins pipeline files from YAML configuration files using a modular feature-based approach",
-        "pub_date": 1768687687
-      },
-      {
-        "name": "mindustry-settings",
-        "version": "0.2.0",
-        "summary": "A library to read and write from/to Mindustry settings binaries.",
-        "pub_date": 1768687674
       }
     ],
     "gitlab_count": 348,
@@ -2510,6 +2510,12 @@
     "no_github_actions_count": 2590,
     "no_github_actions": [
       {
+        "name": "exec-sandbox",
+        "version": "0.5.1",
+        "summary": "Secure code execution in microVMs with QEMU",
+        "pub_date": 1768690414
+      },
+      {
         "name": "agentic-cortex",
         "version": "0.3.4",
         "summary": "Local-first agentic memory architecture for coding agents",
@@ -2802,21 +2808,57 @@
         "version": "0.1.0",
         "summary": "PostgreSQL schema management toolkit with YAML-based definitions",
         "pub_date": 1768683691
-      },
-      {
-        "name": "cjm-text-plugin-system",
-        "version": "0.0.1",
-        "summary": "Defines standardized interfaces and data structures for text processing plugins, enabling modular NLP operations like sentence splitting, tokenization, and chunking within the cjm-plugin-system ecosystem.",
-        "pub_date": 1768683669
       }
     ],
-    "has_github_actions_count": 4329,
+    "has_github_actions_count": 4333,
     "has_github_actions": [
       {
+        "name": "brdr",
+        "version": "0.15.1",
+        "summary": "BRDR - a Python library to assist in realigning (multi-)polygons (OGC Simple Features) to reference borders ",
+        "pub_date": 1768690450
+      },
+      {
+        "name": "cebra",
+        "version": "0.6.0",
+        "summary": "Consistent Embeddings of high-dimensional Recordings using Auxiliary variables",
+        "pub_date": 1768690429
+      },
+      {
+        "name": "pdftl",
+        "version": "0.8.0",
+        "summary": "A capable CLI tool for PDF manipulation inspired by pdftk.",
+        "pub_date": 1768690425
+      },
+      {
+        "name": "MiLoMerge",
+        "version": "1.0.0",
+        "summary": "A package to take a given distribution and retrieve the best binning to maximize separation",
+        "pub_date": 1768690420
+      },
+      {
         "name": "spritepro",
-        "version": "1.2.2",
+        "version": "1.2.3",
         "summary": "A high-level 2D game framework for Python, built on Pygame, designed to simplify and speed up game development.",
-        "pub_date": 1768690129
+        "pub_date": 1768690375
+      },
+      {
+        "name": "async-lru",
+        "version": "2.1.0",
+        "summary": "Simple LRU cache for asyncio",
+        "pub_date": 1768690337
+      },
+      {
+        "name": "gtg",
+        "version": "0.7.3",
+        "summary": "Deterministic PR readiness detection for AI coding agents",
+        "pub_date": 1768690327
+      },
+      {
+        "name": "tgstorage-cluster",
+        "version": "1.0.1",
+        "summary": "A lightweight, high-performance file storage API using Telegram as a backend.",
+        "pub_date": 1768690259
       },
       {
         "name": "pqc-binary-format",
@@ -2919,12 +2961,6 @@
         "version": "0.4.63",
         "summary": "A sophisticated MCP bridge for Claude Code orchestration",
         "pub_date": 1768688580
-      },
-      {
-        "name": "tgstorage-cluster",
-        "version": "1.0.0",
-        "summary": "A lightweight, high-performance file storage API using Telegram as a backend.",
-        "pub_date": 1768688229
       },
       {
         "name": "fastmcp-extensions",
@@ -3075,51 +3111,57 @@
         "version": "8.1.1",
         "summary": "Streamlink is a command-line utility that extracts streams from various services and pipes them into a video player of choice.",
         "pub_date": 1768686307
-      },
-      {
-        "name": "tamp",
-        "version": "1.10.4",
-        "summary": null,
-        "pub_date": 1768686232
-      },
-      {
-        "name": "holmes-rs",
-        "version": "0.2.2",
-        "summary": "HOLMES (HydrOLogical Modeling Educationnal Software) is a software developped to teach operational hydrology. It is developed at the university Laval, Québec, Canada. These are the models written in rust.",
-        "pub_date": 1768686199
-      },
-      {
-        "name": "graphite-render",
-        "version": "1.1.8",
-        "summary": "based on graphite-api, which is based graphite-web, but maintained for python3.",
-        "pub_date": 1768686109
-      },
-      {
-        "name": "python-easy-json",
-        "version": "1.2.4",
-        "summary": "A simple, yet powerful, JSON/python dictionary to object deserialization",
-        "pub_date": 1768685737
-      },
-      {
-        "name": "audioio",
-        "version": "2.7.0",
-        "summary": "Platform independent interfacing of numpy arrays of floats with audio files and devices for scientific data analysis.",
-        "pub_date": 1768685629
-      },
-      {
-        "name": "beancount-chile",
-        "version": "0.4.2",
-        "summary": "Beancount importers for Chilean banks",
-        "pub_date": 1768685450
       }
     ],
-    "no_dependabot_count": 1995,
+    "no_dependabot_count": 1998,
     "no_dependabot": [
       {
+        "name": "brdr",
+        "version": "0.15.1",
+        "summary": "BRDR - a Python library to assist in realigning (multi-)polygons (OGC Simple Features) to reference borders ",
+        "pub_date": 1768690450
+      },
+      {
+        "name": "cebra",
+        "version": "0.6.0",
+        "summary": "Consistent Embeddings of high-dimensional Recordings using Auxiliary variables",
+        "pub_date": 1768690429
+      },
+      {
+        "name": "pdftl",
+        "version": "0.8.0",
+        "summary": "A capable CLI tool for PDF manipulation inspired by pdftk.",
+        "pub_date": 1768690425
+      },
+      {
+        "name": "MiLoMerge",
+        "version": "1.0.0",
+        "summary": "A package to take a given distribution and retrieve the best binning to maximize separation",
+        "pub_date": 1768690420
+      },
+      {
+        "name": "exec-sandbox",
+        "version": "0.5.1",
+        "summary": "Secure code execution in microVMs with QEMU",
+        "pub_date": 1768690414
+      },
+      {
         "name": "spritepro",
-        "version": "1.2.2",
+        "version": "1.2.3",
         "summary": "A high-level 2D game framework for Python, built on Pygame, designed to simplify and speed up game development.",
-        "pub_date": 1768690129
+        "pub_date": 1768690375
+      },
+      {
+        "name": "gtg",
+        "version": "0.7.3",
+        "summary": "Deterministic PR readiness detection for AI coding agents",
+        "pub_date": 1768690327
+      },
+      {
+        "name": "tgstorage-cluster",
+        "version": "1.0.1",
+        "summary": "A lightweight, high-performance file storage API using Telegram as a backend.",
+        "pub_date": 1768690259
       },
       {
         "name": "agentic-cortex",
@@ -3302,12 +3344,6 @@
         "pub_date": 1768688245
       },
       {
-        "name": "tgstorage-cluster",
-        "version": "1.0.0",
-        "summary": "A lightweight, high-performance file storage API using Telegram as a backend.",
-        "pub_date": 1768688229
-      },
-      {
         "name": "wavetrainer",
         "version": "0.3.6",
         "summary": "A library for automatically finding the optimal model within feature and hyperparameter space.",
@@ -3378,46 +3414,16 @@
         "version": "2.3",
         "summary": "Encoder for unicode to RTF 1.5 command sequences",
         "pub_date": 1768687690
-      },
-      {
-        "name": "JenkinsfileGenerator",
-        "version": "1.6.1",
-        "summary": "Module that generates Jenkins pipeline files from YAML configuration files using a modular feature-based approach",
-        "pub_date": 1768687687
-      },
-      {
-        "name": "mindustry-settings",
-        "version": "0.2.0",
-        "summary": "A library to read and write from/to Mindustry settings binaries.",
-        "pub_date": 1768687674
-      },
-      {
-        "name": "indistinguishable-from-magic",
-        "version": "0.0.3",
-        "summary": "Indistinguishable From Magic Python Package",
-        "pub_date": 1768687507
-      },
-      {
-        "name": "ciris-agent",
-        "version": "1.8.2",
-        "summary": "CIRIS: Ethical AI Agent with Consensual Evolution Protocol",
-        "pub_date": 1768687462
-      },
-      {
-        "name": "txt2ebook",
-        "version": "0.1.175",
-        "summary": "CLI tool to convert txt file to ebook format",
-        "pub_date": 1768687427
-      },
-      {
-        "name": "ytp-dl",
-        "version": "0.4.8",
-        "summary": "YouTube video downloader with Mullvad VPN integration and Flask API",
-        "pub_date": 1768687352
       }
     ],
-    "has_dependabot_count": 240,
+    "has_dependabot_count": 241,
     "has_dependabot": [
+      {
+        "name": "async-lru",
+        "version": "2.1.0",
+        "summary": "Simple LRU cache for asyncio",
+        "pub_date": 1768690337
+      },
       {
         "name": "chatspatial",
         "version": "1.1.1",
@@ -3711,12 +3717,6 @@
         "version": "0.0.11",
         "summary": "A High-Performance YAML Parser for Python written in Rust",
         "pub_date": 1768661155
-      },
-      {
-        "name": "garminconnect-uv",
-        "version": "0.2.38",
-        "summary": "Python 3 API wrapper for Garmin Connect using UV",
-        "pub_date": 1768660908
       }
     ],
     "has_gitlab_pipeline_count": 33,
