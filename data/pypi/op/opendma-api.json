@@ -1,0 +1,19 @@
+{
+  "name": "opendma-api",
+  "version": "0.8.0",
+  "summary": "Python API for OpenDMA",
+  "license": null,
+  "license_expression": "Apache-2.0",
+  "home_page": null,
+  "maintainer": "Stefan Kopf",
+  "author": "Stefan Kopf, OpenDMA Contributors",
+  "pub_date": 1768684357,
+  "project_urls": {
+    "homepage": "https://opendma.org",
+    "repository": "https://github.com/OpenDMA/opendma-python-api.git",
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

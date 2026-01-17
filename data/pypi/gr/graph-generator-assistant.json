@@ -1,13 +1,13 @@
 {
   "name": "graph-generator-assistant",
-  "version": "0.1.3",
+  "version": "0.1.4",
   "summary": "Program that assists in generating professional graphs.",
   "license": null,
   "license_expression": "GPL-3.0-only WITH Classpath-exception-2.0 OR BSD-3-Clause",
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768625620,
+  "pub_date": 1768684976,
   "project_urls": {
     "homepage": null,
     "repository": null,

@@ -1,13 +1,13 @@
 {
   "name": "pygraph-sp",
-  "version": "2026.1",
+  "version": "2026.1.1",
   "summary": "High-performance DAG execution engine with true parallel execution, built in Rust with Python bindings",
   "license": "MIT",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": "briday1",
-  "pub_date": 1768671874,
+  "pub_date": 1768683379,
   "project_urls": {
     "homepage": "https://github.com/briday1/graph-sp",
     "repository": "https://github.com/briday1/graph-sp",

@@ -1,13 +1,13 @@
 {
   "name": "instmodel",
-  "version": "0.6.0",
+  "version": "0.7.0",
   "summary": "A package that provides advanced coding tools for training and deploying AI",
   "license": "MIT",
   "license_expression": null,
   "home_page": "https://github.com/Joaoprcf/instmodel",
   "maintainer": null,
   "author": "Joao Ferreira",
-  "pub_date": 1768677133,
+  "pub_date": 1768683675,
   "project_urls": {
     "homepage": "https://github.com/Joaoprcf/instmodel",
     "repository": null,

@@ -1,17 +1,19 @@
 {
   "name": "pg-sui",
-  "version": "1.7.0",
+  "version": "1.7.1",
   "summary": "Python machine and deep learning API to impute missing genotypes",
   "license": "GNU General Public License v3 (GPLv3)",
+  "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": "\"Dr. Bradley T. Martin\" <evobio721@gmail.com>",
   "author": null,
-  "author_email": "\"Drs. Bradley T. Martin and Tyler K. Chafin\" <evobio721@gmail.com>",
-  "pub_date": 1767932282,
+  "pub_date": 1768684799,
   "project_urls": {
     "homepage": "https://github.com/btmartin721/PG-SUI",
     "repository": null,
     "github": null
-  }
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

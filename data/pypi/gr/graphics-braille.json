@@ -1,12 +1,19 @@
 {
   "name": "graphics-braille",
-  "version": "0.2.1.dev5",
+  "version": "0.2.2",
   "summary": "Create Braille maps for simple Turtle program output",
   "license": null,
+  "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": "Ray Smith <raysmith619@gmail.com>",
-  "pub_date": 1763593664
+  "pub_date": 1768684350,
+  "project_urls": {
+    "homepage": "https://github.com/raysmith619/graphics_braille",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

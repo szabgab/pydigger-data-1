@@ -1,13 +1,13 @@
 {
   "name": "jl-ecms-server",
-  "version": "0.26.0",
+  "version": "0.26.1",
   "summary": "MIRIX Server - Multi-Agent Personal Assistant with Advanced Memory System",
   "license": "Apache License 2.0",
   "license_expression": null,
   "home_page": "https://github.com/Mirix-AI/MIRIX",
   "maintainer": null,
   "author": "Mirix AI",
-  "pub_date": 1768682890,
+  "pub_date": 1768685024,
   "project_urls": {
     "homepage": "https://github.com/Mirix-AI/MIRIX",
     "repository": null,

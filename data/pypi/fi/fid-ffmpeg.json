@@ -1,13 +1,13 @@
 {
   "name": "fid-ffmpeg",
-  "version": "0.3.4",
+  "version": "0.3.5",
   "summary": "based ffmpeg CLI for video operations",
   "license": null,
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768644163,
+  "pub_date": 1768683458,
   "project_urls": {
     "homepage": null,
     "repository": null,

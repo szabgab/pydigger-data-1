@@ -1,0 +1,19 @@
+{
+  "name": "aa-fleetcomp",
+  "version": "1.2.4",
+  "summary": "Fleet composition analyzer for Alliance Auth",
+  "license": null,
+  "license_expression": null,
+  "home_page": null,
+  "maintainer": null,
+  "author": null,
+  "pub_date": 1768685064,
+  "project_urls": {
+    "homepage": "https://gitlab.com/r0kym/aa-fleetcomp",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": true,
+  "has_dependabot": null
+}

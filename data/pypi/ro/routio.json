@@ -1,0 +1,19 @@
+{
+  "name": "routio",
+  "version": "1.0.0",
+  "summary": "Python package for routio IPC library",
+  "license": null,
+  "license_expression": null,
+  "home_page": "https://github.com/lukacu/routio",
+  "maintainer": null,
+  "author": "Luka Cehovin Zajc",
+  "pub_date": 1768683444,
+  "project_urls": {
+    "homepage": "https://github.com/lukacu/routio",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

@@ -1,12 +1,19 @@
 {
   "name": "lolzteam",
-  "version": "2.0.17",
+  "version": "2.0.18",
   "summary": "Python API Client for https://lolz.live/ & https://lzt.market/ & https://antipublic.one/",
   "license": null,
+  "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": "AS7RID",
-  "author_email": "AS7RID <lolzteam@furrygaysex.anonaddy.com>",
-  "pub_date": 1762596891
+  "pub_date": 1768684271,
+  "project_urls": {
+    "homepage": null,
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
 }

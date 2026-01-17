@@ -1,13 +1,13 @@
 {
   "name": "NeuralNetworks",
-  "version": "0.2.3",
+  "version": "0.2.4",
   "summary": "Multi-Layer Perceptrons with multi-Fourier encoding, variable learning rate, visualization and PyTorch compilation",
   "license": "GPL-3.0-or-later",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768682596,
+  "pub_date": 1768683812,
   "project_urls": {
     "homepage": null,
     "repository": null,

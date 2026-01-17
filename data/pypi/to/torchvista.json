@@ -1,13 +1,13 @@
 {
   "name": "torchvista",
-  "version": "0.2.10",
+  "version": "0.2.11",
   "summary": "Interactive PyTorch model visualizer for notebooks",
   "license": null,
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768681351,
+  "pub_date": 1768684529,
   "project_urls": {
     "homepage": null,
     "repository": null,

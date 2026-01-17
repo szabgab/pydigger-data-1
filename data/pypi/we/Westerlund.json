@@ -1,17 +1,19 @@
 {
   "name": "Westerlund",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "summary": "Westerlund: Westerlund ECM Panel Cointegration Test.",
   "license": null,
+  "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": "Bosco Hung <bosco.hung@st-annes.ox.ac.uk>",
-  "pub_date": 1767877721,
+  "pub_date": 1768684385,
   "project_urls": {
     "homepage": "https://github.com/bosco-hung/WesterlundTest",
     "repository": null,
     "github": null
-  }
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

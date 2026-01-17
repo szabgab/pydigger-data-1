@@ -1,12 +1,19 @@
 {
   "name": "kintera",
-  "version": "1.2.8",
+  "version": "1.2.9",
   "summary": "Atmospheric Chemistry and Thermodynamics Library",
   "license": "LICENSE",
+  "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": "Cheng Li <chengcli@umich.edu>, Sihe Chen <sihechen@caltech.edu>",
-  "pub_date": 1767396925
+  "pub_date": 1768683298,
+  "project_urls": {
+    "homepage": "https://github.com/chengcli/kintera",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

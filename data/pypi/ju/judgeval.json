@@ -1,12 +1,19 @@
 {
   "name": "judgeval",
-  "version": "0.23.12",
+  "version": "0.24.0",
   "summary": "The open source post-building layer for Agent Behavior Monitoring.",
   "license": null,
+  "license_expression": "Apache-2.0",
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": "Judgment Labs <contact@judgmentlabs.ai>",
   "author": null,
-  "author_email": "Andrew Li <andrew@judgmentlabs.ai>, Alex Shan <alex@judgmentlabs.ai>, Joseph Camyre <joseph@judgmentlabs.ai>",
-  "pub_date": 1766439045
+  "pub_date": 1768684085,
+  "project_urls": {
+    "homepage": "https://github.com/JudgmentLabs/judgeval",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

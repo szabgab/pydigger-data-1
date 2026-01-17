@@ -1,13 +1,13 @@
 {
   "name": "pynooj",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "summary": "Python librairy for parsing NooJ's dictionary files",
   "license": null,
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": "Morgane Bona-Pellissier",
-  "pub_date": 1768681887,
+  "pub_date": 1768684517,
   "project_urls": {
     "homepage": "https://github.com/crispyfunicular/pynooj",
     "repository": null,

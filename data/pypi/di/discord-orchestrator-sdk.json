@@ -1,13 +1,13 @@
 {
   "name": "discord-orchestrator-sdk",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "summary": "Python SDK for Discord Bot Orchestrator",
   "license": null,
   "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
   "author": "Discord Bot Orchestrator Team",
-  "pub_date": 1768677780,
+  "pub_date": 1768683939,
   "project_urls": {
     "homepage": null,
     "repository": null,

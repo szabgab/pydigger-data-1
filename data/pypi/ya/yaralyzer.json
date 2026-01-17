@@ -1,0 +1,19 @@
+{
+  "name": "yaralyzer",
+  "version": "1.0.11",
+  "summary": "Visualize and force decode YARA and regex matches found in a file or byte stream with colors. Lots of colors.",
+  "license": "GPL-3.0-or-later",
+  "license_expression": null,
+  "home_page": "https://github.com/michelcrypt4d4mus/yaralyzer",
+  "maintainer": null,
+  "author": "Michel de Cryptadamus",
+  "pub_date": 1768684531,
+  "project_urls": {
+    "homepage": "https://github.com/michelcrypt4d4mus/yaralyzer",
+    "repository": "https://github.com/michelcrypt4d4mus/yaralyzer",
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

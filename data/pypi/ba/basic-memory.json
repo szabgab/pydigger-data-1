@@ -1,18 +1,19 @@
 {
   "name": "basic-memory",
-  "version": "0.17.5",
+  "version": "0.17.6",
   "summary": "Local-first knowledge management combining Zettelkasten with knowledge graphs",
   "license": "AGPL-3.0-or-later",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": "Basic Machines <hello@basic-machines.co>",
-  "pub_date": 1768172091,
+  "pub_date": 1768684545,
   "project_urls": {
     "homepage": "https://github.com/basicmachines-co/basic-memory",
     "repository": "https://github.com/basicmachines-co/basic-memory",
     "github": null
-  }
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": true
 }

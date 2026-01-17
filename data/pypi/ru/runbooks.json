@@ -1,13 +1,13 @@
 {
   "name": "runbooks",
-  "version": "1.2.5",
+  "version": "1.2.6",
   "summary": "CloudOps Automation Toolkit with Enhanced Cloud Foundations Assessment for DevOps and SRE teams.",
   "license": null,
   "license_expression": "Apache-2.0",
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768601860,
+  "pub_date": 1768683588,
   "project_urls": {
     "homepage": "https://cloudops.oceansoft.io",
     "repository": "https://github.com/1xOps/CloudOps-Runbooks",

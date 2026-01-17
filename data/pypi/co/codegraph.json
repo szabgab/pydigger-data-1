@@ -1,0 +1,19 @@
+{
+  "name": "codegraph",
+  "version": "1.0.0",
+  "summary": "Tool that create a graph of code to show dependencies between code entities (methods, classes and etc).",
+  "license": "MIT",
+  "license_expression": null,
+  "home_page": null,
+  "maintainer": null,
+  "author": "xnuinside",
+  "pub_date": 1768684812,
+  "project_urls": {
+    "homepage": "https://github.com/xnuinside/codegraph",
+    "repository": "https://github.com/xnuinside/codegraph",
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

@@ -1,20 +1,19 @@
 {
   "name": "plain",
-  "version": "0.101.0",
+  "version": "0.101.1",
   "summary": "A web framework for building products with Python.",
   "license": null,
   "license_expression": "BSD-3-Clause",
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": "Dave Gaeddert <dave.gaeddert@dropseed.dev>",
-  "pub_date": 1768536987,
+  "pub_date": 1768683463,
   "project_urls": {
     "homepage": null,
     "repository": null,
     "github": null
   },
   "has_github_actions": null,
-  "has_gitlab_pipeline": null
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
 }

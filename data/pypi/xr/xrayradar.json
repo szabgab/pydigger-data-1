@@ -1,19 +1,19 @@
 {
   "name": "xrayradar",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "summary": "A Python error tracking SDK",
   "license": "MIT",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": "xrayradar <dev@xrayradar.com>",
-  "pub_date": 1768303696,
+  "pub_date": 1768684007,
   "project_urls": {
     "homepage": null,
     "repository": null,
     "github": null
   },
-  "has_github_actions": null
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
 }

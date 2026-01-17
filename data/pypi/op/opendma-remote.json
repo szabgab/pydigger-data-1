@@ -1,0 +1,19 @@
+{
+  "name": "opendma-remote",
+  "version": "0.8.0",
+  "summary": "OpenDMA REST client to access OpenDMA repositories via REST",
+  "license": null,
+  "license_expression": "MIT",
+  "home_page": null,
+  "maintainer": "Stefan Kopf",
+  "author": "Stefan Kopf, OpenDMA Contributors",
+  "pub_date": 1768684819,
+  "project_urls": {
+    "homepage": "https://opendma.org",
+    "repository": "https://github.com/OpenDMA/opendma-python-remote.git",
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}
