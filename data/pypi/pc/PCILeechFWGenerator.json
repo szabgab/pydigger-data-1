@@ -1,17 +1,19 @@
 {
   "name": "PCILeechFWGenerator",
-  "version": "0.14.4",
+  "version": "0.14.8",
   "summary": "Generate spoofed PCIe DMA firmware from real donor hardware",
   "license": null,
+  "license_expression": "MIT",
   "home_page": "https://pcileechfwgenerator.voltcyclone.info",
   "maintainer": null,
-  "maintainer_email": null,
   "author": "Ramsey McGrath",
-  "author_email": "Ramsey McGrath <ramsey@voltcyclone.info>",
-  "pub_date": 1767770470,
+  "pub_date": 1768682754,
   "project_urls": {
     "homepage": "https://pcileechfwgenerator.voltcyclone.info",
     "repository": null,
     "github": null
-  }
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
 }

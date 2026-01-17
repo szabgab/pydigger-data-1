@@ -1,18 +1,19 @@
 {
   "name": "vulkan-object",
-  "version": "1.4.338",
+  "version": "1.4.339",
   "summary": "An easy-to-use Python wrapper for the Vulkan API registry.",
   "license": null,
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": "Spencer Fricke <spencer@lunarg.com>",
-  "pub_date": 1768018959,
+  "pub_date": 1768682103,
   "project_urls": {
     "homepage": null,
     "repository": null,
     "github": null
-  }
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
 }

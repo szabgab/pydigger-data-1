@@ -1,13 +1,13 @@
 {
   "name": "victron-mqtt",
-  "version": "2026.1.3",
+  "version": "2026.1.4",
   "summary": "Python library for communicating with Victron Venus OS MQTT interface",
   "license": null,
   "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768680268,
+  "pub_date": 1768681973,
   "project_urls": {
     "homepage": null,
     "repository": null,

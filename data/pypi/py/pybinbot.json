@@ -1,13 +1,13 @@
 {
   "name": "pybinbot",
-  "version": "0.4.4",
+  "version": "0.4.5",
   "summary": "Utility functions for the binbot project.",
   "license": null,
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768674141,
+  "pub_date": 1768681948,
   "project_urls": {
     "homepage": null,
     "repository": null,

@@ -1,13 +1,13 @@
 {
   "name": "SmolBit",
-  "version": "2.0.1",
+  "version": "2.0.2",
   "summary": "A tiny little programming language made with python",
   "license": null,
   "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768587331,
+  "pub_date": 1768681484,
   "project_urls": {
     "homepage": null,
     "repository": null,

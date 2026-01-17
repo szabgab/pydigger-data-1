@@ -1,0 +1,19 @@
+{
+  "name": "infomeasure",
+  "version": "0.5.1",
+  "summary": "Comprehensive collection of information measures.",
+  "license": null,
+  "license_expression": "AGPL-3.0-or-later",
+  "home_page": null,
+  "maintainer": null,
+  "author": "Kishor Achary, Massimilliano Zanin",
+  "pub_date": 1768683189,
+  "project_urls": {
+    "homepage": null,
+    "repository": "https://github.com/cbueth/infomeasure",
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

@@ -1,12 +1,19 @@
 {
   "name": "pyharp",
-  "version": "1.8.1",
+  "version": "1.8.6",
   "summary": "High-performance Atmospheric Radiation Package",
   "license": "LICENSE",
+  "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": "Cheng Li <chengcli@umich.edu>",
-  "pub_date": 1764220090
+  "pub_date": 1768683116,
+  "project_urls": {
+    "homepage": "https://github.com/chengcli/pyharp",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

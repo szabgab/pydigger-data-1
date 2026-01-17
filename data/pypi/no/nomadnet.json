@@ -1,17 +1,19 @@
 {
   "name": "nomadnet",
-  "version": "0.9.7",
+  "version": "0.9.8",
   "summary": "Communicate Freely",
   "license": null,
+  "license_expression": null,
   "home_page": "https://github.com/markqvist/nomadnet",
   "maintainer": null,
-  "maintainer_email": null,
   "author": "Mark Qvist",
-  "author_email": "mark@unsigned.io",
-  "pub_date": 1767732075,
+  "pub_date": 1768682488,
   "project_urls": {
     "homepage": "https://github.com/markqvist/nomadnet",
     "repository": null,
     "github": null
-  }
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

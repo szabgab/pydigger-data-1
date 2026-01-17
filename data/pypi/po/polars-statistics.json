@@ -1,12 +1,19 @@
 {
   "name": "polars-statistics",
-  "version": "0.3.0",
-  "summary": "High-performance statistical testing and regression for Polars DataFrames, powered by Rust",
+  "version": "0.4.0",
+  "summary": "Statistical tests, regression, and machine learning for Polars - t-tests, ANOVA, chi-square, correlation, OLS, GLM, quantile regression, and more",
   "license": "MIT",
+  "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": "Simon Müller <sm@data-zoo.de>",
   "author": null,
-  "author_email": "Simon Müller <sm@data-zoo.de>",
-  "pub_date": 1766396655
+  "pub_date": 1768681621,
+  "project_urls": {
+    "homepage": "https://github.com/DataZooDE/polars-statistics",
+    "repository": "https://github.com/DataZooDE/polars-statistics",
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

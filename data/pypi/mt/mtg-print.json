@@ -1,13 +1,13 @@
 {
   "name": "mtg-print",
-  "version": "0.1.3",
+  "version": "0.2.1",
   "summary": "CLI tool for printing MTG proxy sheets from decklists",
   "license": null,
   "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
   "author": "Jamie McMillan",
-  "pub_date": 1768649167,
+  "pub_date": 1768682903,
   "project_urls": {
     "homepage": null,
     "repository": "https://github.com/jamiemc1/mtg-print",

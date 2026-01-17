@@ -1,18 +1,19 @@
 {
   "name": "mimblewimble",
-  "version": "0.6.0",
+  "version": "0.7.0",
   "summary": "A toolset for processing Grin Mimblewimble data structures",
   "license": "MIT",
   "license_expression": null,
   "home_page": "https://github.com/grinventions/mimblewimble-py",
   "maintainer": null,
-  "maintainer_email": null,
   "author": "Marek Narozniak",
-  "author_email": "marek.yggdrasil@gmail.com",
-  "pub_date": 1768152633,
+  "pub_date": 1768683247,
   "project_urls": {
     "homepage": "https://github.com/grinventions/mimblewimble-py",
     "repository": null,
     "github": null
-  }
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

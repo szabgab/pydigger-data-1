@@ -1,12 +1,19 @@
 {
   "name": "fraiseql-confiture",
-  "version": "0.3.2",
+  "version": "0.3.4",
   "summary": "PostgreSQL migrations, sweetly done 🍓",
   "license": "MIT",
+  "license_expression": null,
   "home_page": "https://github.com/fraiseql/confiture",
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": "evoludigit <lionel@fraiseql.com>",
-  "pub_date": 1763680002
+  "pub_date": 1768682102,
+  "project_urls": {
+    "homepage": "https://github.com/fraiseql/confiture",
+    "repository": "https://github.com/fraiseql/confiture",
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

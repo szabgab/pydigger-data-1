@@ -1,0 +1,19 @@
+{
+  "name": "Fast-SSIM",
+  "version": "1.1.0",
+  "summary": "Fast SSIM and PSNR algorithms for Python.",
+  "license": null,
+  "license_expression": "MIT",
+  "home_page": null,
+  "maintainer": null,
+  "author": "Tim Lodemann",
+  "pub_date": 1768682617,
+  "project_urls": {
+    "homepage": "https://github.com/timminator/Fast-SSIM",
+    "repository": "https://github.com/timminator/Fast-SSIM.git",
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

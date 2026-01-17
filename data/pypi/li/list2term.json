@@ -1,0 +1,19 @@
+{
+  "name": "list2term",
+  "version": "1.1.0",
+  "summary": "A lightweight tool to mirror and dynamically update a Python list in your terminal, with built-in support for concurrent output (asyncio / threading / multiprocessing).",
+  "license": null,
+  "license_expression": null,
+  "home_page": null,
+  "maintainer": null,
+  "author": null,
+  "pub_date": 1768682820,
+  "project_urls": {
+    "homepage": "https://github.com/soda480/list2term",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

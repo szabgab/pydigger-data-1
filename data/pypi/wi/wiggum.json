@@ -1,13 +1,13 @@
 {
   "name": "wiggum",
-  "version": "0.3.2",
+  "version": "0.4.0",
   "summary": "Run iterative agent loops with task tracking",
   "license": null,
   "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
   "author": "YY Ahn",
-  "pub_date": 1768674793,
+  "pub_date": 1768682746,
   "project_urls": {
     "homepage": "https://github.com/yy/wiggum",
     "repository": "https://github.com/yy/wiggum",
