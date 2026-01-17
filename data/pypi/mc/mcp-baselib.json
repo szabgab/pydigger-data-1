@@ -1,13 +1,13 @@
 {
   "name": "mcp-baselib",
-  "version": "0.0.6",
+  "version": "1.0.0",
   "summary": "MCP utilities",
   "license": null,
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": "Gregor Roth",
-  "pub_date": 1768636780,
+  "pub_date": 1768685166,
   "project_urls": {
     "homepage": null,
     "repository": null,

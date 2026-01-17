@@ -1,5 +1,5 @@
 {
-  "total": 74927,
+  "total": 74931,
   "projects": [
     {
       "name": "detllm",
@@ -54,12 +54,6 @@
       "version": "1.0.0",
       "summary": "IntelliSense-xnei is a Python package that provides a large code input window",
       "pub_date": 1768688574
-    },
-    {
-      "name": "NeuralEngine",
-      "version": "0.4.5",
-      "summary": "A framework/library for building and training neural networks.",
-      "pub_date": 1768688447
     },
     {
       "name": "tomllint",
@@ -224,12 +218,6 @@
       "pub_date": 1768687690
     },
     {
-      "name": "JenkinsfileGenerator",
-      "version": "1.6.1",
-      "summary": "Module that generates Jenkins pipeline files from YAML configuration files using a modular feature-based approach",
-      "pub_date": 1768687687
-    },
-    {
       "name": "mindustry-settings",
       "version": "0.2.0",
       "summary": "A library to read and write from/to Mindustry settings binaries.",
@@ -258,12 +246,6 @@
       "version": "0.1.175",
       "summary": "CLI tool to convert txt file to ebook format",
       "pub_date": 1768687427
-    },
-    {
-      "name": "PraisonAI",
-      "version": "3.9.11",
-      "summary": "PraisonAI is an AI Agents Framework with Self Reflection. PraisonAI application combines PraisonAI Agents, AutoGen, and CrewAI into a low-code solution for building and managing multi-agent LLM systems, focusing on simplicity, customisation, and efficient human-agent collaboration.",
-      "pub_date": 1768687411
     },
     {
       "name": "ytp-dl",
@@ -300,86 +282,104 @@
       "version": "0.3.18",
       "summary": "ReinforceNow CLI - Reinforcement Learning platform command-line interface",
       "pub_date": 1768687029
+    },
+    {
+      "name": "topolib",
+      "version": "0.12.0",
+      "summary": "A compact Python library for modeling, analyzing, and visualizing optical network topologies.",
+      "pub_date": 1768686984
+    },
+    {
+      "name": "lyra-geometry",
+      "version": "0.1.18",
+      "summary": "Python library for symbolic differential geometry: tensors, connections, and curvature.",
+      "pub_date": 1768686921
+    },
+    {
+      "name": "montaigne",
+      "version": "0.9.1",
+      "summary": "Media processing toolkit for presentation localization",
+      "pub_date": 1768686797
     }
   ],
   "license": {
     "licenses": {
-      "AFL-3.0": 3,
+      "EUPL-1.2": 42,
+      "AGPL-3.0-only": 107,
+      "EUPL 1.1+": 2,
+      "AGPL-3.0-or-later": 167,
+      "Elastic License 2.0": 8,
+      "Apache 2.0": 724,
+      "FreeBSD": 3,
+      "GPL": 128,
+      "ISC": 56,
+      "GPL-2.0-only": 42,
+      "LGPL-3.0-or-later": 95,
+      "MIT License": 697,
+      "Apache 2.0 license": 1,
+      "LGPL 3.0": 3,
+      "MIT OR Apache-2.0": 113,
       "BSD-3-Clause-Clear": 13,
-      "MPL-2.0": 178,
+      "AGPLv3": 28,
+      "BSD-3-Clause": 857,
+      "ELv2": 14,
+      "GNU GPL v3.0": 4,
+      "BSD-Clause-2": 2,
+      "BSD": 238,
+      "LGPLv3": 68,
       "CC BY-NC-SA 4.0": 16,
       "ASL": 3,
-      "GNU": 15,
-      "Apache": 107,
-      "GNU GPL v3.0": 4,
-      "GPL": 128,
-      "GPL-2.0-or-later": 145,
-      "MIT license": 81,
-      "AGPLv3": 28,
-      "GPL-3.0-or-later": 644,
-      "BSD": 238,
-      "LGPL-2.1-or-later": 22,
-      "Apache-2": 16,
-      "Apache 2.0 license": 1,
-      "Apache License 2.0": 811,
-      "LGPL 3.0": 3,
-      "Apache v2.0": 8,
-      "GPL-3": 184,
-      "ISC": 56,
-      "AGPL-3.0": 160,
-      "Apache-2.0 license": 23,
-      "BSD-3-Clause": 857,
-      "GPL-3.0-only": 167,
-      "EUPL-1.2": 42,
-      "GPL-2+": 2,
-      "BSD-Clause-2": 2,
-      "BSD-2-Clause": 98,
-      "LGPL-3": 170,
-      "Apache 2.0": 724,
-      "Proprietary": 383,
-      "Apache-2.0": 4397,
-      "Elastic-2.0": 41,
-      "GPL-2.0": 17,
-      "ELv2": 14,
-      "BSD (3-clause)": 10,
-      "Artistic-2.0": 2,
-      "MPL": 5,
-      "Elastic License 2.0": 8,
-      "gpl": 10,
-      "GPL 3.0": 6,
-      "AGPL-3.0-only": 107,
-      "GPL-3.0": 255,
-      "AGPL 3.0": 16,
-      "LGPLv3": 68,
-      "GPL-2.0-only": 42,
-      "Apache License": 20,
-      "BSD 3-Clause": 67,
-      "Mulan PSL v2": 1,
-      "EUPL-1.2-or-later": 2,
-      "MIT": 18737,
-      "AGPL-3": 1270,
+      "LGPL-3.0-only": 31,
       "Apache 2": 37,
-      "AGPL-3.0-or-later": 167,
+      "MIT license": 81,
+      "Artistic-2.0": 2,
+      "BSD (3-clause)": 10,
+      "Elastic-2.0": 41,
+      "LGPL-2.1-or-later": 22,
+      "GPLv3+": 64,
+      "GPL3": 32,
       "BSD License": 65,
       "GPL version 2": 93,
-      "GPL3": 32,
-      "Apache 2.0 License": 20,
-      "BSD-3-clause": 4,
-      "BSD 2-CLAUSE": 2,
-      "LGPL-3.0-only": 31,
-      "LGPL-3.0-or-later": 95,
-      "EUPL 1.1+": 2,
-      "AGPL": 35,
-      "MIT License": 697,
-      "GPLv3": 260,
-      "MIT OR Apache-2.0": 113,
-      "FreeBSD": 3,
-      "GPL License": 22,
+      "GPL-3.0-or-later": 645,
+      "BSD-2-Clause": 98,
       "GPLv2+": 31,
+      "Proprietary": 383,
+      "AFL-3.0": 3,
+      "GPL License": 22,
+      "AGPL": 35,
+      "GPL-3.0-only": 167,
+      "AGPL-3.0": 160,
+      "BSD 3-Clause": 67,
+      "AGPL 3.0": 16,
+      "MPL": 5,
+      "GPL-3": 184,
+      "EUPL-1.2-or-later": 2,
+      "Apache License": 20,
+      "MIT": 18738,
+      "LGPL-3": 170,
+      "gpl": 10,
+      "GNU": 15,
+      "Apache-2.0": 4397,
+      "BSD-3-clause": 4,
+      "GPLv3": 260,
+      "Apache v2.0": 8,
+      "Apache-2": 16,
+      "GPL-2.0-or-later": 145,
+      "Apache": 107,
+      "MPL-2.0": 178,
+      "Mulan PSL v2": 1,
+      "Apache-2.0 license": 23,
+      "BSD 2-CLAUSE": 2,
+      "AGPL-3": 1270,
+      "Apache 2.0 License": 20,
+      "Apache License 2.0": 811,
+      "GPL-2+": 2,
+      "GPL-2.0": 17,
       "BSD-3": 38,
-      "GPLv3+": 64
+      "GPL 3.0": 6,
+      "GPL-3.0": 255
     },
-    "no_license_count": 32668,
+    "no_license_count": 32669,
     "no_license": [
       {
         "name": "IntelliSense-xnei",
@@ -496,6 +496,60 @@
         "pub_date": 1768686283
       },
       {
+        "name": "spci",
+        "version": "1.1.5",
+        "summary": "SPCI: structural and physicochemical interpretation of QSAR models",
+        "pub_date": 1768685645
+      },
+      {
+        "name": "worldcluster",
+        "version": "1.1.0",
+        "summary": "A lightweight distributed parallel processing cluster for LAN/Tailscale/ZeroTier networks.",
+        "pub_date": 1768685631
+      },
+      {
+        "name": "botapi-py",
+        "version": "1.4.8",
+        "summary": "A simple and flexible Python library to conveniently build fast Telegram bots using the Bot API.",
+        "pub_date": 1768685584
+      },
+      {
+        "name": "holodeck-ai",
+        "version": "0.3.3",
+        "summary": "HoloDeck - Experimentation-driven agent experimentation and deployment",
+        "pub_date": 1768685454
+      },
+      {
+        "name": "stario",
+        "version": "2.0.3",
+        "summary": "Stario - High-performance Python web framework",
+        "pub_date": 1768685414
+      },
+      {
+        "name": "quickcall-integrations",
+        "version": "0.3.8",
+        "summary": "MCP server with developer integrations for Claude Code and Cursor",
+        "pub_date": 1768685304
+      },
+      {
+        "name": "sirepo",
+        "version": "20260117.205913",
+        "summary": "Sirepo provides browser access to physics codes like elegant, Warp, SRW, JSPEC, Zgoubi, and more.",
+        "pub_date": 1768685281
+      },
+      {
+        "name": "quasarr",
+        "version": "2.1.0",
+        "summary": "Quasarr connects JDownloader with Radarr, Sonarr and LazyLibrarian. It also decrypts links protected by CAPTCHAs.",
+        "pub_date": 1768685174
+      },
+      {
+        "name": "mcp-baselib",
+        "version": "1.0.0",
+        "summary": "MCP utilities",
+        "pub_date": 1768685166
+      },
+      {
         "name": "aa-fleetcomp",
         "version": "1.2.4",
         "summary": "Fleet composition analyzer for Alliance Auth",
@@ -548,12 +602,6 @@
         "version": "0.1.5",
         "summary": "Realtime speech-to-text client and server with multi-client support",
         "pub_date": 1768684231
-      },
-      {
-        "name": "quickcall-integrations",
-        "version": "0.3.7",
-        "summary": "MCP server with developer integrations for Claude Code and Cursor",
-        "pub_date": 1768684145
       },
       {
         "name": "webcrawlerapi",
@@ -622,12 +670,6 @@
         "pub_date": 1768682488
       },
       {
-        "name": "botapi-py",
-        "version": "1.4.7",
-        "summary": "A simple and flexible Python library to conveniently build fast Telegram bots using the Bot API.",
-        "pub_date": 1768682478
-      },
-      {
         "name": "spritepro",
         "version": "1.2.0",
         "summary": "A high-level 2D game framework for Python, built on Pygame, designed to simplify and speed up game development.",
@@ -638,48 +680,6 @@
         "version": "1.4.339",
         "summary": "An easy-to-use Python wrapper for the Vulkan API registry.",
         "pub_date": 1768682103
-      },
-      {
-        "name": "pybinbot",
-        "version": "0.4.5",
-        "summary": "Utility functions for the binbot project.",
-        "pub_date": 1768681948
-      },
-      {
-        "name": "openreward",
-        "version": "0.1.16",
-        "summary": "Python SDK for OpenrReward tracing and logging",
-        "pub_date": 1768681933
-      },
-      {
-        "name": "Topsis-Pariza-102303391",
-        "version": "0.0.1",
-        "summary": "TOPSIS implementation as a command-line Python package",
-        "pub_date": 1768681450
-      },
-      {
-        "name": "fastapi-vue-setup",
-        "version": "0.2.1",
-        "summary": "Tool to create or patch FastAPI+Vue projects with integrated build/dev systems",
-        "pub_date": 1768681315
-      },
-      {
-        "name": "snail-lang",
-        "version": "0.5.2",
-        "summary": "Snail programming language interpreter",
-        "pub_date": 1768681039
-      },
-      {
-        "name": "rainbear",
-        "version": "1.1.0b3",
-        "summary": "Build lazy Zarr scans with Polars",
-        "pub_date": 1768680783
-      },
-      {
-        "name": "kglab",
-        "version": "1.0.0",
-        "summary": "a simple abstraction layer in Python for building knowledge graphs",
-        "pub_date": 1768680570
       }
     ],
     "bad_license_count": 1941,
@@ -985,19 +985,13 @@
         "pub_date": 1768591114
       }
     ],
-    "long_license_count": 8080,
+    "long_license_count": 8081,
     "long_license": [
       {
         "name": "cmdify",
         "version": "0.3.1",
         "summary": "Cmdify - A tool to translate natural language to shell commands using LLMs",
         "pub_date": 1768688611
-      },
-      {
-        "name": "NeuralEngine",
-        "version": "0.4.5",
-        "summary": "A framework/library for building and training neural networks.",
-        "pub_date": 1768688447
       },
       {
         "name": "tomllint",
@@ -1018,12 +1012,6 @@
         "pub_date": 1768688093
       },
       {
-        "name": "JenkinsfileGenerator",
-        "version": "1.6.1",
-        "summary": "Module that generates Jenkins pipeline files from YAML configuration files using a modular feature-based approach",
-        "pub_date": 1768687687
-      },
-      {
         "name": "lyra-geometry",
         "version": "0.1.18",
         "summary": "Python library for symbolic differential geometry: tensors, connections, and curvature.",
@@ -1042,10 +1030,34 @@
         "pub_date": 1768686423
       },
       {
+        "name": "hermesbaby",
+        "version": "2026.1.17.47",
+        "summary": "The Software and Systems Engineers' Typewriter",
+        "pub_date": 1768685726
+      },
+      {
+        "name": "audioio",
+        "version": "2.7.0",
+        "summary": "Platform independent interfacing of numpy arrays of floats with audio files and devices for scientific data analysis.",
+        "pub_date": 1768685629
+      },
+      {
+        "name": "fbuild",
+        "version": "1.2.1",
+        "summary": "Modern replacement for PlatformIO with URL-based platform/toolchain management and bug-free architecture",
+        "pub_date": 1768685244
+      },
+      {
         "name": "graph-generator-assistant",
         "version": "0.1.4",
         "summary": "Program that assists in generating professional graphs.",
         "pub_date": 1768684976
+      },
+      {
+        "name": "NeuralEngine",
+        "version": "0.4.4",
+        "summary": "A framework/library for building and training neural networks.",
+        "pub_date": 1768684799
       },
       {
         "name": "pg-sui",
@@ -1082,6 +1094,12 @@
         "version": "1.0.0",
         "summary": "Human-readable LLM conversation workflows",
         "pub_date": 1768684090
+      },
+      {
+        "name": "JenkinsfileGenerator",
+        "version": "1.6.0",
+        "summary": "Module that generates Jenkins pipeline files from YAML configuration files using a modular feature-based approach",
+        "pub_date": 1768684064
       },
       {
         "name": "coreason-constitution",
@@ -1268,32 +1286,14 @@
         "version": "1.0.7",
         "summary": "PostgreSQL Wire Protocol Server for InterSystems IRIS - Connect BI tools, Python frameworks, and PostgreSQL clients to IRIS databases",
         "pub_date": 1768669888
-      },
-      {
-        "name": "create-agentverse-agent",
-        "version": "0.2.7",
-        "summary": "A tool to create Agentverse compatible agents based on uAgents framework.",
-        "pub_date": 1768669667
-      },
-      {
-        "name": "mimic-video",
-        "version": "0.0.25",
-        "summary": "Mimic Video",
-        "pub_date": 1768669651
-      },
-      {
-        "name": "root-mcp",
-        "version": "0.1.4",
-        "summary": "Production-grade MCP server for CERN ROOT file analysis",
-        "pub_date": 1768669290
       }
     ]
   },
   "vcs": {
     "hosts": {
       "other": 112,
-      "github": 22431,
-      "gitlab": 347
+      "gitlab": 348,
+      "github": 22434
     },
     "no_vcs_count": 47807,
     "no_vcs": [
@@ -1424,6 +1424,78 @@
         "pub_date": 1768686283
       },
       {
+        "name": "f1-mcp",
+        "version": "0.1.1",
+        "summary": "MCP server for Formula 1 data - provides F1 telemetry, race results, standings, and analytics for Claude Desktop",
+        "pub_date": 1768685770
+      },
+      {
+        "name": "vaapi",
+        "version": "0.7.17",
+        "summary": "Python utils for adding logs to our Visual Analytics Tool",
+        "pub_date": 1768685759
+      },
+      {
+        "name": "windmill-api",
+        "version": "1.610.1",
+        "summary": "A client library for accessing Windmill API",
+        "pub_date": 1768685643
+      },
+      {
+        "name": "mcp-memory-service",
+        "version": "9.0.4",
+        "summary": "Universal MCP memory service with semantic search, multi-client support, and autonomous consolidation for Claude Desktop, VS Code, and 13+ AI applications",
+        "pub_date": 1768685632
+      },
+      {
+        "name": "worldcluster",
+        "version": "1.1.0",
+        "summary": "A lightweight distributed parallel processing cluster for LAN/Tailscale/ZeroTier networks.",
+        "pub_date": 1768685631
+      },
+      {
+        "name": "botapi-py",
+        "version": "1.4.8",
+        "summary": "A simple and flexible Python library to conveniently build fast Telegram bots using the Bot API.",
+        "pub_date": 1768685584
+      },
+      {
+        "name": "holodeck-ai",
+        "version": "0.3.3",
+        "summary": "HoloDeck - Experimentation-driven agent experimentation and deployment",
+        "pub_date": 1768685454
+      },
+      {
+        "name": "stario",
+        "version": "2.0.3",
+        "summary": "Stario - High-performance Python web framework",
+        "pub_date": 1768685414
+      },
+      {
+        "name": "opyra",
+        "version": "0.0.4",
+        "summary": "Unified database operations",
+        "pub_date": 1768685412
+      },
+      {
+        "name": "quickcall-integrations",
+        "version": "0.3.8",
+        "summary": "MCP server with developer integrations for Claude Code and Cursor",
+        "pub_date": 1768685304
+      },
+      {
+        "name": "code-puppy",
+        "version": "0.0.369",
+        "summary": "Code generation agent",
+        "pub_date": 1768685290
+      },
+      {
+        "name": "mcp-baselib",
+        "version": "1.0.0",
+        "summary": "MCP utilities",
+        "pub_date": 1768685166
+      },
+      {
         "name": "ucapi-framework",
         "version": "1.5.0b10",
         "summary": "ucapi framework that provides core functionality for building integrations.",
@@ -1436,10 +1508,10 @@
         "pub_date": 1768684976
       },
       {
-        "name": "opyra",
-        "version": "0.0.3",
-        "summary": "Unified database operations",
-        "pub_date": 1768684945
+        "name": "NeuralNetworks",
+        "version": "0.2.5",
+        "summary": "Multi-Layer Perceptrons with multi-Fourier encoding, variable learning rate, visualization and PyTorch compilation",
+        "pub_date": 1768684658
       },
       {
         "name": "slackfm",
@@ -1460,22 +1532,10 @@
         "pub_date": 1768684382
       },
       {
-        "name": "windmill-api",
-        "version": "1.610.0",
-        "summary": "A client library for accessing Windmill API",
-        "pub_date": 1768684346
-      },
-      {
         "name": "lolzteam",
         "version": "2.0.18",
         "summary": "Python API Client for https://lolz.live/ & https://lzt.market/ & https://antipublic.one/",
         "pub_date": 1768684271
-      },
-      {
-        "name": "quickcall-integrations",
-        "version": "0.3.7",
-        "summary": "MCP server with developer integrations for Claude Code and Cursor",
-        "pub_date": 1768684145
       },
       {
         "name": "xrayradar",
@@ -1496,18 +1556,6 @@
         "pub_date": 1768683814
       },
       {
-        "name": "NeuralNetworks",
-        "version": "0.2.4",
-        "summary": "Multi-Layer Perceptrons with multi-Fourier encoding, variable learning rate, visualization and PyTorch compilation",
-        "pub_date": 1768683812
-      },
-      {
-        "name": "f1-mcp",
-        "version": "0.1.0",
-        "summary": "MCP server for Formula 1 data - provides F1 telemetry, race results, standings, and analytics for Claude Desktop",
-        "pub_date": 1768683733
-      },
-      {
         "name": "deaddrop",
         "version": "0.1.0",
         "summary": "Minimal inbox-only messaging for agents",
@@ -1524,12 +1572,6 @@
         "version": "0.101.1",
         "summary": "A web framework for building products with Python.",
         "pub_date": 1768683463
-      },
-      {
-        "name": "code-puppy",
-        "version": "0.0.368",
-        "summary": "Code generation agent",
-        "pub_date": 1768683417
       },
       {
         "name": "edgartools",
@@ -1554,48 +1596,6 @@
         "version": "0.3.11",
         "summary": "A package for running predictions using fAIr",
         "pub_date": 1768683275
-      },
-      {
-        "name": "fotolab",
-        "version": "0.38.1",
-        "summary": "A console program to manipulate photos.",
-        "pub_date": 1768683097
-      },
-      {
-        "name": "pyligent",
-        "version": "0.2.2",
-        "summary": "Diligent framework for python",
-        "pub_date": 1768682929
-      },
-      {
-        "name": "aptrade",
-        "version": "0.2.0",
-        "summary": "Add your description here",
-        "pub_date": 1768682831
-      },
-      {
-        "name": "maler",
-        "version": "0.1.1",
-        "summary": "Add your description here",
-        "pub_date": 1768682717
-      },
-      {
-        "name": "pysilica",
-        "version": "0.7.7",
-        "summary": "A command line tool for creating workspaces for agents on top of piku",
-        "pub_date": 1768682488
-      },
-      {
-        "name": "botapi-py",
-        "version": "1.4.7",
-        "summary": "A simple and flexible Python library to conveniently build fast Telegram bots using the Bot API.",
-        "pub_date": 1768682478
-      },
-      {
-        "name": "mcp-memory-service",
-        "version": "9.0.3",
-        "summary": "Universal MCP memory service with semantic search, multi-client support, and autonomous consolidation for Claude Desktop, VS Code, and 13+ AI applications",
-        "pub_date": 1768682271
       }
     ],
     "bad_vcs_count": 4230,
@@ -1637,6 +1637,36 @@
         "pub_date": 1768686170
       },
       {
+        "name": "hermesbaby",
+        "version": "2026.1.17.47",
+        "summary": "The Software and Systems Engineers' Typewriter",
+        "pub_date": 1768685726
+      },
+      {
+        "name": "wmill-pg",
+        "version": "1.610.1",
+        "summary": "An extension client for the wmill client library focused on pg",
+        "pub_date": 1768685656
+      },
+      {
+        "name": "wmill",
+        "version": "1.610.1",
+        "summary": "A client library for accessing Windmill server wrapping the Windmill client API",
+        "pub_date": 1768685648
+      },
+      {
+        "name": "BobBuildTool",
+        "version": "1.2.0",
+        "summary": "Functional cross platform build-automation tool",
+        "pub_date": 1768685405
+      },
+      {
+        "name": "sirepo",
+        "version": "20260117.205913",
+        "summary": "Sirepo provides browser access to physics codes like elegant, Warp, SRW, JSPEC, Zgoubi, and more.",
+        "pub_date": 1768685281
+      },
+      {
         "name": "scs-architecture-handlers",
         "version": "0.1.8",
         "summary": "ArchitectureHandlers for all parts of the Maverick Architecture",
@@ -1647,18 +1677,6 @@
         "version": "1.7.1",
         "summary": "Command-line tool to scan search results for vulnerabilities",
         "pub_date": 1768684741
-      },
-      {
-        "name": "wmill-pg",
-        "version": "1.610.0",
-        "summary": "An extension client for the wmill client library focused on pg",
-        "pub_date": 1768684361
-      },
-      {
-        "name": "wmill",
-        "version": "1.610.0",
-        "summary": "A client library for accessing Windmill server wrapping the Windmill client API",
-        "pub_date": 1768684352
       },
       {
         "name": "realtimestt-multiclient",
@@ -1881,27 +1899,9 @@
         "version": "1.0.0",
         "summary": "A Python client for the Gender-API.com service.",
         "pub_date": 1768659853
-      },
-      {
-        "name": "pyiec104",
-        "version": "21.6.20",
-        "summary": "IEC 60870-5-104 protocol Server and Client Implementation - Python Wrapper for IEC 104 protocol",
-        "pub_date": 1768659326
-      },
-      {
-        "name": "leanvec",
-        "version": "1.1.1",
-        "summary": "Testing",
-        "pub_date": 1768659219
-      },
-      {
-        "name": "boring-math-abstract-algebra",
-        "version": "1.1.0",
-        "summary": "Abstract Algebra Library",
-        "pub_date": 1768658173
       }
     ],
-    "github_count": 22431,
+    "github_count": 22434,
     "github_projects": [
       {
         "name": "coverup-pdf",
@@ -1932,12 +1932,6 @@
         "version": "1.0.0",
         "summary": "IntelliSense-xnei is a Python package that provides a large code input window",
         "pub_date": 1768688574
-      },
-      {
-        "name": "NeuralEngine",
-        "version": "0.4.5",
-        "summary": "A framework/library for building and training neural networks.",
-        "pub_date": 1768688447
       },
       {
         "name": "axionquant-sdk",
@@ -2036,12 +2030,6 @@
         "pub_date": 1768687690
       },
       {
-        "name": "JenkinsfileGenerator",
-        "version": "1.6.1",
-        "summary": "Module that generates Jenkins pipeline files from YAML configuration files using a modular feature-based approach",
-        "pub_date": 1768687687
-      },
-      {
         "name": "mindustry-settings",
         "version": "0.2.0",
         "summary": "A library to read and write from/to Mindustry settings binaries.",
@@ -2070,12 +2058,6 @@
         "version": "0.1.175",
         "summary": "CLI tool to convert txt file to ebook format",
         "pub_date": 1768687427
-      },
-      {
-        "name": "PraisonAI",
-        "version": "3.9.11",
-        "summary": "PraisonAI is an AI Agents Framework with Self Reflection. PraisonAI application combines PraisonAI Agents, AutoGen, and CrewAI into a low-code solution for building and managing multi-agent LLM systems, focusing on simplicity, customisation, and efficient human-agent collaboration.",
-        "pub_date": 1768687411
       },
       {
         "name": "ytp-dl",
@@ -2186,12 +2168,6 @@
         "pub_date": 1768686414
       },
       {
-        "name": "envTOML",
-        "version": "0.3.0",
-        "summary": "A simple way of using environment variables in TOML configs (via interpolation)",
-        "pub_date": 1768686397
-      },
-      {
         "name": "siglab-py",
         "version": "0.6.37",
         "summary": "Market data fetches, TA calculations and generic order gateway.",
@@ -2202,15 +2178,45 @@
         "version": "3.0.0",
         "summary": "A simple MCP server that provides current time - either local or from an NTP server.",
         "pub_date": 1768686370
+      },
+      {
+        "name": "streamlink",
+        "version": "8.1.1",
+        "summary": "Streamlink is a command-line utility that extracts streams from various services and pipes them into a video player of choice.",
+        "pub_date": 1768686307
+      },
+      {
+        "name": "tamp",
+        "version": "1.10.4",
+        "summary": null,
+        "pub_date": 1768686232
+      },
+      {
+        "name": "holmes-rs",
+        "version": "0.2.2",
+        "summary": "HOLMES (HydrOLogical Modeling Educationnal Software) is a software developped to teach operational hydrology. It is developed at the university Laval, Québec, Canada. These are the models written in rust.",
+        "pub_date": 1768686199
+      },
+      {
+        "name": "agentic-cortex",
+        "version": "0.3.1",
+        "summary": "Local-first agentic memory architecture for coding agents",
+        "pub_date": 1768686130
       }
     ],
-    "gitlab_count": 347,
+    "gitlab_count": 348,
     "gitlab_projects": [
       {
         "name": "topolib",
         "version": "0.12.0",
         "summary": "A compact Python library for modeling, analyzing, and visualizing optical network topologies.",
         "pub_date": 1768686984
+      },
+      {
+        "name": "kivy-chess-board",
+        "version": "1.0.0",
+        "summary": "Provides a chess board as a kivy widget.",
+        "pub_date": 1768685509
       },
       {
         "name": "aa-fleetcomp",
@@ -2499,15 +2505,9 @@
         "version": "0.6.1",
         "summary": "Loads and saves UbiSoft Pod file formats",
         "pub_date": 1768407971
-      },
-      {
-        "name": "SleePyPhases",
-        "version": "0.6.0",
-        "summary": "A framwork for creating deep learning pipelines for sleep data",
-        "pub_date": 1768406433
       }
     ],
-    "no_github_actions_count": 2585,
+    "no_github_actions_count": 2587,
     "no_github_actions": [
       {
         "name": "coverup-pdf",
@@ -2526,12 +2526,6 @@
         "version": "1.0.0",
         "summary": "IntelliSense-xnei is a Python package that provides a large code input window",
         "pub_date": 1768688574
-      },
-      {
-        "name": "NeuralEngine",
-        "version": "0.4.5",
-        "summary": "A framework/library for building and training neural networks.",
-        "pub_date": 1768688447
       },
       {
         "name": "axionquant-sdk",
@@ -2648,6 +2642,30 @@
         "pub_date": 1768686130
       },
       {
+        "name": "spci",
+        "version": "1.1.5",
+        "summary": "SPCI: structural and physicochemical interpretation of QSAR models",
+        "pub_date": 1768685645
+      },
+      {
+        "name": "confluence-assistant-skills-plugin",
+        "version": "2.0.0",
+        "summary": "Claude Code plugin providing skills (documentation) for Confluence automation.",
+        "pub_date": 1768685327
+      },
+      {
+        "name": "flatagents",
+        "version": "0.5.0",
+        "summary": "A lightweight framework for building LLM-powered agents and composable state machines with pluggable backends.",
+        "pub_date": 1768685296
+      },
+      {
+        "name": "fbuild",
+        "version": "1.2.1",
+        "summary": "Modern replacement for PlatformIO with URL-based platform/toolchain management and bug-free architecture",
+        "pub_date": 1768685244
+      },
+      {
         "name": "iris-devtester",
         "version": "1.8.1",
         "summary": "Battle-tested InterSystems IRIS infrastructure utilities for Python development",
@@ -2664,6 +2682,12 @@
         "version": "0.8.0",
         "summary": "OpenDMA REST client to access OpenDMA repositories via REST",
         "pub_date": 1768684819
+      },
+      {
+        "name": "NeuralEngine",
+        "version": "0.4.4",
+        "summary": "A framework/library for building and training neural networks.",
+        "pub_date": 1768684799
       },
       {
         "name": "agentmake",
@@ -2784,33 +2808,9 @@
         "version": "0.5.1",
         "summary": "Comprehensive collection of information measures.",
         "pub_date": 1768683189
-      },
-      {
-        "name": "Fast-SSIM",
-        "version": "1.1.0",
-        "summary": "Fast SSIM and PSNR algorithms for Python.",
-        "pub_date": 1768682617
-      },
-      {
-        "name": "quiz-gen",
-        "version": "0.1.0",
-        "summary": "AI-powered quiz generator for regulatory, certification, and educational documentation",
-        "pub_date": 1768682614
-      },
-      {
-        "name": "reminix-runtime",
-        "version": "0.0.5",
-        "summary": "Reminix Runtime - Serve AI agents as REST APIs with streaming support",
-        "pub_date": 1768682081
-      },
-      {
-        "name": "reminix-openai",
-        "version": "0.0.5",
-        "summary": "Reminix adapter for OpenAI - serve agents as REST APIs",
-        "pub_date": 1768682080
       }
     ],
-    "has_github_actions_count": 4321,
+    "has_github_actions_count": 4324,
     "has_github_actions": [
       {
         "name": "dermalytics",
@@ -2879,12 +2879,6 @@
         "pub_date": 1768687690
       },
       {
-        "name": "JenkinsfileGenerator",
-        "version": "1.6.1",
-        "summary": "Module that generates Jenkins pipeline files from YAML configuration files using a modular feature-based approach",
-        "pub_date": 1768687687
-      },
-      {
         "name": "geoparquet-io",
         "version": "0.9.0",
         "summary": "Fast I/O and transformation tools for GeoParquet files",
@@ -2895,12 +2889,6 @@
         "version": "1.8.2",
         "summary": "CIRIS: Ethical AI Agent with Consensual Evolution Protocol",
         "pub_date": 1768687462
-      },
-      {
-        "name": "PraisonAI",
-        "version": "3.9.11",
-        "summary": "PraisonAI is an AI Agents Framework with Self Reflection. PraisonAI application combines PraisonAI Agents, AutoGen, and CrewAI into a low-code solution for building and managing multi-agent LLM systems, focusing on simplicity, customisation, and efficient human-agent collaboration.",
-        "pub_date": 1768687411
       },
       {
         "name": "quickcall-supertrace",
@@ -2969,12 +2957,6 @@
         "pub_date": 1768686414
       },
       {
-        "name": "envTOML",
-        "version": "0.3.0",
-        "summary": "A simple way of using environment variables in TOML configs (via interpolation)",
-        "pub_date": 1768686397
-      },
-      {
         "name": "mcp-simple-timeserver",
         "version": "3.0.0",
         "summary": "A simple MCP server that provides current time - either local or from an NTP server.",
@@ -3005,6 +2987,36 @@
         "pub_date": 1768686109
       },
       {
+        "name": "python-easy-json",
+        "version": "1.2.4",
+        "summary": "A simple, yet powerful, JSON/python dictionary to object deserialization",
+        "pub_date": 1768685737
+      },
+      {
+        "name": "audioio",
+        "version": "2.7.0",
+        "summary": "Platform independent interfacing of numpy arrays of floats with audio files and devices for scientific data analysis.",
+        "pub_date": 1768685629
+      },
+      {
+        "name": "beancount-chile",
+        "version": "0.4.2",
+        "summary": "Beancount importers for Chilean banks",
+        "pub_date": 1768685450
+      },
+      {
+        "name": "bamnado",
+        "version": "0.4.4",
+        "summary": "Python bindings for BamNado",
+        "pub_date": 1768685442
+      },
+      {
+        "name": "quasarr",
+        "version": "2.1.0",
+        "summary": "Quasarr connects JDownloader with Radarr, Sonarr and LazyLibrarian. It also decrypts links protected by CAPTCHAs.",
+        "pub_date": 1768685174
+      },
+      {
         "name": "academic-refchecker",
         "version": "2.0.11",
         "summary": "A comprehensive tool for validating reference accuracy in academic papers",
@@ -3021,12 +3033,6 @@
         "version": "0.26.1",
         "summary": "Mirix Client - Lightweight Python client for Mirix server",
         "pub_date": 1768685019
-      },
-      {
-        "name": "beancount-chile",
-        "version": "0.4.1",
-        "summary": "Beancount importers for Chilean banks",
-        "pub_date": 1768684880
       },
       {
         "name": "codegraph",
@@ -3071,6 +3077,12 @@
         "pub_date": 1768684436
       },
       {
+        "name": "PraisonAI",
+        "version": "3.9.10",
+        "summary": "PraisonAI is an AI Agents Framework with Self Reflection. PraisonAI application combines PraisonAI Agents, AutoGen, and CrewAI into a low-code solution for building and managing multi-agent LLM systems, focusing on simplicity, customisation, and efficient human-agent collaboration.",
+        "pub_date": 1768684362
+      },
+      {
         "name": "graphics-braille",
         "version": "0.2.2",
         "summary": "Create Braille maps for simple Turtle program output",
@@ -3089,31 +3101,19 @@
         "pub_date": 1768684261
       },
       {
+        "name": "envTOML",
+        "version": "0.2.0",
+        "summary": "A simple way of using environment variables in TOML configs (via interpolation)",
+        "pub_date": 1768684256
+      },
+      {
         "name": "torch-batteries",
         "version": "0.4.1",
         "summary": "A lightweight Python package that supplies batteries-included abstractions for PyTorch workflows",
         "pub_date": 1768684170
-      },
-      {
-        "name": "mtg-print",
-        "version": "0.3.0",
-        "summary": "CLI tool for printing MTG proxy sheets from decklists",
-        "pub_date": 1768684120
-      },
-      {
-        "name": "narrative-flow",
-        "version": "1.0.0",
-        "summary": "Human-readable LLM conversation workflows",
-        "pub_date": 1768684090
-      },
-      {
-        "name": "judgeval",
-        "version": "0.24.0",
-        "summary": "The open source post-building layer for Agent Behavior Monitoring.",
-        "pub_date": 1768684085
       }
     ],
-    "no_dependabot_count": 1978,
+    "no_dependabot_count": 1983,
     "no_dependabot": [
       {
         "name": "coverup-pdf",
@@ -3144,12 +3144,6 @@
         "version": "1.0.0",
         "summary": "IntelliSense-xnei is a Python package that provides a large code input window",
         "pub_date": 1768688574
-      },
-      {
-        "name": "NeuralEngine",
-        "version": "0.4.5",
-        "summary": "A framework/library for building and training neural networks.",
-        "pub_date": 1768688447
       },
       {
         "name": "axionquant-sdk",
@@ -3230,12 +3224,6 @@
         "pub_date": 1768687690
       },
       {
-        "name": "JenkinsfileGenerator",
-        "version": "1.6.1",
-        "summary": "Module that generates Jenkins pipeline files from YAML configuration files using a modular feature-based approach",
-        "pub_date": 1768687687
-      },
-      {
         "name": "mindustry-settings",
         "version": "0.2.0",
         "summary": "A library to read and write from/to Mindustry settings binaries.",
@@ -3258,12 +3246,6 @@
         "version": "0.1.175",
         "summary": "CLI tool to convert txt file to ebook format",
         "pub_date": 1768687427
-      },
-      {
-        "name": "PraisonAI",
-        "version": "3.9.11",
-        "summary": "PraisonAI is an AI Agents Framework with Self Reflection. PraisonAI application combines PraisonAI Agents, AutoGen, and CrewAI into a low-code solution for building and managing multi-agent LLM systems, focusing on simplicity, customisation, and efficient human-agent collaboration.",
-        "pub_date": 1768687411
       },
       {
         "name": "ytp-dl",
@@ -3362,12 +3344,6 @@
         "pub_date": 1768686414
       },
       {
-        "name": "envTOML",
-        "version": "0.3.0",
-        "summary": "A simple way of using environment variables in TOML configs (via interpolation)",
-        "pub_date": 1768686397
-      },
-      {
         "name": "siglab-py",
         "version": "0.6.37",
         "summary": "Market data fetches, TA calculations and generic order gateway.",
@@ -3398,22 +3374,46 @@
         "pub_date": 1768686130
       },
       {
-        "name": "academic-refchecker",
-        "version": "2.0.11",
-        "summary": "A comprehensive tool for validating reference accuracy in academic papers",
-        "pub_date": 1768685088
+        "name": "python-easy-json",
+        "version": "1.2.4",
+        "summary": "A simple, yet powerful, JSON/python dictionary to object deserialization",
+        "pub_date": 1768685737
       },
       {
-        "name": "iris-devtester",
-        "version": "1.8.1",
-        "summary": "Battle-tested InterSystems IRIS infrastructure utilities for Python development",
-        "pub_date": 1768685046
+        "name": "spci",
+        "version": "1.1.5",
+        "summary": "SPCI: structural and physicochemical interpretation of QSAR models",
+        "pub_date": 1768685645
       },
       {
-        "name": "jl-ecms-server",
-        "version": "0.26.1",
-        "summary": "MIRIX Server - Multi-Agent Personal Assistant with Advanced Memory System",
-        "pub_date": 1768685024
+        "name": "audioio",
+        "version": "2.7.0",
+        "summary": "Platform independent interfacing of numpy arrays of floats with audio files and devices for scientific data analysis.",
+        "pub_date": 1768685629
+      },
+      {
+        "name": "beancount-chile",
+        "version": "0.4.2",
+        "summary": "Beancount importers for Chilean banks",
+        "pub_date": 1768685450
+      },
+      {
+        "name": "bamnado",
+        "version": "0.4.4",
+        "summary": "Python bindings for BamNado",
+        "pub_date": 1768685442
+      },
+      {
+        "name": "confluence-assistant-skills-plugin",
+        "version": "2.0.0",
+        "summary": "Claude Code plugin providing skills (documentation) for Confluence automation.",
+        "pub_date": 1768685327
+      },
+      {
+        "name": "flatagents",
+        "version": "0.5.0",
+        "summary": "A lightweight framework for building LLM-powered agents and composable state machines with pluggable backends.",
+        "pub_date": 1768685296
       }
     ],
     "has_dependabot_count": 239,
@@ -3719,13 +3719,19 @@
         "pub_date": 1768660744
       }
     ],
-    "has_gitlab_pipeline_count": 32,
+    "has_gitlab_pipeline_count": 33,
     "has_gitlab_pipeline": [
       {
         "name": "topolib",
         "version": "0.12.0",
         "summary": "A compact Python library for modeling, analyzing, and visualizing optical network topologies.",
         "pub_date": 1768686984
+      },
+      {
+        "name": "kivy-chess-board",
+        "version": "1.0.0",
+        "summary": "Provides a chess board as a kivy widget.",
+        "pub_date": 1768685509
       },
       {
         "name": "aa-fleetcomp",

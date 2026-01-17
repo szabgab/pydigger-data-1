@@ -1,13 +1,13 @@
 {
   "name": "wmill-pg",
-  "version": "1.610.0",
+  "version": "1.610.1",
   "summary": "An extension client for the wmill client library focused on pg",
   "license": "Apache-2.0",
   "license_expression": null,
   "home_page": "https://windmill.dev",
   "maintainer": null,
   "author": "Ruben Fiszel",
-  "pub_date": 1768684361,
+  "pub_date": 1768685656,
   "project_urls": {
     "homepage": "https://windmill.dev",
     "repository": null,

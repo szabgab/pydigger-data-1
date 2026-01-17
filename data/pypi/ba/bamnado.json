@@ -1,12 +1,19 @@
 {
   "name": "bamnado",
-  "version": "0.4.0",
+  "version": "0.4.4",
   "summary": "Python bindings for BamNado",
   "license": "MIT OR Apache-2.0",
+  "license_expression": null,
   "home_page": "https://github.com/alsmith151/BamNado",
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": "Alastair Smith <alastair.smith@ndcls.ox.ac.uk>",
-  "pub_date": 1766147131
+  "pub_date": 1768685442,
+  "project_urls": {
+    "homepage": "https://github.com/alsmith151/BamNado",
+    "repository": "https://github.com/alsmith151/BamNado",
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

@@ -1,0 +1,19 @@
+{
+  "name": "spci",
+  "version": "1.1.5",
+  "summary": "SPCI: structural and physicochemical interpretation of QSAR models",
+  "license": null,
+  "license_expression": null,
+  "home_page": "https://github.com/DrrDom/spci",
+  "maintainer": null,
+  "author": "Pavel Polishchuk",
+  "pub_date": 1768685645,
+  "project_urls": {
+    "homepage": "https://github.com/DrrDom/spci",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

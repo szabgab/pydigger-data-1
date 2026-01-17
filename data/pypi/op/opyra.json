@@ -1,13 +1,13 @@
 {
   "name": "opyra",
-  "version": "0.0.3",
+  "version": "0.0.4",
   "summary": "Unified database operations",
   "license": "MIT",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": "Raymond Ortserga",
-  "pub_date": 1768684945,
+  "pub_date": 1768685412,
   "project_urls": {
     "homepage": null,
     "repository": null,

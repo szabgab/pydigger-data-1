@@ -1,12 +1,19 @@
 {
   "name": "python-easy-json",
-  "version": "1.2.2",
+  "version": "1.2.4",
   "summary": "A simple, yet powerful, JSON/python dictionary to object deserialization",
-  "license": "MIT",
-  "home_page": "https://github.com/robabram/python-easy-json",
+  "license": null,
+  "license_expression": "MIT",
+  "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
-  "author": "Robert Abram",
-  "author_email": "rabram991@gmail.com",
-  "pub_date": 1766613747
+  "author": null,
+  "pub_date": 1768685737,
+  "project_urls": {
+    "homepage": "https://github.com/robabram/python-easy-json",
+    "repository": "https://github.com/robabram/python-easy-json",
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }
