@@ -1,0 +1,19 @@
+{
+  "name": "vortex-oct",
+  "version": "0.5.1",
+  "summary": "A library for building real-time OCT engines in C++ or Python.",
+  "license": "BSD-3-Clause",
+  "license_expression": null,
+  "home_page": "https://www.vortex-oct.dev/",
+  "maintainer": null,
+  "author": "Mark Draelos",
+  "pub_date": 1768691029,
+  "project_urls": {
+    "homepage": "https://www.vortex-oct.dev/",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
+}

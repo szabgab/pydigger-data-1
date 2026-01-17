@@ -1,0 +1,19 @@
+{
+  "name": "env-patch",
+  "version": "1.0.0",
+  "summary": "Environment file generator with template + override support. Born from UpbrosAI team's production experience.",
+  "license": "MIT",
+  "license_expression": null,
+  "home_page": null,
+  "maintainer": null,
+  "author": null,
+  "pub_date": 1768691650,
+  "project_urls": {
+    "homepage": "https://github.com/upbrosai/env-patch",
+    "repository": "https://github.com/upbrosai/env-patch",
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

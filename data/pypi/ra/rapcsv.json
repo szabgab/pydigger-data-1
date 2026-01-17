@@ -1,13 +1,13 @@
 {
   "name": "rapcsv",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "summary": "Streaming async CSV — no fake async, no GIL stalls.",
   "license": "MIT",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": "RAP Project",
-  "pub_date": 1768599867,
+  "pub_date": 1768691528,
   "project_urls": {
     "homepage": null,
     "repository": null,

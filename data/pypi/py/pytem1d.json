@@ -1,0 +1,19 @@
+{
+  "name": "pytem1d",
+  "version": "0.1.2",
+  "summary": "Python interface to TEM1D Fortran code for 1D transient electromagnetic forward modeling",
+  "license": "MIT",
+  "license_expression": null,
+  "home_page": null,
+  "maintainer": null,
+  "author": "TEM1D Contributors",
+  "pub_date": 1768690525,
+  "project_urls": {
+    "homepage": "https://github.com/cultpenguin/TEM1D",
+    "repository": "https://github.com/cultpenguin/TEM1D",
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

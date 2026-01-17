@@ -1,20 +1,19 @@
 {
   "name": "locust",
-  "version": "2.43.2.dev2",
+  "version": "2.43.2.dev4",
   "summary": "Developer-friendly load testing framework",
   "license": "MIT",
   "license_expression": null,
   "home_page": null,
   "maintainer": "Lars Holmberg, Jonatan Heyman, Andrew Baldwin",
-  "maintainer_email": null,
   "author": "Jonatan Heyman, Lars Holmberg",
-  "author_email": null,
-  "pub_date": 1768414003,
+  "pub_date": 1768692703,
   "project_urls": {
     "homepage": null,
     "repository": null,
     "github": null
   },
   "has_github_actions": null,
-  "has_gitlab_pipeline": null
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
 }

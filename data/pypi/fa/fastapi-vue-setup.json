@@ -1,13 +1,13 @@
 {
   "name": "fastapi-vue-setup",
-  "version": "0.2.1",
+  "version": "0.3.0",
   "summary": "Tool to create or patch FastAPI+Vue projects with integrated build/dev systems",
   "license": null,
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768681315,
+  "pub_date": 1768692154,
   "project_urls": {
     "homepage": "https://git.zi.fi/LeoVasanko/fastapi-vue-setup",
     "repository": "https://github.com/LeoVasanko/fastapi-vue-setup",

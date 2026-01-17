@@ -1,0 +1,19 @@
+{
+  "name": "eb-examples",
+  "version": "0.2.0",
+  "summary": "Electric Barometer: runnable examples, demo datasets, and end-to-end golden-path pipelines.",
+  "license": null,
+  "license_expression": "BSD-3-Clause",
+  "home_page": null,
+  "maintainer": null,
+  "author": null,
+  "pub_date": 1768691465,
+  "project_urls": {
+    "homepage": "https://github.com/Economistician/eb-examples",
+    "repository": "https://github.com/Economistician/eb-examples",
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

@@ -1,0 +1,19 @@
+{
+  "name": "pypowerwall-server",
+  "version": "0.1.2",
+  "summary": "A high-performance FastAPI-based server for monitoring and managing Tesla Powerwall systems",
+  "license": "MIT",
+  "license_expression": null,
+  "home_page": null,
+  "maintainer": null,
+  "author": null,
+  "pub_date": 1768692620,
+  "project_urls": {
+    "homepage": "https://github.com/jasonacox/pypowerwall-server",
+    "repository": "https://github.com/jasonacox/pypowerwall-server",
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

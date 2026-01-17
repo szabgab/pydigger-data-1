@@ -1,12 +1,19 @@
 {
   "name": "db-connections",
-  "version": "1.0.3",
+  "version": "1.0.5",
   "summary": "A unified Python library for managing database connections across multiple Database Management Systems (DBMSs)",
   "license": "MIT",
+  "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": "Seyyed Mahmoud Hosseini <hosseini72@gmail.com>",
-  "pub_date": 1766795930
+  "pub_date": 1768690661,
+  "project_urls": {
+    "homepage": "https://github.com/hosseini72/dbs_connections",
+    "repository": "https://github.com/hosseini72/dbs_connections",
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

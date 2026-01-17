@@ -1,0 +1,19 @@
+{
+  "name": "runsentry-agent",
+  "version": "1.1.1",
+  "summary": "RunSentry Agent - Monitor and track scheduled job executions",
+  "license": "MIT",
+  "license_expression": null,
+  "home_page": null,
+  "maintainer": null,
+  "author": null,
+  "pub_date": 1768692236,
+  "project_urls": {
+    "homepage": "https://runsentry.azurewebsites.net",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
+}

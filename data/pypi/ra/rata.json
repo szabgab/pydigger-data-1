@@ -1,0 +1,19 @@
+{
+  "name": "rata",
+  "version": "1.0.0",
+  "summary": "A CLI task time tracker with JSON storage",
+  "license": null,
+  "license_expression": null,
+  "home_page": "https://github.com/belugame/rata",
+  "maintainer": null,
+  "author": "belugame",
+  "pub_date": 1768691261,
+  "project_urls": {
+    "homepage": "https://github.com/belugame/rata",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

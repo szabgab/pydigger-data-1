@@ -1,0 +1,19 @@
+{
+  "name": "brainflow",
+  "version": "5.20.0",
+  "summary": "Python Binding for BrainFlow",
+  "license": null,
+  "license_expression": null,
+  "home_page": "https://github.com/brainflow-dev/brainflow",
+  "maintainer": null,
+  "author": "Andrey Parfenov",
+  "pub_date": 1768690784,
+  "project_urls": {
+    "homepage": "https://github.com/brainflow-dev/brainflow",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

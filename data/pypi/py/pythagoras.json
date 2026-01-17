@@ -1,13 +1,13 @@
 {
   "name": "pythagoras",
-  "version": "0.32.0",
+  "version": "0.32.1",
   "summary": "Planet-scale distributed computing in Python.",
   "license": null,
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768625618,
+  "pub_date": 1768691707,
   "project_urls": {
     "homepage": "https://github.com/pythagoras-dev/pythagoras",
     "repository": null,

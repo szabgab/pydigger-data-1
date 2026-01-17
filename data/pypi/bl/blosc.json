@@ -1,0 +1,19 @@
+{
+  "name": "blosc",
+  "version": "1.11.4",
+  "summary": "Blosc data compressor",
+  "license": "https://opensource.org/licenses/BSD-3-Clause",
+  "license_expression": null,
+  "home_page": "https://github.com/blosc/python-blosc",
+  "maintainer": "The Blosc development team",
+  "author": "The Blosc development team",
+  "pub_date": 1768690879,
+  "project_urls": {
+    "homepage": "https://github.com/blosc/python-blosc",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": true
+}

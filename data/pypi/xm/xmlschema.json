@@ -1,17 +1,19 @@
 {
   "name": "xmlschema",
-  "version": "4.3.0",
+  "version": "4.3.1",
   "summary": "An XML Schema validator and decoder",
   "license": null,
+  "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": "Davide Brunato <brunato@sissa.it>",
-  "pub_date": 1767698533,
+  "pub_date": 1768690860,
   "project_urls": {
     "homepage": "https://github.com/sissaschool/xmlschema",
     "repository": null,
     "github": null
-  }
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

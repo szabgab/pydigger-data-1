@@ -1,0 +1,19 @@
+{
+  "name": "ryland",
+  "version": "0.16.0",
+  "summary": "A simple static site generation library",
+  "license": null,
+  "license_expression": "MIT",
+  "home_page": null,
+  "maintainer": null,
+  "author": "James Tauber",
+  "pub_date": 1768692700,
+  "project_urls": {
+    "homepage": null,
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
+}

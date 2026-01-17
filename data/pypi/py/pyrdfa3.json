@@ -1,0 +1,19 @@
+{
+  "name": "pyrdfa3",
+  "version": "3.6.5",
+  "summary": "pyRdfa distiller/parser library",
+  "license": null,
+  "license_expression": null,
+  "home_page": null,
+  "maintainer": null,
+  "author": null,
+  "pub_date": 1768691415,
+  "project_urls": {
+    "homepage": "https://prrvchr.github.io/pyrdfa3/",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
+}

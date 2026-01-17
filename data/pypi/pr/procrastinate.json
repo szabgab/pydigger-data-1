@@ -1,12 +1,19 @@
 {
   "name": "procrastinate",
-  "version": "3.6.0",
+  "version": "3.7.0",
   "summary": "Postgres-based distributed task processing library",
   "license": null,
+  "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": "Eric Lemoine, Kai Schlamp",
-  "author_email": "Joachim Jablon <ewjoachim@gmail.com>",
-  "pub_date": 1765213372
+  "pub_date": 1768691917,
+  "project_urls": {
+    "homepage": null,
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
 }

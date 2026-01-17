@@ -1,13 +1,13 @@
 {
   "name": "sudosu",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "summary": "Your AI Coworker - AI teammates that can read files, write code, and connect to all your tools (Gmail, Calendar, GitHub, Linear, Slack)",
   "license": null,
   "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
   "author": "Akash Munshi",
-  "pub_date": 1768687846,
+  "pub_date": 1768690560,
   "project_urls": {
     "homepage": "https://github.com/csakash/sudosu-cli",
     "repository": "https://github.com/csakash/sudosu-cli",

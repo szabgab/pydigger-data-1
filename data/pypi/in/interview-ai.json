@@ -1,12 +1,19 @@
 {
   "name": "interview-ai",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "summary": "AI-powered interview automation with LangGraph. Conduct, evaluate, and report on technical interviews.",
   "license": null,
+  "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": "Ankit Pal <ankitpal181@gmail.com>",
-  "pub_date": 1766949503
+  "pub_date": 1768692280,
+  "project_urls": {
+    "homepage": null,
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
 }
