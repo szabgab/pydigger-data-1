@@ -1,13 +1,13 @@
 {
   "name": "bbpylib",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "summary": "A personal Python utility library.",
   "license": "MIT",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": "Brandon Bennett",
-  "pub_date": 1768668716,
+  "pub_date": 1768686723,
   "project_urls": {
     "homepage": null,
     "repository": null,

@@ -1,18 +1,19 @@
 {
   "name": "txt2ebook",
-  "version": "0.1.174",
+  "version": "0.1.175",
   "summary": "CLI tool to convert txt file to ebook format",
   "license": null,
   "license_expression": "AGPL-3.0-or-later",
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": "Kian-Meng Ang <kianmeng@cpan.org>",
-  "pub_date": 1768118693,
+  "pub_date": 1768687427,
   "project_urls": {
     "homepage": "https://github.com/kianmeng/txt2ebook",
     "repository": "https://github.com/kianmeng/txt2ebook",
     "github": null
-  }
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

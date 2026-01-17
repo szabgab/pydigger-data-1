@@ -1,12 +1,19 @@
 {
   "name": "topolib",
-  "version": "0.11.1",
+  "version": "0.12.0",
   "summary": "A compact Python library for modeling, analyzing, and visualizing optical network topologies.",
   "license": "MIT",
+  "license_expression": null,
   "home_page": "https://gitlab.com/DaniloBorquez/topolib",
   "maintainer": null,
-  "maintainer_email": null,
   "author": "Danilo Bórquez-Paredes",
-  "author_email": "danilo.borquez.p@uai.cl",
-  "pub_date": 1766780190
+  "pub_date": 1768686984,
+  "project_urls": {
+    "homepage": "https://gitlab.com/DaniloBorquez/topolib",
+    "repository": "https://gitlab.com/DaniloBorquez/topolib",
+    "github": null
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": true,
+  "has_dependabot": null
 }

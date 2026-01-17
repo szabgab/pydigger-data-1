@@ -1,17 +1,19 @@
 {
   "name": "pn5180-tagomatic",
-  "version": "0.1.0",
+  "version": "0.1.1rc2",
   "summary": "USB based RFID reader with Python interface",
-  "license": "GPL-3.0-or-later",
+  "license": null,
+  "license_expression": "GPL-3.0-or-later",
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
-  "author": "PN5180-tagomatic contributors",
-  "author_email": null,
-  "pub_date": 1767709156,
+  "author": "Sebastian Andersson",
+  "pub_date": 1768687876,
   "project_urls": {
     "homepage": "https://github.com/bofh69/PN5180-tagomatic",
     "repository": "https://github.com/bofh69/PN5180-tagomatic",
     "github": null
-  }
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

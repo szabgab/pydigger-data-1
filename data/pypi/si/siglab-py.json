@@ -1,20 +1,19 @@
 {
   "name": "siglab-py",
-  "version": "0.6.35",
+  "version": "0.6.37",
   "summary": "Market data fetches, TA calculations and generic order gateway.",
   "license": "MIT",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": "r0bbarh00d",
-  "author_email": "r0bbarh00d <r0bbarh00d@gmail.com>",
-  "pub_date": 1768451468,
+  "pub_date": 1768686381,
   "project_urls": {
     "homepage": "https://github.com/r0bbar/siglab/blob/master/siglab_py/README.md",
     "repository": null,
     "github": null
   },
   "has_github_actions": false,
-  "has_gitlab_pipeline": null
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

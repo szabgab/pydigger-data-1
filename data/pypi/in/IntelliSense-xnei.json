@@ -1,0 +1,19 @@
+{
+  "name": "IntelliSense-xnei",
+  "version": "1.0.0",
+  "summary": "IntelliSense-xnei is a Python package that provides a large code input window",
+  "license": null,
+  "license_expression": null,
+  "home_page": "https://github.com/yourusername/IntelliSense-xnei",
+  "maintainer": null,
+  "author": "Hamza Al",
+  "pub_date": 1768688574,
+  "project_urls": {
+    "homepage": "https://github.com/yourusername/IntelliSense-xnei",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

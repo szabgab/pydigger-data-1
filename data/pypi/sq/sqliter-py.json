@@ -1,18 +1,19 @@
 {
   "name": "sqliter-py",
-  "version": "0.11.0",
+  "version": "0.12.0",
   "summary": "Interact with SQLite databases using Python and Pydantic",
   "license": null,
   "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": "Grant Ramsay",
-  "author_email": "Grant Ramsay <grant@gnramsay.com>",
-  "pub_date": 1768162497,
+  "pub_date": 1768686598,
   "project_urls": {
     "homepage": "http://sqliter.grantramsay.dev",
     "repository": "https://github.com/seapagan/sqliter-py",
     "github": null
-  }
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

@@ -1,12 +1,19 @@
 {
   "name": "pygpsclient",
-  "version": "1.5.23",
+  "version": "1.6.0",
   "summary": "GNSS Diagnostic and UBX Configuration GUI Application",
   "license": null,
+  "license_expression": "BSD-3-Clause",
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": "Steve Smith <semuadmin@semuconsulting.com>",
   "author": null,
-  "author_email": "Steve Smith <semuadmin@semuconsulting.com>",
-  "pub_date": 1765832445
+  "pub_date": 1768688640,
+  "project_urls": {
+    "homepage": null,
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
 }

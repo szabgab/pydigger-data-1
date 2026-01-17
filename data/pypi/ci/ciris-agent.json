@@ -1,19 +1,19 @@
 {
   "name": "ciris-agent",
-  "version": "1.8.0",
+  "version": "1.8.2",
   "summary": "CIRIS: Ethical AI Agent with Consensual Evolution Protocol",
   "license": null,
   "license_expression": null,
   "home_page": "https://github.com/CIRISAI/CIRISAgent",
   "maintainer": null,
-  "maintainer_email": null,
   "author": "Eric Moore",
-  "author_email": "eric@ciris.ai",
-  "pub_date": 1768239426,
+  "pub_date": 1768687462,
   "project_urls": {
     "homepage": "https://github.com/CIRISAI/CIRISAgent",
     "repository": null,
     "github": null
   },
-  "has_github_actions": true
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

@@ -1,13 +1,13 @@
 {
   "name": "coverup-pdf",
-  "version": "0.4.0.1",
+  "version": "0.4.1",
   "summary": "A tool for redacting PDF files and images",
   "license": "GPL-3.0",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768663765,
+  "pub_date": 1768688706,
   "project_urls": {
     "homepage": "https://coverup.digidigital.de",
     "repository": "https://github.com/digidigital/CoverUP",

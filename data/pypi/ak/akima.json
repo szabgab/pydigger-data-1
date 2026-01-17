@@ -1,0 +1,19 @@
+{
+  "name": "akima",
+  "version": "2026.1.18",
+  "summary": "Akima Interpolation",
+  "license": "BSD-3-Clause",
+  "license_expression": null,
+  "home_page": "https://www.cgohlke.com",
+  "maintainer": null,
+  "author": "Christoph Gohlke",
+  "pub_date": 1768688410,
+  "project_urls": {
+    "homepage": "https://www.cgohlke.com",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
+}

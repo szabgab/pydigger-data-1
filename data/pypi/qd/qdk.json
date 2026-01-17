@@ -1,12 +1,19 @@
 {
   "name": "qdk",
-  "version": "1.23.1.dev0",
+  "version": "1.23.2.dev0",
   "summary": "Quantum Development Kit Python Package",
   "license": null,
+  "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": "Microsoft",
-  "author_email": null,
-  "pub_date": 1765304115
+  "pub_date": 1768687859,
+  "project_urls": {
+    "homepage": null,
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
 }

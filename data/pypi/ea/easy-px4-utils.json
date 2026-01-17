@@ -1,13 +1,13 @@
 {
   "name": "easy-px4-utils",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "summary": "Utility functions for easy-px4",
   "license": null,
   "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768676147,
+  "pub_date": 1768687040,
   "project_urls": {
     "homepage": "https://github.com/EOLab-HSRW/easy-px4.git",
     "repository": null,

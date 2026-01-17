@@ -1,0 +1,19 @@
+{
+  "name": "dermalytics",
+  "version": "0.1.3",
+  "summary": "Python SDK for the Dermalytics API - Skincare Ingredient Analysis",
+  "license": "MIT",
+  "license_expression": null,
+  "home_page": "https://github.com/dermalytics-dev/dermalytics-python",
+  "maintainer": null,
+  "author": "Dermalytics",
+  "pub_date": 1768688650,
+  "project_urls": {
+    "homepage": "https://github.com/dermalytics-dev/dermalytics-python",
+    "repository": "https://github.com/dermalytics-dev/dermalytics-python",
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

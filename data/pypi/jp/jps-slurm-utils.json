@@ -1,13 +1,13 @@
 {
   "name": "jps-slurm-utils",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "summary": "Audit/evaluate SLURM HPC jobs by parsing static artifacts (stdout/stderr/log/config files) and producing human- and machine-readable reports.",
   "license": "MIT",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768677643,
+  "pub_date": 1768687782,
   "project_urls": {
     "homepage": "https://github.com/jai-python3/jps-slurm-utils",
     "repository": "https://github.com/jai-python3/jps-slurm-utils",

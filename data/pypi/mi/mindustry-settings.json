@@ -1,0 +1,19 @@
+{
+  "name": "mindustry-settings",
+  "version": "0.2.0",
+  "summary": "A library to read and write from/to Mindustry settings binaries.",
+  "license": null,
+  "license_expression": "GPL-3.0",
+  "home_page": null,
+  "maintainer": null,
+  "author": null,
+  "pub_date": 1768687674,
+  "project_urls": {
+    "homepage": "https://github.com/BnDLett/mindustry-settings",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

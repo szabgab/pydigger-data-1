@@ -1,12 +1,19 @@
 {
   "name": "qsharp-jupyterlab",
-  "version": "1.23.1.dev0",
+  "version": "1.23.2.dev0",
   "summary": "Q# extension for JupyterLab",
   "license": null,
+  "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": "Microsoft",
-  "author_email": null,
-  "pub_date": 1765304129
+  "pub_date": 1768687882,
+  "project_urls": {
+    "homepage": "https://github.com/microsoft/qsharp",
+    "repository": "https://github.com/microsoft/qsharp.git",
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

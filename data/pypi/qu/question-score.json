@@ -1,0 +1,19 @@
+{
+  "name": "question-score",
+  "version": "0.0.8",
+  "summary": "library for question evaluation including KDA, Knowledge Dependent Answerability introduced in EMNLP 2022 work.",
+  "license": "Creative Commons Attribution-NonCommercial-ShareAlike 4.0. https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "license_expression": null,
+  "home_page": "https://github.com/riiid/question-score",
+  "maintainer": null,
+  "author": "Riiid NLP team",
+  "pub_date": 1768686423,
+  "project_urls": {
+    "homepage": "https://github.com/riiid/question-score",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

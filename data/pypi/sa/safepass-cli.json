@@ -1,12 +1,19 @@
 {
   "name": "safepass-cli",
-  "version": "1.0.4",
+  "version": "1.1.0",
   "summary": "Offline password manager with strong encryption",
   "license": null,
+  "license_expression": null,
   "home_page": "https://github.com/barancll/safepass",
   "maintainer": null,
-  "maintainer_email": null,
   "author": "Baran Celal Tonyalı",
-  "author_email": "tonyalibarancelal@gmail.com",
-  "pub_date": 1765544543
+  "pub_date": 1768686737,
+  "project_urls": {
+    "homepage": "https://github.com/barancll/safepass",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

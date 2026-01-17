@@ -1,20 +1,19 @@
 {
   "name": "sourcedefender",
-  "version": "16.0.33",
+  "version": "16.0.34",
   "summary": "Advanced encryption protecting your python codebase.",
   "license": "Proprietary",
   "license_expression": null,
   "home_page": "https://sourcedefender.co.uk/?src=pypi-url",
   "maintainer": null,
-  "maintainer_email": null,
   "author": "SOURCEdefender",
-  "author_email": "hello@sourcedefender.co.uk",
-  "pub_date": 1768491293,
+  "pub_date": 1768688096,
   "project_urls": {
     "homepage": "https://sourcedefender.co.uk/?src=pypi-url",
     "repository": null,
     "github": null
   },
   "has_github_actions": null,
-  "has_gitlab_pipeline": null
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
 }

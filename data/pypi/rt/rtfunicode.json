@@ -1,13 +1,13 @@
 {
   "name": "rtfunicode",
-  "version": "2.1",
+  "version": "2.3",
   "summary": "Encoder for unicode to RTF 1.5 command sequences",
   "license": null,
   "license_expression": "BSD-2-Clause",
   "home_page": null,
   "maintainer": null,
   "author": "Martijn Pieters",
-  "pub_date": 1768580840,
+  "pub_date": 1768687690,
   "project_urls": {
     "homepage": "https://github.com/mjpieters/rtfunicode",
     "repository": "https://github.com/mjpieters/rtfunicode",

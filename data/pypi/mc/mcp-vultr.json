@@ -1,13 +1,13 @@
 {
   "name": "mcp-vultr",
-  "version": "2.2.5",
+  "version": "2.2.6",
   "summary": "A comprehensive Model Context Protocol (MCP) server for managing Vultr DNS records",
   "license": "MIT",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768684871,
+  "pub_date": 1768686170,
   "project_urls": {
     "homepage": "https://git.supported.systems/MCP/mcp-vultr",
     "repository": "https://git.supported.systems/MCP/mcp-vultr.git",

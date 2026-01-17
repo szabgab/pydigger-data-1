@@ -1,18 +1,19 @@
 {
   "name": "holmes-hydro",
-  "version": "3.3.6",
+  "version": "3.3.7",
   "summary": "HOLMES (HydrOLogical Modeling Educationnal Software) is a software developped to teach operational hydrology. It is developed at the university Laval, Québec, Canada.",
   "license": "MIT",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": "Antoine Lefebvre-Brossard <antoinelb@proton.me>",
-  "pub_date": 1768166970,
+  "pub_date": 1768686414,
   "project_urls": {
     "homepage": "https://github.com/antoinelb/holmes",
     "repository": "https://github.com/antoinelb/holmes",
     "github": null
-  }
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

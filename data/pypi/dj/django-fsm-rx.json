@@ -1,0 +1,19 @@
+{
+  "name": "django-fsm-rx",
+  "version": "5.0.1",
+  "summary": "Django friendly finite state machine support. RX = Remanufactured.",
+  "license": null,
+  "license_expression": "MIT",
+  "home_page": null,
+  "maintainer": null,
+  "author": null,
+  "pub_date": 1768688177,
+  "project_urls": {
+    "homepage": "https://github.com/specialorange/django-fsm-rx",
+    "repository": "https://github.com/specialorange/django-fsm-rx",
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": true
+}

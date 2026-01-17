@@ -1,17 +1,19 @@
 {
   "name": "coloraide",
-  "version": "6.2.1",
+  "version": "7.0",
   "summary": "A color library for Python.",
   "license": null,
+  "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": "Isaac Muse <Isaac.Muse@gmail.com>",
-  "pub_date": 1767929043,
+  "pub_date": 1768686495,
   "project_urls": {
     "homepage": "https://github.com/facelessuser/coloraide",
     "repository": null,
     "github": null
-  }
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

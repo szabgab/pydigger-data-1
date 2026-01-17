@@ -1,0 +1,19 @@
+{
+  "name": "neuropipeline",
+  "version": "0.1.5",
+  "summary": "A short description of your package",
+  "license": null,
+  "license_expression": null,
+  "home_page": "https://github.com/adamaske/neuropipeline",
+  "maintainer": null,
+  "author": "Adam Emile Aske",
+  "pub_date": 1768687805,
+  "project_urls": {
+    "homepage": "https://github.com/adamaske/neuropipeline",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

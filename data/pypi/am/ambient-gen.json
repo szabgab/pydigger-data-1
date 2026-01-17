@@ -1,0 +1,19 @@
+{
+  "name": "ambient-gen",
+  "version": "1.1.1",
+  "summary": "Create lush, generative ambient music with spacey textures",
+  "license": "MIT",
+  "license_expression": null,
+  "home_page": null,
+  "maintainer": null,
+  "author": null,
+  "pub_date": 1768688095,
+  "project_urls": {
+    "homepage": "https://github.com/beowulf-audio/ambient-gen-tui",
+    "repository": "https://github.com/beowulf-audio/ambient-gen-tui",
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

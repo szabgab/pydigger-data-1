@@ -1,12 +1,19 @@
 {
   "name": "qsharp",
-  "version": "1.23.1.dev0",
+  "version": "1.23.2.dev0",
   "summary": "Q# Python Bindings",
   "license": "MIT",
+  "license_expression": null,
   "home_page": "https://github.com/microsoft/qsharp",
   "maintainer": null,
-  "maintainer_email": null,
   "author": "Microsoft",
-  "author_email": null,
-  "pub_date": 1765304117
+  "pub_date": 1768687862,
+  "project_urls": {
+    "homepage": "https://github.com/microsoft/qsharp",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

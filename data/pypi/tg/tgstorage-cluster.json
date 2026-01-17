@@ -1,0 +1,19 @@
+{
+  "name": "tgstorage-cluster",
+  "version": "1.0.0",
+  "summary": "A lightweight, high-performance file storage API using Telegram as a backend.",
+  "license": null,
+  "license_expression": null,
+  "home_page": null,
+  "maintainer": null,
+  "author": "DraxonV1",
+  "pub_date": 1768688229,
+  "project_urls": {
+    "homepage": "https://github.com/DraxonV1/tgstorage",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

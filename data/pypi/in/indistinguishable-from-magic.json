@@ -1,0 +1,19 @@
+{
+  "name": "indistinguishable-from-magic",
+  "version": "0.0.3",
+  "summary": "Indistinguishable From Magic Python Package",
+  "license": null,
+  "license_expression": null,
+  "home_page": null,
+  "maintainer": null,
+  "author": null,
+  "pub_date": 1768687507,
+  "project_urls": {
+    "homepage": "https://github.com/Indistinguishable-From-Magic/magic-py",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

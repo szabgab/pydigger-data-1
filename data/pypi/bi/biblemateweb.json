@@ -1,20 +1,19 @@
 {
   "name": "biblemateweb",
-  "version": "0.3.33",
+  "version": "0.3.35",
   "summary": "BibleMate AI - Automate Your Bible Study",
   "license": "GNU General Public License (GPL)",
   "license_expression": null,
   "home_page": "https://biblemate.ai",
   "maintainer": null,
-  "maintainer_email": null,
   "author": "Eliran Wong",
-  "author_email": "support@marvel.bible",
-  "pub_date": 1768518683,
+  "pub_date": 1768688093,
   "project_urls": {
     "homepage": "https://biblemate.ai",
     "repository": null,
     "github": null
   },
   "has_github_actions": null,
-  "has_gitlab_pipeline": null
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
 }
