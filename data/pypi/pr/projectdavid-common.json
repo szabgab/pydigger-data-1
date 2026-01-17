@@ -1,13 +1,13 @@
 {
   "name": "projectdavid-common",
-  "version": "0.19.1",
+  "version": "0.20.0",
   "summary": "Common shared custom packages",
   "license": "MIT",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768623869,
+  "pub_date": 1768677217,
   "project_urls": {
     "homepage": "https://github.com/frankie336/projectdavid_common",
     "repository": null,

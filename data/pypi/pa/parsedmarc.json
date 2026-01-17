@@ -1,12 +1,19 @@
 {
   "name": "parsedmarc",
-  "version": "9.0.8",
+  "version": "9.0.10",
   "summary": "A Python package and CLI for parsing aggregate and forensic DMARC reports",
   "license": null,
+  "license_expression": "Apache-2.0",
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": "Sean Whalen <whalenster@gmail.com>",
-  "pub_date": 1767046681
+  "pub_date": 1768677137,
+  "project_urls": {
+    "homepage": "https://domainaware.github.io/parsedmarc",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
 }

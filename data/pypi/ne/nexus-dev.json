@@ -1,13 +1,13 @@
 {
   "name": "nexus-dev",
-  "version": "3.0.0",
+  "version": "3.1.0",
   "summary": "MCP server for persistent AI coding assistant memory with local RAG",
   "license": "MIT",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768653092,
+  "pub_date": 1768677446,
   "project_urls": {
     "homepage": "https://github.com/mmornati/nexus-dev",
     "repository": "https://github.com/mmornati/nexus-dev",

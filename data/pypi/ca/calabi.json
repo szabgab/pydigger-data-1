@@ -1,0 +1,19 @@
+{
+  "name": "calabi",
+  "version": "1.0.0",
+  "summary": "A novel approach to LLM compression using Calabi-Yau manifolds",
+  "license": "MIT",
+  "license_expression": null,
+  "home_page": "https://github.com/RoshanRaghavander/Calabi",
+  "maintainer": null,
+  "author": "Roshan Raghavander",
+  "pub_date": 1768676944,
+  "project_urls": {
+    "homepage": "https://github.com/RoshanRaghavander/Calabi",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

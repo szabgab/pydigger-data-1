@@ -1,13 +1,13 @@
 {
   "name": "flowrra",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "summary": "Async task executor built on asyncio - a lightweight Celery alternative",
   "license": "Apache-2.0",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768664660,
+  "pub_date": 1768677260,
   "project_urls": {
     "homepage": "https://github.com/flowrra/flowrra",
     "repository": "https://github.com/flowrra/flowrra",

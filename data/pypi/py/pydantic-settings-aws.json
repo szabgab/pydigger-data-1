@@ -1,13 +1,13 @@
 {
   "name": "pydantic-settings-aws",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "summary": "Settings management using AWS Secrets Manager and Pydantic",
   "license": null,
   "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768671837,
+  "pub_date": 1768677330,
   "project_urls": {
     "homepage": "https://github.com/ceb10n/pydantic-settings-aws",
     "repository": "https://github.com/ceb10n/pydantic-settings-aws",

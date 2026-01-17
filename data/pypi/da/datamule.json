@@ -1,18 +1,19 @@
 {
   "name": "datamule",
-  "version": "3.2.0",
+  "version": "3.2.4",
   "summary": "Work with SEC submissions at scale.",
   "license": null,
   "license_expression": null,
   "home_page": "https://github.com/john-friedman/datamule-python",
   "maintainer": null,
-  "maintainer_email": null,
   "author": "John Friedman",
-  "author_email": null,
-  "pub_date": 1768182707,
+  "pub_date": 1768677419,
   "project_urls": {
     "homepage": "https://github.com/john-friedman/datamule-python",
     "repository": null,
     "github": null
-  }
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }
