@@ -1,13 +1,13 @@
 {
   "name": "gtg",
-  "version": "0.6.0",
+  "version": "0.7.2",
   "summary": "Deterministic PR readiness detection for AI coding agents",
   "license": "MIT",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768642688,
+  "pub_date": 1768680227,
   "project_urls": {
     "homepage": "https://github.com/dsifry/goodtogo",
     "repository": "https://github.com/dsifry/goodtogo",

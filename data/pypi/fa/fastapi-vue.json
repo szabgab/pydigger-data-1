@@ -1,13 +1,13 @@
 {
   "name": "fastapi-vue",
-  "version": "0.0.2",
+  "version": "0.2.1",
   "summary": "Serves Vue assets on a FastAPI app. Use fastapi-vue-setup tool to add Vue build to your package.",
   "license": null,
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768620201,
+  "pub_date": 1768679691,
   "project_urls": {
     "homepage": "https://git.zi.fi/LeoVasanko/fastapi-vue",
     "repository": "https://github.com/LeoVasanko/fastapi-vue",

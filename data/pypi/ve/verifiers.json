@@ -1,20 +1,19 @@
 {
   "name": "verifiers",
-  "version": "0.1.9.post3",
+  "version": "0.1.10.dev0",
   "summary": "Verifiers: Environments for LLM Reinforcement Learning",
   "license": null,
   "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": "William Brown <williambrown97@gmail.com>",
-  "pub_date": 1768417715,
+  "pub_date": 1768680691,
   "project_urls": {
     "homepage": "https://github.com/primeintellect-ai/verifiers",
     "repository": "https://github.com/primeintellect-ai/verifiers.git",
     "github": null
   },
   "has_github_actions": false,
-  "has_gitlab_pipeline": null
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

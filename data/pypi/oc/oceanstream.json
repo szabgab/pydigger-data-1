@@ -1,0 +1,19 @@
+{
+  "name": "oceanstream",
+  "version": "0.1.1",
+  "summary": "Process oceanographic measurements from USVs and write partitioned GeoParquet datasets with geospatial metadata.",
+  "license": "MIT",
+  "license_expression": null,
+  "home_page": null,
+  "maintainer": null,
+  "author": "Andrei Neacsu",
+  "pub_date": 1768680117,
+  "project_urls": {
+    "homepage": "https://oceanstream.io",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
+}

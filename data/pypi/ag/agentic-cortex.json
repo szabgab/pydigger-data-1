@@ -1,0 +1,19 @@
+{
+  "name": "agentic-cortex",
+  "version": "0.1.1",
+  "summary": "Local-first agentic memory architecture for coding agents",
+  "license": "MIT",
+  "license_expression": null,
+  "home_page": null,
+  "maintainer": null,
+  "author": null,
+  "pub_date": 1768681067,
+  "project_urls": {
+    "homepage": "https://github.com/noematicsllc/memory_layer",
+    "repository": "https://github.com/noematicsllc/memory_layer",
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

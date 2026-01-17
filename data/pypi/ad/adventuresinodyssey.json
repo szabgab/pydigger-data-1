@@ -1,17 +1,19 @@
 {
   "name": "adventuresinodyssey",
-  "version": "0.1.7",
+  "version": "0.1.8",
   "summary": "Python API clients for Adventures in Odyssey.",
   "license": null,
+  "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": "CATEIN <CATEIN@protonmail.com>",
-  "pub_date": 1767914227,
+  "pub_date": 1768679845,
   "project_urls": {
     "homepage": "https://github.com/CATEIN/adventuresinodyssey-py",
     "repository": "https://github.com/CATEIN/adventuresinodyssey-py",
     "github": null
-  }
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

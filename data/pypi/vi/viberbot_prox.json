@@ -1,0 +1,19 @@
+{
+  "name": "viberbot_prox",
+  "version": "1.0.12",
+  "summary": "forked from https://pypi.org/project/viberbot/ (https://github.com/Viber/viber-bot-python)",
+  "license": "MIT",
+  "license_expression": null,
+  "home_page": "https://github.com/rdnve/viberbot-proxy",
+  "maintainer": null,
+  "author": "serje ù",
+  "pub_date": 1768681107,
+  "project_urls": {
+    "homepage": "https://github.com/rdnve/viberbot-proxy",
+    "repository": "https://github.com/rdnve/viberbot-proxy",
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

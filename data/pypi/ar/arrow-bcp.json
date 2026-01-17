@@ -1,0 +1,19 @@
+{
+  "name": "arrow-bcp",
+  "version": "0.9.3",
+  "summary": "Transfer data between pyarrow and SQL Server using Microsoft's Bulk Copy Program",
+  "license": null,
+  "license_expression": "MIT",
+  "home_page": null,
+  "maintainer": null,
+  "author": "Felix Graßl",
+  "pub_date": 1768680020,
+  "project_urls": {
+    "homepage": "https://github.com/ffelixg/arrow_bcp",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

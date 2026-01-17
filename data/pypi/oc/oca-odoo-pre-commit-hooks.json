@@ -1,13 +1,13 @@
 {
   "name": "oca-odoo-pre-commit-hooks",
-  "version": "0.2.16",
+  "version": "0.2.17",
   "summary": "odoo-pre-commit-hooks to use in pre-commit-config.yml files",
   "license": "LGPL-3.0-or-later",
   "license_expression": null,
   "home_page": "https://github.com/OCA/odoo-pre-commit-hooks",
   "maintainer": null,
   "author": "Odoo Community Association (OCA)",
-  "pub_date": 1768601176,
+  "pub_date": 1768681116,
   "project_urls": {
     "homepage": "https://github.com/OCA/odoo-pre-commit-hooks",
     "repository": null,

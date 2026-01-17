@@ -1,0 +1,19 @@
+{
+  "name": "Topsis-Avneet-102303289",
+  "version": "1.0.0",
+  "summary": "TOPSIS command line tool",
+  "license": null,
+  "license_expression": null,
+  "home_page": null,
+  "maintainer": null,
+  "author": "Avneet Sandhu",
+  "pub_date": 1768680097,
+  "project_urls": {
+    "homepage": null,
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
+}

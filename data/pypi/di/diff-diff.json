@@ -1,13 +1,13 @@
 {
   "name": "diff-diff",
-  "version": "2.0.3",
+  "version": "2.0.4",
   "summary": "A library for Difference-in-Differences causal inference analysis",
   "license": null,
   "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
   "author": "diff-diff contributors",
-  "pub_date": 1768661684,
+  "pub_date": 1768679401,
   "project_urls": {
     "homepage": "https://github.com/igerber/diff-diff",
     "repository": "https://github.com/igerber/diff-diff",

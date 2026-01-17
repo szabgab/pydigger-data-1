@@ -1,0 +1,19 @@
+{
+  "name": "sbomify-action",
+  "version": "0.10",
+  "summary": "Generate, augment, enrich, and manage SBOMs in your CI/CD pipeline",
+  "license": "Apache-2.0",
+  "license_expression": null,
+  "home_page": null,
+  "maintainer": null,
+  "author": null,
+  "pub_date": 1768680050,
+  "project_urls": {
+    "homepage": "https://sbomify.com",
+    "repository": "https://github.com/sbomify/github-action",
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

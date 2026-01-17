@@ -1,0 +1,19 @@
+{
+  "name": "kglab",
+  "version": "1.0.0",
+  "summary": "a simple abstraction layer in Python for building knowledge graphs",
+  "license": null,
+  "license_expression": null,
+  "home_page": "https://derwen.ai",
+  "maintainer": null,
+  "author": "Paco Nathan",
+  "pub_date": 1768680570,
+  "project_urls": {
+    "homepage": "https://derwen.ai",
+    "repository": "https://github.com/DerwenAI/kglab",
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": true
+}

@@ -1,12 +1,19 @@
 {
   "name": "epinterface",
-  "version": "1.0.0",
+  "version": "1.0.2",
   "summary": "This is a repository for dynamically generating energy models within Python, relying on Archetypal and Eppy for most of its functionality.",
   "license": null,
+  "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": "Sam Wolk <mail@samwolk.info>",
-  "pub_date": 1763565186
+  "pub_date": 1768679531,
+  "project_urls": {
+    "homepage": "https://github.com/szvsw/epinterface",
+    "repository": "https://github.com/szvsw/epinterface",
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

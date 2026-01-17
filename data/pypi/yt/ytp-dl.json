@@ -1,12 +1,19 @@
 {
   "name": "ytp-dl",
-  "version": "0.4.4",
+  "version": "0.4.5",
   "summary": "YouTube video downloader with Mullvad VPN integration and Flask API",
   "license": null,
+  "license_expression": null,
   "home_page": "https://github.com/yourusername/ytp-dl",
   "maintainer": null,
-  "maintainer_email": null,
   "author": "dumgum82",
-  "author_email": "dumgum42@gmail.com",
-  "pub_date": 1765511714
+  "pub_date": 1768680759,
+  "project_urls": {
+    "homepage": "https://github.com/yourusername/ytp-dl",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

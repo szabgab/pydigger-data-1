@@ -1,0 +1,19 @@
+{
+  "name": "ai-assistant-cli",
+  "version": "0.2.0",
+  "summary": "AI-powered CLI assistant using Gemini API",
+  "license": "MIT",
+  "license_expression": null,
+  "home_page": null,
+  "maintainer": null,
+  "author": "Ruchira",
+  "pub_date": 1768679524,
+  "project_urls": {
+    "homepage": null,
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
+}

@@ -1,0 +1,19 @@
+{
+  "name": "victron-vrm",
+  "version": "0.1.9",
+  "summary": "Async Python client for the Victron Energy VRM API and MQTT client for VRM",
+  "license": "MIT",
+  "license_expression": null,
+  "home_page": null,
+  "maintainer": null,
+  "author": "AndyTempel",
+  "pub_date": 1768680480,
+  "project_urls": {
+    "homepage": "https://github.com/KSoft-Si/vrm-client",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

@@ -1,13 +1,13 @@
 {
   "name": "vlt-cli",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "summary": "Enterprise-grade secure environment variable manager with AES-256 encryption",
   "license": "MIT",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768641147,
+  "pub_date": 1768681155,
   "project_urls": {
     "homepage": "https://github.com/faryadali/vlt-cli",
     "repository": "https://github.com/faryadali/vlt-cli",

@@ -1,19 +1,19 @@
 {
   "name": "leviathan-ui",
-  "version": "1.0.0",
+  "version": "1.0.2",
   "summary": "Premium UI framework for PyQt5 with Windows 11 aesthetics, blur effects, and modern splash screens",
   "license": "MIT",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": "Jesus Quijada <jesusquijada.gh34@gmail.com>",
-  "pub_date": 1768350488,
+  "pub_date": 1768680445,
   "project_urls": {
     "homepage": "https://github.com/JesusQuijada34/leviathan-ui",
     "repository": "https://github.com/JesusQuijada34/leviathan-ui",
     "github": null
   },
-  "has_github_actions": false
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

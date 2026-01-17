@@ -1,0 +1,19 @@
+{
+  "name": "tsql-py",
+  "version": "0.0.0b1",
+  "summary": "Templated SQL (A templating engine for SQL)",
+  "license": "GPL-3.0",
+  "license_expression": null,
+  "home_page": "https://go.gmrze.com/tsql",
+  "maintainer": null,
+  "author": "Arne K. (TRC-Loop)",
+  "pub_date": 1768679730,
+  "project_urls": {
+    "homepage": "https://go.gmrze.com/tsql",
+    "repository": "https://github.com/gmrze/tSQL",
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

@@ -1,13 +1,13 @@
 {
   "name": "pyflared",
-  "version": "0.0.1b0",
+  "version": "0.0.1b1",
   "summary": "A Python wrapper for Cloudflare Tunnel (cloudflared)",
   "license": null,
   "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768678546,
+  "pub_date": 1768680595,
   "project_urls": {
     "homepage": null,
     "repository": null,
