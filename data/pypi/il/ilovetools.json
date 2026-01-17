@@ -1,20 +1,19 @@
 {
   "name": "ilovetools",
-  "version": "0.2.27",
+  "version": "0.2.29",
   "summary": "A comprehensive Python utility library with modular tools for AI/ML, data processing, and daily programming needs",
   "license": null,
   "license_expression": "MIT",
   "home_page": "https://github.com/AliMehdi512/ilovetools",
   "maintainer": null,
-  "maintainer_email": null,
   "author": "Ali Mehdi",
-  "author_email": "Ali Mehdi <ali.mehdi.dev579@gmail.com>",
-  "pub_date": 1768384095,
+  "pub_date": 1768674939,
   "project_urls": {
     "homepage": "https://github.com/AliMehdi512/ilovetools",
     "repository": "https://github.com/AliMehdi512/ilovetools",
     "github": null
   },
   "has_github_actions": true,
-  "has_gitlab_pipeline": null
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

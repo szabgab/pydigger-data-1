@@ -1,0 +1,19 @@
+{
+  "name": "onedrive-skill",
+  "version": "0.1.0",
+  "summary": "A Python skill for connecting to Microsoft OneDrive via Graph API",
+  "license": "MIT",
+  "license_expression": null,
+  "home_page": "https://github.com/lucapaone76/onedrive-connect",
+  "maintainer": null,
+  "author": "lucapaone76",
+  "pub_date": 1768675321,
+  "project_urls": {
+    "homepage": "https://github.com/lucapaone76/onedrive-connect",
+    "repository": "https://github.com/lucapaone76/onedrive-connect",
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

@@ -1,12 +1,19 @@
 {
   "name": "aiavatar",
-  "version": "0.8.3",
+  "version": "0.8.4",
   "summary": "🥰 Building AI-based conversational avatars lightning fast ⚡️💬",
   "license": "Apache v2",
+  "license_expression": null,
   "home_page": "https://github.com/uezo/aiavatar",
   "maintainer": "uezo",
-  "maintainer_email": "uezo@uezo.net",
   "author": "uezo",
-  "author_email": "uezo@uezo.net",
-  "pub_date": 1767552753
+  "pub_date": 1768675450,
+  "project_urls": {
+    "homepage": "https://github.com/uezo/aiavatar",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

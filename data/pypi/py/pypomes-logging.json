@@ -1,12 +1,19 @@
 {
   "name": "pypomes-logging",
-  "version": "0.7.2",
+  "version": "0.7.4",
   "summary": "A collection of Python pomes, penyeach (logging module)",
   "license": null,
+  "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": "GT Nunes <wisecoder01@gmail.com>",
-  "pub_date": 1762974195
+  "pub_date": 1768674866,
+  "project_urls": {
+    "homepage": "https://github.com/TheWiseCoder/PyPomes-Logging",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

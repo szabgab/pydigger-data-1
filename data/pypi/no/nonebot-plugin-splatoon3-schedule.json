@@ -1,12 +1,19 @@
 {
   "name": "nonebot-plugin-splatoon3-schedule",
-  "version": "2.0.3",
+  "version": "2.0.5",
   "summary": "一个基于nonebot2框架的splatoon3游戏日程查询插件",
   "license": null,
+  "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": "cypas",
-  "author_email": "ayano05@outlook.com",
-  "pub_date": 1767058788
+  "pub_date": 1768674055,
+  "project_urls": {
+    "homepage": null,
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
 }

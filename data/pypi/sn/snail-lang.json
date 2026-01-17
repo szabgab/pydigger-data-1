@@ -1,13 +1,13 @@
 {
   "name": "snail-lang",
-  "version": "0.4.1",
+  "version": "0.5.0",
   "summary": "Snail programming language interpreter",
   "license": null,
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768632194,
+  "pub_date": 1768675286,
   "project_urls": {
     "homepage": null,
     "repository": null,

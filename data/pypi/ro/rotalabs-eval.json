@@ -1,0 +1,19 @@
+{
+  "name": "rotalabs-eval",
+  "version": "0.0.1",
+  "summary": "Distributed LLM evaluation at scale",
+  "license": null,
+  "license_expression": "MIT",
+  "home_page": null,
+  "maintainer": null,
+  "author": null,
+  "pub_date": 1768674785,
+  "project_urls": {
+    "homepage": "https://rotalabs.ai",
+    "repository": "https://github.com/rotalabs/rotalabs-eval",
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

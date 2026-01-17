@@ -1,0 +1,19 @@
+{
+  "name": "ipl3checksum",
+  "version": "1.3.1",
+  "summary": "Library to calculate the IPL3 checksum for N64 ROMs",
+  "license": null,
+  "license_expression": null,
+  "home_page": null,
+  "maintainer": null,
+  "author": null,
+  "pub_date": 1768674610,
+  "project_urls": {
+    "homepage": null,
+    "repository": "https://github.com/Decompollaborate/ipl3checksum",
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

@@ -1,12 +1,19 @@
 {
   "name": "optiwindnet",
-  "version": "0.1.5",
+  "version": "0.1.6",
   "summary": "Tool for designing and optimizing the electrical cable network of offshore wind farms",
   "license": null,
+  "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": "DTU Wind Energy <mikf@dtu.dk>, Mauricio Souza de Alencar <ma___@dtu.dk>, Amir Arasteh <am___@dtu.dk>",
-  "pub_date": 1766088878
+  "pub_date": 1768674562,
+  "project_urls": {
+    "homepage": "https://gitlab.windenergy.dtu.dk/TOPFARM/OptiWindNet",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
 }

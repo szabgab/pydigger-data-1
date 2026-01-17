@@ -1,0 +1,19 @@
+{
+  "name": "pyOceanopticsSpectrometer",
+  "version": "0.4rc1",
+  "summary": "A python library/GUI to access and control OceanOptics spectrometers",
+  "license": "MIT",
+  "license_expression": null,
+  "home_page": "https://github.com/MicheleCotrufo/",
+  "maintainer": null,
+  "author": "Michele Cotrufo",
+  "pub_date": 1768675290,
+  "project_urls": {
+    "homepage": "https://github.com/MicheleCotrufo/",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
+}

@@ -1,0 +1,19 @@
+{
+  "name": "lionheart",
+  "version": "2.1.0",
+  "summary": "LIONHEART is a method for detecting cancer from whole genome sequenced plasma cell-free DNA. Check the README for additional installation steps.",
+  "license": null,
+  "license_expression": null,
+  "home_page": "https://github.com/BesenbacherLab/lionheart",
+  "maintainer": null,
+  "author": "Ludvig",
+  "pub_date": 1768674543,
+  "project_urls": {
+    "homepage": "https://github.com/BesenbacherLab/lionheart",
+    "repository": "https://github.com/BesenbacherLab/lionheart",
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

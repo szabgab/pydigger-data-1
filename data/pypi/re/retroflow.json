@@ -1,18 +1,19 @@
 {
   "name": "retroflow",
-  "version": "0.8.2",
+  "version": "0.9.1",
   "summary": "Generate beautiful ASCII and PNG flowcharts from simple text descriptions",
   "license": "MIT",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": "Roni Kobrosly <roni.kobrosly@gmail.com>",
-  "pub_date": 1768015638,
+  "pub_date": 1768675114,
   "project_urls": {
     "homepage": "https://github.com/ronikobrosly/retroflow",
     "repository": "https://github.com/ronikobrosly/retroflow",
     "github": null
-  }
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

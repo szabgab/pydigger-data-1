@@ -1,12 +1,19 @@
 {
   "name": "mcp-skillset",
-  "version": "0.7.8",
+  "version": "0.7.9",
   "summary": "Dynamic RAG-powered skills for code assistants via Model Context Protocol",
   "license": "MIT",
+  "license_expression": null,
   "home_page": null,
   "maintainer": "MCP Skills Team",
-  "maintainer_email": null,
   "author": null,
-  "author_email": "MCP Skills Contributors <contact@example.com>",
-  "pub_date": 1767310588
+  "pub_date": 1768674320,
+  "project_urls": {
+    "homepage": "https://github.com/bobmatnyc/mcp-skillset",
+    "repository": "https://github.com/bobmatnyc/mcp-skillset.git",
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

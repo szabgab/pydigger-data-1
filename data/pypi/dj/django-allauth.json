@@ -1,12 +1,19 @@
 {
   "name": "django-allauth",
-  "version": "65.13.1",
+  "version": "65.14.0",
   "summary": "Integrated set of Django applications addressing authentication, registration, account management as well as 3rd party (social) account authentication.",
   "license": "MIT",
+  "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": "Raymond Penners <raymond.penners@intenct.nl>",
-  "pub_date": 1763656477
+  "pub_date": 1768675388,
+  "project_urls": {
+    "homepage": "https://allauth.org",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
 }

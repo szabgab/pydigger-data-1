@@ -1,0 +1,19 @@
+{
+  "name": "stream-topic",
+  "version": "0.3.0",
+  "summary": "A python package for expanded topic modeling and metrics",
+  "license": "MIT",
+  "license_expression": null,
+  "home_page": "https://github.com/AnFreTh/STREAM",
+  "maintainer": null,
+  "author": "Anton Thielmann",
+  "pub_date": 1768674505,
+  "project_urls": {
+    "homepage": "https://github.com/AnFreTh/STREAM",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

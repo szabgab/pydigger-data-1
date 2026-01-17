@@ -1,0 +1,19 @@
+{
+  "name": "copex",
+  "version": "0.1.0",
+  "summary": "Copilot Extended - Resilient wrapper for GitHub Copilot SDK with auto-retry, Ralph Wiggum loops, and more",
+  "license": null,
+  "license_expression": "MIT",
+  "home_page": null,
+  "maintainer": null,
+  "author": null,
+  "pub_date": 1768674768,
+  "project_urls": {
+    "homepage": "https://github.com/Arthur742Ramos/copex",
+    "repository": "https://github.com/Arthur742Ramos/copex",
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}
