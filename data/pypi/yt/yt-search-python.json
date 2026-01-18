@@ -1,0 +1,19 @@
+{
+  "name": "yt-search-python",
+  "version": "2.0.0",
+  "summary": "Search YouTube contents without YouTube Data API v3. Professionally maintained fork with modern Python support. Sync & async support.",
+  "license": "MIT",
+  "license_expression": null,
+  "home_page": "https://github.com/BillaSpace/yt-search-python",
+  "maintainer": null,
+  "author": "Prakhar",
+  "pub_date": 1768758707,
+  "project_urls": {
+    "homepage": "https://github.com/BillaSpace/yt-search-python",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

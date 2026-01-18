@@ -1,13 +1,13 @@
 {
   "name": "onesecondtrader",
-  "version": "0.33.0",
+  "version": "0.34.0",
   "summary": "The Trading Infrastructure Toolkit for Python. Research, simulate, and deploy algorithmic trading strategies — all in one place.",
   "license": null,
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": "Nils P. Kujath",
-  "pub_date": 1768758088,
+  "pub_date": 1768759064,
   "project_urls": {
     "homepage": null,
     "repository": null,

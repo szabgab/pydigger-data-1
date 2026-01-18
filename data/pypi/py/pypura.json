@@ -1,12 +1,19 @@
 {
   "name": "pypura",
-  "version": "2.1.0",
+  "version": "2.1.1",
   "summary": "Python package for interacting with Pura smart fragrance diffuser",
   "license": null,
+  "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": "Nathan Spencer",
-  "author_email": "natekspencer@gmail.com",
-  "pub_date": 1763675192
+  "pub_date": 1768758822,
+  "project_urls": {
+    "homepage": null,
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
 }

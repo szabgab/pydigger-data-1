@@ -1,5 +1,5 @@
 {
-  "total": 75403,
+  "total": 75411,
   "projects": [
     {
       "name": "django-cfg",
@@ -304,80 +304,80 @@
   ],
   "license": {
     "licenses": {
-      "GPL": 129,
-      "BSD-3-clause": 4,
-      "BSD 3-Clause": 67,
-      "GPL-2.0-only": 42,
-      "MIT": 18952,
-      "AGPL-3.0": 162,
-      "Apache": 107,
-      "Apache-2.0 license": 23,
-      "EUPL-1.2": 43,
-      "Apache 2": 37,
-      "ASL": 3,
-      "Elastic License 2.0": 8,
-      "Apache-2": 16,
-      "Apache v2.0": 8,
-      "AGPL 3.0": 16,
-      "MIT OR Apache-2.0": 113,
-      "Apache 2.0 License": 20,
-      "Apache-2.0": 4441,
-      "BSD": 240,
-      "LGPL-3.0-only": 31,
-      "EUPL-1.2-or-later": 2,
-      "MPL-2.0": 178,
-      "BSD (3-clause)": 10,
-      "BSD License": 66,
-      "GPL-3.0-or-later": 656,
-      "AGPL-3.0-or-later": 167,
-      "Artistic-2.0": 2,
-      "GNU": 15,
-      "LGPLv3": 69,
-      "Apache 2.0 license": 1,
-      "BSD-3-Clause-Clear": 13,
       "AGPL": 35,
-      "GPL License": 22,
+      "LGPLv3": 69,
+      "CC BY-NC-SA 4.0": 16,
+      "MIT OR Apache-2.0": 113,
+      "GPLv3": 261,
+      "BSD License": 66,
+      "EUPL-1.2-or-later": 2,
+      "EUPL-1.2": 43,
+      "MPL-2.0": 178,
+      "Elastic License 2.0": 8,
+      "EUPL 1.1+": 2,
+      "Mulan PSL v2": 1,
       "GPL-2+": 2,
-      "FreeBSD": 3,
+      "BSD-3": 38,
       "Proprietary": 384,
-      "GPLv3+": 65,
-      "Apache License 2.0": 813,
-      "GPL version 2": 93,
+      "AGPL-3.0-or-later": 167,
+      "GPL-2.0-or-later": 147,
+      "GPL License": 22,
+      "BSD 3-Clause": 67,
       "MIT license": 82,
-      "GPL3": 33,
-      "GPL 3.0": 6,
-      "GPL-3": 184,
+      "AGPL 3.0": 16,
+      "Apache License 2.0": 813,
+      "AGPL-3": 1290,
+      "ASL": 3,
+      "Apache-2.0 license": 23,
+      "GNU": 15,
+      "GNU GPL v3.0": 4,
+      "Apache 2.0 license": 1,
+      "GPL-3.0-or-later": 657,
+      "MIT License": 700,
+      "BSD (3-clause)": 10,
+      "GPL-3.0-only": 170,
+      "LGPL-3": 170,
+      "AGPL-3.0-only": 107,
+      "GPL-3.0": 256,
+      "BSD": 240,
+      "MIT": 18959,
+      "gpl": 10,
+      "MPL": 5,
+      "GPL": 129,
+      "Apache-2": 16,
       "LGPL-2.1-or-later": 24,
       "AGPLv3": 28,
-      "GPLv3": 261,
-      "BSD-3-Clause": 865,
-      "Apache 2.0": 730,
+      "FreeBSD": 3,
+      "AGPL-3.0": 162,
       "GPL-2.0": 17,
-      "ISC": 56,
-      "BSD-3": 38,
-      "GPL-2.0-or-later": 147,
-      "LGPL 3.0": 3,
-      "ELv2": 14,
-      "AFL-3.0": 3,
-      "MIT License": 700,
-      "gpl": 10,
-      "Apache License": 20,
-      "GPLv2+": 31,
+      "BSD-3-Clause": 865,
+      "GPL-2.0-only": 42,
       "Elastic-2.0": 41,
-      "GNU GPL v3.0": 4,
-      "EUPL 1.1+": 2,
+      "Artistic-2.0": 2,
+      "GPLv2+": 31,
+      "AFL-3.0": 3,
+      "BSD-3-Clause-Clear": 13,
+      "GPL 3.0": 6,
+      "GPL3": 33,
+      "Apache 2.0": 730,
+      "GPLv3+": 65,
+      "GPL version 2": 93,
       "LGPL-3.0-or-later": 95,
-      "AGPL-3": 1290,
+      "Apache 2": 37,
+      "ELv2": 14,
+      "ISC": 56,
+      "LGPL 3.0": 3,
       "BSD-Clause-2": 2,
-      "AGPL-3.0-only": 107,
-      "BSD-2-Clause": 99,
-      "CC BY-NC-SA 4.0": 16,
-      "GPL-3.0": 256,
-      "GPL-3.0-only": 170,
+      "Apache 2.0 License": 20,
       "BSD 2-CLAUSE": 2,
-      "MPL": 5,
-      "Mulan PSL v2": 1,
-      "LGPL-3": 170
+      "BSD-3-clause": 4,
+      "LGPL-3.0-only": 31,
+      "Apache License": 20,
+      "Apache": 107,
+      "Apache v2.0": 8,
+      "Apache-2.0": 4441,
+      "BSD-2-Clause": 99,
+      "GPL-3": 184
     },
     "no_license_count": 32769,
     "no_license": [
@@ -544,6 +544,42 @@
         "pub_date": 1768759220
       },
       {
+        "name": "onesecondtrader",
+        "version": "0.34.0",
+        "summary": "The Trading Infrastructure Toolkit for Python. Research, simulate, and deploy algorithmic trading strategies — all in one place.",
+        "pub_date": 1768759064
+      },
+      {
+        "name": "Tushar-Package-STT",
+        "version": "1.1.2",
+        "summary": "A package for Speech-to-Text conversion using Selenium and a web-based STT helper, created by Tushar Varshney.",
+        "pub_date": 1768758915
+      },
+      {
+        "name": "git-pulsar",
+        "version": "0.4.0",
+        "summary": "Automated, paranoid git backups for students and casual coding.",
+        "pub_date": 1768758788
+      },
+      {
+        "name": "kaos-cli",
+        "version": "0.1.0",
+        "summary": "CLI for KAOS (K8s Agent Orchestration System)",
+        "pub_date": 1768758708
+      },
+      {
+        "name": "quasarr",
+        "version": "2.1.5",
+        "summary": "Quasarr connects JDownloader with Radarr, Sonarr and LazyLibrarian. It also decrypts links protected by CAPTCHAs.",
+        "pub_date": 1768758668
+      },
+      {
+        "name": "git-count",
+        "version": "0.2.0",
+        "summary": "A Git commit activity visualization tool with detailed repository insights",
+        "pub_date": 1768758656
+      },
+      {
         "name": "amati",
         "version": "0.3.26",
         "summary": "Validates that a .yaml or .json file conforms to the OpenAPI Specifications 3.x.",
@@ -566,12 +602,6 @@
         "version": "3.1.0",
         "summary": "Python client for the Fragment API",
         "pub_date": 1768758158
-      },
-      {
-        "name": "onesecondtrader",
-        "version": "0.33.0",
-        "summary": "The Trading Infrastructure Toolkit for Python. Research, simulate, and deploy algorithmic trading strategies — all in one place.",
-        "pub_date": 1768758088
       },
       {
         "name": "howzat",
@@ -650,36 +680,6 @@
         "version": "0.8",
         "summary": null,
         "pub_date": 1768756632
-      },
-      {
-        "name": "quasarr",
-        "version": "2.1.4",
-        "summary": "Quasarr connects JDownloader with Radarr, Sonarr and LazyLibrarian. It also decrypts links protected by CAPTCHAs.",
-        "pub_date": 1768756518
-      },
-      {
-        "name": "torch-delaunay",
-        "version": "1.3.0",
-        "summary": "The Delaunay triangulation for PyTorch",
-        "pub_date": 1768756359
-      },
-      {
-        "name": "rcdl",
-        "version": "3.0.0b25",
-        "summary": "Coomer/Kemono CLI Downloader",
-        "pub_date": 1768756346
-      },
-      {
-        "name": "rogue-ai",
-        "version": "0.3.4",
-        "summary": "Rogue agent evaluator by Qualifire",
-        "pub_date": 1768756328
-      },
-      {
-        "name": "pypowerwall",
-        "version": "0.14.8",
-        "summary": "Python module to access Tesla Energy Gateway for Powerwall and solar power data",
-        "pub_date": 1768756151
       }
     ],
     "bad_license_count": 1945,
@@ -1036,6 +1036,18 @@
         "pub_date": 1768759329
       },
       {
+        "name": "xgift",
+        "version": "0.2.3",
+        "summary": "Python библиотека для работы с xGift API",
+        "pub_date": 1768758937
+      },
+      {
+        "name": "codex-autorunner",
+        "version": "0.1.1",
+        "summary": "Codex autorunner CLI per DESIGN-V1",
+        "pub_date": 1768758827
+      },
+      {
         "name": "coreason-archive",
         "version": "0.1.0",
         "summary": "persistence layer for Cognitive State across the CoReason ecosystem",
@@ -1274,26 +1286,14 @@
         "version": "1.15.0",
         "summary": "dynamic, declarative data transformations with automatic code generation",
         "pub_date": 1768747410
-      },
-      {
-        "name": "signalflow-trading",
-        "version": "0.2.3",
-        "summary": "SignalFlow: modular framework for trading signal generation, validation and execution",
-        "pub_date": 1768747289
-      },
-      {
-        "name": "gitlint-rai",
-        "version": "0.1.6",
-        "summary": "Gitlint plugin for RAI footer validation",
-        "pub_date": 1768746263
       }
     ]
   },
   "vcs": {
     "hosts": {
-      "gitlab": 354,
-      "github": 22787,
-      "other": 113
+      "other": 113,
+      "github": 22795,
+      "gitlab": 354
     },
     "no_vcs_count": 47863,
     "no_vcs": [
@@ -1454,6 +1454,48 @@
         "pub_date": 1768759266
       },
       {
+        "name": "onesecondtrader",
+        "version": "0.34.0",
+        "summary": "The Trading Infrastructure Toolkit for Python. Research, simulate, and deploy algorithmic trading strategies — all in one place.",
+        "pub_date": 1768759064
+      },
+      {
+        "name": "perftrace",
+        "version": "0.1.0",
+        "summary": "A lightweight Python profiler for tracing CPU, memory, I/O, GC, and system metrics with storage and CLI support.",
+        "pub_date": 1768759015
+      },
+      {
+        "name": "Tushar-Package-STT",
+        "version": "1.1.2",
+        "summary": "A package for Speech-to-Text conversion using Selenium and a web-based STT helper, created by Tushar Varshney.",
+        "pub_date": 1768758915
+      },
+      {
+        "name": "awskit",
+        "version": "1.0.1",
+        "summary": "A Pythonic, Spring-inspired toolkit for AWS services with decorator-based patterns, automatic message conversion, and flexible configuration strategies",
+        "pub_date": 1768758880
+      },
+      {
+        "name": "pypura",
+        "version": "2.1.1",
+        "summary": "Python package for interacting with Pura smart fragrance diffuser",
+        "pub_date": 1768758822
+      },
+      {
+        "name": "git-pulsar",
+        "version": "0.4.0",
+        "summary": "Automated, paranoid git backups for students and casual coding.",
+        "pub_date": 1768758788
+      },
+      {
+        "name": "kaos-cli",
+        "version": "0.1.0",
+        "summary": "CLI for KAOS (K8s Agent Orchestration System)",
+        "pub_date": 1768758708
+      },
+      {
         "name": "watchgha",
         "version": "2.7.0",
         "summary": "Watch GitHub action runs",
@@ -1476,12 +1518,6 @@
         "version": "1.0.6",
         "summary": "Extensible toolkit for analyzing turbulent flow datasets",
         "pub_date": 1768758159
-      },
-      {
-        "name": "onesecondtrader",
-        "version": "0.33.0",
-        "summary": "The Trading Infrastructure Toolkit for Python. Research, simulate, and deploy algorithmic trading strategies — all in one place.",
-        "pub_date": 1768758088
       },
       {
         "name": "pyvq",
@@ -1532,12 +1568,6 @@
         "pub_date": 1768757646
       },
       {
-        "name": "awskit",
-        "version": "1.0.0",
-        "summary": "A Pythonic, Spring-inspired toolkit for AWS services with decorator-based patterns, automatic message conversion, and flexible configuration strategies",
-        "pub_date": 1768757490
-      },
-      {
         "name": "eikonax",
         "version": "0.4.2",
         "summary": "Differentiable Solver for the Anisotropic Eikonal Equation on Triangulated Meshes",
@@ -1566,36 +1596,6 @@
         "version": "0.8",
         "summary": null,
         "pub_date": 1768756632
-      },
-      {
-        "name": "lm-saes",
-        "version": "2.0.0b8",
-        "summary": "For OpenMOSS Mechanistic Interpretability Team's Sparse Autoencoder (SAE) research. Open-sourced and constantly updated.",
-        "pub_date": 1768756515
-      },
-      {
-        "name": "rcdl",
-        "version": "3.0.0b25",
-        "summary": "Coomer/Kemono CLI Downloader",
-        "pub_date": 1768756346
-      },
-      {
-        "name": "rogue-ai",
-        "version": "0.3.4",
-        "summary": "Rogue agent evaluator by Qualifire",
-        "pub_date": 1768756328
-      },
-      {
-        "name": "devlaunch",
-        "version": "0.0.5",
-        "summary": "DevLaunch - A streamlined CLI for devpod workspaces",
-        "pub_date": 1768756190
-      },
-      {
-        "name": "philtest",
-        "version": "0.1.0",
-        "summary": "phil-pypi-test",
-        "pub_date": 1768756085
       }
     ],
     "bad_vcs_count": 4286,
@@ -1901,7 +1901,7 @@
         "pub_date": 1768727891
       }
     ],
-    "github_count": 22787,
+    "github_count": 22795,
     "github_projects": [
       {
         "name": "django-cfg",
@@ -2507,7 +2507,7 @@
         "pub_date": 1768464194
       }
     ],
-    "no_github_actions_count": 2795,
+    "no_github_actions_count": 2799,
     "no_github_actions": [
       {
         "name": "markdown-scraper",
@@ -2618,6 +2618,42 @@
         "pub_date": 1768759220
       },
       {
+        "name": "dataplex-sm-cli",
+        "version": "0.2.1",
+        "summary": "A CLI tool for Dataplex Semantic Model operations with YAML validation",
+        "pub_date": 1768759100
+      },
+      {
+        "name": "parkocr",
+        "version": "0.3.0",
+        "summary": "Automatic license plate recognition using YOLOv8 and EasyOCR, with ROI filtering, FIFO output, and screenshot support.",
+        "pub_date": 1768759076
+      },
+      {
+        "name": "xgift",
+        "version": "0.2.3",
+        "summary": "Python библиотека для работы с xGift API",
+        "pub_date": 1768758937
+      },
+      {
+        "name": "asalytic",
+        "version": "1.0.0",
+        "summary": "A Python library for tracking NFT sales and listings on the Algorand blockchain",
+        "pub_date": 1768758772
+      },
+      {
+        "name": "git-count",
+        "version": "0.2.0",
+        "summary": "A Git commit activity visualization tool with detailed repository insights",
+        "pub_date": 1768758656
+      },
+      {
+        "name": "modulo-client",
+        "version": "0.1.0",
+        "summary": "Python client for Modulo API with RSA signature authentication for LiveKit agent workers",
+        "pub_date": 1768758654
+      },
+      {
         "name": "jcutils",
         "version": "0.3.6",
         "summary": "python utils",
@@ -2634,12 +2670,6 @@
         "version": "0.1.7",
         "summary": "A high-performance FastAPI-based server for monitoring and managing Tesla Powerwall systems",
         "pub_date": 1768758366
-      },
-      {
-        "name": "dataplex-sm-cli",
-        "version": "0.2.0",
-        "summary": "A CLI tool for Dataplex Semantic Model operations with YAML validation",
-        "pub_date": 1768758286
       },
       {
         "name": "code2logic",
@@ -2778,39 +2808,9 @@
         "version": "0.3.8",
         "summary": "Physical console for Claude Code - approve/deny permissions from your phone or hardware device",
         "pub_date": 1768755885
-      },
-      {
-        "name": "trazelet",
-        "version": "0.1.0",
-        "summary": "A Lightweight, Zero-Configuration Observability Middleware for Python Backends",
-        "pub_date": 1768755852
-      },
-      {
-        "name": "quanta-lang",
-        "version": "0.1.8",
-        "summary": "Quanta: A high-level language that compiles to OpenQASM 3",
-        "pub_date": 1768755767
-      },
-      {
-        "name": "eeslib",
-        "version": "0.0.4",
-        "summary": "A Python library for heat transfer and thermodynamics calculations, derived from EES",
-        "pub_date": 1768755566
-      },
-      {
-        "name": "clerkway",
-        "version": "0.1.1",
-        "summary": "Clerk authentication proxy for custom domains (ngrok, tunnels, etc.)",
-        "pub_date": 1768755514
-      },
-      {
-        "name": "sshfs-offline",
-        "version": "0.0.9",
-        "summary": "SSH File System with offline access to cached files.",
-        "pub_date": 1768755461
       }
     ],
-    "has_github_actions_count": 4597,
+    "has_github_actions_count": 4601,
     "has_github_actions": [
       {
         "name": "django-cfg",
@@ -3095,25 +3095,25 @@
         "pub_date": 1768759241
       },
       {
-        "name": "amati",
-        "version": "0.3.26",
-        "summary": "Validates that a .yaml or .json file conforms to the OpenAPI Specifications 3.x.",
-        "pub_date": 1768758577
+        "name": "specify-extend",
+        "version": "1.5.9",
+        "summary": "Installation tool for spec-kit-extensions that works alongside specify init",
+        "pub_date": 1768759209
       },
       {
-        "name": "vlm-engine",
-        "version": "0.6.3",
-        "summary": "Advanced Vision-Language Model Engine for content tagging",
-        "pub_date": 1768758558
+        "name": "ccjournal",
+        "version": "0.1.0",
+        "summary": "Sync Claude Code conversation logs to Git repository",
+        "pub_date": 1768758909
       },
       {
-        "name": "minecode-mcp",
-        "version": "0.1.3",
-        "summary": "MCP Server for Minecraft datapack development with wiki, Spyglass, Misode, and Mojira integrations",
-        "pub_date": 1768758558
+        "name": "axonflow",
+        "version": "1.6.0",
+        "summary": "AxonFlow Python SDK - Enterprise AI Governance in 3 Lines of Code",
+        "pub_date": 1768758832
       }
     ],
-    "no_dependabot_count": 2544,
+    "no_dependabot_count": 2551,
     "no_dependabot": [
       {
         "name": "django-cfg",
@@ -3416,7 +3416,7 @@
         "pub_date": 1768759599
       }
     ],
-    "has_dependabot_count": 300,
+    "has_dependabot_count": 302,
     "has_dependabot": [
       {
         "name": "coredis",
@@ -3453,6 +3453,18 @@
         "version": "0.5.106",
         "summary": "Core foundation for HFortix - Fortinet SDK",
         "pub_date": 1768759437
+      },
+      {
+        "name": "codex-autorunner",
+        "version": "0.1.1",
+        "summary": "Codex autorunner CLI per DESIGN-V1",
+        "pub_date": 1768758827
+      },
+      {
+        "name": "libsemigroups-pybind11",
+        "version": "1.3.0",
+        "summary": "A python package for the libsemigroups C++ library.",
+        "pub_date": 1768758651
       },
       {
         "name": "amati",
@@ -3705,18 +3717,6 @@
         "version": "0.40.0",
         "summary": "A high-performance JSON Schema validator for Python",
         "pub_date": 1768732332
-      },
-      {
-        "name": "oreum_core",
-        "version": "0.11.6",
-        "summary": "Core tools for use on projects by Oreum Industries",
-        "pub_date": 1768731953
-      },
-      {
-        "name": "moai-adk",
-        "version": "1.4.0",
-        "summary": "MoAI Agentic Development Kit - SPEC-First DDD with Alfred SuperAgent & Unified moai-core-* Skills",
-        "pub_date": 1768724847
       }
     ],
     "has_gitlab_pipeline_count": 36,

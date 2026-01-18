@@ -1,12 +1,19 @@
 {
   "name": "specify-extend",
-  "version": "1.5.7",
+  "version": "1.5.9",
   "summary": "Installation tool for spec-kit-extensions that works alongside specify init",
   "license": "MIT",
+  "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": null,
-  "pub_date": 1767025843
+  "pub_date": 1768759209,
+  "project_urls": {
+    "homepage": "https://github.com/pradeepmouli/spec-kit-extensions",
+    "repository": "https://github.com/pradeepmouli/spec-kit-extensions",
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

@@ -1,0 +1,19 @@
+{
+  "name": "parkocr",
+  "version": "0.3.0",
+  "summary": "Automatic license plate recognition using YOLOv8 and EasyOCR, with ROI filtering, FIFO output, and screenshot support.",
+  "license": null,
+  "license_expression": "MIT",
+  "home_page": null,
+  "maintainer": null,
+  "author": null,
+  "pub_date": 1768759076,
+  "project_urls": {
+    "homepage": "https://github.com/JoaoLuizThomazetti/parkocr",
+    "repository": "https://github.com/JoaoLuizThomazetti/parkocr",
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}
