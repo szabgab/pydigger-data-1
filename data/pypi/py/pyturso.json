@@ -1,13 +1,13 @@
 {
   "name": "pyturso",
-  "version": "0.4.4rc2",
+  "version": "0.4.4rc3",
   "summary": "Turso is a work-in-progress, in-process OLTP database management system, compatible with SQLite.",
   "license": null,
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768640263,
+  "pub_date": 1768729016,
   "project_urls": {
     "homepage": "https://github.com/tursodatabase/turso",
     "repository": null,

@@ -1,0 +1,19 @@
+{
+  "name": "diffxl",
+  "version": "0.1.0",
+  "summary": "A CLI tool for finding differences between Excel files based on a UID column.",
+  "license": null,
+  "license_expression": "MIT",
+  "home_page": null,
+  "maintainer": null,
+  "author": null,
+  "pub_date": 1768729247,
+  "project_urls": {
+    "homepage": "https://github.com/meerola/diffxl",
+    "repository": "https://github.com/meerola/diffxl",
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

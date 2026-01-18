@@ -1,0 +1,19 @@
+{
+  "name": "turboRocket",
+  "version": "0.0.1",
+  "summary": "A turbomachinery design package.",
+  "license": "MIT",
+  "license_expression": null,
+  "home_page": null,
+  "maintainer": null,
+  "author": "Elias Aoubala (Elias Aoubala)",
+  "pub_date": 1768729526,
+  "project_urls": {
+    "homepage": null,
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
+}

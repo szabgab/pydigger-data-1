@@ -1,13 +1,13 @@
 {
   "name": "clouvel",
-  "version": "0.6.3",
+  "version": "1.0.0",
   "summary": "바이브코딩 프로세스를 강제하는 MCP 서버 - PRD 없으면 코딩 없다",
   "license": null,
   "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
   "author": "SINABRO",
-  "pub_date": 1768718609,
+  "pub_date": 1768729037,
   "project_urls": {
     "homepage": "https://github.com/Whitening-Sinabro/clouvel",
     "repository": "https://github.com/Whitening-Sinabro/clouvel",

@@ -1,13 +1,13 @@
 {
   "name": "compit-inext-api-beta",
-  "version": "0.4.0b11",
+  "version": "0.4.0b13",
   "summary": "Compit Inext API - Python client",
   "license": "Apache-2.0",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": "Przemyslaw Grzywa",
-  "pub_date": 1768727721,
+  "pub_date": 1768729579,
   "project_urls": {
     "homepage": null,
     "repository": null,

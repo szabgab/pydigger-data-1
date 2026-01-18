@@ -1,13 +1,13 @@
 {
   "name": "abcsphinx",
-  "version": "1.3.1",
+  "version": "1.3.2",
   "summary": "sphinx 用于渲染ABC代码的扩展库.",
   "license": null,
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768728177,
+  "pub_date": 1768729031,
   "project_urls": {
     "homepage": null,
     "repository": null,

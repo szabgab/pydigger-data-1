@@ -1,13 +1,13 @@
 {
   "name": "keywordsai-sdk",
-  "version": "0.4.99",
+  "version": "0.5.0",
   "summary": "Keywords AI SDK allows you to interact with the Keywords AI API smoothly",
   "license": "MIT",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": "Keywords AI",
-  "pub_date": 1768717822,
+  "pub_date": 1768728482,
   "project_urls": {
     "homepage": null,
     "repository": null,

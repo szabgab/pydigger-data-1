@@ -1,13 +1,13 @@
 {
   "name": "dc-securex",
-  "version": "2.28.0",
+  "version": "2.28.5",
   "summary": "Backend-only Discord anti-nuke protection SDK",
   "license": "MIT",
   "license_expression": null,
   "home_page": "https://github.com/yourusername/securex-antinuke-sdk",
   "maintainer": null,
   "author": "SecureX Team",
-  "pub_date": 1768726543,
+  "pub_date": 1768729402,
   "project_urls": {
     "homepage": "https://github.com/yourusername/securex-antinuke-sdk",
     "repository": "https://github.com/yourusername/securex-antinuke-sdk",

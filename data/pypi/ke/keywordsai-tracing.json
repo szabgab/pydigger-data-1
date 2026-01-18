@@ -1,12 +1,19 @@
 {
   "name": "keywordsai-tracing",
-  "version": "0.0.58",
+  "version": "0.0.59",
   "summary": "Keywords AI SDK allows you to interact with the Keywords AI API smoothly",
   "license": "MIT",
+  "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": "Keywords AI",
-  "author_email": "team@keywordsai.co",
-  "pub_date": 1763866710
+  "pub_date": 1768728601,
+  "project_urls": {
+    "homepage": null,
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
 }

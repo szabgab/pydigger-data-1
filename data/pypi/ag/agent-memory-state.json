@@ -1,0 +1,19 @@
+{
+  "name": "agent-memory-state",
+  "version": "0.1.0",
+  "summary": "Long-term memory management for AI agents",
+  "license": "MIT",
+  "license_expression": null,
+  "home_page": null,
+  "maintainer": null,
+  "author": "Agent Memory Contributors",
+  "pub_date": 1768728643,
+  "project_urls": {
+    "homepage": "https://github.com/your-org/agent-memory",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}
