@@ -1,0 +1,19 @@
+{
+  "name": "pythonic-fp-iterables",
+  "version": "5.1.3",
+  "summary": "Tools for iterables",
+  "license": null,
+  "license_expression": null,
+  "home_page": null,
+  "maintainer": null,
+  "author": null,
+  "pub_date": 1768748410,
+  "project_urls": {
+    "homepage": "https://grscheller.github.io/pythonic-fp/homepage/build/html/",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
+}

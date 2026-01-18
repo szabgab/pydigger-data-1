@@ -1,5 +1,5 @@
 {
-  "total": 75302,
+  "total": 75303,
   "projects": [
     {
       "name": "abcsphinx",
@@ -304,82 +304,82 @@
   ],
   "license": {
     "licenses": {
-      "BSD-3-Clause": 865,
-      "Proprietary": 384,
-      "GPL-3.0-or-later": 654,
-      "Apache 2.0": 730,
-      "Apache 2.0 license": 1,
-      "Elastic-2.0": 41,
-      "LGPL 3.0": 3,
       "LGPL-3.0-only": 31,
-      "ELv2": 14,
-      "MIT license": 82,
-      "BSD License": 66,
-      "Apache 2": 37,
-      "LGPL-3": 170,
-      "BSD-3-Clause-Clear": 13,
-      "Elastic License 2.0": 8,
-      "Apache License 2.0": 813,
-      "BSD-3-clause": 4,
-      "AGPL-3": 1290,
-      "BSD-Clause-2": 2,
-      "AGPL": 35,
-      "BSD (3-clause)": 10,
-      "MPL": 5,
-      "GPLv3": 261,
-      "MPL-2.0": 178,
-      "GPL-3": 184,
-      "Apache": 107,
-      "BSD 3-Clause": 67,
-      "GPL License": 22,
-      "GPL 3.0": 6,
-      "GPL-3.0-only": 168,
-      "Artistic-2.0": 2,
-      "GPL-2+": 2,
-      "AGPL 3.0": 16,
-      "MIT": 18900,
-      "Apache v2.0": 8,
-      "ISC": 56,
-      "AGPL-3.0-only": 107,
-      "AGPL-3.0-or-later": 167,
-      "BSD": 238,
-      "EUPL-1.2": 43,
-      "AGPLv3": 28,
-      "Apache License": 20,
-      "GPL-2.0-or-later": 146,
-      "MIT OR Apache-2.0": 113,
-      "BSD-2-Clause": 99,
-      "gpl": 10,
-      "GPL-2.0": 17,
-      "Apache-2": 16,
-      "Apache-2.0": 4428,
+      "FreeBSD": 3,
       "Mulan PSL v2": 1,
+      "GPL 3.0": 6,
+      "GPL-2.0-or-later": 146,
+      "AGPL-3.0-or-later": 167,
+      "BSD (3-clause)": 10,
+      "Elastic License 2.0": 8,
+      "GPL version 2": 93,
       "EUPL 1.1+": 2,
       "LGPL-2.1-or-later": 23,
+      "AGPLv3": 28,
+      "ELv2": 14,
       "AFL-3.0": 3,
-      "LGPL-3.0-or-later": 95,
-      "GPL": 129,
-      "AGPL-3.0": 162,
-      "GPL-2.0-only": 42,
-      "Apache-2.0 license": 23,
-      "EUPL-1.2-or-later": 2,
-      "GPL version 2": 93,
-      "Apache 2.0 License": 20,
-      "MIT License": 700,
-      "BSD 2-CLAUSE": 2,
+      "AGPL": 35,
+      "BSD 3-Clause": 67,
       "GPLv2+": 31,
-      "GNU GPL v3.0": 4,
-      "CC BY-NC-SA 4.0": 16,
-      "GPL-3.0": 257,
-      "FreeBSD": 3,
-      "GNU": 15,
-      "BSD-3": 38,
+      "Apache-2.0": 4428,
+      "LGPL-3.0-or-later": 95,
+      "GPL License": 22,
+      "GPL-3": 184,
+      "GPL-3.0-or-later": 654,
+      "Apache 2": 37,
+      "BSD-3-Clause-Clear": 13,
+      "Apache 2.0 License": 20,
+      "EUPL-1.2": 43,
+      "BSD License": 66,
       "GPLv3+": 65,
+      "MIT License": 700,
+      "AGPL 3.0": 16,
+      "Apache 2.0": 730,
+      "AGPL-3.0": 162,
+      "AGPL-3": 1290,
+      "GPL-2.0-only": 42,
+      "Artistic-2.0": 2,
+      "BSD 2-CLAUSE": 2,
+      "ASL": 3,
+      "Apache": 107,
+      "BSD-3": 38,
+      "Apache-2.0 license": 23,
+      "CC BY-NC-SA 4.0": 16,
+      "AGPL-3.0-only": 107,
+      "GNU GPL v3.0": 4,
+      "GPL-2.0": 17,
+      "MIT": 18900,
+      "Apache-2": 16,
+      "Apache License 2.0": 813,
       "LGPLv3": 69,
+      "BSD-3-Clause": 865,
+      "GPL-3.0-only": 168,
+      "GNU": 15,
+      "BSD-2-Clause": 99,
+      "GPLv3": 261,
+      "gpl": 10,
+      "LGPL-3": 170,
+      "BSD": 238,
+      "MPL": 5,
+      "MPL-2.0": 178,
+      "Apache License": 20,
+      "BSD-3-clause": 4,
+      "GPL": 129,
       "GPL3": 33,
-      "ASL": 3
+      "MIT license": 82,
+      "MIT OR Apache-2.0": 113,
+      "EUPL-1.2-or-later": 2,
+      "GPL-2+": 2,
+      "Apache v2.0": 8,
+      "Apache 2.0 license": 1,
+      "GPL-3.0": 257,
+      "Proprietary": 384,
+      "Elastic-2.0": 41,
+      "LGPL 3.0": 3,
+      "ISC": 56,
+      "BSD-Clause-2": 2
     },
-    "no_license_count": 32751,
+    "no_license_count": 32752,
     "no_license": [
       {
         "name": "abcsphinx",
@@ -544,6 +544,24 @@
         "pub_date": 1768748504
       },
       {
+        "name": "pillowstrap",
+        "version": "1.0.2",
+        "summary": "A Bootstrap-like semantic wrapper for Python Pillow",
+        "pub_date": 1768748490
+      },
+      {
+        "name": "pythonic-fp-iterables",
+        "version": "5.1.3",
+        "summary": "Tools for iterables",
+        "pub_date": 1768748410
+      },
+      {
+        "name": "jpylib-jyrgenn",
+        "version": "2026.118.1600",
+        "summary": "Utilities library with several more or less independent components",
+        "pub_date": 1768748404
+      },
+      {
         "name": "cc-python",
         "version": "0.1.0",
         "summary": "Claude Code style TUI application based on Python",
@@ -604,12 +622,6 @@
         "pub_date": 1768746576
       },
       {
-        "name": "pillowstrap",
-        "version": "1.0.1",
-        "summary": "A Bootstrap-like semantic wrapper for Python Pillow",
-        "pub_date": 1768746378
-      },
-      {
         "name": "bongram",
         "version": "0.1.1",
         "summary": "Фреймворк для мгновенного создания Telegram-ботов на готовых шаблонах",
@@ -668,18 +680,6 @@
         "version": "0.0.4",
         "summary": "Small Language Model with RoPE",
         "pub_date": 1768745492
-      },
-      {
-        "name": "blockkit",
-        "version": "2.1.3",
-        "summary": "A fast way to build Block Kit interfaces in Python",
-        "pub_date": 1768745477
-      },
-      {
-        "name": "ositah",
-        "version": "26.1.dev5",
-        "summary": "Outils de Suivi d'Activités basé sur Hito",
-        "pub_date": 1768745377
       }
     ],
     "bad_license_count": 1945,
@@ -1292,8 +1292,8 @@
   "vcs": {
     "hosts": {
       "github": 22709,
-      "other": 113,
-      "gitlab": 354
+      "gitlab": 354,
+      "other": 113
     },
     "no_vcs_count": 47850,
     "no_vcs": [
@@ -1502,6 +1502,12 @@
         "pub_date": 1768748504
       },
       {
+        "name": "sifi-bridge-py",
+        "version": "2.0.0b4",
+        "summary": "Python bindings for the SiFi Bridge tool.",
+        "pub_date": 1768748468
+      },
+      {
         "name": "cc-python",
         "version": "0.1.0",
         "summary": "Claude Code style TUI application based on Python",
@@ -1590,15 +1596,9 @@
         "version": "0.0.1.dev0",
         "summary": "Serving inside Pytorch",
         "pub_date": 1768745831
-      },
-      {
-        "name": "heaven",
-        "version": "1.3.0",
-        "summary": "Extremely Stupid Simple, Blazing Fast, Get Out of your way immediately Microframework for building Python Web Applications.",
-        "pub_date": 1768745635
       }
     ],
-    "bad_vcs_count": 4276,
+    "bad_vcs_count": 4277,
     "bad_vcs": [
       {
         "name": "wesamoyo",
@@ -1619,16 +1619,22 @@
         "pub_date": 1768748962
       },
       {
+        "name": "pillowstrap",
+        "version": "1.0.2",
+        "summary": "A Bootstrap-like semantic wrapper for Python Pillow",
+        "pub_date": 1768748490
+      },
+      {
+        "name": "pythonic-fp-iterables",
+        "version": "5.1.3",
+        "summary": "Tools for iterables",
+        "pub_date": 1768748410
+      },
+      {
         "name": "django-polls-pulya",
         "version": "0.1.2",
         "summary": "A Django app to conduct web-based polls.",
         "pub_date": 1768746871
-      },
-      {
-        "name": "pillowstrap",
-        "version": "1.0.1",
-        "summary": "A Bootstrap-like semantic wrapper for Python Pillow",
-        "pub_date": 1768746378
       },
       {
         "name": "bongram",
@@ -1893,12 +1899,6 @@
         "version": "14.0.1.1.0",
         "summary": "Fixed Asset Management - Work Log Integration",
         "pub_date": 1768716280
-      },
-      {
-        "name": "odoo14-addon-ssi-fixed-asset-disposal-work-log",
-        "version": "14.0.1.1.0",
-        "summary": "Fixed Asset Disposal - Work Log Integration",
-        "pub_date": 1768716275
       }
     ],
     "github_count": 22709,
@@ -2174,34 +2174,34 @@
         "pub_date": 1768748567
       },
       {
-        "name": "SwapLayer",
-        "version": "0.2.6",
-        "summary": "Swap providers with zero vendor lock-in. For Django SaaS.",
-        "pub_date": 1768746984
+        "name": "survival",
+        "version": "1.1.29",
+        "summary": "A high-performance survival analysis library written in Rust with Python bindings",
+        "pub_date": 1768748489
       },
       {
-        "name": "scadm",
-        "version": "0.4.4",
-        "summary": "OpenSCAD dependency manager - Install OpenSCAD and manage library dependencies",
-        "pub_date": 1768746959
+        "name": "orbs-cli",
+        "version": "0.1.5",
+        "summary": "Orbs - an automation framework for Web, Mobile (Appium), and API testing designed to grow with your team",
+        "pub_date": 1768748462
       },
       {
-        "name": "linux-profiler-mcp",
-        "version": "1.1.0",
-        "summary": "Linux Performance Profiler with MCP Protocol Support and Process Profiling",
-        "pub_date": 1768746918
+        "name": "empowernow-common",
+        "version": "3.3.0",
+        "summary": "Common utilities and FIPS-compliant cryptography for EmpowerNow packages",
+        "pub_date": 1768748335
       },
       {
-        "name": "trendspyg",
-        "version": "0.4.2",
-        "summary": "Free, open-source Python library for real-time Google Trends data with CLI and API - pytrends alternative with 188K+ configurations",
-        "pub_date": 1768746877
+        "name": "scatter3d-anywidget",
+        "version": "0.1.3",
+        "summary": "3D scatter widget with lasso selection",
+        "pub_date": 1768748323
       },
       {
-        "name": "fujin-secrets-bitwarden",
-        "version": "0.18.0",
-        "summary": "Bitwarden secret adapter for Fujin",
-        "pub_date": 1768746829
+        "name": "rapyer",
+        "version": "1.1.5",
+        "summary": "Pydantic models with Redis as the backend",
+        "pub_date": 1768748323
       }
     ],
     "gitlab_count": 354,
@@ -2630,6 +2630,30 @@
         "pub_date": 1768748577
       },
       {
+        "name": "orbs-cli",
+        "version": "0.1.5",
+        "summary": "Orbs - an automation framework for Web, Mobile (Appium), and API testing designed to grow with your team",
+        "pub_date": 1768748462
+      },
+      {
+        "name": "empowernow-common",
+        "version": "3.3.0",
+        "summary": "Common utilities and FIPS-compliant cryptography for EmpowerNow packages",
+        "pub_date": 1768748335
+      },
+      {
+        "name": "scatter3d-anywidget",
+        "version": "0.1.3",
+        "summary": "3D scatter widget with lasso selection",
+        "pub_date": 1768748323
+      },
+      {
+        "name": "neuropipeline",
+        "version": "0.1.91",
+        "summary": "A tool for quick and easy preprocessing and visualization of fNIRS data",
+        "pub_date": 1768748315
+      },
+      {
         "name": "SwapLayer",
         "version": "0.2.6",
         "summary": "Swap providers with zero vendor lock-in. For Django SaaS.",
@@ -2658,12 +2682,6 @@
         "version": "0.1.4",
         "summary": "MCP server for OCR functionality using Tesseract",
         "pub_date": 1768746187
-      },
-      {
-        "name": "neuropipeline",
-        "version": "0.1.7",
-        "summary": "A tool for quick and easy preprocessing and visualization of fNIRS data",
-        "pub_date": 1768746064
       },
       {
         "name": "xlwings-utils",
@@ -2790,27 +2808,9 @@
         "version": "1.20260118.2",
         "summary": "A collection of Python utilities for catalysis and reaction engineering.",
         "pub_date": 1768743424
-      },
-      {
-        "name": "pybibget",
-        "version": "0.2.0",
-        "summary": "Command line utility to automatically retrieve BibTeX citations from MathSciNet, arXiv, PubMed and doi.org",
-        "pub_date": 1768743407
-      },
-      {
-        "name": "llmteam-ai",
-        "version": "2.3.0",
-        "summary": "Enterprise AI Workflow Runtime - Multi-agent LLM pipelines with security, orchestration, and workflow capabilities",
-        "pub_date": 1768743391
-      },
-      {
-        "name": "file-brain",
-        "version": "0.1.5",
-        "summary": "Advanced file search engine powered by AI",
-        "pub_date": 1768743352
       }
     ],
-    "has_github_actions_count": 4539,
+    "has_github_actions_count": 4540,
     "has_github_actions": [
       {
         "name": "rhiza",
@@ -2963,6 +2963,18 @@
         "pub_date": 1768748567
       },
       {
+        "name": "survival",
+        "version": "1.1.29",
+        "summary": "A high-performance survival analysis library written in Rust with Python bindings",
+        "pub_date": 1768748489
+      },
+      {
+        "name": "rapyer",
+        "version": "1.1.5",
+        "summary": "Pydantic models with Redis as the backend",
+        "pub_date": 1768748323
+      },
+      {
         "name": "scadm",
         "version": "0.4.4",
         "summary": "OpenSCAD dependency manager - Install OpenSCAD and manage library dependencies",
@@ -3047,12 +3059,6 @@
         "pub_date": 1768746263
       },
       {
-        "name": "survival",
-        "version": "1.1.28",
-        "summary": "A high-performance survival analysis library written in Rust with Python bindings",
-        "pub_date": 1768746099
-      },
-      {
         "name": "hf-inference-acp",
         "version": "0.4.34",
         "summary": "Hugging Face inference agent with ACP support, powered by fast-agent-mcp",
@@ -3105,15 +3111,9 @@
         "version": "0.1.0",
         "summary": "Time series harmonic analysis for adaptive tuning systems and microtonal exploration",
         "pub_date": 1768745779
-      },
-      {
-        "name": "odoo-addon-l10n-es-aeat-mod303",
-        "version": "18.0.1.0.4",
-        "summary": "AEAT modelo 303",
-        "pub_date": 1768745665
       }
     ],
-    "no_dependabot_count": 2415,
+    "no_dependabot_count": 2419,
     "no_dependabot": [
       {
         "name": "python-redis-helper",
@@ -3350,6 +3350,36 @@
         "pub_date": 1768748567
       },
       {
+        "name": "orbs-cli",
+        "version": "0.1.5",
+        "summary": "Orbs - an automation framework for Web, Mobile (Appium), and API testing designed to grow with your team",
+        "pub_date": 1768748462
+      },
+      {
+        "name": "empowernow-common",
+        "version": "3.3.0",
+        "summary": "Common utilities and FIPS-compliant cryptography for EmpowerNow packages",
+        "pub_date": 1768748335
+      },
+      {
+        "name": "scatter3d-anywidget",
+        "version": "0.1.3",
+        "summary": "3D scatter widget with lasso selection",
+        "pub_date": 1768748323
+      },
+      {
+        "name": "rapyer",
+        "version": "1.1.5",
+        "summary": "Pydantic models with Redis as the backend",
+        "pub_date": 1768748323
+      },
+      {
+        "name": "neuropipeline",
+        "version": "0.1.91",
+        "summary": "A tool for quick and easy preprocessing and visualization of fNIRS data",
+        "pub_date": 1768748315
+      },
+      {
         "name": "SwapLayer",
         "version": "0.2.6",
         "summary": "Swap providers with zero vendor lock-in. For Django SaaS.",
@@ -3384,36 +3414,6 @@
         "version": "0.18.0",
         "summary": "Doppler secret adapter for Fujin",
         "pub_date": 1768746829
-      },
-      {
-        "name": "fujin-secrets-1password",
-        "version": "0.18.0",
-        "summary": "1Password secret adapter for Fujin",
-        "pub_date": 1768746828
-      },
-      {
-        "name": "foundry-mcp",
-        "version": "0.8.25",
-        "summary": "MCP server for spec-driven development management",
-        "pub_date": 1768746785
-      },
-      {
-        "name": "canon-keeper-mcp",
-        "version": "0.1.4",
-        "summary": "MCP server for extracting and persisting learnings from Copilot conversations",
-        "pub_date": 1768746665
-      },
-      {
-        "name": "codeppr",
-        "version": "0.1.4",
-        "summary": "An AI-assisted code review agent that saves you from bad commits by running its analysis during the pre-commit stage.",
-        "pub_date": 1768746629
-      },
-      {
-        "name": "jewei-mcp-nacos",
-        "version": "0.1.6",
-        "summary": "MCP Server for Nacos configuration management",
-        "pub_date": 1768746516
       }
     ],
     "has_dependabot_count": 288,
@@ -3455,6 +3455,12 @@
         "pub_date": 1768748991
       },
       {
+        "name": "survival",
+        "version": "1.1.29",
+        "summary": "A high-performance survival analysis library written in Rust with Python bindings",
+        "pub_date": 1768748489
+      },
+      {
         "name": "starlette-authlib",
         "version": "0.3.15",
         "summary": "A drop-in replacement for Starlette session middleware, using authlib's jwt",
@@ -3477,12 +3483,6 @@
         "version": "0.1.6",
         "summary": "Gitlint plugin for RAI footer validation",
         "pub_date": 1768746263
-      },
-      {
-        "name": "survival",
-        "version": "1.1.28",
-        "summary": "A high-performance survival analysis library written in Rust with Python bindings",
-        "pub_date": 1768746099
       },
       {
         "name": "kubeflow-sdk-akash",

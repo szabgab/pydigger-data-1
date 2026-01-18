@@ -1,13 +1,13 @@
 {
   "name": "neuropipeline",
-  "version": "0.1.7",
+  "version": "0.1.91",
   "summary": "A tool for quick and easy preprocessing and visualization of fNIRS data",
   "license": null,
   "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768746064,
+  "pub_date": 1768748315,
   "project_urls": {
     "homepage": "https://github.com/adamaske/neuropipeline",
     "repository": null,
