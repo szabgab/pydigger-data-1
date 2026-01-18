@@ -1,18 +1,19 @@
 {
   "name": "odoo-addons-oca-server-brand",
-  "version": "19.0.20260109.0",
+  "version": "19.0.20260117.0",
   "summary": null,
   "license": null,
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": null,
-  "pub_date": 1768018015,
+  "pub_date": 1768708996,
   "project_urls": {
     "homepage": null,
     "repository": null,
     "github": null
-  }
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
 }

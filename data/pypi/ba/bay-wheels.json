@@ -1,13 +1,13 @@
 {
   "name": "bay-wheels",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "summary": "Unofficial Python client for the Bay Wheels bike-share API",
   "license": null,
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768708127,
+  "pub_date": 1768709269,
   "project_urls": {
     "homepage": "https://github.com/codetheweb/bay-wheels-py",
     "repository": "https://github.com/codetheweb/bay-wheels-py",

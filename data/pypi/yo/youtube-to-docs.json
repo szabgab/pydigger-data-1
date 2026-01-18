@@ -1,18 +1,19 @@
 {
   "name": "youtube-to-docs",
-  "version": "0.0.36",
+  "version": "0.0.39",
   "summary": "Convert YouTube videos into structured docs, summaries, audio, and visual assets for easier discovery",
   "license": null,
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": null,
-  "pub_date": 1768096415,
+  "pub_date": 1768709090,
   "project_urls": {
     "homepage": null,
     "repository": null,
     "github": null
-  }
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
 }

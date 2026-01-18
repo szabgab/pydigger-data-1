@@ -1,13 +1,13 @@
 {
   "name": "keydnn",
-  "version": "2.0.0a3",
+  "version": "2.0.0a5",
   "summary": "KeyDNN is a lightweight deep learning framework built from scratch in Python with a strong focus on clean architecture, explicit interfaces, and a practical CPU/CUDA execution stack.",
   "license": "Apache-2.0",
   "license_expression": null,
   "home_page": "https://github.com/keywind127/keydnn_v2",
   "maintainer": null,
   "author": "keywind",
-  "pub_date": 1768597031,
+  "pub_date": 1768709991,
   "project_urls": {
     "homepage": "https://github.com/keywind127/keydnn_v2",
     "repository": null,

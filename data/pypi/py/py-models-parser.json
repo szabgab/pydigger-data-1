@@ -1,0 +1,19 @@
+{
+  "name": "py-models-parser",
+  "version": "1.0.0",
+  "summary": "Parser for Different Python Models (Pydantic, Enums, ORMs: Tortoise, SqlAlchemy, GinoORM, PonyORM, Pydal tables) to extract information about columns(attrs), model, table args,etc in one format.",
+  "license": "MIT",
+  "license_expression": null,
+  "home_page": null,
+  "maintainer": null,
+  "author": "Iuliia Volkova",
+  "pub_date": 1768708917,
+  "project_urls": {
+    "homepage": "https://github.com/xnuinside/py-models-parser",
+    "repository": "https://github.com/xnuinside/py-models-parser",
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

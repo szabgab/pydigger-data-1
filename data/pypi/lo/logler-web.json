@@ -1,0 +1,19 @@
+{
+  "name": "logler-web",
+  "version": "0.1.0",
+  "summary": "Web interface for logler - log viewing with thread tracking and analysis",
+  "license": "MIT",
+  "license_expression": null,
+  "home_page": null,
+  "maintainer": null,
+  "author": "Logler Contributors",
+  "pub_date": 1768709871,
+  "project_urls": {
+    "homepage": "https://github.com/gabu-quest/logler-web",
+    "repository": "https://github.com/gabu-quest/logler-web",
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

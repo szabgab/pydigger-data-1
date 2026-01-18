@@ -1,13 +1,13 @@
 {
   "name": "weirdfingers-boards",
-  "version": "0.8.0",
+  "version": "0.9.1",
   "summary": "Backend API server for Boards - AI creative toolkit with GraphQL, auth adapters, and generation workers",
   "license": "MIT",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768705940,
+  "pub_date": 1768709658,
   "project_urls": {
     "homepage": "https://github.com/weirdfingers/boards",
     "repository": "https://github.com/weirdfingers/boards",

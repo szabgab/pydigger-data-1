@@ -1,5 +1,5 @@
 {
-  "total": 75084,
+  "total": 75093,
   "projects": [
     {
       "name": "cph-classification",
@@ -304,82 +304,82 @@
   ],
   "license": {
     "licenses": {
-      "Elastic-2.0": 41,
-      "GPL3": 32,
-      "GPL-2.0-or-later": 145,
-      "GPL-3.0": 255,
-      "Apache-2": 16,
-      "LGPL-3": 170,
-      "AGPLv3": 28,
-      "MPL": 5,
-      "LGPL 3.0": 3,
       "MIT license": 81,
-      "Apache v2.0": 8,
-      "LGPL-2.1-or-later": 22,
-      "Apache License 2.0": 813,
-      "BSD License": 65,
-      "BSD-3-clause": 4,
-      "GNU": 15,
-      "GPLv3": 260,
-      "ELv2": 14,
-      "GNU GPL v3.0": 4,
-      "GPL-3.0-only": 168,
-      "GPL-3": 184,
-      "GPL-2.0-only": 42,
-      "Apache 2.0 license": 1,
-      "BSD-3": 38,
-      "CC BY-NC-SA 4.0": 16,
-      "GPLv3+": 64,
-      "BSD (3-clause)": 10,
-      "ISC": 56,
-      "Proprietary": 383,
       "AGPL-3.0-only": 107,
-      "AGPL-3.0-or-later": 167,
-      "EUPL-1.2": 43,
-      "GPL License": 22,
-      "EUPL 1.1+": 2,
-      "BSD-Clause-2": 2,
-      "GPL-3.0-or-later": 649,
-      "EUPL-1.2-or-later": 2,
-      "MIT": 18802,
-      "GPL": 129,
-      "GPL-2.0": 17,
-      "AGPL-3.0": 162,
-      "Apache 2.0": 725,
       "Apache": 107,
-      "AGPL 3.0": 16,
-      "GPLv2+": 31,
       "LGPLv3": 69,
-      "BSD-2-Clause": 98,
-      "Apache-2.0": 4410,
-      "BSD": 238,
-      "BSD 2-CLAUSE": 2,
-      "BSD-3-Clause-Clear": 13,
-      "GPL version 2": 93,
-      "MPL-2.0": 178,
-      "Apache License": 20,
-      "FreeBSD": 3,
-      "Mulan PSL v2": 1,
-      "AFL-3.0": 3,
-      "LGPL-3.0-only": 31,
-      "gpl": 10,
-      "BSD-3-Clause": 861,
-      "LGPL-3.0-or-later": 95,
-      "GPL 3.0": 6,
       "Elastic License 2.0": 8,
-      "ASL": 3,
-      "MIT OR Apache-2.0": 113,
-      "Artistic-2.0": 2,
-      "AGPL": 35,
-      "AGPL-3": 1288,
-      "Apache-2.0 license": 23,
-      "GPL-2+": 2,
-      "MIT License": 698,
-      "Apache 2.0 License": 20,
+      "GPL 3.0": 6,
+      "EUPL 1.1+": 2,
+      "AFL-3.0": 3,
+      "Apache 2.0": 725,
+      "BSD": 238,
       "Apache 2": 37,
-      "BSD 3-Clause": 67
+      "BSD-3-clause": 4,
+      "AGPL": 35,
+      "Elastic-2.0": 41,
+      "GPL": 129,
+      "GPL-2+": 2,
+      "MPL-2.0": 178,
+      "LGPL-3.0-only": 31,
+      "GPL-2.0": 17,
+      "Apache-2.0": 4412,
+      "ASL": 3,
+      "CC BY-NC-SA 4.0": 16,
+      "GPL version 2": 93,
+      "Proprietary": 383,
+      "Apache 2.0 license": 1,
+      "GPL3": 32,
+      "ISC": 56,
+      "Apache v2.0": 8,
+      "GPL-3.0": 255,
+      "LGPL 3.0": 3,
+      "AGPL-3": 1288,
+      "BSD (3-clause)": 10,
+      "EUPL-1.2-or-later": 2,
+      "gpl": 10,
+      "BSD 3-Clause": 67,
+      "FreeBSD": 3,
+      "GPL-3.0-or-later": 649,
+      "LGPL-3.0-or-later": 95,
+      "BSD-3": 38,
+      "AGPL-3.0-or-later": 167,
+      "AGPL-3.0": 162,
+      "Mulan PSL v2": 1,
+      "GPLv3": 260,
+      "MPL": 5,
+      "GPLv2+": 31,
+      "GNU": 15,
+      "EUPL-1.2": 43,
+      "BSD License": 65,
+      "Apache License": 20,
+      "BSD 2-CLAUSE": 2,
+      "GPL-2.0-only": 42,
+      "GPL-3": 184,
+      "BSD-Clause-2": 2,
+      "Apache-2": 16,
+      "GPLv3+": 64,
+      "MIT OR Apache-2.0": 113,
+      "Apache License 2.0": 813,
+      "GPL-3.0-only": 168,
+      "GPL-2.0-or-later": 145,
+      "BSD-3-Clause-Clear": 13,
+      "ELv2": 14,
+      "Apache-2.0 license": 23,
+      "GNU GPL v3.0": 4,
+      "GPL License": 22,
+      "BSD-3-Clause": 861,
+      "LGPL-2.1-or-later": 22,
+      "MIT": 18805,
+      "LGPL-3": 170,
+      "AGPL 3.0": 16,
+      "Apache 2.0 License": 20,
+      "BSD-2-Clause": 98,
+      "MIT License": 698,
+      "AGPLv3": 28,
+      "Artistic-2.0": 2
     },
-    "no_license_count": 32692,
+    "no_license_count": 32693,
     "no_license": [
       {
         "name": "harbor",
@@ -721,6 +721,18 @@
         "pub_date": 1768712110
       },
       {
+        "name": "binsync",
+        "version": "5.11.0",
+        "summary": "A Collaboration framework for binary analysis tasks.",
+        "pub_date": 1768708728
+      },
+      {
+        "name": "libbs",
+        "version": "3.3.0",
+        "summary": "Your Only Decompiler API Lib - A generic API to script in and out of decompilers",
+        "pub_date": 1768708680
+      },
+      {
         "name": "starteller-cli",
         "version": "1.1.0",
         "summary": "A command-line tool for astrophotographers to find optimal viewing times for deep sky objects",
@@ -971,21 +983,9 @@
         "version": "0.37.21",
         "summary": "Linux Foundation Release Engineering Tools",
         "pub_date": 1768601731
-      },
-      {
-        "name": "rxfoundry.clients.swifty_api",
-        "version": "0.1.1004",
-        "summary": "SwiftyRX API",
-        "pub_date": 1768601238
-      },
-      {
-        "name": "rxfoundry.clients.swifty_oauth_api",
-        "version": "0.1.1004",
-        "summary": "Swifty OAuth API",
-        "pub_date": 1768601238
       }
     ],
-    "long_license_count": 8094,
+    "long_license_count": 8097,
     "long_license": [
       {
         "name": "printrgb",
@@ -1064,6 +1064,30 @@
         "version": "0.1.19",
         "summary": "Python library for symbolic differential geometry: tensors, connections, and curvature.",
         "pub_date": 1768712025
+      },
+      {
+        "name": "jupyterlab-judge",
+        "version": "1.29.1",
+        "summary": "A simple online judge for Jupyter Lab.",
+        "pub_date": 1768709443
+      },
+      {
+        "name": "anshin",
+        "version": "0.1a2.dev1",
+        "summary": "anshin is a Python/TOML-based system build tool.",
+        "pub_date": 1768708927
+      },
+      {
+        "name": "clariti-cumulusci",
+        "version": "4.6.0.dev2",
+        "summary": "CumulusCI fork maintained by Clariti Cloud - Build and release tools for Salesforce developers",
+        "pub_date": 1768708628
+      },
+      {
+        "name": "mmdit",
+        "version": "0.3.0",
+        "summary": "MMDiT",
+        "pub_date": 1768708524
       },
       {
         "name": "kececinumbers",
@@ -1262,40 +1286,16 @@
         "version": "1.0.0a8",
         "summary": "Modern Excel add-ins with Python, running on your self-hosted server.",
         "pub_date": 1768691031
-      },
-      {
-        "name": "blosc",
-        "version": "1.11.4",
-        "summary": "Blosc data compressor",
-        "pub_date": 1768690879
-      },
-      {
-        "name": "fid-tools",
-        "version": "0.1.0",
-        "summary": "Functional Information Decomposition - analyze how inputs contribute to predicting outputs",
-        "pub_date": 1768690844
-      },
-      {
-        "name": "biocontext-meta",
-        "version": "0.1.0",
-        "summary": "The BioContext AI meta mcp enables access to all installable MCP servers in the BioContextAI registry with minimal context consumption.",
-        "pub_date": 1768690548
-      },
-      {
-        "name": "gtsam-develop",
-        "version": "4.3a1.dev202601171901",
-        "summary": "Georgia Tech Smoothing And Mapping library",
-        "pub_date": 1768690481
       }
     ]
   },
   "vcs": {
     "hosts": {
       "other": 113,
-      "github": 22555,
-      "gitlab": 348
+      "gitlab": 349,
+      "github": 22561
     },
-    "no_vcs_count": 47809,
+    "no_vcs_count": 47811,
     "no_vcs": [
       {
         "name": "harbor",
@@ -1901,7 +1901,7 @@
         "pub_date": 1768689083
       }
     ],
-    "github_count": 22555,
+    "github_count": 22561,
     "github_projects": [
       {
         "name": "cph-classification",
@@ -2204,7 +2204,7 @@
         "pub_date": 1768717192
       }
     ],
-    "gitlab_count": 348,
+    "gitlab_count": 349,
     "gitlab_projects": [
       {
         "name": "xync-bot",
@@ -2217,6 +2217,12 @@
         "version": "0.0.183",
         "summary": null,
         "pub_date": 1768719959
+      },
+      {
+        "name": "anshin",
+        "version": "0.1a2.dev1",
+        "summary": "anshin is a Python/TOML-based system build tool.",
+        "pub_date": 1768708927
       },
       {
         "name": "topolib",
@@ -2499,15 +2505,9 @@
         "version": "1.9.0",
         "summary": "Rules server for agents with REST and MCP interfaces",
         "pub_date": 1768414002
-      },
-      {
-        "name": "libreflow.extensions.runner.tvpaint-playblast",
-        "version": "1.2.0.1",
-        "summary": null,
-        "pub_date": 1768412590
       }
     ],
-    "no_github_actions_count": 2657,
+    "no_github_actions_count": 2656,
     "no_github_actions": [
       {
         "name": "cph-classification",
@@ -2810,7 +2810,7 @@
         "pub_date": 1768712493
       }
     ],
-    "has_github_actions_count": 4416,
+    "has_github_actions_count": 4427,
     "has_github_actions": [
       {
         "name": "twd-m4sc0",
@@ -3113,7 +3113,7 @@
         "pub_date": 1768712781
       }
     ],
-    "no_dependabot_count": 2170,
+    "no_dependabot_count": 2183,
     "no_dependabot": [
       {
         "name": "cph-classification",
@@ -3416,7 +3416,7 @@
         "pub_date": 1768716923
       }
     ],
-    "has_dependabot_count": 265,
+    "has_dependabot_count": 266,
     "has_dependabot": [
       {
         "name": "patchelf",
@@ -3491,10 +3491,34 @@
         "pub_date": 1768711794
       },
       {
+        "name": "survival",
+        "version": "1.1.27",
+        "summary": "A high-performance survival analysis library written in Rust with Python bindings",
+        "pub_date": 1768709099
+      },
+      {
+        "name": "switrs-to-sqlite",
+        "version": "4.3.0",
+        "summary": "Script for converting SWITRS reports to SQLite.",
+        "pub_date": 1768708913
+      },
+      {
         "name": "claude-task-master",
-        "version": "0.1.0",
+        "version": "0.1.2",
         "summary": "Autonomous task orchestration system that keeps Claude working until a goal is achieved",
-        "pub_date": 1768708114
+        "pub_date": 1768708863
+      },
+      {
+        "name": "BrainX",
+        "version": "2026.1.18",
+        "summary": "Ecosystem for Brain Simulation.",
+        "pub_date": 1768708862
+      },
+      {
+        "name": "clariti-cumulusci",
+        "version": "4.6.0.dev2",
+        "summary": "CumulusCI fork maintained by Clariti Cloud - Build and release tools for Salesforce developers",
+        "pub_date": 1768708628
       },
       {
         "name": "keras-rs-nightly",
@@ -3539,12 +3563,6 @@
         "pub_date": 1768702600
       },
       {
-        "name": "survival",
-        "version": "1.1.26",
-        "summary": "A high-performance survival analysis library written in Rust with Python bindings",
-        "pub_date": 1768702180
-      },
-      {
         "name": "dbt-core-mcp",
         "version": "1.5.0",
         "summary": "DBT Core MCP Server: Interact with DBT projects via Model Context Protocol",
@@ -3567,12 +3585,6 @@
         "version": "2026.1.0",
         "summary": "Meteorological modules for calculation and colormap.",
         "pub_date": 1768696787
-      },
-      {
-        "name": "switrs-to-sqlite",
-        "version": "4.2.0",
-        "summary": "Script for converting SWITRS reports to SQLite.",
-        "pub_date": 1768696671
       },
       {
         "name": "lightning-thunder",
@@ -3705,18 +3717,6 @@
         "version": "0.5.0",
         "summary": "Point-in-time view-based recipe for Pollination.",
         "pub_date": 1768680281
-      },
-      {
-        "name": "hfortix",
-        "version": "0.5.100",
-        "summary": "Python SDK for Fortinet products (FortiOS, FortiManager, FortiAnalyzer)",
-        "pub_date": 1768679960
-      },
-      {
-        "name": "hfortix-fortios",
-        "version": "0.5.100",
-        "summary": "FortiOS SDK - Part of HFortix",
-        "pub_date": 1768679947
       }
     ],
     "has_gitlab_pipeline_count": 33,
@@ -3920,7 +3920,7 @@
         "pub_date": 1768379007
       }
     ],
-    "no_gitlab_pipeline_count": 29,
+    "no_gitlab_pipeline_count": 30,
     "no_gitlab_pipeline": [
       {
         "name": "xync-bot",
@@ -3933,6 +3933,12 @@
         "version": "0.0.183",
         "summary": null,
         "pub_date": 1768719959
+      },
+      {
+        "name": "anshin",
+        "version": "0.1a2.dev1",
+        "summary": "anshin is a Python/TOML-based system build tool.",
+        "pub_date": 1768708927
       },
       {
         "name": "sphinx-orange-book-theme",

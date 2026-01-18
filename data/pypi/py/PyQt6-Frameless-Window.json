@@ -1,12 +1,19 @@
 {
   "name": "PyQt6-Frameless-Window",
-  "version": "0.7.5",
+  "version": "0.7.6",
   "summary": "A cross-platform frameless window based on pyqt6, support Win32, Linux and macOS.",
   "license": "GPLv3",
+  "license_expression": null,
   "home_page": "https://github.com/zhiyiYo/PyQt-Frameless-Window/tree/PyQt6",
   "maintainer": null,
-  "maintainer_email": null,
   "author": "zhiyiYo",
-  "author_email": "shokokawaii@outlook.com",
-  "pub_date": 1767265806
+  "pub_date": 1768708406,
+  "project_urls": {
+    "homepage": "https://github.com/zhiyiYo/PyQt-Frameless-Window/tree/PyQt6",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

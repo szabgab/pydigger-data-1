@@ -1,0 +1,19 @@
+{
+  "name": "clariti-cumulusci",
+  "version": "4.6.0.dev2",
+  "summary": "CumulusCI fork maintained by Clariti Cloud - Build and release tools for Salesforce developers",
+  "license": "BSD 3-Clause License",
+  "license_expression": null,
+  "home_page": null,
+  "maintainer": "dipakparmar",
+  "author": null,
+  "pub_date": 1768708628,
+  "project_urls": {
+    "homepage": "https://github.com/ClaritiSoftware/CumulusCI",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": true
+}

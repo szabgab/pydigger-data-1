@@ -1,13 +1,13 @@
 {
   "name": "claude-task-master",
-  "version": "0.1.0",
+  "version": "0.1.2",
   "summary": "Autonomous task orchestration system that keeps Claude working until a goal is achieved",
   "license": null,
   "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
   "author": "Claude Task Master Team",
-  "pub_date": 1768708114,
+  "pub_date": 1768708863,
   "project_urls": {
     "homepage": "https://github.com/developerz-ai/claude-task-master",
     "repository": "https://github.com/developerz-ai/claude-task-master",

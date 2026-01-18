@@ -1,13 +1,13 @@
 {
   "name": "switrs-to-sqlite",
-  "version": "4.2.0",
+  "version": "4.3.0",
   "summary": "Script for converting SWITRS reports to SQLite.",
   "license": null,
   "license_expression": "GPL-3.0-or-later",
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768696671,
+  "pub_date": 1768708913,
   "project_urls": {
     "homepage": "https://github.com/agude/SWITRS-to-SQLite",
     "repository": "https://github.com/agude/SWITRS-to-SQLite",

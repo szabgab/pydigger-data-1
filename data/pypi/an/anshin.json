@@ -1,12 +1,19 @@
 {
   "name": "anshin",
-  "version": "0.1a1",
+  "version": "0.1a2.dev1",
   "summary": "anshin is a Python/TOML-based system build tool.",
   "license": null,
+  "license_expression": "Apache-2.0 OR GPL-3.0-or-later",
   "home_page": null,
   "maintainer": "anshin-dev",
-  "maintainer_email": null,
   "author": "anshin-dev",
-  "author_email": null,
-  "pub_date": 1766845851
+  "pub_date": 1768708927,
+  "project_urls": {
+    "homepage": "https://gitlab.com/anshin-dev-group/anshin",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": false,
+  "has_dependabot": null
 }

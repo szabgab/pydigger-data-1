@@ -1,13 +1,13 @@
 {
   "name": "chembfn-webui",
-  "version": "2.1.2",
+  "version": "2.1.3",
   "summary": "WebUI for ChemBFN",
   "license": "AGPL-3.0-or-later",
   "license_expression": null,
   "home_page": "https://github.com/Augus1999/ChemBFN-WebUI",
   "maintainer": null,
   "author": "Nianze A. Tao",
-  "pub_date": 1768634244,
+  "pub_date": 1768709211,
   "project_urls": {
     "homepage": "https://github.com/Augus1999/ChemBFN-WebUI",
     "repository": null,
