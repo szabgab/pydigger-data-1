@@ -1,13 +1,13 @@
 {
   "name": "YouTubeMusic",
-  "version": "2026.1.20",
+  "version": "2026.1.18",
   "summary": "A YouTube Music Search Package With Artist, Channel, and Video Details",
   "license": null,
   "license_expression": null,
   "home_page": "https://github.com/YouTubeMusicAPI/YouTubeMusic",
   "maintainer": null,
   "author": "ABHISHEK THAKUR",
-  "pub_date": 1768734272,
+  "pub_date": 1768732125,
   "project_urls": {
     "homepage": "https://github.com/YouTubeMusicAPI/YouTubeMusic",
     "repository": null,

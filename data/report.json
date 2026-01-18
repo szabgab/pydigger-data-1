@@ -182,12 +182,6 @@
       "pub_date": 1768734343
     },
     {
-      "name": "YouTubeMusic",
-      "version": "2026.1.20",
-      "summary": "A YouTube Music Search Package With Artist, Channel, and Video Details",
-      "pub_date": 1768734272
-    },
-    {
       "name": "ts-stat-tests",
       "version": "1.0.0",
       "summary": "A suite of statistical tests for time-series data.",
@@ -300,83 +294,89 @@
       "version": "0.1.3",
       "summary": "Lightweight Minecraft Wi-Fi bridge appliance with AP and DNS management",
       "pub_date": 1768733649
+    },
+    {
+      "name": "lsp-types",
+      "version": "0.14.0",
+      "summary": "Zero-dependency Python library for Language Server Protocol types",
+      "pub_date": 1768733586
     }
   ],
   "license": {
     "licenses": {
-      "GPL": 129,
-      "GPL-3": 184,
-      "GNU GPL v3.0": 4,
-      "MIT OR Apache-2.0": 113,
-      "Apache 2": 37,
-      "CC BY-NC-SA 4.0": 16,
-      "BSD (3-clause)": 10,
-      "BSD-3-Clause-Clear": 13,
-      "GPL3": 32,
-      "GPLv3+": 64,
-      "GPL-2.0": 17,
-      "GPLv2+": 31,
-      "GPL-3.0": 256,
-      "AGPL-3.0": 162,
       "BSD-2-Clause": 99,
-      "BSD-3-Clause": 863,
-      "LGPL-3": 170,
-      "LGPLv3": 69,
-      "GPL-2.0-only": 42,
-      "BSD-3-clause": 4,
-      "EUPL 1.1+": 2,
-      "EUPL-1.2": 43,
-      "LGPL-2.1-or-later": 23,
-      "GPL License": 22,
-      "Apache License 2.0": 813,
-      "BSD": 238,
-      "MIT license": 81,
-      "BSD-Clause-2": 2,
-      "Apache": 107,
-      "Artistic-2.0": 2,
-      "AGPL-3.0-only": 107,
-      "FreeBSD": 3,
-      "ELv2": 14,
-      "LGPL 3.0": 3,
-      "ISC": 56,
-      "MIT License": 698,
-      "AGPL": 35,
-      "AGPL-3": 1289,
-      "GPL-2+": 2,
-      "AFL-3.0": 3,
-      "Apache-2": 16,
-      "Apache 2.0 License": 20,
-      "GPL-3.0-only": 168,
-      "Apache v2.0": 8,
-      "AGPLv3": 28,
-      "GNU": 15,
-      "Apache License": 20,
-      "BSD-3": 38,
-      "MPL-2.0": 178,
-      "Apache-2.0": 4415,
-      "EUPL-1.2-or-later": 2,
-      "gpl": 10,
-      "GPL-3.0-or-later": 650,
-      "Proprietary": 384,
-      "AGPL 3.0": 16,
-      "Apache 2.0": 729,
-      "MPL": 5,
-      "GPL version 2": 93,
-      "LGPL-3.0-only": 31,
-      "Apache 2.0 license": 1,
-      "MIT": 18843,
-      "GPL-2.0-or-later": 145,
-      "BSD License": 65,
-      "GPLv3": 261,
-      "AGPL-3.0-or-later": 167,
-      "BSD 3-Clause": 67,
       "Mulan PSL v2": 1,
-      "LGPL-3.0-or-later": 95,
-      "GPL 3.0": 6,
+      "Apache License": 20,
+      "BSD (3-clause)": 10,
+      "EUPL-1.2-or-later": 2,
+      "Proprietary": 384,
+      "BSD-3-Clause-Clear": 13,
+      "MPL-2.0": 178,
+      "gpl": 10,
+      "CC BY-NC-SA 4.0": 16,
+      "Apache-2": 16,
+      "GPL-2.0": 17,
+      "ELv2": 14,
+      "GPL-2.0-or-later": 145,
+      "MIT License": 698,
+      "GPL": 129,
+      "LGPLv3": 69,
+      "GPL-3.0": 256,
+      "AGPL": 35,
+      "AGPL 3.0": 16,
       "ASL": 3,
-      "Elastic-2.0": 41,
-      "Elastic License 2.0": 8,
+      "Apache v2.0": 8,
+      "BSD-3-Clause": 863,
+      "LGPL 3.0": 3,
+      "AFL-3.0": 3,
+      "GPL 3.0": 6,
+      "GNU GPL v3.0": 4,
+      "GPL-3": 184,
+      "BSD License": 65,
+      "LGPL-2.1-or-later": 23,
+      "BSD-Clause-2": 2,
+      "GPL-3.0-or-later": 650,
+      "Apache-2.0": 4415,
       "Apache-2.0 license": 23,
+      "EUPL-1.2": 43,
+      "MPL": 5,
+      "MIT": 18843,
+      "MIT OR Apache-2.0": 113,
+      "GNU": 15,
+      "Apache 2": 37,
+      "Apache 2.0 license": 1,
+      "AGPL-3.0-only": 107,
+      "BSD-3-clause": 4,
+      "Elastic-2.0": 41,
+      "EUPL 1.1+": 2,
+      "LGPL-3.0-only": 31,
+      "GPLv2+": 31,
+      "ISC": 56,
+      "GPL3": 32,
+      "Elastic License 2.0": 8,
+      "GPLv3": 261,
+      "Apache 2.0 License": 20,
+      "MIT license": 81,
+      "AGPL-3.0": 162,
+      "Artistic-2.0": 2,
+      "LGPL-3.0-or-later": 95,
+      "BSD": 238,
+      "Apache 2.0": 729,
+      "GPL-2.0-only": 42,
+      "AGPL-3.0-or-later": 167,
+      "AGPLv3": 28,
+      "GPL-2+": 2,
+      "LGPL-3": 170,
+      "GPL-3.0-only": 168,
+      "AGPL-3": 1289,
+      "Apache": 107,
+      "Apache License 2.0": 813,
+      "BSD 3-Clause": 67,
+      "FreeBSD": 3,
+      "GPL License": 22,
+      "GPL version 2": 93,
+      "BSD-3": 38,
+      "GPLv3+": 64,
       "BSD 2-CLAUSE": 2
     },
     "no_license_count": 32717,
@@ -422,12 +422,6 @@
         "version": "0.1.1",
         "summary": "AI-powered LRC generator with Whisper and LLM correction",
         "pub_date": 1768734499
-      },
-      {
-        "name": "YouTubeMusic",
-        "version": "2026.1.20",
-        "summary": "A YouTube Music Search Package With Artist, Channel, and Video Details",
-        "pub_date": 1768734272
       },
       {
         "name": "mima-engine",
@@ -530,6 +524,12 @@
         "version": "3.0.0b23",
         "summary": "Coomer/Kemono CLI Downloader",
         "pub_date": 1768732226
+      },
+      {
+        "name": "YouTubeMusic",
+        "version": "2026.1.18",
+        "summary": "A YouTube Music Search Package With Artist, Channel, and Video Details",
+        "pub_date": 1768732125
       },
       {
         "name": "wriftai",
@@ -1291,9 +1291,9 @@
   },
   "vcs": {
     "hosts": {
+      "other": 113,
       "gitlab": 351,
-      "github": 22621,
-      "other": 113
+      "github": 22621
     },
     "no_vcs_count": 47825,
     "no_vcs": [
@@ -2000,12 +2000,6 @@
         "pub_date": 1768734343
       },
       {
-        "name": "YouTubeMusic",
-        "version": "2026.1.20",
-        "summary": "A YouTube Music Search Package With Artist, Channel, and Video Details",
-        "pub_date": 1768734272
-      },
-      {
         "name": "ts-stat-tests",
         "version": "1.0.0",
         "summary": "A suite of statistical tests for time-series data.",
@@ -2202,6 +2196,12 @@
         "version": "0.8.0",
         "summary": "A toolset for processing Grin Mimblewimble data structures",
         "pub_date": 1768732156
+      },
+      {
+        "name": "autoengineer-cli",
+        "version": "0.1.0",
+        "summary": "Autonomous Software Engineering Multi-Agent System using AI agents to analyze, implement, test, and review code",
+        "pub_date": 1768732154
       }
     ],
     "gitlab_count": 351,
@@ -2552,12 +2552,6 @@
         "pub_date": 1768734343
       },
       {
-        "name": "YouTubeMusic",
-        "version": "2026.1.20",
-        "summary": "A YouTube Music Search Package With Artist, Channel, and Video Details",
-        "pub_date": 1768734272
-      },
-      {
         "name": "pactown",
         "version": "0.1.27",
         "summary": "Decentralized Service Ecosystem Orchestrator - Build interconnected microservices from Markdown using markpact",
@@ -2646,6 +2640,12 @@
         "version": "0.1.0",
         "summary": "Autonomous Software Engineering Multi-Agent System using AI agents to analyze, implement, test, and review code",
         "pub_date": 1768732154
+      },
+      {
+        "name": "YouTubeMusic",
+        "version": "2026.1.18",
+        "summary": "A YouTube Music Search Package With Artist, Channel, and Video Details",
+        "pub_date": 1768732125
       },
       {
         "name": "wriftai",
@@ -3212,12 +3212,6 @@
         "pub_date": 1768734343
       },
       {
-        "name": "YouTubeMusic",
-        "version": "2026.1.20",
-        "summary": "A YouTube Music Search Package With Artist, Channel, and Video Details",
-        "pub_date": 1768734272
-      },
-      {
         "name": "pactown",
         "version": "0.1.27",
         "summary": "Decentralized Service Ecosystem Orchestrator - Build interconnected microservices from Markdown using markpact",
@@ -3402,6 +3396,12 @@
         "version": "0.1.0",
         "summary": "Autonomous Software Engineering Multi-Agent System using AI agents to analyze, implement, test, and review code",
         "pub_date": 1768732154
+      },
+      {
+        "name": "YouTubeMusic",
+        "version": "2026.1.18",
+        "summary": "A YouTube Music Search Package With Artist, Channel, and Video Details",
+        "pub_date": 1768732125
       },
       {
         "name": "wriftai",
