@@ -1,13 +1,13 @@
 {
   "name": "supervertaler",
-  "version": "1.9.108",
+  "version": "1.9.109",
   "summary": "Professional AI-powered translation workbench with multi-LLM support, glossary system, TM, spellcheck, voice commands, and PyQt6 interface. Batteries included (core).",
   "license": null,
   "license_expression": "MIT",
   "home_page": "https://supervertaler.com",
   "maintainer": null,
   "author": "Michael Beijer",
-  "pub_date": 1768760725,
+  "pub_date": 1768763158,
   "project_urls": {
     "homepage": "https://supervertaler.com",
     "repository": "https://github.com/michaelbeijer/Supervertaler.git",

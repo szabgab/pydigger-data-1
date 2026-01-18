@@ -1,13 +1,13 @@
 {
   "name": "zpace",
-  "version": "0.4.2",
+  "version": "0.4.3",
   "summary": "A CLI tool to discover what's consuming your disk space",
   "license": "Apache-2.0",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768690102,
+  "pub_date": 1768762996,
   "project_urls": {
     "homepage": null,
     "repository": null,

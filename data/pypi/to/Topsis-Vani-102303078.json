@@ -1,0 +1,19 @@
+{
+  "name": "Topsis-Vani-102303078",
+  "version": "1.0.0",
+  "summary": "A Python package for TOPSIS (Technique for Order Preference by Similarity to Ideal Solution)",
+  "license": null,
+  "license_expression": null,
+  "home_page": "https://github.com/vgalpha/Topsis-Vani-102303078",
+  "maintainer": null,
+  "author": "Vani Goyal",
+  "pub_date": 1768763177,
+  "project_urls": {
+    "homepage": "https://github.com/vgalpha/Topsis-Vani-102303078",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

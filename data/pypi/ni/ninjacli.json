@@ -1,13 +1,13 @@
 {
   "name": "ninjacli",
-  "version": "0.1.0",
-  "summary": "Add your description here",
+  "version": "0.2.1",
+  "summary": "Ninja CLI is a high-performance terminal assistant that bridges the gap between natural language and system execution. Powered by state-of-the-art LLMs, it allows you to build, manage, and automate your development workflow using simple conversational commands.",
   "license": null,
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768760807,
+  "pub_date": 1768762764,
   "project_urls": {
     "homepage": null,
     "repository": null,

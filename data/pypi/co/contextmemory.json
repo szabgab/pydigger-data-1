@@ -1,12 +1,19 @@
 {
   "name": "contextmemory",
-  "version": "0.1.3",
+  "version": "0.2.0",
   "summary": "Long-term memory system for AI conversations",
   "license": "MIT",
+  "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": "Samiksha Shukla <samikshasy2908@gmail.com>",
-  "pub_date": 1766498199
+  "pub_date": 1768762254,
+  "project_urls": {
+    "homepage": "https://github.com/samiksha0shukla/context-memory",
+    "repository": "https://github.com/samiksha0shukla/context-memory",
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

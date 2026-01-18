@@ -1,13 +1,13 @@
 {
   "name": "crates-miner",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "summary": "Mine and extract complete package lists from crates.io registry",
   "license": "MIT",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768761699,
+  "pub_date": 1768762521,
   "project_urls": {
     "homepage": "https://github.com/oraoraoraaa/Package-List-Miner",
     "repository": "https://github.com/oraoraoraaa/Package-List-Miner",

@@ -1,13 +1,13 @@
 {
   "name": "graphscope-flex",
-  "version": "0.31.0a20260117",
+  "version": "0.31.0a20260118",
   "summary": "GraphScope FLEX HTTP SERVICE API",
   "license": "Apache 2.0",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": "GraphScope",
-  "pub_date": 1768676620,
+  "pub_date": 1768763019,
   "project_urls": {
     "homepage": null,
     "repository": null,

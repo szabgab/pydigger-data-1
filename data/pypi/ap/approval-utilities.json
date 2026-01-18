@@ -1,18 +1,19 @@
 {
   "name": "approval-utilities",
-  "version": "16.2.2",
+  "version": "16.3.0",
   "summary": "Utilities for your production code that work well with approvaltests",
   "license": null,
   "license_expression": null,
   "home_page": "https://github.com/approvals/ApprovalTests.Python",
   "maintainer": null,
-  "maintainer_email": null,
   "author": "ApprovalTests Contributors",
-  "author_email": "llewellyn.falco@gmail.com",
-  "pub_date": 1768154768,
+  "pub_date": 1768762337,
   "project_urls": {
     "homepage": "https://github.com/approvals/ApprovalTests.Python",
     "repository": null,
     "github": null
-  }
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": true
 }

@@ -1,20 +1,19 @@
 {
   "name": "geetest-solver",
-  "version": "1.0.5",
+  "version": "1.0.7",
   "summary": "GeeTest v4 ICON CAPTCHA solver using YOLO + template matching",
-  "license": "MIT",
+  "license": null,
   "license_expression": null,
   "home_page": "https://github.com/syncrain/geetest-solver",
   "maintainer": null,
-  "maintainer_email": null,
   "author": "kv",
-  "author_email": null,
-  "pub_date": 1768416848,
+  "pub_date": 1768762830,
   "project_urls": {
-    "homepage": "https://github.com/syncrain/geetest-solver.git",
+    "homepage": "https://github.com/syncrain/geetest-solver",
     "repository": null,
     "github": null
   },
   "has_github_actions": false,
-  "has_gitlab_pipeline": null
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

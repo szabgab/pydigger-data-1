@@ -1,13 +1,13 @@
 {
   "name": "lsp-types",
-  "version": "0.14.1",
+  "version": "0.14.2",
   "summary": "Zero-dependency Python library for Language Server Protocol types",
   "license": null,
   "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768754285,
+  "pub_date": 1768762143,
   "project_urls": {
     "homepage": "https://github.com/mazyod/lsp-python-types",
     "repository": "https://github.com/mazyod/lsp-python-types",

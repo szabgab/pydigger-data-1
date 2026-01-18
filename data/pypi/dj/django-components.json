@@ -1,12 +1,19 @@
 {
   "name": "django-components",
-  "version": "0.143.2",
+  "version": "0.144.0",
   "summary": "A way to create simple reusable template components in Django.",
   "license": "MIT",
+  "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": "Emil Stenström <emil@emilstenstrom.se>, Juro Oravec <juraj.oravec.josefson@gmail.com>",
-  "pub_date": 1762963688
+  "pub_date": 1768762004,
+  "project_urls": {
+    "homepage": "https://github.com/django-components/django-components/",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": true
 }

@@ -1,13 +1,13 @@
 {
   "name": "cremalink",
-  "version": "0.1.0b7",
+  "version": "0.1.0b8",
   "summary": "Python library and local API server for monitoring and controlling IoT coffee machines.",
   "license": null,
   "license_expression": "AGPL-3.0-or-later",
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768760033,
+  "pub_date": 1768762366,
   "project_urls": {
     "homepage": null,
     "repository": null,
