@@ -1,13 +1,13 @@
 {
   "name": "dnd-5e-core",
-  "version": "0.2.4",
+  "version": "0.2.6",
   "summary": "Complete D&D 5e Rules Engine with Condition Parsing, Magic Items & Combat System: 332 monsters, 319+ spells, automatic condition application. 100% offline.",
   "license": "MIT",
   "license_expression": null,
   "home_page": "https://github.com/codingame-team/dnd-5e-core",
   "maintainer": null,
   "author": "D&D Development Team",
-  "pub_date": 1768749065,
+  "pub_date": 1768761066,
   "project_urls": {
     "homepage": "https://github.com/codingame-team/dnd-5e-core",
     "repository": "https://github.com/codingame-team/dnd-5e-core",

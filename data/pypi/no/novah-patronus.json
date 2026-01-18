@@ -1,0 +1,19 @@
+{
+  "name": "novah-patronus",
+  "version": "0.2.0",
+  "summary": "Production-ready, provider-agnostic authentication library for Django REST Framework applications in the Novah Care ecosystem",
+  "license": null,
+  "license_expression": "MIT",
+  "home_page": null,
+  "maintainer": null,
+  "author": null,
+  "pub_date": 1768760968,
+  "project_urls": {
+    "homepage": "https://github.com/novahcare/patronus",
+    "repository": "https://github.com/novahcare/patronus.git",
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

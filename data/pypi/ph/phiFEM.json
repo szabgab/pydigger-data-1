@@ -1,12 +1,19 @@
 {
   "name": "phiFEM",
-  "version": "0.5.9",
+  "version": "0.6.0",
   "summary": "phiFEM: convenience tools to use the phiFEM immersed boundary finite element method with dolfinx.",
   "license": null,
+  "license_expression": "GPL-3.0",
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": "Raphaël Bulle <raphael.bulle@inria.fr>",
   "author": null,
-  "author_email": "Raphaël Bulle <raphael.bulle@inria.fr>, Michel Duprez <michel.duprez@inria.fr>, Killian Vuillemot <killian.vuillemot@umontpellier.fr>",
-  "pub_date": 1765877804
+  "pub_date": 1768761509,
+  "project_urls": {
+    "homepage": "https://github.com/PhiFEM/phiFEM",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

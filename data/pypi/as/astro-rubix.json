@@ -1,0 +1,19 @@
+{
+  "name": "astro-rubix",
+  "version": "0.0.4",
+  "summary": "A toolkit for simulating and analyzing integral field spectroscopic data cubes of astronomical sources.",
+  "license": "MIT",
+  "license_expression": null,
+  "home_page": null,
+  "maintainer": null,
+  "author": null,
+  "pub_date": 1768761773,
+  "project_urls": {
+    "homepage": "https://astro-rubix.web.app",
+    "repository": "https://github.com/AstroAI-Lab/rubix",
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": true
+}

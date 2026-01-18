@@ -1,20 +1,19 @@
 {
   "name": "zero-3rdparty",
-  "version": "0.101.1",
+  "version": "0.101.2",
   "summary": null,
   "license": null,
   "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": "EspenAlbert <espen.albert1@gmail.com>",
-  "pub_date": 1768401765,
+  "pub_date": 1768760824,
   "project_urls": {
     "homepage": null,
     "repository": null,
     "github": null
   },
   "has_github_actions": null,
-  "has_gitlab_pipeline": null
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
 }

@@ -1,13 +1,13 @@
 {
   "name": "agentberlin",
-  "version": "0.10.0",
+  "version": "0.13.0",
   "summary": "Python SDK for Agent Berlin - AI-powered SEO and AEO automation",
   "license": "MIT",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768671905,
+  "pub_date": 1768761572,
   "project_urls": {
     "homepage": "https://agentberlin.ai",
     "repository": "https://github.com/boat-builder/berlin",

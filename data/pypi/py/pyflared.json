@@ -1,13 +1,13 @@
 {
   "name": "pyflared",
-  "version": "0.0.1b3",
+  "version": "0.0.1b4",
   "summary": "A Python CLI tool for effortless Cloudflare Tunnel management",
   "license": null,
   "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768760546,
+  "pub_date": 1768761516,
   "project_urls": {
     "homepage": null,
     "repository": null,

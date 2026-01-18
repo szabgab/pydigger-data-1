@@ -1,0 +1,19 @@
+{
+  "name": "django-rainbowtests",
+  "version": "0.7.0",
+  "summary": "A colorful Django Test Runner.",
+  "license": null,
+  "license_expression": "MIT",
+  "home_page": null,
+  "maintainer": null,
+  "author": null,
+  "pub_date": 1768761746,
+  "project_urls": {
+    "homepage": "https://github.com/bradmontgomery/django-rainbowtests",
+    "repository": "https://github.com/bradmontgomery/django-rainbowtests",
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

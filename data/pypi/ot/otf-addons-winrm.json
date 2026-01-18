@@ -1,0 +1,19 @@
+{
+  "name": "otf-addons-winrm",
+  "version": "26.2.0",
+  "summary": "Addons for opentaskpy, giving it the ability to interact with Windows machines via WinRM.",
+  "license": "GPLv3",
+  "license_expression": null,
+  "home_page": null,
+  "maintainer": null,
+  "author": null,
+  "pub_date": 1768761066,
+  "project_urls": {
+    "homepage": "https://github.com/adammcdonagh/otf-addons-winrm",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": true
+}

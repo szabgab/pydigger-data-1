@@ -1,0 +1,19 @@
+{
+  "name": "secrin-auditor",
+  "version": "0.1.0",
+  "summary": "AI-powered documentation drift detection - Ensure your docs stay in sync with your code",
+  "license": null,
+  "license_expression": "MIT",
+  "home_page": null,
+  "maintainer": null,
+  "author": null,
+  "pub_date": 1768760769,
+  "project_urls": {
+    "homepage": "https://github.com/SecrinLabs/secrin",
+    "repository": "https://github.com/SecrinLabs/secrin",
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

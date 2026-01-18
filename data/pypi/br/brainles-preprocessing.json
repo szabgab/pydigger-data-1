@@ -1,0 +1,19 @@
+{
+  "name": "brainles-preprocessing",
+  "version": "0.6.9",
+  "summary": "Tool for preprocessing tasks in biomedical imaging, with a focus on (but not limited to) multi-modal brain MRI",
+  "license": "Apache-2.0",
+  "license_expression": null,
+  "home_page": null,
+  "maintainer": "Florian Kofler",
+  "author": "Florian Kofler",
+  "pub_date": 1768760773,
+  "project_urls": {
+    "homepage": null,
+    "repository": "https://github.com/BrainLesion/preprocessing",
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

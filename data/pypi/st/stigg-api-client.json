@@ -1,20 +1,19 @@
 {
   "name": "stigg-api-client",
-  "version": "5.133.0",
+  "version": "5.139.0",
   "summary": null,
   "license": "STIGG SDK LICENSE",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": "Stigg",
-  "author_email": "support@stigg.io",
-  "pub_date": 1768467196,
+  "pub_date": 1768761764,
   "project_urls": {
     "homepage": null,
     "repository": null,
     "github": null
   },
   "has_github_actions": null,
-  "has_gitlab_pipeline": null
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
 }

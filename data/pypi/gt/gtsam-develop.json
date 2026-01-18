@@ -1,13 +1,13 @@
 {
   "name": "gtsam-develop",
-  "version": "4.3a1.dev202601171901",
+  "version": "4.3a1.dev202601181616",
   "summary": "Georgia Tech Smoothing And Mapping library",
   "license": "Simplified BSD license",
   "license_expression": null,
   "home_page": "https://gtsam.org/",
   "maintainer": null,
   "author": "Frank Dellaert et. al.",
-  "pub_date": 1768690481,
+  "pub_date": 1768761183,
   "project_urls": {
     "homepage": "https://gtsam.org/",
     "repository": null,

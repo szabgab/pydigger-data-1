@@ -1,13 +1,13 @@
 {
   "name": "pyphemeris",
-  "version": "0.2.5",
+  "version": "0.2.7",
   "summary": "a command line ephemeris and astrological calculation program. It is essentially documentation for how to use libaditya.",
   "license": null,
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768759855,
+  "pub_date": 1768761558,
   "project_urls": {
     "homepage": null,
     "repository": null,

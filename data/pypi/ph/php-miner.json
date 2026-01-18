@@ -1,0 +1,19 @@
+{
+  "name": "php-miner",
+  "version": "1.0.0",
+  "summary": "Mine and extract complete package lists from Packagist/Composer registry",
+  "license": "MIT",
+  "license_expression": null,
+  "home_page": null,
+  "maintainer": null,
+  "author": null,
+  "pub_date": 1768761722,
+  "project_urls": {
+    "homepage": "https://github.com/oraoraoraaa/Package-List-Miner",
+    "repository": "https://github.com/oraoraoraaa/Package-List-Miner",
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

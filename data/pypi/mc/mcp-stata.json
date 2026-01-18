@@ -1,13 +1,13 @@
 {
   "name": "mcp-stata",
-  "version": "1.13.0",
+  "version": "1.14.0",
   "summary": "A lightweight Model Context Protocol (MCP) server for Stata. Execute commands, inspect data, retrieve stored results (`r()`/`e()`), and view graphs in your chat interface. Built for economists who want to integrate LLM assistance into their Stata workflow. ",
   "license": null,
   "license_expression": "AGPL-3.0-or-later",
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768739429,
+  "pub_date": 1768761877,
   "project_urls": {
     "homepage": "https://github.com/tmonk/mcp-stata",
     "repository": "https://github.com/tmonk/mcp-stata",
