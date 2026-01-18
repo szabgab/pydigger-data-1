@@ -1,13 +1,13 @@
 {
   "name": "birder",
-  "version": "0.3.3",
+  "version": "0.4.0",
   "summary": "An open-source computer vision framework for wildlife image analysis, featuring state-of-the-art models for species classification and detection.",
   "license": null,
   "license_expression": "Apache-2.0",
   "home_page": null,
   "maintainer": null,
   "author": "Ofer Hasson",
-  "pub_date": 1768559652,
+  "pub_date": 1768777449,
   "project_urls": {
     "homepage": "https://gitlab.com/birder/birder",
     "repository": null,

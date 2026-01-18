@@ -1,13 +1,13 @@
 {
   "name": "canvas-chat",
-  "version": "0.1.63",
+  "version": "0.1.64",
   "summary": "A visual, non-linear chat interface where conversations are nodes on an infinite canvas",
   "license": null,
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768752869,
+  "pub_date": 1768776950,
   "project_urls": {
     "homepage": null,
     "repository": null,

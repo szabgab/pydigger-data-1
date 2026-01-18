@@ -1,12 +1,19 @@
 {
   "name": "conductor-py",
-  "version": "1.68.0",
+  "version": "1.70.0",
   "summary": "The official Python library for the conductor API",
   "license": "Apache-2.0",
+  "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": "Conductor <support@conductor.is>",
-  "pub_date": 1767225357
+  "pub_date": 1768777180,
+  "project_urls": {
+    "homepage": "https://github.com/conductor-is/quickbooks-desktop-python",
+    "repository": "https://github.com/conductor-is/quickbooks-desktop-python",
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

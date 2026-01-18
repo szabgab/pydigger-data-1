@@ -1,0 +1,19 @@
+{
+  "name": "omnibase_infra",
+  "version": "0.2.1",
+  "summary": "ONEX Infrastructure - Service integration and database infrastructure tools",
+  "license": "MIT",
+  "license_expression": null,
+  "home_page": null,
+  "maintainer": null,
+  "author": "OmniNode Team",
+  "pub_date": 1768777340,
+  "project_urls": {
+    "homepage": null,
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
+}

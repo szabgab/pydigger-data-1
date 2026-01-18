@@ -1,19 +1,19 @@
 {
   "name": "autotsforecast",
-  "version": "0.3.3",
-  "summary": "Automated multivariate time series forecasting with model selection, backtesting, hierarchical reconciliation, prediction intervals, and interpretability.",
+  "version": "0.3.7",
+  "summary": "Automated time series forecasting with Chronos-2 foundation model (zero-shot, no training required), per-series model selection, and interpretability.",
   "license": null,
   "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": "Weibin Xu <weibinxu86@gmail.com>",
-  "pub_date": 1768295320,
+  "pub_date": 1768777377,
   "project_urls": {
     "homepage": "https://github.com/weibinxu86/autotsforecast",
     "repository": "https://github.com/weibinxu86/autotsforecast",
     "github": null
   },
-  "has_github_actions": false
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

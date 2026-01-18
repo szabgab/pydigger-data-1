@@ -1,19 +1,19 @@
 {
   "name": "sp-graph-layout",
-  "version": "1.1.0",
+  "version": "1.3.0",
   "summary": "A library for visualizing directed graphs.",
   "license": "MIT",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": null,
-  "pub_date": 1768281493,
+  "pub_date": 1768777586,
   "project_urls": {
     "homepage": "https://github.com/CyberZHG/GraphLayout",
     "repository": "https://github.com/CyberZHG/GraphLayout",
     "github": null
   },
-  "has_github_actions": true
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

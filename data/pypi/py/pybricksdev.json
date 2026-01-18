@@ -1,0 +1,19 @@
+{
+  "name": "pybricksdev",
+  "version": "2.3.1",
+  "summary": "Pybricks developer tools",
+  "license": "MIT",
+  "license_expression": null,
+  "home_page": null,
+  "maintainer": "Laurens Valk",
+  "author": "The Pybricks Authors",
+  "pub_date": 1768776887,
+  "project_urls": {
+    "homepage": "https://pybricks.com",
+    "repository": "https://github.com/pybricks/pybricksdev",
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

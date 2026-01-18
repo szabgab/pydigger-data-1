@@ -1,13 +1,13 @@
 {
   "name": "hera-matlab",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "summary": "A Python interface to hera_matlab",
   "license": "MIT",
   "license_expression": null,
   "home_page": "https://github.com/lerdmann1601/HERA-Matlab",
   "maintainer": null,
   "author": "Lukas von Erdmannsdorff",
-  "pub_date": 1768608529,
+  "pub_date": 1768777237,
   "project_urls": {
     "homepage": "https://github.com/lerdmann1601/HERA-Matlab",
     "repository": null,

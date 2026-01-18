@@ -1,17 +1,19 @@
 {
   "name": "seqlogic",
-  "version": "0.51.1",
+  "version": "0.52.0",
   "summary": "Sequential Logic",
   "license": null,
+  "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": null,
-  "pub_date": 1767756728,
+  "pub_date": 1768777205,
   "project_urls": {
     "homepage": null,
     "repository": "https://github.com/cjdrake/seqlogic.git",
     "github": null
-  }
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

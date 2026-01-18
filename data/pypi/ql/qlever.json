@@ -1,20 +1,19 @@
 {
   "name": "qlever",
-  "version": "0.5.42",
+  "version": "0.5.43",
   "summary": "Command-line tool for using the QLever graph database",
   "license": null,
   "license_expression": "Apache-2.0",
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": "Hannah Bast <bast@cs.uni-freiburg.de>",
-  "pub_date": 1768418059,
+  "pub_date": 1768777257,
   "project_urls": {
     "homepage": null,
     "repository": null,
     "github": null
   },
   "has_github_actions": null,
-  "has_gitlab_pipeline": null
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
 }

@@ -1,18 +1,19 @@
 {
   "name": "aiosendspin-mpris",
-  "version": "2.1.0",
+  "version": "2.1.1",
   "summary": "MPRIS integration for aiosendspin",
   "license": "Apache-2.0",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": "Abílio Costa <amfcalt@gmail.com>",
-  "pub_date": 1768178236,
+  "pub_date": 1768776761,
   "project_urls": {
     "homepage": "https://github.com/abmantis/aiosendspin-mpris",
     "repository": null,
     "github": null
-  }
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

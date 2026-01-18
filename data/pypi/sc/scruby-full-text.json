@@ -1,13 +1,13 @@
 {
   "name": "scruby-full-text",
-  "version": "0.2.3",
+  "version": "0.2.5",
   "summary": "Full-text search with Manticore Search.",
   "license": null,
   "license_expression": "MIT OR GPL-3.0-or-later",
   "home_page": null,
   "maintainer": null,
   "author": "kebasyaty",
-  "pub_date": 1768776428,
+  "pub_date": 1768777248,
   "project_urls": {
     "homepage": "https://kebasyaty.github.io/scruby-full-text/",
     "repository": "https://github.com/kebasyaty/scruby-full-text",

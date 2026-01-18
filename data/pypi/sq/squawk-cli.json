@@ -1,17 +1,19 @@
 {
   "name": "squawk-cli",
-  "version": "2.36.0",
+  "version": "2.37.0",
   "summary": "Linter for PostgreSQL migrations",
   "license": "Apache-2.0 OR MIT",
+  "license_expression": null,
   "home_page": "https://squawkhq.com",
   "maintainer": null,
-  "maintainer_email": null,
   "author": "Squawk Team & Contributors",
-  "author_email": null,
-  "pub_date": 1767680535,
+  "pub_date": 1768777326,
   "project_urls": {
     "homepage": "https://squawkhq.com",
     "repository": null,
     "github": null
-  }
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
 }

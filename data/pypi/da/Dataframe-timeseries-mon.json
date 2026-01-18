@@ -1,13 +1,13 @@
 {
   "name": "Dataframe-timeseries-mon",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "summary": "DataFrame ordered-window extraction with diagnostics and an envvar-based monitoring integration layer",
   "license": "MIT",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": "Marcin Kowalczyk",
-  "pub_date": 1768674835,
+  "pub_date": 1768776881,
   "project_urls": {
     "homepage": null,
     "repository": null,

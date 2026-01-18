@@ -1,13 +1,13 @@
 {
   "name": "GenUTCStamp",
-  "version": "1.0.0",
+  "version": "1.0.3",
   "summary": "Dependency-free UTC timestamp string generation helper (YYYY-MM-DDTHH:MM:SSZ).",
   "license": "MIT",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": "Marcin Kowalczyk",
-  "pub_date": 1768689083,
+  "pub_date": 1768777209,
   "project_urls": {
     "homepage": "https://pypi.org/project/GenUTCStamp/",
     "repository": null,
