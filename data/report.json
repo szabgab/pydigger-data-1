@@ -1,5 +1,5 @@
 {
-  "total": 75276,
+  "total": 75278,
   "projects": [
     {
       "name": "cc-python",
@@ -304,82 +304,82 @@
   ],
   "license": {
     "licenses": {
-      "GPL-2.0": 17,
-      "GPL-2.0-only": 42,
-      "AGPL-3": 1290,
-      "BSD-3-Clause-Clear": 13,
-      "LGPL 3.0": 3,
-      "Elastic-2.0": 41,
-      "Mulan PSL v2": 1,
-      "FreeBSD": 3,
-      "BSD-3-clause": 4,
-      "CC BY-NC-SA 4.0": 16,
-      "GPLv2+": 31,
-      "AGPL-3.0-or-later": 167,
-      "AGPL 3.0": 16,
-      "Apache v2.0": 8,
-      "Apache": 107,
-      "GPL License": 22,
-      "GPL version 2": 93,
-      "gpl": 10,
-      "GPLv3+": 65,
-      "Apache License": 20,
-      "Artistic-2.0": 2,
-      "GPL-3.0": 257,
-      "Apache 2": 37,
-      "Apache 2.0": 729,
-      "GPL": 129,
-      "BSD 3-Clause": 67,
-      "ASL": 3,
-      "GNU": 15,
-      "LGPLv3": 69,
-      "BSD (3-clause)": 10,
-      "LGPL-3": 170,
-      "LGPL-3.0-only": 31,
-      "BSD 2-CLAUSE": 2,
-      "GPLv3": 261,
-      "Apache 2.0 license": 1,
-      "Apache 2.0 License": 20,
-      "ISC": 56,
-      "BSD License": 66,
-      "BSD-3": 38,
-      "GNU GPL v3.0": 4,
-      "GPL-2.0-or-later": 146,
-      "MIT License": 700,
-      "AGPL": 35,
-      "GPL 3.0": 6,
-      "BSD-3-Clause": 865,
-      "Apache-2": 16,
-      "Elastic License 2.0": 8,
-      "ELv2": 14,
-      "EUPL-1.2": 43,
-      "AGPL-3.0-only": 107,
-      "MIT OR Apache-2.0": 113,
-      "MIT": 18891,
-      "EUPL 1.1+": 2,
-      "LGPL-2.1-or-later": 23,
-      "GPL-3.0-only": 168,
-      "AFL-3.0": 3,
-      "Apache License 2.0": 813,
-      "BSD-Clause-2": 2,
-      "BSD-2-Clause": 99,
-      "MPL-2.0": 178,
-      "AGPLv3": 28,
-      "EUPL-1.2-or-later": 2,
-      "GPL-3.0-or-later": 652,
-      "Apache-2.0": 4425,
-      "GPL-2+": 2,
-      "GPL-3": 184,
-      "MPL": 5,
       "GPL3": 33,
-      "AGPL-3.0": 162,
-      "MIT license": 82,
+      "AGPLv3": 28,
+      "BSD-3-clause": 4,
+      "GPLv3": 261,
+      "Apache-2": 16,
+      "Elastic-2.0": 41,
+      "EUPL 1.1+": 2,
+      "GPL-2+": 2,
+      "CC BY-NC-SA 4.0": 16,
       "BSD": 238,
+      "GPLv3+": 65,
+      "GPL-3.0-only": 168,
+      "EUPL-1.2-or-later": 2,
+      "MIT License": 700,
+      "Apache 2.0 license": 1,
+      "Apache-2.0": 4425,
+      "Apache-2.0 license": 23,
+      "AGPL-3.0-only": 107,
       "Proprietary": 384,
+      "BSD License": 66,
+      "MIT license": 82,
+      "GPL": 129,
+      "AGPL-3.0": 162,
+      "AGPL": 35,
+      "AGPL-3": 1290,
+      "BSD-3": 38,
+      "BSD 2-CLAUSE": 2,
+      "GNU": 15,
+      "GPL-3": 184,
+      "Apache 2": 37,
+      "MIT": 18892,
+      "Apache License 2.0": 813,
+      "Mulan PSL v2": 1,
+      "gpl": 10,
+      "GPL version 2": 93,
+      "GPL-2.0": 17,
+      "EUPL-1.2": 43,
+      "AFL-3.0": 3,
+      "Apache 2.0 License": 20,
+      "LGPLv3": 69,
+      "GPL 3.0": 6,
+      "Apache License": 20,
+      "LGPL-3": 170,
+      "FreeBSD": 3,
+      "GPLv2+": 31,
+      "GNU GPL v3.0": 4,
+      "LGPL-3.0-only": 31,
+      "Apache 2.0": 729,
+      "BSD 3-Clause": 67,
+      "BSD-3-Clause": 865,
+      "ISC": 56,
+      "BSD-3-Clause-Clear": 13,
+      "GPL-3.0-or-later": 652,
+      "MIT OR Apache-2.0": 113,
+      "ASL": 3,
+      "LGPL 3.0": 3,
+      "AGPL-3.0-or-later": 167,
+      "Artistic-2.0": 2,
+      "BSD-Clause-2": 2,
+      "LGPL-2.1-or-later": 23,
+      "Apache": 107,
+      "GPL-2.0-or-later": 146,
+      "BSD (3-clause)": 10,
+      "Elastic License 2.0": 8,
+      "AGPL 3.0": 16,
+      "ELv2": 14,
+      "MPL-2.0": 178,
+      "GPL-3.0": 257,
+      "GPL License": 22,
+      "Apache v2.0": 8,
       "LGPL-3.0-or-later": 95,
-      "Apache-2.0 license": 23
+      "GPL-2.0-only": 42,
+      "MPL": 5,
+      "BSD-2-Clause": 99
     },
-    "no_license_count": 32741,
+    "no_license_count": 32742,
     "no_license": [
       {
         "name": "cc-python",
@@ -580,6 +580,36 @@
         "pub_date": 1768745134
       },
       {
+        "name": "ucapi-framework",
+        "version": "1.5.0",
+        "summary": "ucapi framework that provides core functionality for building integrations.",
+        "pub_date": 1768744979
+      },
+      {
+        "name": "nanasqlite-server",
+        "version": "1.0.1.dev0",
+        "summary": "A secure QUIC-based RPC server for NanaSQLite",
+        "pub_date": 1768744938
+      },
+      {
+        "name": "direl-ts-tool-kit",
+        "version": "0.10.0",
+        "summary": "A toolbox for time series analysis and visualization.",
+        "pub_date": 1768744770
+      },
+      {
+        "name": "pyflowery",
+        "version": "4.0.1",
+        "summary": "A Python API wrapper for the Flowery API",
+        "pub_date": 1768744738
+      },
+      {
+        "name": "cognee-integration-langgraph",
+        "version": "0.1.7",
+        "summary": "A powerful integration between LangGraph and Cognee providing intelligent knowledge management and retrieval capabilities for AI agents",
+        "pub_date": 1768744677
+      },
+      {
         "name": "dayanara",
         "version": "0.1.3",
         "summary": "A lightweight peer-to-peer networking protocol implementation in Python with bootstrap server support for peer discovery and room-based connections.",
@@ -650,36 +680,6 @@
         "version": "0.1.6",
         "summary": "Bluetti BT",
         "pub_date": 1768743216
-      },
-      {
-        "name": "trajax",
-        "version": "0.1.15",
-        "summary": "A library providing performant NumPy & JAX implementations of an MPPI planner, along with implementation of related algorithms/tools.",
-        "pub_date": 1768743192
-      },
-      {
-        "name": "biweeklybudget",
-        "version": "1.4.0",
-        "summary": "Responsive Flask/SQLAlchemy personal finance app, specifically for biweekly budgeting.",
-        "pub_date": 1768742974
-      },
-      {
-        "name": "db-shifter",
-        "version": "0.1.9",
-        "summary": "A smart tool to sync missing rows between two PostgreSQL databases.",
-        "pub_date": 1768742663
-      },
-      {
-        "name": "prek",
-        "version": "0.2.30",
-        "summary": "Better `pre-commit`, re-engineered in Rust",
-        "pub_date": 1768742568
-      },
-      {
-        "name": "noise-injection",
-        "version": "0.1.0",
-        "summary": "Memory-efficient weight noise injection for LLMs",
-        "pub_date": 1768742544
       }
     ],
     "bad_license_count": 1945,
@@ -1024,6 +1024,18 @@
         "pub_date": 1768745519
       },
       {
+        "name": "contrastive-rl-pytorch",
+        "version": "0.0.25",
+        "summary": "Contrastive RL",
+        "pub_date": 1768744996
+      },
+      {
+        "name": "signalflow-trading",
+        "version": "0.2.2",
+        "summary": "SignalFlow: modular framework for trading signal generation, validation and execution",
+        "pub_date": 1768744839
+      },
+      {
         "name": "ataskman",
         "version": "0.16.0",
         "summary": "Simple project and task manager with CLI and UI.",
@@ -1274,28 +1286,16 @@
         "version": "0.1.0",
         "summary": null,
         "pub_date": 1768723990
-      },
-      {
-        "name": "takopi",
-        "version": "0.21.1",
-        "summary": "Telegram bridge for Codex, Claude Code, and other agent CLIs.",
-        "pub_date": 1768723975
-      },
-      {
-        "name": "hashprep",
-        "version": "0.1.0a4",
-        "summary": "A library for dataset quality checks, preprocessing, and report generation",
-        "pub_date": 1768723101
       }
     ]
   },
   "vcs": {
     "hosts": {
-      "gitlab": 353,
+      "github": 22697,
       "other": 113,
-      "github": 22693
+      "gitlab": 353
     },
-    "no_vcs_count": 47842,
+    "no_vcs_count": 47840,
     "no_vcs": [
       {
         "name": "cc-python",
@@ -1478,6 +1478,18 @@
         "pub_date": 1768745134
       },
       {
+        "name": "ucapi-framework",
+        "version": "1.5.0",
+        "summary": "ucapi framework that provides core functionality for building integrations.",
+        "pub_date": 1768744979
+      },
+      {
+        "name": "matrice-streaming",
+        "version": "0.1.73",
+        "summary": "Common server utilities for Matrice.ai services",
+        "pub_date": 1768744724
+      },
+      {
         "name": "meetliveinfo",
         "version": "1.0.3",
         "summary": "Python client for Splash Meet Manager Live Info Server (HTTP/UDP)",
@@ -1584,18 +1596,6 @@
         "version": "0.1.1",
         "summary": "Hydra TUI for inspecting and overriding Hydra configurations",
         "pub_date": 1768742520
-      },
-      {
-        "name": "yta-math-easings",
-        "version": "0.0.5",
-        "summary": "Youtube Autonomous Math Easings Module.",
-        "pub_date": 1768742463
-      },
-      {
-        "name": "sd-webui-all-in-one",
-        "version": "1.2.14",
-        "summary": "支持部署多个 WebUI 的部署工具",
-        "pub_date": 1768742293
       }
     ],
     "bad_vcs_count": 4275,
@@ -1655,6 +1655,12 @@
         "pub_date": 1768745213
       },
       {
+        "name": "pyflowery",
+        "version": "4.0.1",
+        "summary": "A Python API wrapper for the Flowery API",
+        "pub_date": 1768744738
+      },
+      {
         "name": "eaheog",
         "version": "0.2.9",
         "summary": "EOG-HPO Client SDK for intelligent hyperparameter recommendations",
@@ -1707,12 +1713,6 @@
         "version": "2026.1.18.48",
         "summary": "The Software and Systems Engineers' Typewriter",
         "pub_date": 1768739832
-      },
-      {
-        "name": "pyflowery",
-        "version": "4.0.0",
-        "summary": "A Python API wrapper for the Flowery API",
-        "pub_date": 1768739658
       },
       {
         "name": "Graphinate",
@@ -1901,7 +1901,7 @@
         "pub_date": 1768716257
       }
     ],
-    "github_count": 22693,
+    "github_count": 22697,
     "github_projects": [
       {
         "name": "SwapLayer",
@@ -2219,6 +2219,12 @@
         "pub_date": 1768745308
       },
       {
+        "name": "direl-ts-tool-kit",
+        "version": "0.10.0",
+        "summary": "A toolbox for time series analysis and visualization.",
+        "pub_date": 1768744770
+      },
+      {
         "name": "pylibvirt",
         "version": "0.0.12",
         "summary": "Python package to orchestrate libvirt API from yaml declaration file",
@@ -2499,12 +2505,6 @@
         "version": "1.1.0",
         "summary": "Get multi-region details from AWS Organizations accounts.",
         "pub_date": 1768463187
-      },
-      {
-        "name": "todo-cli-nl",
-        "version": "0.1.0",
-        "summary": "A command-line todo list application with natural language input",
-        "pub_date": 1768462443
       }
     ],
     "no_github_actions_count": 2736,
@@ -2598,6 +2598,18 @@
         "version": "2.5.1",
         "summary": "Production-ready headless client for ComfyUI with AI-powered prompt intelligence, video generation, and modular architecture",
         "pub_date": 1768745136
+      },
+      {
+        "name": "agent-skill",
+        "version": "1.0.2",
+        "summary": "CLI and MCP Server for managing AI agent skills from SkillMaster",
+        "pub_date": 1768744820
+      },
+      {
+        "name": "syntax-parser-prototype",
+        "version": "3.1a4",
+        "summary": "prototype of a sytaxparser",
+        "pub_date": 1768744815
       },
       {
         "name": "exec-sandbox",
@@ -2796,21 +2808,9 @@
         "version": "0.2.2",
         "summary": "Math functions that almost work",
         "pub_date": 1768740488
-      },
-      {
-        "name": "leap-model-parser",
-        "version": "0.1.243.dev1",
-        "summary": null,
-        "pub_date": 1768740424
-      },
-      {
-        "name": "refua",
-        "version": "0.0.1",
-        "summary": "Unified drug discovery ML toolkit",
-        "pub_date": 1768740192
       }
     ],
-    "has_github_actions_count": 4521,
+    "has_github_actions_count": 4527,
     "has_github_actions": [
       {
         "name": "scadm",
@@ -3035,6 +3035,54 @@
         "pub_date": 1768745121
       },
       {
+        "name": "contrastive-rl-pytorch",
+        "version": "0.0.25",
+        "summary": "Contrastive RL",
+        "pub_date": 1768744996
+      },
+      {
+        "name": "nanasqlite-server",
+        "version": "1.0.1.dev0",
+        "summary": "A secure QUIC-based RPC server for NanaSQLite",
+        "pub_date": 1768744938
+      },
+      {
+        "name": "signalflow-trading",
+        "version": "0.2.2",
+        "summary": "SignalFlow: modular framework for trading signal generation, validation and execution",
+        "pub_date": 1768744839
+      },
+      {
+        "name": "multi-llm-orchestrator",
+        "version": "0.9.0",
+        "summary": "Unified interface for Russian LLMs with intelligent routing and fallback",
+        "pub_date": 1768744832
+      },
+      {
+        "name": "omymodels",
+        "version": "1.0.0",
+        "summary": "O! My Models (omymodels) is a library to generate Python Models for SQLAlchemy (ORM & Core), SQLModel, GinoORM, Pydantic, Pydal tables & Python Dataclasses from SQL DDL. And convert one models to another.",
+        "pub_date": 1768744768
+      },
+      {
+        "name": "readwise-plus",
+        "version": "0.1.1",
+        "summary": "Comprehensive Python SDK for Readwise with high-level workflow abstractions. Supports V2 (highlights/books) and V3 (Reader) APIs with managers, workflows, and CLI.",
+        "pub_date": 1768744758
+      },
+      {
+        "name": "export_to_obsidian",
+        "version": "0.3.25.2",
+        "summary": "A tool to export all you need to obsidian",
+        "pub_date": 1768744710
+      },
+      {
+        "name": "cognee-integration-langgraph",
+        "version": "0.1.7",
+        "summary": "A powerful integration between LangGraph and Cognee providing intelligent knowledge management and retrieval capabilities for AI agents",
+        "pub_date": 1768744677
+      },
+      {
         "name": "poetry",
         "version": "2.3.0",
         "summary": "Python dependency management and packaging made easy.",
@@ -3063,57 +3111,9 @@
         "version": "1.3.0",
         "summary": "Convert between CBOR, JSON, MessagePack, TOML, and YAML",
         "pub_date": 1768743731
-      },
-      {
-        "name": "hfortix",
-        "version": "0.5.103",
-        "summary": "Python SDK for Fortinet products (FortiOS, FortiManager, FortiAnalyzer)",
-        "pub_date": 1768743724
-      },
-      {
-        "name": "hfortix-fortios",
-        "version": "0.5.103",
-        "summary": "FortiOS SDK - Part of HFortix",
-        "pub_date": 1768743711
-      },
-      {
-        "name": "hfortix-core",
-        "version": "0.5.103",
-        "summary": "Core foundation for HFortix - Fortinet SDK",
-        "pub_date": 1768743697
-      },
-      {
-        "name": "markmap-export",
-        "version": "0.2.1",
-        "summary": "Export Markmap mind maps to high-resolution PNG images",
-        "pub_date": 1768743693
-      },
-      {
-        "name": "yanga",
-        "version": "2.27.1",
-        "summary": "Yet another ninja generator to build C/CPP projects.",
-        "pub_date": 1768743692
-      },
-      {
-        "name": "uniface",
-        "version": "2.2.1",
-        "summary": "UniFace: A Comprehensive Library for Face Detection, Recognition, Landmark Analysis, Face Parsing, Gaze Estimation, Age, and Gender Detection",
-        "pub_date": 1768743651
-      },
-      {
-        "name": "spforge",
-        "version": "0.8.0",
-        "summary": "A flexible framework for generating features, ratings, and building machine learning or other models for training and inference on sports data.",
-        "pub_date": 1768743628
-      },
-      {
-        "name": "boring-aicoding",
-        "version": "15.0.0",
-        "summary": "Boring: An AI-powered development support tool for autonomous reasoning, planning, and verification. Optimized for uv and agentic workflows.",
-        "pub_date": 1768743587
       }
     ],
-    "no_dependabot_count": 2384,
+    "no_dependabot_count": 2389,
     "no_dependabot": [
       {
         "name": "SwapLayer",
@@ -3374,49 +3374,49 @@
         "pub_date": 1768745136
       },
       {
-        "name": "exec-sandbox",
-        "version": "0.6.1",
-        "summary": "Secure code execution in microVMs with QEMU",
-        "pub_date": 1768743882
+        "name": "contrastive-rl-pytorch",
+        "version": "0.0.25",
+        "summary": "Contrastive RL",
+        "pub_date": 1768744996
       },
       {
-        "name": "familiar-cli",
-        "version": "0.0.3",
-        "summary": "compose and invoke ai agent prompts from reusable templates",
-        "pub_date": 1768743878
+        "name": "signalflow-trading",
+        "version": "0.2.2",
+        "summary": "SignalFlow: modular framework for trading signal generation, validation and execution",
+        "pub_date": 1768744839
       },
       {
-        "name": "dialog-yml",
-        "version": "0.1.3",
-        "summary": "A Python library that enables building aiogram-dialog applications using YAML configuration files",
-        "pub_date": 1768743801
+        "name": "multi-llm-orchestrator",
+        "version": "0.9.0",
+        "summary": "Unified interface for Russian LLMs with intelligent routing and fallback",
+        "pub_date": 1768744832
       },
       {
-        "name": "anam-mcp",
-        "version": "0.1.7",
-        "summary": "Official Anam AI MCP server for managing AI personas",
-        "pub_date": 1768743798
+        "name": "agent-skill",
+        "version": "1.0.2",
+        "summary": "CLI and MCP Server for managing AI agent skills from SkillMaster",
+        "pub_date": 1768744820
       },
       {
-        "name": "python-package-downloader",
-        "version": "1.3.0",
-        "summary": "A CLI application for easily downloading Python packages",
-        "pub_date": 1768743782
+        "name": "syntax-parser-prototype",
+        "version": "3.1a4",
+        "summary": "prototype of a sytaxparser",
+        "pub_date": 1768744815
       },
       {
-        "name": "remarshal",
-        "version": "1.3.0",
-        "summary": "Convert between CBOR, JSON, MessagePack, TOML, and YAML",
-        "pub_date": 1768743731
+        "name": "omymodels",
+        "version": "1.0.0",
+        "summary": "O! My Models (omymodels) is a library to generate Python Models for SQLAlchemy (ORM & Core), SQLModel, GinoORM, Pydantic, Pydal tables & Python Dataclasses from SQL DDL. And convert one models to another.",
+        "pub_date": 1768744768
       },
       {
-        "name": "markmap-export",
-        "version": "0.2.1",
-        "summary": "Export Markmap mind maps to high-resolution PNG images",
-        "pub_date": 1768743693
+        "name": "readwise-plus",
+        "version": "0.1.1",
+        "summary": "Comprehensive Python SDK for Readwise with high-level workflow abstractions. Supports V2 (highlights/books) and V3 (Reader) APIs with managers, workflows, and CLI.",
+        "pub_date": 1768744758
       }
     ],
-    "has_dependabot_count": 286,
+    "has_dependabot_count": 287,
     "has_dependabot": [
       {
         "name": "starlette-authlib",
@@ -3471,6 +3471,12 @@
         "version": "0.0.1",
         "summary": "CLI to manipulate and build on top of the Arazzo Specification",
         "pub_date": 1768745121
+      },
+      {
+        "name": "nanasqlite-server",
+        "version": "1.0.1.dev0",
+        "summary": "A secure QUIC-based RPC server for NanaSQLite",
+        "pub_date": 1768744938
       },
       {
         "name": "poetry",
@@ -3711,12 +3717,6 @@
         "version": "0.4.1.dev202601180346",
         "summary": "Multi-backend recommender systems with Keras 3.",
         "pub_date": 1768707977
-      },
-      {
-        "name": "kececinumbers",
-        "version": "0.8.9",
-        "summary": "Keçeci Numbers: An Exploration of a Dynamic Sequence Across Diverse Number Sets",
-        "pub_date": 1768707777
       }
     ],
     "has_gitlab_pipeline_count": 36,
@@ -3938,7 +3938,7 @@
         "pub_date": 1768379007
       }
     ],
-    "no_gitlab_pipeline_count": 32,
+    "no_gitlab_pipeline_count": 33,
     "no_gitlab_pipeline": [
       {
         "name": "py-docker-admin",
@@ -3951,6 +3951,12 @@
         "version": "0.2.0",
         "summary": "Smooth color maps using Oklch color space for Plotly and matplotlib.",
         "pub_date": 1768745308
+      },
+      {
+        "name": "direl-ts-tool-kit",
+        "version": "0.10.0",
+        "summary": "A toolbox for time series analysis and visualization.",
+        "pub_date": 1768744770
       },
       {
         "name": "xync-bot",

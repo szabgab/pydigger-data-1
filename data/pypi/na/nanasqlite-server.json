@@ -1,0 +1,19 @@
+{
+  "name": "nanasqlite-server",
+  "version": "1.0.1.dev0",
+  "summary": "A secure QUIC-based RPC server for NanaSQLite",
+  "license": null,
+  "license_expression": null,
+  "home_page": null,
+  "maintainer": null,
+  "author": null,
+  "pub_date": 1768744938,
+  "project_urls": {
+    "homepage": "https://github.com/disnana/nanasqlite-server",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": true
+}

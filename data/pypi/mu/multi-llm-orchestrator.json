@@ -1,18 +1,19 @@
 {
   "name": "multi-llm-orchestrator",
-  "version": "0.8.1",
+  "version": "0.9.0",
   "summary": "Unified interface for Russian LLMs with intelligent routing and fallback",
   "license": "MIT",
   "license_expression": null,
-  "home_page": "https://github.com/MikhailMalorod/Multi-LLM-Orchestrator",
+  "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": "Mikhail Malorod",
-  "author_email": "MikhailMalorod@users.noreply.github.com",
-  "pub_date": 1767984461,
+  "pub_date": 1768744832,
   "project_urls": {
     "homepage": "https://github.com/MikhailMalorod/Multi-LLM-Orchestrator",
     "repository": "https://github.com/MikhailMalorod/Multi-LLM-Orchestrator",
     "github": null
-  }
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

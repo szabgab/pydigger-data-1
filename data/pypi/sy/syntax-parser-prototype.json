@@ -1,18 +1,19 @@
 {
   "name": "syntax-parser-prototype",
-  "version": "3.1a3",
+  "version": "3.1a4",
   "summary": "prototype of a sytaxparser",
   "license": "MIT License",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": "\"Adrian F. Hoefflin\" <srccircumflex@outlook.com>",
-  "pub_date": 1768147219,
+  "pub_date": 1768744815,
   "project_urls": {
     "homepage": "https://github.com/srccircumflex/syntax-parser-prototype",
     "repository": null,
     "github": null
-  }
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

@@ -1,13 +1,13 @@
 {
   "name": "pyflowery",
-  "version": "4.0.0",
+  "version": "4.0.1",
   "summary": "A Python API wrapper for the Flowery API",
   "license": null,
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768739658,
+  "pub_date": 1768744738,
   "project_urls": {
     "homepage": "https://c.csw.im/cswimr/PyFlowery",
     "repository": null,

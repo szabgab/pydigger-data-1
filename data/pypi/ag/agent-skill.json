@@ -1,13 +1,13 @@
 {
   "name": "agent-skill",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "summary": "CLI and MCP Server for managing AI agent skills from SkillMaster",
   "license": null,
   "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768661220,
+  "pub_date": 1768744820,
   "project_urls": {
     "homepage": "https://skillmaster.cc/cli",
     "repository": "https://github.com/davidyangcool/agent-skill",

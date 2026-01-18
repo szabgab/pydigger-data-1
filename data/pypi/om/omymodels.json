@@ -1,0 +1,19 @@
+{
+  "name": "omymodels",
+  "version": "1.0.0",
+  "summary": "O! My Models (omymodels) is a library to generate Python Models for SQLAlchemy (ORM & Core), SQLModel, GinoORM, Pydantic, Pydal tables & Python Dataclasses from SQL DDL. And convert one models to another.",
+  "license": "MIT",
+  "license_expression": null,
+  "home_page": null,
+  "maintainer": null,
+  "author": "Iuliia Volkova",
+  "pub_date": 1768744768,
+  "project_urls": {
+    "homepage": "https://github.com/xnuinside/omymodels",
+    "repository": "https://github.com/xnuinside/omymodels",
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}
