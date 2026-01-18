@@ -1,12 +1,19 @@
 {
   "name": "esbmc_ai",
-  "version": "0.5.2.dev11",
+  "version": "0.5.2.dev12",
   "summary": "LLM driven development and automatic repair kit.",
   "license": null,
+  "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": "Yiannis Charalambous <yiannis128@hotmail.com>",
-  "pub_date": 1767568307
+  "pub_date": 1768777912,
+  "project_urls": {
+    "homepage": "https://github.com/esbmc/esbmc-ai",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

@@ -1,13 +1,13 @@
 {
   "name": "agr",
-  "version": "0.5.3",
+  "version": "0.5.4",
   "summary": "Agent Resources - A package and project manager for AI agents.",
   "license": null,
   "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768775571,
+  "pub_date": 1768777746,
   "project_urls": {
     "homepage": null,
     "repository": null,

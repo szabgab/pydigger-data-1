@@ -1,0 +1,19 @@
+{
+  "name": "strands-ccxt",
+  "version": "0.1.0",
+  "summary": "Universal CCXT tool for Strands Agents - cryptocurrency exchange integration",
+  "license": "Apache-2.0",
+  "license_expression": null,
+  "home_page": null,
+  "maintainer": null,
+  "author": null,
+  "pub_date": 1768777911,
+  "project_urls": {
+    "homepage": "https://github.com/mertozbas/strands-ccxt",
+    "repository": "https://github.com/mertozbas/strands-ccxt",
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

@@ -1,13 +1,13 @@
 {
   "name": "genetics-viz",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "summary": "A web-based visualization tool for genetics cohort data",
   "license": null,
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": "Freddy Cliquet",
-  "pub_date": 1768728572,
+  "pub_date": 1768777839,
   "project_urls": {
     "homepage": "https://github.com/bourgeron-lab/genetics-viz",
     "repository": "https://github.com/bourgeron-lab/genetics-viz",

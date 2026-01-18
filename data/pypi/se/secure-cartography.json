@@ -1,13 +1,13 @@
 {
   "name": "secure-cartography",
-  "version": "2.0.8",
+  "version": "2.0.9",
   "summary": "SSH & SNMP-Based Network Discovery and Topology Mapping",
   "license": "GPL-3.0",
   "license_expression": null,
   "home_page": "https://github.com/scottpeterman/secure_cartography",
   "maintainer": null,
   "author": "Scott Peterman",
-  "pub_date": 1768715124,
+  "pub_date": 1768778639,
   "project_urls": {
     "homepage": "https://github.com/scottpeterman/secure_cartography",
     "repository": null,

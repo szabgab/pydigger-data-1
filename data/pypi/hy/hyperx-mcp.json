@@ -1,0 +1,19 @@
+{
+  "name": "hyperx-mcp",
+  "version": "0.1.2",
+  "summary": "MCP server for HyperX - connect Claude to your knowledge graph",
+  "license": null,
+  "license_expression": "MIT",
+  "home_page": null,
+  "maintainer": null,
+  "author": null,
+  "pub_date": 1768778278,
+  "project_urls": {
+    "homepage": "https://hyperxdb.dev",
+    "repository": "https://github.com/hyperxdb/hyperx",
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

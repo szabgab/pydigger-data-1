@@ -1,0 +1,19 @@
+{
+  "name": "gum-jsx",
+  "version": "0.4",
+  "summary": "Python wrapper for gum.jsx, a language for creating vector graphics",
+  "license": "MIT",
+  "license_expression": null,
+  "home_page": null,
+  "maintainer": null,
+  "author": "Douglas Hanley",
+  "pub_date": 1768778433,
+  "project_urls": {
+    "homepage": "https://github.com/CompendiumLabs/gum.py",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

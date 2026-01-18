@@ -1,13 +1,13 @@
 {
   "name": "dialoghelper",
-  "version": "0.1.11",
+  "version": "0.1.12",
   "summary": "Helper functions for solveit dialogs",
   "license": "Apache Software License 2.0",
   "license_expression": null,
   "home_page": "https://github.com/AnswerDotAI/dialoghelper",
   "maintainer": null,
   "author": "Jeremy Howard",
-  "pub_date": 1768773766,
+  "pub_date": 1768778058,
   "project_urls": {
     "homepage": "https://github.com/AnswerDotAI/dialoghelper",
     "repository": null,

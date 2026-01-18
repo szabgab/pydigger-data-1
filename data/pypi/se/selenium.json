@@ -1,12 +1,19 @@
 {
   "name": "selenium",
-  "version": "4.39.0",
+  "version": "4.40.0",
   "summary": "Official Python bindings for Selenium WebDriver",
   "license": "Apache-2.0",
+  "license_expression": null,
   "home_page": "https://www.selenium.dev",
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": null,
-  "pub_date": 1765062753
+  "pub_date": 1768777949,
+  "project_urls": {
+    "homepage": "https://www.selenium.dev",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
 }

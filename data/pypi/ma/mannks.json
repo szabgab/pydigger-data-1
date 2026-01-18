@@ -1,13 +1,13 @@
 {
   "name": "mannks",
-  "version": "0.4.0",
+  "version": "0.4.1",
   "summary": "Non-parametric trend analysis for unequally spaced time series with censored data",
   "license": "MIT",
   "license_expression": null,
   "home_page": "https://github.com/LukeAFullard/MannKS",
   "maintainer": null,
   "author": "Luke Fullard",
-  "pub_date": 1768729802,
+  "pub_date": 1768778749,
   "project_urls": {
     "homepage": "https://github.com/LukeAFullard/MannKS",
     "repository": "https://github.com/LukeAFullard/MannKS",

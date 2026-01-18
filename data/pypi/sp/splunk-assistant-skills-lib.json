@@ -1,12 +1,19 @@
 {
   "name": "splunk-assistant-skills-lib",
-  "version": "0.2.2",
+  "version": "1.0.0",
   "summary": "Shared library for Splunk Assistant Skills - HTTP client, configuration management, error handling, and utilities for Splunk REST API automation",
   "license": null,
+  "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": "Jason Krueger <grandcamel@gmail.com>",
-  "pub_date": 1767153962
+  "pub_date": 1768778305,
+  "project_urls": {
+    "homepage": "https://github.com/grandcamel/splunk-assistant-skills-lib",
+    "repository": "https://github.com/grandcamel/splunk-assistant-skills-lib",
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": true
 }
