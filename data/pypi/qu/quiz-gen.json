@@ -1,13 +1,13 @@
 {
   "name": "quiz-gen",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "summary": "AI-powered quiz generator for regulatory, certification, and educational documentation",
   "license": null,
   "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768756649,
+  "pub_date": 1768767659,
   "project_urls": {
     "homepage": null,
     "repository": "https://github.com/yauheniya-ai/quiz-gen",

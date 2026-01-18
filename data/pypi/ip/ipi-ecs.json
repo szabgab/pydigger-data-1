@@ -1,18 +1,19 @@
 {
   "name": "ipi-ecs",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "summary": "IPI EUVL experiment control system",
   "license": "MIT",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": "Alp Doganer <doganer2@illinois.edu>",
   "author": "Illinois Plasma Institute",
-  "author_email": "Alp Doganer <doganer2@illinois.edu>",
-  "pub_date": 1768158066,
+  "pub_date": 1768767909,
   "project_urls": {
     "homepage": null,
     "repository": "https://github.com/IPI-EUVL/ecs.git",
     "github": null
-  }
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

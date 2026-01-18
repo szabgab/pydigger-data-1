@@ -1,0 +1,19 @@
+{
+  "name": "pyrbd",
+  "version": "0.4.2",
+  "summary": "Package for creating simple reliability block diagrams (RBDs) using LaTeX and TikZ.",
+  "license": null,
+  "license_expression": "MIT",
+  "home_page": null,
+  "maintainer": null,
+  "author": null,
+  "pub_date": 1768767331,
+  "project_urls": {
+    "homepage": null,
+    "repository": "https://github.com/hghugdal/pyrbd",
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

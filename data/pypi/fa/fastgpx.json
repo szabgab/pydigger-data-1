@@ -1,12 +1,19 @@
 {
   "name": "fastgpx",
-  "version": "0.6.2",
+  "version": "0.6.3",
   "summary": "An experimental Python library for parsing GPX files fast.",
   "license": null,
+  "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": "Thomas Thomassen",
-  "author_email": null,
-  "pub_date": 1764766145
+  "pub_date": 1768767613,
+  "project_urls": {
+    "homepage": "https://github.com/thomthom/fastgpx",
+    "repository": "https://github.com/thomthom/fastgpx.git",
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

@@ -1,13 +1,13 @@
 {
   "name": "pyauto-desktop",
-  "version": "0.4.0",
+  "version": "0.4.1",
   "summary": "A desktop automation tool for image recognition.",
   "license": null,
   "license_expression": null,
   "home_page": "https://github.com/Omar-F-Rashed/pyauto-desktop",
   "maintainer": null,
   "author": "Omar Rashed",
-  "pub_date": 1768766714,
+  "pub_date": 1768767526,
   "project_urls": {
     "homepage": "https://github.com/Omar-F-Rashed/pyauto-desktop",
     "repository": null,

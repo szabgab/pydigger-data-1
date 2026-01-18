@@ -1,13 +1,13 @@
 {
   "name": "gittwig",
-  "version": "0.1.0",
+  "version": "0.2.1",
   "summary": "A terminal TUI application for managing Git branches",
   "license": null,
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": "Rhet Turnbull",
-  "pub_date": 1768711983,
+  "pub_date": 1768767883,
   "project_urls": {
     "homepage": null,
     "repository": null,

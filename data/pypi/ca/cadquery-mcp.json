@@ -1,0 +1,19 @@
+{
+  "name": "cadquery-mcp",
+  "version": "0.1.0",
+  "summary": "MCP (Model Context Protocol) server for CadQuery - enables AI assistants to create 3D CAD models",
+  "license": "Apache-2.0",
+  "license_expression": null,
+  "home_page": null,
+  "maintainer": null,
+  "author": "CadQuery Development Team",
+  "pub_date": 1768767146,
+  "project_urls": {
+    "homepage": "https://github.com/CadQuery/cadquery-contrib",
+    "repository": "https://github.com/CadQuery/cadquery-contrib",
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

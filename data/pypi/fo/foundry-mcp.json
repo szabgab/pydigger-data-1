@@ -1,13 +1,13 @@
 {
   "name": "foundry-mcp",
-  "version": "0.8.25",
+  "version": "0.8.26",
   "summary": "MCP server for spec-driven development management",
   "license": null,
   "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
   "author": "Tyler Burleigh",
-  "pub_date": 1768746785,
+  "pub_date": 1768767915,
   "project_urls": {
     "homepage": "https://github.com/tylerburleigh/foundry-mcp",
     "repository": "https://github.com/tylerburleigh/foundry-mcp",

@@ -1,13 +1,13 @@
 {
   "name": "compose-farm",
-  "version": "1.18.0",
+  "version": "1.18.2",
   "summary": "Compose Farm - run docker compose commands across multiple hosts",
   "license": null,
   "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768691594,
+  "pub_date": 1768767906,
   "project_urls": {
     "homepage": "https://github.com/basnijholt/compose-farm",
     "repository": "https://github.com/basnijholt/compose-farm",

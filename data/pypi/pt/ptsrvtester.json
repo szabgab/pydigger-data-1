@@ -1,0 +1,19 @@
+{
+  "name": "ptsrvtester",
+  "version": "1.0.0",
+  "summary": "Application server penetration testing tool (Penterep tool)",
+  "license": "GPLv3+",
+  "license_expression": null,
+  "home_page": "https://www.penterep.com/",
+  "maintainer": null,
+  "author": "Penterep",
+  "pub_date": 1768767924,
+  "project_urls": {
+    "homepage": "https://www.penterep.com/",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
+}

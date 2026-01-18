@@ -1,13 +1,13 @@
 {
   "name": "kicad-tools",
-  "version": "0.10.1",
+  "version": "0.10.2",
   "summary": "Standalone Python tools for parsing and manipulating KiCad schematic and PCB files",
   "license": null,
   "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
   "author": "RJ Walters",
-  "pub_date": 1768681076,
+  "pub_date": 1768767517,
   "project_urls": {
     "homepage": "https://github.com/rjwalters/kicad-tools",
     "repository": "https://github.com/rjwalters/kicad-tools",
