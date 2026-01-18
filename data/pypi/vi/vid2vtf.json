@@ -1,19 +1,19 @@
 {
   "name": "vid2vtf",
-  "version": "1.0.4",
+  "version": "1.0.5",
   "summary": "Convert Videos into Animated VTF's (Valve Texture Format)",
   "license": null,
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": "theredenemy",
-  "author_email": null,
-  "pub_date": 1768261358,
+  "pub_date": 1768724426,
   "project_urls": {
     "homepage": null,
     "repository": "https://github.com/theredenemy/vid2vtf.git",
     "github": null
   },
-  "has_github_actions": false
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

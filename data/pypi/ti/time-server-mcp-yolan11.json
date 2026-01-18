@@ -1,0 +1,19 @@
+{
+  "name": "time-server-mcp-yolan11",
+  "version": "0.1.0",
+  "summary": "A simple MCP server that provides current time functionality",
+  "license": null,
+  "license_expression": null,
+  "home_page": null,
+  "maintainer": null,
+  "author": "Your Name",
+  "pub_date": 1768723575,
+  "project_urls": {
+    "homepage": null,
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
+}

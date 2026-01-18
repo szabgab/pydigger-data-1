@@ -1,12 +1,19 @@
 {
   "name": "redmine-mcp-server",
-  "version": "0.9.1",
+  "version": "0.10.0",
   "summary": "Production-ready MCP server for Redmine with security, pagination, and enterprise features",
   "license": "MIT",
+  "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": "Kevin Tan <jingzheng.tan@gmail.com>",
   "author": null,
-  "author_email": "Kevin Tan <jingzheng.tan@gmail.com>",
-  "pub_date": 1767526453
+  "pub_date": 1768723885,
+  "project_urls": {
+    "homepage": "https://github.com/jztan/redmine-mcp-server",
+    "repository": "https://github.com/jztan/redmine-mcp-server.git",
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

@@ -1,20 +1,19 @@
 {
   "name": "hpyhex",
-  "version": "0.2.0",
+  "version": "0.2.0.1",
   "summary": "Simplified implementations of the HappyHex game components and hexagonal system in Python.",
   "license": null,
   "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": "William Wu <williamwutq@gmail.com>",
-  "pub_date": 1768542287,
+  "pub_date": 1768722705,
   "project_urls": {
     "homepage": null,
     "repository": null,
     "github": null
   },
   "has_github_actions": null,
-  "has_gitlab_pipeline": null
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
 }

@@ -1,13 +1,13 @@
 {
   "name": "gitfluff",
-  "version": "0.7.1",
+  "version": "0.8.0",
   "summary": "Commit message linter and formatter",
   "license": "MIT",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768636556,
+  "pub_date": 1768722929,
   "project_urls": {
     "homepage": "https://github.com/Goldziher/gitfluff",
     "repository": "https://github.com/Goldziher/gitfluff.git",

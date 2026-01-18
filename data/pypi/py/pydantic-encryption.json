@@ -1,12 +1,19 @@
 {
   "name": "pydantic-encryption",
-  "version": "0.1.3",
+  "version": "0.2.0",
   "summary": "Encryption and Hashing Models for Pydantic",
   "license": null,
+  "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": "Julien Kmec",
-  "author_email": "me@julien.dev",
-  "pub_date": 1767312783
+  "pub_date": 1768724697,
+  "project_urls": {
+    "homepage": null,
+    "repository": "https://github.com/julien777z/pydantic-encryption",
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

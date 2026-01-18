@@ -1,12 +1,19 @@
 {
   "name": "undatum",
-  "version": "1.0.17",
+  "version": "1.1.0",
   "summary": "A powerful command-line tool for data processing and analysis",
   "license": "MIT",
+  "license_expression": null,
   "home_page": "https://github.com/datacoon/undatum/",
   "maintainer": null,
-  "maintainer_email": null,
   "author": "Ivan Begtin",
-  "author_email": "Ivan Begtin <ivan@begtin.tech>",
-  "pub_date": 1765543459
+  "pub_date": 1768724325,
+  "project_urls": {
+    "homepage": "https://github.com/datacoon/undatum/",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

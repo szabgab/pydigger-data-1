@@ -1,13 +1,13 @@
 {
   "name": "db2model",
-  "version": "0.1.3",
+  "version": "0.1.4",
   "summary": "Generate typed models from your database for Python, Go, and TypeScript.",
   "license": null,
   "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768705681,
+  "pub_date": 1768723693,
   "project_urls": {
     "homepage": "https://github.com/AlixPa/db2model",
     "repository": null,

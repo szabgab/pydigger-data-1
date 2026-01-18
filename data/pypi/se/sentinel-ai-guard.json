@@ -1,0 +1,19 @@
+{
+  "name": "sentinel-ai-guard",
+  "version": "1.0.0",
+  "summary": "Lightweight middleware to prevent semantic hijacking in AI agents",
+  "license": "MIT",
+  "license_expression": null,
+  "home_page": null,
+  "maintainer": null,
+  "author": "Sentinel-AI Contributors",
+  "pub_date": 1768724244,
+  "project_urls": {
+    "homepage": "https://github.com/yourusername/sentinel-ai",
+    "repository": "https://github.com/yourusername/sentinel-ai",
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

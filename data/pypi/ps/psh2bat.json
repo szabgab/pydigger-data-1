@@ -1,13 +1,13 @@
 {
   "name": "psh2bat",
-  "version": "0.0.1",
+  "version": "0.0.3",
   "summary": "将 PowerShell 脚本嵌入 Bat 脚本的工具。",
   "license": null,
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": "licyk",
-  "pub_date": 1768700841,
+  "pub_date": 1768723259,
   "project_urls": {
     "homepage": null,
     "repository": null,

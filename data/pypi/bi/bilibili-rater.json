@@ -1,0 +1,19 @@
+{
+  "name": "bilibili-rater",
+  "version": "0.1.0.dev2",
+  "summary": "为在Bilibili上的影视资源自动获取imdb评分",
+  "license": "GPLv3",
+  "license_expression": null,
+  "home_page": null,
+  "maintainer": null,
+  "author": null,
+  "pub_date": 1768722737,
+  "project_urls": {
+    "homepage": "https://github.com/NearlyHeadlessJack/bilibili-rater",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

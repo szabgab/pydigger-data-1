@@ -1,13 +1,13 @@
 {
   "name": "satharmony",
-  "version": "0.1.6",
+  "version": "0.1.7",
   "summary": "Sensor emulation and harmonization for Earth Observation (Sentinel-2 → Landsat MSS).",
   "license": "MIT",
   "license_expression": null,
   "home_page": "https://github.com/IPL-UV/satharmony",
   "maintainer": null,
   "author": "Julio Contreras",
-  "pub_date": 1768688049,
+  "pub_date": 1768723912,
   "project_urls": {
     "homepage": "https://github.com/IPL-UV/satharmony",
     "repository": "https://github.com/IPL-UV/satharmony",

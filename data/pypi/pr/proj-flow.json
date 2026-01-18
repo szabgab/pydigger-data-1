@@ -1,18 +1,19 @@
 {
   "name": "proj-flow",
-  "version": "0.18.0",
+  "version": "0.19.0",
   "summary": "C++ project maintenance, automated",
   "license": null,
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": "Marcin Zdun <marcin.zdun@gmail.com>",
-  "pub_date": 1768136545,
+  "pub_date": 1768723220,
   "project_urls": {
     "homepage": "https://pypi.org/project/proj-flow/",
     "repository": null,
     "github": null
-  }
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
 }

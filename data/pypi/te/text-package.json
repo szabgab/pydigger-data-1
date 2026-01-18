@@ -1,0 +1,19 @@
+{
+  "name": "text-package",
+  "version": "0.1.0",
+  "summary": "A basic text utilities package",
+  "license": null,
+  "license_expression": null,
+  "home_page": "https://github.com/asahu10m/python_package",
+  "maintainer": null,
+  "author": "Ashutosh Raj",
+  "pub_date": 1768723937,
+  "project_urls": {
+    "homepage": "https://github.com/asahu10m/python_package",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

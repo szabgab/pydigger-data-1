@@ -1,0 +1,19 @@
+{
+  "name": "fastapi-admin-sdk",
+  "version": "0.1.0",
+  "summary": "A FastAPI admin SDK for building admin interfaces with resource management, permissions, and CRUD operations",
+  "license": "MIT",
+  "license_expression": null,
+  "home_page": null,
+  "maintainer": null,
+  "author": null,
+  "pub_date": 1768723659,
+  "project_urls": {
+    "homepage": "https://github.com/yourusername/fastapi-admin-sdk",
+    "repository": "https://github.com/yourusername/fastapi-admin-sdk",
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}
