@@ -1,0 +1,19 @@
+{
+  "name": "sqlalchemy-bind-manager",
+  "version": "0.14.2",
+  "summary": "A manager to easily handle multiple SQLAlchemy configurations",
+  "license": null,
+  "license_expression": "MIT",
+  "home_page": null,
+  "maintainer": null,
+  "author": null,
+  "pub_date": 1768740660,
+  "project_urls": {
+    "homepage": "https://febus982.github.io/sqlalchemy-bind-manager",
+    "repository": "https://github.com/febus982/sqlalchemy-bind-manager",
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

@@ -1,0 +1,19 @@
+{
+  "name": "pupilio",
+  "version": "1.4.0",
+  "summary": "Pupilio Library",
+  "license": null,
+  "license_expression": null,
+  "home_page": "https://github.com/GanchengZhu/Pupilio",
+  "maintainer": null,
+  "author": "Pupilio",
+  "pub_date": 1768741178,
+  "project_urls": {
+    "homepage": "https://github.com/GanchengZhu/Pupilio",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

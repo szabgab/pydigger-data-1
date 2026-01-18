@@ -1,20 +1,19 @@
 {
   "name": "denarolib",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "summary": "A Python library for interacting with the Denaro cyptocurrency",
   "license": null,
   "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": "Gamer000gaming <gamer07340@gmail.com>",
-  "pub_date": 1768509520,
+  "pub_date": 1768740160,
   "project_urls": {
     "homepage": null,
     "repository": null,
     "github": null
   },
   "has_github_actions": null,
-  "has_gitlab_pipeline": null
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
 }

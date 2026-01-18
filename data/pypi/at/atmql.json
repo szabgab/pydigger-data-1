@@ -1,0 +1,19 @@
+{
+  "name": "atmql",
+  "version": "0.1.0",
+  "summary": "Advanced Topic Modeling Query Language with rich terminal visualization",
+  "license": null,
+  "license_expression": null,
+  "home_page": "https://github.com/yourusername/atmql",
+  "maintainer": null,
+  "author": "Louati Mahdi",
+  "pub_date": 1768739520,
+  "project_urls": {
+    "homepage": "https://github.com/yourusername/atmql",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

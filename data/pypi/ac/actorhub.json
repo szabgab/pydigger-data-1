@@ -1,0 +1,19 @@
+{
+  "name": "actorhub",
+  "version": "0.1.0",
+  "summary": "Official Python SDK for ActorHub.ai - Verify AI-generated content against protected identities",
+  "license": null,
+  "license_expression": "MIT",
+  "home_page": null,
+  "maintainer": null,
+  "author": null,
+  "pub_date": 1768740954,
+  "project_urls": {
+    "homepage": "https://actorhub.ai",
+    "repository": "https://github.com/actorhub/actorhub-python",
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

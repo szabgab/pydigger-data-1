@@ -1,0 +1,19 @@
+{
+  "name": "logflowclient",
+  "version": "0.1.0",
+  "summary": "Schema-less logging SDK for LogFlow platform",
+  "license": null,
+  "license_expression": null,
+  "home_page": "https://github.com/yourusername/logflow",
+  "maintainer": null,
+  "author": "LogFlow Team",
+  "pub_date": 1768739979,
+  "project_urls": {
+    "homepage": "https://github.com/yourusername/logflow",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

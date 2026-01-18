@@ -1,12 +1,19 @@
 {
   "name": "tokonomics",
-  "version": "1.2.14",
+  "version": "1.2.16",
   "summary": "Calcuate costs for LLM Usage based on token count",
   "license": null,
+  "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": "Philipp Temminghoff",
-  "author_email": "Philipp Temminghoff <philipptemminghoff@googlemail.com>",
-  "pub_date": 1766982741
+  "pub_date": 1768739994,
+  "project_urls": {
+    "homepage": null,
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
 }

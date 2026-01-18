@@ -1,0 +1,19 @@
+{
+  "name": "objsize",
+  "version": "0.8.0",
+  "summary": "Traversal over Python's objects subtree and calculate the total size of the subtree in bytes (deep size).",
+  "license": "BSD-3-Clause",
+  "license_expression": null,
+  "home_page": null,
+  "maintainer": null,
+  "author": null,
+  "pub_date": 1768740912,
+  "project_urls": {
+    "homepage": "https://github.com/liran-funaro/objsize",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

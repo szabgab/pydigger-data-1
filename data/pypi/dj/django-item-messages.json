@@ -1,0 +1,19 @@
+{
+  "name": "django-item-messages",
+  "version": "0.2",
+  "summary": "Render item specific messages in the changelist view of the Django admin backend.",
+  "license": "BSD License",
+  "license_expression": null,
+  "home_page": "https://github.com/thomst/django-item-messages",
+  "maintainer": null,
+  "author": "Thomas Leichtfuß",
+  "pub_date": 1768739408,
+  "project_urls": {
+    "homepage": "https://github.com/thomst/django-item-messages",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

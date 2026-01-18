@@ -1,13 +1,13 @@
 {
   "name": "dnd-5e-core",
-  "version": "0.2.0",
-  "summary": "Complete D&D 5e Rules Engine with Magic Items & Defensive Spells: 332 monsters, 319+ spells, combat actions, encounter builder. 100% offline.",
+  "version": "0.2.2",
+  "summary": "Complete D&D 5e Rules Engine with Magic Items, Defensive Spells & Conditions: 332 monsters, 319+ spells, combat conditions, treasure system. 100% offline.",
   "license": "MIT",
   "license_expression": null,
   "home_page": "https://github.com/codingame-team/dnd-5e-core",
   "maintainer": null,
   "author": "D&D Development Team",
-  "pub_date": 1768737055,
+  "pub_date": 1768740514,
   "project_urls": {
     "homepage": "https://github.com/codingame-team/dnd-5e-core",
     "repository": "https://github.com/codingame-team/dnd-5e-core",

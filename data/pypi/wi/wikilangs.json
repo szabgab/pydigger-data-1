@@ -1,12 +1,19 @@
 {
   "name": "wikilangs",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "summary": "A Python package for consuming Wikipedia language models including tokenizers, ngram models, markov chains, and vocabularies.",
   "license": "MIT",
+  "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": "Omar Kamali <wikilangs@omarkama.li>",
-  "pub_date": 1766899305
+  "pub_date": 1768740092,
+  "project_urls": {
+    "homepage": "https://github.com/wikilangs/wikilangs",
+    "repository": "https://github.com/wikilangs/wikilangs.git",
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

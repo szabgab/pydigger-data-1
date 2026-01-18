@@ -1,12 +1,19 @@
 {
   "name": "phidown",
-  "version": "0.1.23",
+  "version": "0.1.24",
   "summary": "A project using AWS services and dataset tools for Sentinel data",
   "license": "GPLv3",
+  "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": "Roberto Del Prete <roberto.delprete@esa.int>",
-  "pub_date": 1763734084
+  "pub_date": 1768739461,
+  "project_urls": {
+    "homepage": null,
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
 }

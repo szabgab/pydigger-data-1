@@ -1,12 +1,19 @@
 {
   "name": "fastapi-maker",
-  "version": "0.2.3",
+  "version": "0.2.4",
   "summary": "A CLI tool to scaffold FastAPI projects and modules (work in progress).",
   "license": null,
+  "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": "Daryll Lorenzo Alfonso <daryllla77@gmail.com>",
-  "pub_date": 1766103074
+  "pub_date": 1768741048,
+  "project_urls": {
+    "homepage": "https://github.com/DaryllLorenzo/fastapi-maker",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

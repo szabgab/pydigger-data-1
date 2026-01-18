@@ -1,0 +1,19 @@
+{
+  "name": "sunenergyxt",
+  "version": "1.0.0",
+  "summary": "Python library for controlling SunEnergyXT (BK215, B215, EV3600) battery storage devices",
+  "license": "MIT",
+  "license_expression": null,
+  "home_page": null,
+  "maintainer": null,
+  "author": "Sonnenladen GmbH",
+  "pub_date": 1768741220,
+  "project_urls": {
+    "homepage": "https://github.com/SonnenladenGmbH/sunenergyxt-api",
+    "repository": "https://github.com/SonnenladenGmbH/sunenergyxt-api",
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

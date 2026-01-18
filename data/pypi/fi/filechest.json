@@ -1,13 +1,13 @@
 {
   "name": "filechest",
-  "version": "0.4.0",
+  "version": "0.5.0",
   "summary": "A simple file manager for Django with S3 support",
   "license": null,
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768712939,
+  "pub_date": 1768740069,
   "project_urls": {
     "homepage": "https://github.com/atsuoishimoto/filechest",
     "repository": "https://github.com/atsuoishimoto/filechest",

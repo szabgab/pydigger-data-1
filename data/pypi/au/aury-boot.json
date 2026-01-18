@@ -1,20 +1,19 @@
 {
   "name": "aury-boot",
-  "version": "0.0.29",
+  "version": "0.0.30",
   "summary": "Aury Boot - 基于 FastAPI 生态的企业级 API 开发框架",
   "license": null,
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": null,
-  "pub_date": 1768506880,
+  "pub_date": 1768739778,
   "project_urls": {
     "homepage": null,
     "repository": null,
     "github": null
   },
   "has_github_actions": null,
-  "has_gitlab_pipeline": null
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
 }

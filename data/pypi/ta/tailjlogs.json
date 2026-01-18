@@ -1,13 +1,13 @@
 {
   "name": "tailjlogs",
-  "version": "2.1.0",
+  "version": "2.2.0",
   "summary": "A terminal log file viewer with enhanced JSONL support - based on Toolong",
   "license": null,
   "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768736269,
+  "pub_date": 1768739548,
   "project_urls": {
     "homepage": "https://github.com/brianoflondon/tailjlogs",
     "repository": "https://github.com/brianoflondon/tailjlogs",

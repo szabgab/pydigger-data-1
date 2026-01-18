@@ -1,13 +1,13 @@
 {
   "name": "pygraphkit",
-  "version": "0.4.0",
+  "version": "0.8.0",
   "summary": "A clean and reusable graph algorithms toolkit",
   "license": "MIT",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": "Gaurav Khakse",
-  "pub_date": 1768734582,
+  "pub_date": 1768740776,
   "project_urls": {
     "homepage": null,
     "repository": null,

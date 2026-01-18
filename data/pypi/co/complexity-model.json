@@ -1,18 +1,19 @@
 {
   "name": "complexity-model",
-  "version": "0.7.2",
-  "summary": "Complexity transformer with CUDA-optimized kernels, Token-Routed MLP, and Robotics support",
+  "version": "0.8.1",
+  "summary": "Complexity transformer with SimplifiedPID dynamics, Mu-Guided Attention/MLP, and Token-Routed MLP",
   "license": null,
   "license_expression": null,
   "home_page": "https://github.com/Web3-League/complexity-model",
   "maintainer": null,
-  "maintainer_email": null,
   "author": "Pacific-Prime",
-  "author_email": null,
-  "pub_date": 1768130045,
+  "pub_date": 1768741033,
   "project_urls": {
     "homepage": "https://github.com/Web3-League/complexity-model",
     "repository": null,
     "github": null
-  }
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

@@ -1,17 +1,19 @@
 {
   "name": "leap-model-parser",
-  "version": "0.1.242",
+  "version": "0.1.243.dev1",
   "summary": null,
   "license": "MIT",
+  "license_expression": null,
   "home_page": "https://github.com/tensorleap/leap-model-parser",
   "maintainer": null,
-  "maintainer_email": null,
   "author": "idan",
-  "author_email": "idan.yogev@tensorleap.ai",
-  "pub_date": 1767881983,
+  "pub_date": 1768740424,
   "project_urls": {
     "homepage": "https://github.com/tensorleap/leap-model-parser",
     "repository": "https://github.com/tensorleap/leap-model-parser",
     "github": null
-  }
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

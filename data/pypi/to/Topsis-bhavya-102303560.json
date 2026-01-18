@@ -1,0 +1,19 @@
+{
+  "name": "Topsis-bhavya-102303560",
+  "version": "1.0.1",
+  "summary": "TOPSIS implementation using Python",
+  "license": null,
+  "license_expression": null,
+  "home_page": null,
+  "maintainer": null,
+  "author": "Bhavya",
+  "pub_date": 1768740025,
+  "project_urls": {
+    "homepage": null,
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
+}

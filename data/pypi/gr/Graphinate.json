@@ -1,12 +1,19 @@
 {
   "name": "Graphinate",
-  "version": "0.12.0",
+  "version": "0.13.0",
   "summary": "Graphinate. Data to Graphs.",
   "license": null,
+  "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": "Eran Rivlis <eran@rivlis.info>",
-  "pub_date": 1765234877
+  "pub_date": 1768739383,
+  "project_urls": {
+    "homepage": "https://erivlis.github.io/graphinate",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
 }

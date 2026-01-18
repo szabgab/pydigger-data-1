@@ -1,13 +1,13 @@
 {
   "name": "vibetuner",
-  "version": "2.47.2",
+  "version": "2.47.4",
   "summary": "Core Python framework and blessed dependencies for production-ready FastAPI + MongoDB + HTMX projects",
   "license": "MIT",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": "All Tuner Labs, S.L.",
-  "pub_date": 1768578422,
+  "pub_date": 1768740499,
   "project_urls": {
     "homepage": "https://vibetuner.alltuner.com/",
     "repository": "https://github.com/alltuner/vibetuner",
@@ -15,5 +15,5 @@
   },
   "has_github_actions": true,
   "has_gitlab_pipeline": null,
-  "has_dependabot": false
+  "has_dependabot": true
 }

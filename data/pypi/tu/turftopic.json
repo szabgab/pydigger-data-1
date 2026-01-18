@@ -1,12 +1,19 @@
 {
   "name": "turftopic",
-  "version": "0.23.1",
+  "version": "0.23.2",
   "summary": "Topic modeling with contextual representations from sentence transformers.",
   "license": "MIT",
+  "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": "Márton Kardos",
-  "author_email": "power.up1163@gmail.com> <martonkardos@cas.au.dk",
-  "pub_date": 1765549902
+  "pub_date": 1768739421,
+  "project_urls": {
+    "homepage": null,
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
 }

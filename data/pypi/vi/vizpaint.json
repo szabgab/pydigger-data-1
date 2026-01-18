@@ -1,15 +1,15 @@
 {
   "name": "vizpaint",
-  "version": "0.1.0",
-  "summary": "A comprehensive data visualization library",
+  "version": "0.1.4",
+  "summary": "A feature-rich Python visualization library with 2D/3D charts, rose plots, and an easy-to-use API built on Matplotlib.",
   "license": null,
   "license_expression": null,
-  "home_page": null,
+  "home_page": "https://pypi.org/project/vizpaint/",
   "maintainer": null,
-  "author": "Your Name",
-  "pub_date": 1768636104,
+  "author": "zhouxinjun",
+  "pub_date": 1768740765,
   "project_urls": {
-    "homepage": null,
+    "homepage": "https://pypi.org/project/vizpaint/",
     "repository": null,
     "github": null
   },

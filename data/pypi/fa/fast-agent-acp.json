@@ -1,20 +1,19 @@
 {
   "name": "fast-agent-acp",
-  "version": "0.4.31",
+  "version": "0.4.32",
   "summary": "Convenience launcher that pulls in fast-agent-mcp and exposes the ACP CLI entrypoint.",
   "license": "Apache-2.0",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": "Fast Agent Maintainers <fastagent@llmindset.co.uk>",
-  "pub_date": 1768506084,
+  "pub_date": 1768741258,
   "project_urls": {
     "homepage": "https://github.com/evalstate/fast-agent",
     "repository": "https://github.com/evalstate/fast-agent",
     "github": null
   },
   "has_github_actions": true,
-  "has_gitlab_pipeline": null
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }
