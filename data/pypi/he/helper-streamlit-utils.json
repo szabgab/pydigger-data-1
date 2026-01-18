@@ -1,0 +1,19 @@
+{
+  "name": "helper-streamlit-utils",
+  "version": "0.1.0",
+  "summary": "Streamlit 유틸리티 모음 라이브러리: 스타일링, 레이아웃, 커스텀 컴포넌트",
+  "license": "MIT",
+  "license_expression": null,
+  "home_page": null,
+  "maintainer": null,
+  "author": null,
+  "pub_date": 1768734486,
+  "project_urls": {
+    "homepage": "https://github.com/c0z0c-helper/helper_streamlit_utils",
+    "repository": "https://github.com/c0z0c-helper/helper_streamlit_utils",
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

@@ -1,13 +1,13 @@
 {
   "name": "winspot",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "summary": "A CLI utility to extract, download, and reset Windows Spotlight and Bing daily images.",
   "license": null,
   "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
   "author": "Volodymyr Horshenin",
-  "pub_date": 1768733608,
+  "pub_date": 1768734804,
   "project_urls": {
     "homepage": null,
     "repository": "https://github.com/l1asis/winspot.git",

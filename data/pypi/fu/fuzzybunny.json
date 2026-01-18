@@ -1,13 +1,13 @@
 {
   "name": "fuzzybunny",
-  "version": "0.1.0",
-  "summary": "A fuzzy search tool written in python (actually C++)",
+  "version": "0.1.2",
+  "summary": "A fuzzy search tool for python written in C++",
   "license": null,
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768732016,
+  "pub_date": 1768734612,
   "project_urls": {
     "homepage": null,
     "repository": null,

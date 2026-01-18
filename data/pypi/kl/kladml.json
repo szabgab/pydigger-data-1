@@ -1,20 +1,19 @@
 {
   "name": "kladml",
-  "version": "0.1.1",
+  "version": "0.4.0",
   "summary": "KladML SDK - Enterprise-grade MLOps toolkit",
   "license": "MIT",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": "KladML Team <marcello@netcaring.com>",
-  "pub_date": 1768483069,
+  "pub_date": 1768734971,
   "project_urls": {
     "homepage": "https://github.com/kladml/kladml",
     "repository": "https://github.com/kladml/kladml.git",
     "github": null
   },
   "has_github_actions": false,
-  "has_gitlab_pipeline": null
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

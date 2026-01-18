@@ -1,13 +1,13 @@
 {
   "name": "spotoptim",
-  "version": "0.0.150",
+  "version": "0.0.151",
   "summary": "Sequential Parameter Optimization Toolbox",
   "license": null,
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": "bartzbeielstein",
-  "pub_date": 1768645999,
+  "pub_date": 1768734981,
   "project_urls": {
     "homepage": null,
     "repository": null,

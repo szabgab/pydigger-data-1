@@ -1,12 +1,19 @@
 {
   "name": "avantis-trader-sdk",
-  "version": "0.8.12",
+  "version": "0.8.13",
   "summary": "SDK for interacting with Avantis trading contracts.",
   "license": "MIT",
+  "license_expression": null,
   "home_page": "https://avantisfi.com/",
   "maintainer": null,
-  "maintainer_email": null,
   "author": "Avantis Labs",
-  "author_email": "yug@avantisfi.com",
-  "pub_date": 1764592621
+  "pub_date": 1768734469,
+  "project_urls": {
+    "homepage": "https://avantisfi.com/",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
 }

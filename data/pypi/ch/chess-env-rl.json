@@ -1,13 +1,13 @@
 {
   "name": "chess-env-rl",
-  "version": "0.0.3",
+  "version": "0.0.4",
   "summary": "Bitboard chess engine python library for RL.",
   "license": "MIT",
   "license_expression": null,
   "home_page": "https://github.com/natkinson1/chess-env2",
   "maintainer": null,
   "author": "Nikhil Atkinson",
-  "pub_date": 1768621576,
+  "pub_date": 1768734563,
   "project_urls": {
     "homepage": "https://github.com/natkinson1/chess-env2",
     "repository": null,

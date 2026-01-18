@@ -1,0 +1,19 @@
+{
+  "name": "segmenteverygrain",
+  "version": "0.2.5",
+  "summary": "a SAM-based model for segmenting grains in images of grains",
+  "license": null,
+  "license_expression": null,
+  "home_page": "https://github.com/zsylvester/segmenteverygrain",
+  "maintainer": null,
+  "author": "Zoltan Sylvester",
+  "pub_date": 1768735043,
+  "project_urls": {
+    "homepage": "https://github.com/zsylvester/segmenteverygrain",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

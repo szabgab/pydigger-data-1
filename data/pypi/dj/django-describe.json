@@ -1,0 +1,19 @@
+{
+  "name": "django-describe",
+  "version": "0.0.1",
+  "summary": "Generate reports containing information on the runtime configuration of a Django site, after everything has been loaded or created and initialised.",
+  "license": null,
+  "license_expression": "MIT",
+  "home_page": null,
+  "maintainer": null,
+  "author": "Stuart MacKay",
+  "pub_date": 1768734667,
+  "project_urls": {
+    "homepage": null,
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
+}

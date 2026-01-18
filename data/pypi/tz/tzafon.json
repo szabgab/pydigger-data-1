@@ -1,13 +1,13 @@
 {
   "name": "tzafon",
-  "version": "2.15.1",
+  "version": "2.15.2",
   "summary": "The official Python library for the computer API",
   "license": "MIT",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768733496,
+  "pub_date": 1768734927,
   "project_urls": {
     "homepage": "https://github.com/tzafon/computer-python",
     "repository": "https://github.com/tzafon/computer-python",

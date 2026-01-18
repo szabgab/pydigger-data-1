@@ -1,13 +1,13 @@
 {
   "name": "tf-keras-nightly",
-  "version": "2.21.0.dev2026011710",
+  "version": "2.21.0.dev2026011810",
   "summary": "Deep learning for humans.",
   "license": "Apache 2.0",
   "license_expression": null,
   "home_page": "https://keras.io/",
   "maintainer": null,
   "author": "Keras team",
-  "pub_date": 1768648529,
+  "pub_date": 1768734987,
   "project_urls": {
     "homepage": "https://keras.io/",
     "repository": null,
