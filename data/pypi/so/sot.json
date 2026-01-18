@@ -1,13 +1,13 @@
 {
   "name": "sot",
-  "version": "6.0.0",
+  "version": "6.0.1",
   "summary": "System Oberving Tool",
   "license": null,
   "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768676029,
+  "pub_date": 1768730059,
   "project_urls": {
     "homepage": "https://github.com/anistark/sot",
     "repository": null,

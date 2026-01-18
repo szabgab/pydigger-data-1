@@ -1,13 +1,13 @@
 {
   "name": "nearorder",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "summary": "Utilities for working with near-ordered sequences under bounded disorder.",
   "license": null,
   "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768728526,
+  "pub_date": 1768729922,
   "project_urls": {
     "homepage": "https://github.com/SHIINASAMA/nearorder",
     "repository": "https://github.com/SHIINASAMA/nearorder",

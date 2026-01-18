@@ -2,10 +2,76 @@
   "total": 75147,
   "projects": [
     {
+      "name": "checkpaste",
+      "version": "0.1.6",
+      "summary": "A cross-platform tool to sync text and files between devices on the same local network.",
+      "pub_date": 1768730091
+    },
+    {
+      "name": "sot",
+      "version": "6.0.1",
+      "summary": "System Oberving Tool",
+      "pub_date": 1768730059
+    },
+    {
+      "name": "pactown",
+      "version": "0.1.26",
+      "summary": "Decentralized Service Ecosystem Orchestrator - Build interconnected microservices from Markdown using markpact",
+      "pub_date": 1768730058
+    },
+    {
+      "name": "erdo",
+      "version": "0.1.32",
+      "summary": "Python SDK for building workflow automation agents with Erdo",
+      "pub_date": 1768730048
+    },
+    {
       "name": "gwc-pybundle",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "summary": "Deterministic Python project context bundling for humans, automation, and AI",
-      "pub_date": 1768729772
+      "pub_date": 1768730034
+    },
+    {
+      "name": "power-grid-model",
+      "version": "1.12.112",
+      "summary": "Python/C++ library for distribution power system analysis",
+      "pub_date": 1768729996
+    },
+    {
+      "name": "mapminer",
+      "version": "0.1.86",
+      "summary": "An advanced geospatial data extraction and processing toolkit for Earth observation datasets.",
+      "pub_date": 1768729924
+    },
+    {
+      "name": "nearorder",
+      "version": "0.1.1",
+      "summary": "Utilities for working with near-ordered sequences under bounded disorder.",
+      "pub_date": 1768729922
+    },
+    {
+      "name": "sturmer",
+      "version": "0.1.2",
+      "summary": null,
+      "pub_date": 1768729878
+    },
+    {
+      "name": "flowgym",
+      "version": "1.11",
+      "summary": "Flow Gym",
+      "pub_date": 1768729860
+    },
+    {
+      "name": "mcp-gemini-search",
+      "version": "0.1.1",
+      "summary": "MCP Server for web search via Gemini's grounding API",
+      "pub_date": 1768729818
+    },
+    {
+      "name": "mannks",
+      "version": "0.4.0",
+      "summary": "Non-parametric trend analysis for unequally spaced time series with censored data",
+      "pub_date": 1768729802
     },
     {
       "name": "beancount-chile",
@@ -18,12 +84,6 @@
       "version": "0.2.2",
       "summary": "Comprehensive Python package offering Nepal's geographical data including GeoJSON for all 77 districts and 7 provinces. Ideal for GIS, mapping, and data visualization projects for Nepal.",
       "pub_date": 1768729730
-    },
-    {
-      "name": "mapminer",
-      "version": "0.1.85",
-      "summary": "An advanced geospatial data extraction and processing toolkit for Earth observation datasets.",
-      "pub_date": 1768729708
     },
     {
       "name": "discord-orchestrator-sdk",
@@ -114,12 +174,6 @@
       "version": "1.0.0",
       "summary": "PNS AI Hub SDK - AI 서비스를 쉽게 사용할 수 있는 Python SDK",
       "pub_date": 1768729230
-    },
-    {
-      "name": "sturmer",
-      "version": "0.1.1",
-      "summary": null,
-      "pub_date": 1768729167
     },
     {
       "name": "mutcli",
@@ -236,12 +290,6 @@
       "pub_date": 1768728571
     },
     {
-      "name": "nearorder",
-      "version": "0.1.0",
-      "summary": "Utilities for working with near-ordered sequences under bounded disorder.",
-      "pub_date": 1768728526
-    },
-    {
       "name": "django-content-studio",
       "version": "1.0.0b8",
       "summary": "Modern & flexible Django admin",
@@ -252,135 +300,99 @@
       "version": "0.5.0",
       "summary": "Keywords AI SDK allows you to interact with the Keywords AI API smoothly",
       "pub_date": 1768728482
-    },
-    {
-      "name": "xiaomusic",
-      "version": "0.4.16",
-      "summary": "Play Music with xiaomi AI speaker",
-      "pub_date": 1768728448
-    },
-    {
-      "name": "multipie",
-      "version": "2.0.1",
-      "summary": "A python library for crystallographic symmetry operations and Symmetry-Adapted Multipole Basis (SAMB).",
-      "pub_date": 1768728391
-    },
-    {
-      "name": "zimran-config",
-      "version": "1.1.3",
-      "summary": "Pydantic based configuration for FastAPI services",
-      "pub_date": 1768728385
-    },
-    {
-      "name": "satnogs-decoders",
-      "version": "1.113.0",
-      "summary": "SatNOGS Decoders",
-      "pub_date": 1768728346
-    },
-    {
-      "name": "yamlgraph",
-      "version": "0.1.4",
-      "summary": "YAML-first framework for building LLM pipelines with LangGraph",
-      "pub_date": 1768728267
-    },
-    {
-      "name": "tilelang",
-      "version": "0.1.7.post3",
-      "summary": "A tile level programming language to generate high performance code.",
-      "pub_date": 1768728209
-    },
-    {
-      "name": "machineconfig",
-      "version": "8.56",
-      "summary": "Dotfiles management package",
-      "pub_date": 1768728182
-    },
-    {
-      "name": "build-cub",
-      "version": "0.0.2",
-      "summary": "A dynamic versioning, Cython, PyBind11, and Raw C API building. Experimental.",
-      "pub_date": 1768728003
     }
   ],
   "license": {
     "licenses": {
-      "LGPL-3": 170,
-      "ELv2": 14,
-      "GPL version 2": 93,
-      "GPLv3": 261,
-      "GPL-3.0": 255,
-      "Elastic License 2.0": 8,
-      "BSD 3-Clause": 67,
-      "LGPL 3.0": 3,
-      "MPL-2.0": 178,
-      "AGPL-3.0": 162,
-      "BSD-Clause-2": 2,
-      "GPL-2.0-or-later": 145,
-      "AGPL-3": 1288,
-      "BSD": 238,
-      "LGPLv3": 69,
-      "LGPL-3.0-only": 31,
-      "AGPL-3.0-only": 107,
-      "Elastic-2.0": 41,
-      "GPL-2.0": 17,
-      "Proprietary": 384,
-      "AGPL 3.0": 16,
-      "Apache 2.0": 729,
-      "CC BY-NC-SA 4.0": 16,
-      "Apache": 107,
-      "EUPL-1.2-or-later": 2,
-      "BSD (3-clause)": 10,
-      "GPL-2.0-only": 42,
-      "Apache-2.0": 4414,
-      "Apache License": 20,
-      "BSD-3": 38,
-      "GNU": 15,
-      "GPL-3.0-or-later": 650,
-      "Apache-2.0 license": 23,
-      "MPL": 5,
-      "BSD-3-clause": 4,
-      "LGPL-2.1-or-later": 23,
-      "GPLv3+": 64,
-      "Apache 2.0 license": 1,
-      "Apache 2": 37,
-      "BSD-2-Clause": 98,
-      "GPL-3.0-only": 168,
-      "BSD-3-Clause": 862,
-      "MIT": 18828,
-      "AFL-3.0": 3,
-      "FreeBSD": 3,
-      "GNU GPL v3.0": 4,
-      "GPL License": 22,
-      "AGPL": 35,
-      "GPL3": 32,
-      "MIT OR Apache-2.0": 113,
-      "EUPL-1.2": 43,
-      "BSD License": 65,
-      "Apache-2": 16,
-      "gpl": 10,
-      "AGPL-3.0-or-later": 167,
-      "Apache v2.0": 8,
-      "Apache 2.0 License": 20,
-      "ASL": 3,
-      "LGPL-3.0-or-later": 95,
-      "GPLv2+": 31,
-      "Artistic-2.0": 2,
-      "BSD-3-Clause-Clear": 13,
-      "Mulan PSL v2": 1,
-      "GPL 3.0": 6,
-      "MIT License": 698,
-      "ISC": 56,
-      "EUPL 1.1+": 2,
       "GPL-2+": 2,
-      "Apache License 2.0": 813,
-      "BSD 2-CLAUSE": 2,
-      "MIT license": 81,
+      "BSD": 238,
+      "LGPL 3.0": 3,
+      "ELv2": 14,
+      "GPL License": 22,
+      "EUPL 1.1+": 2,
+      "MPL-2.0": 178,
+      "FreeBSD": 3,
+      "MPL": 5,
+      "LGPLv3": 69,
+      "Elastic-2.0": 41,
+      "BSD-3-Clause": 862,
+      "Apache License": 20,
+      "Apache": 107,
+      "LGPL-3.0-only": 31,
+      "GPL-2.0-only": 42,
+      "MIT License": 698,
+      "EUPL-1.2": 43,
+      "Apache-2.0 license": 23,
+      "GPL-3.0-or-later": 650,
+      "BSD-Clause-2": 2,
+      "Apache v2.0": 8,
+      "LGPL-3": 170,
+      "BSD 3-Clause": 67,
+      "GPLv3+": 64,
+      "AGPL-3.0-only": 107,
+      "BSD-3": 38,
+      "GPL-3.0-only": 168,
+      "Apache 2.0": 729,
+      "GPL-3.0": 255,
+      "AGPLv3": 28,
+      "BSD (3-clause)": 10,
+      "BSD-3-Clause-Clear": 13,
+      "GPL version 2": 93,
+      "AGPL-3.0": 162,
+      "AGPL 3.0": 16,
+      "Proprietary": 384,
       "GPL": 129,
+      "Apache License 2.0": 813,
+      "LGPL-3.0-or-later": 95,
+      "AGPL-3": 1288,
+      "BSD License": 65,
+      "BSD-2-Clause": 98,
+      "EUPL-1.2-or-later": 2,
+      "AGPL-3.0-or-later": 167,
+      "GPL 3.0": 6,
+      "GPL3": 32,
+      "Apache-2.0": 4414,
+      "gpl": 10,
+      "ASL": 3,
+      "Artistic-2.0": 2,
+      "GPLv2+": 31,
+      "ISC": 56,
+      "BSD-3-clause": 4,
+      "GPLv3": 261,
+      "MIT license": 81,
+      "GNU GPL v3.0": 4,
       "GPL-3": 184,
-      "AGPLv3": 28
+      "Apache 2.0 License": 20,
+      "Apache 2.0 license": 1,
+      "AGPL": 35,
+      "BSD 2-CLAUSE": 2,
+      "AFL-3.0": 3,
+      "Apache 2": 37,
+      "Apache-2": 16,
+      "Elastic License 2.0": 8,
+      "Mulan PSL v2": 1,
+      "GNU": 15,
+      "MIT": 18828,
+      "CC BY-NC-SA 4.0": 16,
+      "LGPL-2.1-or-later": 23,
+      "GPL-2.0-or-later": 145,
+      "GPL-2.0": 17,
+      "MIT OR Apache-2.0": 113
     },
     "no_license_count": 32713,
     "no_license": [
+      {
+        "name": "checkpaste",
+        "version": "0.1.6",
+        "summary": "A cross-platform tool to sync text and files between devices on the same local network.",
+        "pub_date": 1768730091
+      },
+      {
+        "name": "sturmer",
+        "version": "0.1.2",
+        "summary": null,
+        "pub_date": 1768729878
+      },
       {
         "name": "paradigm_garlic",
         "version": "0.2.6",
@@ -392,12 +404,6 @@
         "version": "0.1.1",
         "summary": "A split-stack Data Analysis & Plotting library.",
         "pub_date": 1768729486
-      },
-      {
-        "name": "sturmer",
-        "version": "0.1.1",
-        "summary": null,
-        "pub_date": 1768729167
       },
       {
         "name": "abcsphinx",
@@ -674,12 +680,6 @@
         "version": "2.0",
         "summary": "A Python package for TOPSIS",
         "pub_date": 1768722753
-      },
-      {
-        "name": "callixir",
-        "version": "0.1.0",
-        "summary": "A Python module for calling functions by string with argument support",
-        "pub_date": 1768722687
       }
     ],
     "bad_license_count": 1945,
@@ -989,9 +989,15 @@
     "long_license": [
       {
         "name": "gwc-pybundle",
-        "version": "1.1.0",
+        "version": "1.1.1",
         "summary": "Deterministic Python project context bundling for humans, automation, and AI",
-        "pub_date": 1768729772
+        "pub_date": 1768730034
+      },
+      {
+        "name": "flowgym",
+        "version": "1.11",
+        "summary": "Flow Gym",
+        "pub_date": 1768729860
       },
       {
         "name": "multipie",
@@ -1280,23 +1286,29 @@
         "version": "0.0.21",
         "summary": "A self-contained single-file transcription workflow for FastHTML applications.",
         "pub_date": 1768700584
-      },
-      {
-        "name": "fetchmd",
-        "version": "0.1.0",
-        "summary": "Python library and CLI to fetch any web page as Markdown",
-        "pub_date": 1768699674
       }
     ]
   },
   "vcs": {
     "hosts": {
-      "other": 113,
       "github": 22598,
-      "gitlab": 351
+      "gitlab": 351,
+      "other": 113
     },
     "no_vcs_count": 47823,
     "no_vcs": [
+      {
+        "name": "power-grid-model",
+        "version": "1.12.112",
+        "summary": "Python/C++ library for distribution power system analysis",
+        "pub_date": 1768729996
+      },
+      {
+        "name": "sturmer",
+        "version": "0.1.2",
+        "summary": null,
+        "pub_date": 1768729878
+      },
       {
         "name": "discord-orchestrator-sdk",
         "version": "0.1.5",
@@ -1332,12 +1344,6 @@
         "version": "0.1.1",
         "summary": "A split-stack Data Analysis & Plotting library.",
         "pub_date": 1768729486
-      },
-      {
-        "name": "sturmer",
-        "version": "0.1.1",
-        "summary": null,
-        "pub_date": 1768729167
       },
       {
         "name": "abcsphinx",
@@ -1590,12 +1596,6 @@
         "version": "0.3.10",
         "summary": "A CLI tool for Unix-like environments to encrypt a RTTY session using NaCl",
         "pub_date": 1768724173
-      },
-      {
-        "name": "tpu-inference",
-        "version": "0.13.2.dev20260118",
-        "summary": null,
-        "pub_date": 1768724020
       }
     ],
     "bad_vcs_count": 4262,
@@ -1904,10 +1904,64 @@
     "github_count": 22598,
     "github_projects": [
       {
+        "name": "checkpaste",
+        "version": "0.1.6",
+        "summary": "A cross-platform tool to sync text and files between devices on the same local network.",
+        "pub_date": 1768730091
+      },
+      {
+        "name": "sot",
+        "version": "6.0.1",
+        "summary": "System Oberving Tool",
+        "pub_date": 1768730059
+      },
+      {
+        "name": "pactown",
+        "version": "0.1.26",
+        "summary": "Decentralized Service Ecosystem Orchestrator - Build interconnected microservices from Markdown using markpact",
+        "pub_date": 1768730058
+      },
+      {
+        "name": "erdo",
+        "version": "0.1.32",
+        "summary": "Python SDK for building workflow automation agents with Erdo",
+        "pub_date": 1768730048
+      },
+      {
         "name": "gwc-pybundle",
-        "version": "1.1.0",
+        "version": "1.1.1",
         "summary": "Deterministic Python project context bundling for humans, automation, and AI",
-        "pub_date": 1768729772
+        "pub_date": 1768730034
+      },
+      {
+        "name": "mapminer",
+        "version": "0.1.86",
+        "summary": "An advanced geospatial data extraction and processing toolkit for Earth observation datasets.",
+        "pub_date": 1768729924
+      },
+      {
+        "name": "nearorder",
+        "version": "0.1.1",
+        "summary": "Utilities for working with near-ordered sequences under bounded disorder.",
+        "pub_date": 1768729922
+      },
+      {
+        "name": "flowgym",
+        "version": "1.11",
+        "summary": "Flow Gym",
+        "pub_date": 1768729860
+      },
+      {
+        "name": "mcp-gemini-search",
+        "version": "0.1.1",
+        "summary": "MCP Server for web search via Gemini's grounding API",
+        "pub_date": 1768729818
+      },
+      {
+        "name": "mannks",
+        "version": "0.4.0",
+        "summary": "Non-parametric trend analysis for unequally spaced time series with censored data",
+        "pub_date": 1768729802
       },
       {
         "name": "beancount-chile",
@@ -1920,12 +1974,6 @@
         "version": "0.2.2",
         "summary": "Comprehensive Python package offering Nepal's geographical data including GeoJSON for all 77 districts and 7 provinces. Ideal for GIS, mapping, and data visualization projects for Nepal.",
         "pub_date": 1768729730
-      },
-      {
-        "name": "mapminer",
-        "version": "0.1.85",
-        "summary": "An advanced geospatial data extraction and processing toolkit for Earth observation datasets.",
-        "pub_date": 1768729708
       },
       {
         "name": "code-loader",
@@ -2054,12 +2102,6 @@
         "pub_date": 1768728571
       },
       {
-        "name": "nearorder",
-        "version": "0.1.0",
-        "summary": "Utilities for working with near-ordered sequences under bounded disorder.",
-        "pub_date": 1768728526
-      },
-      {
         "name": "xiaomusic",
         "version": "0.4.16",
         "summary": "Play Music with xiaomi AI speaker",
@@ -2160,48 +2202,6 @@
         "version": "0.3.0.dev2",
         "summary": "mailbox over IMAP",
         "pub_date": 1768727234
-      },
-      {
-        "name": "opencv-python-headless",
-        "version": "4.13.0.90",
-        "summary": "Wrapper package for OpenCV python bindings.",
-        "pub_date": 1768727230
-      },
-      {
-        "name": "autogluon",
-        "version": "1.5.1b20260118",
-        "summary": "Fast and Accurate ML in 3 Lines of Code",
-        "pub_date": 1768727140
-      },
-      {
-        "name": "autogluon.timeseries",
-        "version": "1.5.1b20260118",
-        "summary": "Fast and Accurate ML in 3 Lines of Code",
-        "pub_date": 1768727136
-      },
-      {
-        "name": "autogluon.multimodal",
-        "version": "1.5.1b20260118",
-        "summary": "Fast and Accurate ML in 3 Lines of Code",
-        "pub_date": 1768727132
-      },
-      {
-        "name": "autogluon.tabular",
-        "version": "1.5.1b20260118",
-        "summary": "Fast and Accurate ML in 3 Lines of Code",
-        "pub_date": 1768727127
-      },
-      {
-        "name": "autogluon.features",
-        "version": "1.5.1b20260118",
-        "summary": "Fast and Accurate ML in 3 Lines of Code",
-        "pub_date": 1768727122
-      },
-      {
-        "name": "autogluon.core",
-        "version": "1.5.1b20260118",
-        "summary": "Fast and Accurate ML in 3 Lines of Code",
-        "pub_date": 1768727118
       }
     ],
     "gitlab_count": 351,
@@ -2507,13 +2507,43 @@
         "pub_date": 1768426040
       }
     ],
-    "no_github_actions_count": 2679,
+    "no_github_actions_count": 2680,
     "no_github_actions": [
       {
+        "name": "checkpaste",
+        "version": "0.1.6",
+        "summary": "A cross-platform tool to sync text and files between devices on the same local network.",
+        "pub_date": 1768730091
+      },
+      {
+        "name": "pactown",
+        "version": "0.1.26",
+        "summary": "Decentralized Service Ecosystem Orchestrator - Build interconnected microservices from Markdown using markpact",
+        "pub_date": 1768730058
+      },
+      {
+        "name": "erdo",
+        "version": "0.1.32",
+        "summary": "Python SDK for building workflow automation agents with Erdo",
+        "pub_date": 1768730048
+      },
+      {
         "name": "mapminer",
-        "version": "0.1.85",
+        "version": "0.1.86",
         "summary": "An advanced geospatial data extraction and processing toolkit for Earth observation datasets.",
-        "pub_date": 1768729708
+        "pub_date": 1768729924
+      },
+      {
+        "name": "mcp-gemini-search",
+        "version": "0.1.1",
+        "summary": "MCP Server for web search via Gemini's grounding API",
+        "pub_date": 1768729818
+      },
+      {
+        "name": "mannks",
+        "version": "0.4.0",
+        "summary": "Non-parametric trend analysis for unequally spaced time series with censored data",
+        "pub_date": 1768729802
       },
       {
         "name": "code-loader",
@@ -2690,12 +2720,6 @@
         "pub_date": 1768725546
       },
       {
-        "name": "pactown",
-        "version": "0.1.25",
-        "summary": "Decentralized Service Ecosystem Orchestrator - Build interconnected microservices from Markdown using markpact",
-        "pub_date": 1768725523
-      },
-      {
         "name": "llmteam-ai",
         "version": "2.2.0",
         "summary": "Enterprise AI Workflow Runtime - Multi-agent LLM pipelines with security, orchestration, and workflow capabilities",
@@ -2784,39 +2808,33 @@
         "version": "1.3.3",
         "summary": "Autonomous AI research and development platform powered by Claude",
         "pub_date": 1768722417
-      },
-      {
-        "name": "confee",
-        "version": "0.3.5",
-        "summary": "Configuration Enhanced & Easy ☕️ - A Hydra-like configuration parser helper package",
-        "pub_date": 1768722077
-      },
-      {
-        "name": "ipulse-shared-data-eng-ftredge",
-        "version": "12.8.10",
-        "summary": "Shared Data Engineering functions for the Pulse platform project. Using AI for financial advisory and investment management.",
-        "pub_date": 1768721711
-      },
-      {
-        "name": "flaxkv2",
-        "version": "0.1.5",
-        "summary": "A high-performance dictionary database.",
-        "pub_date": 1768721680
-      },
-      {
-        "name": "text-utils-prachi",
-        "version": "0.1.0",
-        "summary": "A basic text utilities package",
-        "pub_date": 1768721448
       }
     ],
-    "has_github_actions_count": 4453,
+    "has_github_actions_count": 4454,
     "has_github_actions": [
       {
+        "name": "sot",
+        "version": "6.0.1",
+        "summary": "System Oberving Tool",
+        "pub_date": 1768730059
+      },
+      {
         "name": "gwc-pybundle",
-        "version": "1.1.0",
+        "version": "1.1.1",
         "summary": "Deterministic Python project context bundling for humans, automation, and AI",
-        "pub_date": 1768729772
+        "pub_date": 1768730034
+      },
+      {
+        "name": "nearorder",
+        "version": "0.1.1",
+        "summary": "Utilities for working with near-ordered sequences under bounded disorder.",
+        "pub_date": 1768729922
+      },
+      {
+        "name": "flowgym",
+        "version": "1.11",
+        "summary": "Flow Gym",
+        "pub_date": 1768729860
       },
       {
         "name": "beancount-chile",
@@ -2895,12 +2913,6 @@
         "version": "0.1.0",
         "summary": "A web-based visualization tool for genetics cohort data",
         "pub_date": 1768728572
-      },
-      {
-        "name": "nearorder",
-        "version": "0.1.0",
-        "summary": "Utilities for working with near-ordered sequences under bounded disorder.",
-        "pub_date": 1768728526
       },
       {
         "name": "xiaomusic",
@@ -3099,27 +3111,69 @@
         "version": "0.132.0",
         "summary": "Daytona",
         "pub_date": 1768725209
-      },
-      {
-        "name": "daytona_toolbox_api_client",
-        "version": "0.132.0",
-        "summary": "Daytona Toolbox API",
-        "pub_date": 1768725199
-      },
-      {
-        "name": "export_to_obsidian",
-        "version": "0.3.24",
-        "summary": "A tool to export all you need to obsidian",
-        "pub_date": 1768725088
       }
     ],
-    "no_dependabot_count": 2247,
+    "no_dependabot_count": 2249,
     "no_dependabot": [
       {
+        "name": "checkpaste",
+        "version": "0.1.6",
+        "summary": "A cross-platform tool to sync text and files between devices on the same local network.",
+        "pub_date": 1768730091
+      },
+      {
+        "name": "sot",
+        "version": "6.0.1",
+        "summary": "System Oberving Tool",
+        "pub_date": 1768730059
+      },
+      {
+        "name": "pactown",
+        "version": "0.1.26",
+        "summary": "Decentralized Service Ecosystem Orchestrator - Build interconnected microservices from Markdown using markpact",
+        "pub_date": 1768730058
+      },
+      {
+        "name": "erdo",
+        "version": "0.1.32",
+        "summary": "Python SDK for building workflow automation agents with Erdo",
+        "pub_date": 1768730048
+      },
+      {
         "name": "gwc-pybundle",
-        "version": "1.1.0",
+        "version": "1.1.1",
         "summary": "Deterministic Python project context bundling for humans, automation, and AI",
-        "pub_date": 1768729772
+        "pub_date": 1768730034
+      },
+      {
+        "name": "mapminer",
+        "version": "0.1.86",
+        "summary": "An advanced geospatial data extraction and processing toolkit for Earth observation datasets.",
+        "pub_date": 1768729924
+      },
+      {
+        "name": "nearorder",
+        "version": "0.1.1",
+        "summary": "Utilities for working with near-ordered sequences under bounded disorder.",
+        "pub_date": 1768729922
+      },
+      {
+        "name": "flowgym",
+        "version": "1.11",
+        "summary": "Flow Gym",
+        "pub_date": 1768729860
+      },
+      {
+        "name": "mcp-gemini-search",
+        "version": "0.1.1",
+        "summary": "MCP Server for web search via Gemini's grounding API",
+        "pub_date": 1768729818
+      },
+      {
+        "name": "mannks",
+        "version": "0.4.0",
+        "summary": "Non-parametric trend analysis for unequally spaced time series with censored data",
+        "pub_date": 1768729802
       },
       {
         "name": "beancount-chile",
@@ -3132,12 +3186,6 @@
         "version": "0.2.2",
         "summary": "Comprehensive Python package offering Nepal's geographical data including GeoJSON for all 77 districts and 7 provinces. Ideal for GIS, mapping, and data visualization projects for Nepal.",
         "pub_date": 1768729730
-      },
-      {
-        "name": "mapminer",
-        "version": "0.1.85",
-        "summary": "An advanced geospatial data extraction and processing toolkit for Earth observation datasets.",
-        "pub_date": 1768729708
       },
       {
         "name": "code-loader",
@@ -3266,12 +3314,6 @@
         "pub_date": 1768728571
       },
       {
-        "name": "nearorder",
-        "version": "0.1.0",
-        "summary": "Utilities for working with near-ordered sequences under bounded disorder.",
-        "pub_date": 1768728526
-      },
-      {
         "name": "xiaomusic",
         "version": "0.4.16",
         "summary": "Play Music with xiaomi AI speaker",
@@ -3372,48 +3414,6 @@
         "version": "0.3.0.dev2",
         "summary": "mailbox over IMAP",
         "pub_date": 1768727234
-      },
-      {
-        "name": "opencv-python-headless",
-        "version": "4.13.0.90",
-        "summary": "Wrapper package for OpenCV python bindings.",
-        "pub_date": 1768727230
-      },
-      {
-        "name": "autogluon",
-        "version": "1.5.1b20260118",
-        "summary": "Fast and Accurate ML in 3 Lines of Code",
-        "pub_date": 1768727140
-      },
-      {
-        "name": "autogluon.timeseries",
-        "version": "1.5.1b20260118",
-        "summary": "Fast and Accurate ML in 3 Lines of Code",
-        "pub_date": 1768727136
-      },
-      {
-        "name": "autogluon.multimodal",
-        "version": "1.5.1b20260118",
-        "summary": "Fast and Accurate ML in 3 Lines of Code",
-        "pub_date": 1768727132
-      },
-      {
-        "name": "autogluon.tabular",
-        "version": "1.5.1b20260118",
-        "summary": "Fast and Accurate ML in 3 Lines of Code",
-        "pub_date": 1768727127
-      },
-      {
-        "name": "autogluon.features",
-        "version": "1.5.1b20260118",
-        "summary": "Fast and Accurate ML in 3 Lines of Code",
-        "pub_date": 1768727122
-      },
-      {
-        "name": "autogluon.core",
-        "version": "1.5.1b20260118",
-        "summary": "Fast and Accurate ML in 3 Lines of Code",
-        "pub_date": 1768727118
       }
     ],
     "has_dependabot_count": 269,

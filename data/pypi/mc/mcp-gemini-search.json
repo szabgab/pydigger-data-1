@@ -1,16 +1,16 @@
 {
   "name": "mcp-gemini-search",
-  "version": "0.1.0",
-  "summary": "MCP Search Server - Web search proxy for AI assistants using Gemini",
+  "version": "0.1.1",
+  "summary": "MCP Server for web search via Gemini's grounding API",
   "license": null,
   "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
-  "author": null,
-  "pub_date": 1768681493,
+  "author": "cubase",
+  "pub_date": 1768729818,
   "project_urls": {
-    "homepage": "https://github.com/yourusername/mcp-search-server",
-    "repository": "https://github.com/yourusername/mcp-search-server",
+    "homepage": "https://github.com/cubase/mcp-search-server",
+    "repository": "https://github.com/cubase/mcp-search-server",
     "github": null
   },
   "has_github_actions": false,
