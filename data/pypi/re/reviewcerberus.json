@@ -1,13 +1,13 @@
 {
   "name": "reviewcerberus",
-  "version": "1.2.3",
+  "version": "1.2.4",
   "summary": "AI-powered code review tool for git branches",
   "license": "MIT",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": "Kirill",
-  "pub_date": 1768652364,
+  "pub_date": 1768730328,
   "project_urls": {
     "homepage": "https://github.com/Kirill89/reviewcerberus",
     "repository": "https://github.com/Kirill89/reviewcerberus",

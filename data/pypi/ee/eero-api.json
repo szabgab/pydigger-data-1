@@ -1,13 +1,13 @@
 {
   "name": "eero-api",
-  "version": "1.2.4",
+  "version": "1.2.5",
   "summary": "Modern async Python client for Eero network management",
   "license": "MIT",
   "license_expression": null,
   "home_page": null,
   "maintainer": "Eero API Contributors",
   "author": "Eero API Contributors",
-  "pub_date": 1768729254,
+  "pub_date": 1768730468,
   "project_urls": {
     "homepage": "https://github.com/fulviofreitas/eero-api",
     "repository": "https://github.com/fulviofreitas/eero-api",

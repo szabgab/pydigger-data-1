@@ -1,5 +1,5 @@
 {
-  "total": 75192,
+  "total": 75197,
   "projects": [
     {
       "name": "veadk-python",
@@ -304,82 +304,82 @@
   ],
   "license": {
     "licenses": {
-      "GNU GPL v3.0": 4,
-      "Artistic-2.0": 2,
-      "Elastic-2.0": 41,
-      "MIT OR Apache-2.0": 113,
-      "BSD-2-Clause": 99,
-      "Elastic License 2.0": 8,
-      "LGPL-3.0-only": 31,
-      "BSD-Clause-2": 2,
-      "MPL": 5,
-      "BSD (3-clause)": 10,
-      "ISC": 56,
-      "EUPL-1.2": 43,
-      "GPL-3.0-or-later": 650,
-      "Apache License 2.0": 813,
+      "Apache 2.0 license": 1,
       "EUPL-1.2-or-later": 2,
-      "AGPL-3.0": 162,
-      "AFL-3.0": 3,
+      "AGPLv3": 28,
+      "Apache-2.0 license": 23,
+      "EUPL 1.1+": 2,
+      "ISC": 56,
+      "Artistic-2.0": 2,
+      "AGPL": 35,
+      "GPLv3": 261,
+      "GPL-2.0-or-later": 145,
+      "GPL-2.0": 17,
+      "GPL 3.0": 6,
+      "BSD License": 65,
+      "Apache 2": 37,
+      "ASL": 3,
+      "GPL License": 22,
+      "BSD-3-clause": 4,
+      "GPLv2+": 31,
+      "GPL-2.0-only": 42,
+      "GNU": 15,
+      "GPLv3+": 65,
       "GPL-2+": 2,
       "LGPL 3.0": 3,
-      "GPL3": 32,
+      "MIT License": 698,
+      "LGPL-3.0-only": 31,
+      "Apache License": 20,
+      "MPL-2.0": 178,
+      "GPL-3": 184,
+      "AGPL-3": 1289,
+      "Apache v2.0": 8,
+      "BSD-3-Clause-Clear": 13,
+      "Elastic-2.0": 41,
+      "GPL version 2": 93,
       "GPL-3.0-only": 168,
-      "BSD License": 65,
-      "LGPL-2.1-or-later": 23,
+      "GPL": 129,
+      "BSD": 238,
+      "Elastic License 2.0": 8,
       "BSD 3-Clause": 67,
-      "AGPLv3": 28,
+      "BSD-Clause-2": 2,
+      "AGPL-3.0-or-later": 167,
+      "AGPL-3.0": 162,
+      "GPL-3.0": 256,
+      "GNU GPL v3.0": 4,
+      "BSD-2-Clause": 99,
+      "Apache": 107,
+      "AFL-3.0": 3,
+      "Apache-2": 16,
+      "BSD 2-CLAUSE": 2,
+      "LGPL-2.1-or-later": 23,
+      "MPL": 5,
+      "FreeBSD": 3,
+      "Apache-2.0": 4417,
+      "GPL3": 32,
+      "AGPL-3.0-only": 107,
+      "LGPL-3": 170,
+      "GPL-3.0-or-later": 650,
+      "gpl": 10,
+      "BSD-3": 38,
+      "ELv2": 14,
+      "MIT": 18855,
       "Proprietary": 384,
       "Apache 2.0 License": 20,
-      "BSD": 238,
-      "GPLv2+": 31,
-      "AGPL-3": 1289,
       "Mulan PSL v2": 1,
-      "MPL-2.0": 178,
-      "gpl": 10,
-      "GPLv3+": 65,
-      "AGPL-3.0-or-later": 167,
-      "Apache v2.0": 8,
-      "GPL License": 22,
-      "Apache-2": 16,
-      "GPL-2.0": 17,
-      "CC BY-NC-SA 4.0": 16,
-      "GPL version 2": 93,
-      "Apache-2.0 license": 23,
-      "BSD-3": 38,
-      "GPLv3": 261,
-      "MIT License": 698,
-      "Apache 2.0 license": 1,
-      "Apache License": 20,
-      "EUPL 1.1+": 2,
-      "LGPL-3": 170,
       "LGPLv3": 69,
-      "GPL 3.0": 6,
-      "ELv2": 14,
-      "BSD 2-CLAUSE": 2,
-      "BSD-3-Clause-Clear": 13,
-      "GPL-2.0-only": 42,
-      "Apache-2.0": 4417,
-      "GPL-3": 184,
-      "MIT": 18851,
-      "AGPL-3.0-only": 107,
-      "ASL": 3,
-      "LGPL-3.0-or-later": 95,
-      "GPL-2.0-or-later": 145,
-      "GPL-3.0": 256,
-      "Apache 2": 37,
-      "GNU": 15,
-      "AGPL": 35,
-      "FreeBSD": 3,
-      "AGPL 3.0": 16,
-      "BSD-3-Clause": 863,
+      "Apache License 2.0": 813,
+      "BSD (3-clause)": 10,
       "Apache 2.0": 729,
-      "Apache": 107,
-      "BSD-3-clause": 4,
-      "GPL": 129,
-      "MIT license": 81
+      "BSD-3-Clause": 863,
+      "LGPL-3.0-or-later": 95,
+      "MIT OR Apache-2.0": 113,
+      "CC BY-NC-SA 4.0": 16,
+      "MIT license": 81,
+      "AGPL 3.0": 16,
+      "EUPL-1.2": 43
     },
-    "no_license_count": 32720,
+    "no_license_count": 32721,
     "no_license": [
       {
         "name": "mlhp",
@@ -709,6 +709,12 @@
         "pub_date": 1768736165
       },
       {
+        "name": "petal-app-manager",
+        "version": "0.1.57",
+        "summary": "A FastAPI interface for loading, managing and running Droneleaf Petal applications",
+        "pub_date": 1768730380
+      },
+      {
         "name": "larsql",
         "version": "2.2.25",
         "summary": "LARS: Declarative agent framework with first class SQL integration",
@@ -839,12 +845,6 @@
         "version": "1.1.3",
         "summary": "Self-configuring, encrypted and resilient mesh networking stack for LoRa, packet radio, WiFi and everything in between",
         "pub_date": 1768682093
-      },
-      {
-        "name": "petal-app-manager",
-        "version": "0.1.56",
-        "summary": "A FastAPI interface for loading, managing and running Droneleaf Petal applications",
-        "pub_date": 1768681431
       },
       {
         "name": "petal-flight-log",
@@ -1138,6 +1138,12 @@
         "pub_date": 1768732241
       },
       {
+        "name": "torchax",
+        "version": "0.0.11.dev2026118",
+        "summary": "torchax is a library for running Jax and PyTorch together",
+        "pub_date": 1768730470
+      },
+      {
         "name": "flowgym",
         "version": "1.11",
         "summary": "Flow Gym",
@@ -1280,22 +1286,16 @@
         "version": "0.5.13",
         "summary": "SDK for the HUD platform.",
         "pub_date": 1768712134
-      },
-      {
-        "name": "lyra-geometry",
-        "version": "0.1.19",
-        "summary": "Python library for symbolic differential geometry: tensors, connections, and curvature.",
-        "pub_date": 1768712025
       }
     ]
   },
   "vcs": {
     "hosts": {
-      "other": 113,
-      "github": 22637,
-      "gitlab": 352
+      "gitlab": 352,
+      "github": 22641,
+      "other": 113
     },
-    "no_vcs_count": 47827,
+    "no_vcs_count": 47828,
     "no_vcs": [
       {
         "name": "veadk-python",
@@ -1637,6 +1637,12 @@
         "pub_date": 1768731987
       },
       {
+        "name": "lazyad",
+        "version": "0.0.100",
+        "summary": "make it easy to use ad api",
+        "pub_date": 1768731019
+      },
+      {
         "name": "django-turnstile",
         "version": "0.1.3",
         "summary": "Add Cloudflare Turnstile validator widget to the forms of your django project",
@@ -1719,12 +1725,6 @@
         "version": "1.3.0",
         "summary": "Command-line interface for ToothFairyAI API",
         "pub_date": 1768719494
-      },
-      {
-        "name": "lazyad",
-        "version": "0.0.99",
-        "summary": "make it easy to use ad api",
-        "pub_date": 1768716630
       },
       {
         "name": "radboy",
@@ -1901,7 +1901,7 @@
         "pub_date": 1768703553
       }
     ],
-    "github_count": 22637,
+    "github_count": 22641,
     "github_projects": [
       {
         "name": "pysio-hermes",
@@ -2225,6 +2225,12 @@
         "pub_date": 1768731415
       },
       {
+        "name": "sphinx-orange-book-theme",
+        "version": "0.18.0",
+        "summary": "An orange version of sphinx-book-theme.",
+        "pub_date": 1768730797
+      },
+      {
         "name": "satnogs-decoders",
         "version": "1.113.0",
         "summary": "SatNOGS Decoders",
@@ -2265,12 +2271,6 @@
         "version": "1.2.4",
         "summary": "Fleet composition analyzer for Alliance Auth",
         "pub_date": 1768685064
-      },
-      {
-        "name": "sphinx-orange-book-theme",
-        "version": "0.17.0",
-        "summary": "An orange version of sphinx-book-theme.",
-        "pub_date": 1768671140
       },
       {
         "name": "nedo-vision-worker",
@@ -2507,7 +2507,7 @@
         "pub_date": 1768432081
       }
     ],
-    "no_github_actions_count": 2703,
+    "no_github_actions_count": 2705,
     "no_github_actions": [
       {
         "name": "pysio-hermes",
@@ -2810,7 +2810,7 @@
         "pub_date": 1768731404
       }
     ],
-    "has_github_actions_count": 4480,
+    "has_github_actions_count": 4484,
     "has_github_actions": [
       {
         "name": "doclify",
@@ -3113,7 +3113,7 @@
         "pub_date": 1768731953
       }
     ],
-    "no_dependabot_count": 2305,
+    "no_dependabot_count": 2312,
     "no_dependabot": [
       {
         "name": "pysio-hermes",
@@ -3416,7 +3416,7 @@
         "pub_date": 1768734804
       }
     ],
-    "has_dependabot_count": 274,
+    "has_dependabot_count": 275,
     "has_dependabot": [
       {
         "name": "bentley-ottmann",
@@ -3471,6 +3471,30 @@
         "version": "4.2.3",
         "summary": "Rust CLI for Autodesk Platform Services",
         "pub_date": 1768731829
+      },
+      {
+        "name": "hfortix",
+        "version": "0.5.101",
+        "summary": "Python SDK for Fortinet products (FortiOS, FortiManager, FortiAnalyzer)",
+        "pub_date": 1768731242
+      },
+      {
+        "name": "hfortix-fortios",
+        "version": "0.5.101",
+        "summary": "FortiOS SDK - Part of HFortix",
+        "pub_date": 1768731209
+      },
+      {
+        "name": "hfortix-core",
+        "version": "0.5.101",
+        "summary": "Core foundation for HFortix - Fortinet SDK",
+        "pub_date": 1768731192
+      },
+      {
+        "name": "starlette",
+        "version": "0.52.0",
+        "summary": "The little ASGI library that shines.",
+        "pub_date": 1768730826
       },
       {
         "name": "moai-adk",
@@ -3693,30 +3717,6 @@
         "version": "1.26.0.dev20260117",
         "summary": "Flower: A Friendly Federated AI Framework",
         "pub_date": 1768691232
-      },
-      {
-        "name": "blosc",
-        "version": "1.11.4",
-        "summary": "Blosc data compressor",
-        "pub_date": 1768690879
-      },
-      {
-        "name": "async-lru",
-        "version": "2.1.0",
-        "summary": "Simple LRU cache for asyncio",
-        "pub_date": 1768690337
-      },
-      {
-        "name": "chatspatial",
-        "version": "1.1.1",
-        "summary": "ChatSpatial: Natural language-driven spatial transcriptomics analysis via Model Context Protocol (MCP) integration",
-        "pub_date": 1768689411
-      },
-      {
-        "name": "fastmcp-extensions",
-        "version": "0.1.1",
-        "summary": "Unofficial extension library for FastMCP 2.0 with patterns, practices, and utilities",
-        "pub_date": 1768688187
       }
     ],
     "has_gitlab_pipeline_count": 35,
@@ -3947,6 +3947,12 @@
         "pub_date": 1768731415
       },
       {
+        "name": "sphinx-orange-book-theme",
+        "version": "0.18.0",
+        "summary": "An orange version of sphinx-book-theme.",
+        "pub_date": 1768730797
+      },
+      {
         "name": "satnogs-decoders",
         "version": "1.113.0",
         "summary": "SatNOGS Decoders",
@@ -3963,12 +3969,6 @@
         "version": "0.1a2.dev1",
         "summary": "anshin is a Python/TOML-based system build tool.",
         "pub_date": 1768708927
-      },
-      {
-        "name": "sphinx-orange-book-theme",
-        "version": "0.17.0",
-        "summary": "An orange version of sphinx-book-theme.",
-        "pub_date": 1768671140
       },
       {
         "name": "nedo-vision-worker",

@@ -1,19 +1,19 @@
 {
   "name": "es-query-gen",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "summary": "Library to build complex ES queries from simple Python dictionaries using typed Pydantic models.",
   "license": null,
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": "\"rajat.goyal\" <goyal.rajat15@gmail.com>",
-  "pub_date": 1768218634,
+  "pub_date": 1768730417,
   "project_urls": {
     "homepage": "https://github.com/goyal15rajat/es-query-builder",
     "repository": null,
     "github": null
   },
-  "has_github_actions": true
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

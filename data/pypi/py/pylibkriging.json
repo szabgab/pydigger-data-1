@@ -1,12 +1,19 @@
 {
   "name": "pylibkriging",
-  "version": "0.9.2",
+  "version": "0.9.3",
   "summary": "Python binding for LibKriging",
   "license": null,
+  "license_expression": null,
   "home_page": "https://github.com/libKriging/libKriging",
   "maintainer": null,
-  "maintainer_email": null,
   "author": "Pascal Havé",
-  "author_email": "hpwxf@haveneer.com",
-  "pub_date": 1765999575
+  "pub_date": 1768730368,
+  "project_urls": {
+    "homepage": "https://github.com/libKriging/libKriging",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

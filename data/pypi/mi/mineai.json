@@ -1,13 +1,13 @@
 {
   "name": "mineai",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "summary": "The official Python SDK for MineAI",
   "license": null,
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768727698,
+  "pub_date": 1768730302,
   "project_urls": {
     "homepage": "https://studio.getmineai.site",
     "repository": "https://github.com/OfficalMinecore/mineai-sdk-python",

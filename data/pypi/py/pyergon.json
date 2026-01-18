@@ -1,13 +1,13 @@
 {
   "name": "pyergon",
-  "version": "0.8.0",
+  "version": "0.8.1",
   "summary": "Durable execution framework for Python",
   "license": null,
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": "Richard chukwu",
-  "pub_date": 1768590419,
+  "pub_date": 1768731108,
   "project_urls": {
     "homepage": null,
     "repository": null,

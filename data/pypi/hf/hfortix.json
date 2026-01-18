@@ -1,13 +1,13 @@
 {
   "name": "hfortix",
-  "version": "0.5.100",
+  "version": "0.5.101",
   "summary": "Python SDK for Fortinet products (FortiOS, FortiManager, FortiAnalyzer)",
   "license": "Proprietary",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768679960,
+  "pub_date": 1768731242,
   "project_urls": {
     "homepage": "https://github.com/hermanwjacobsen/hfortix",
     "repository": "https://github.com/hermanwjacobsen/hfortix",

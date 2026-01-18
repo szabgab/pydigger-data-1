@@ -1,13 +1,13 @@
 {
   "name": "petal-app-manager",
-  "version": "0.1.56",
+  "version": "0.1.57",
   "summary": "A FastAPI interface for loading, managing and running Droneleaf Petal applications",
   "license": "LICENSE.md",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768681431,
+  "pub_date": 1768730380,
   "project_urls": {
     "homepage": null,
     "repository": null,

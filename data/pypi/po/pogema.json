@@ -1,0 +1,19 @@
+{
+  "name": "pogema",
+  "version": "1.4.0",
+  "summary": "Partially Observable Grid Environment for Multiple Agents",
+  "license": "MIT",
+  "license_expression": null,
+  "home_page": "https://github.com/Cognitive-AI-Systems/pogema",
+  "maintainer": null,
+  "author": "Alexey Skrynnik",
+  "pub_date": 1768730808,
+  "project_urls": {
+    "homepage": "https://github.com/Cognitive-AI-Systems/pogema",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

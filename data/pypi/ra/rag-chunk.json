@@ -1,12 +1,19 @@
 {
   "name": "rag-chunk",
-  "version": "0.3.0",
+  "version": "0.4.0",
   "summary": "CLI tool to parse, chunk, and evaluate Markdown documents for RAG pipelines with token-accurate chunking support",
   "license": "MIT",
+  "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": "messkan",
-  "author_email": null,
-  "pub_date": 1764028713
+  "pub_date": 1768730868,
+  "project_urls": {
+    "homepage": null,
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
 }
