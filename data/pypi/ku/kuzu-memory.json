@@ -1,13 +1,13 @@
 {
   "name": "kuzu-memory",
-  "version": "1.6.21",
+  "version": "1.6.22",
   "summary": "Lightweight, embedded graph-based memory system for AI applications",
   "license": "MIT",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768707876,
+  "pub_date": 1768712031,
   "project_urls": {
     "homepage": "https://github.com/kuzu-memory/kuzu-memory",
     "repository": "https://github.com/kuzu-memory/kuzu-memory",

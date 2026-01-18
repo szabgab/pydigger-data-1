@@ -1,0 +1,19 @@
+{
+  "name": "py-mercury-switch-api",
+  "version": "0.2.0",
+  "summary": "A library for interacting with Mercury switches.",
+  "license": null,
+  "license_expression": null,
+  "home_page": null,
+  "maintainer": null,
+  "author": null,
+  "pub_date": 1768714522,
+  "project_urls": {
+    "homepage": "https://github.com/daxingplay/py-mercury-switch-api",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": true
+}

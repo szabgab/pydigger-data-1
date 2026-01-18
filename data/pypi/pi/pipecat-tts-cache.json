@@ -1,13 +1,13 @@
 {
   "name": "pipecat-tts-cache",
-  "version": "0.0.2",
+  "version": "0.0.3",
   "summary": "TTS caching integration for Pipecat to reduce API costs on repeated phrases",
   "license": null,
   "license_expression": "BSD-2-Clause",
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768649510,
+  "pub_date": 1768712781,
   "project_urls": {
     "homepage": "https://github.com/omChauhanDev/pipecat-tts-cache",
     "repository": null,

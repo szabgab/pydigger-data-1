@@ -1,13 +1,13 @@
 {
   "name": "fal",
-  "version": "1.64.0",
+  "version": "1.64.1",
   "summary": "fal is an easy-to-use Serverless Python Framework",
   "license": null,
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": "Features & Labels <support@fal.ai>",
-  "pub_date": 1768691554,
+  "pub_date": 1768712138,
   "project_urls": {
     "homepage": null,
     "repository": null,

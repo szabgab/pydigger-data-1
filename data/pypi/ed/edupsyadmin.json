@@ -1,20 +1,19 @@
 {
   "name": "edupsyadmin",
-  "version": "7.13.2",
+  "version": "7.13.3",
   "summary": "edupsyadmin provides tools to help school psychologists with their documentation",
   "license": "MIT",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": "Lukas Liebermann",
-  "author_email": null,
-  "pub_date": 1768538553,
+  "pub_date": 1768711984,
   "project_urls": {
     "homepage": null,
     "repository": null,
     "github": null
   },
   "has_github_actions": null,
-  "has_gitlab_pipeline": null
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
 }

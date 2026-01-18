@@ -1,12 +1,19 @@
 {
   "name": "pyvoy",
-  "version": "0.2.2",
+  "version": "0.3.0",
   "summary": "A Python app server based on envoy",
   "license": null,
+  "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": "CurioSwitch",
-  "author_email": null,
-  "pub_date": 1766716264
+  "pub_date": 1768714305,
+  "project_urls": {
+    "homepage": "https://github.com/curioswitch/pyvoy",
+    "repository": "https://github.com/curioswitch/pyvoy.git",
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

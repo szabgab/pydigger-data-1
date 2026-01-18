@@ -1,18 +1,19 @@
 {
   "name": "pmdsky-debug-py",
-  "version": "10.2.25",
+  "version": "10.2.26",
   "summary": "pmdsky-debug symbols for Python.",
   "license": "MIT",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": "Marco 'Capypara' Köpcke <hello@capypara.de>",
-  "pub_date": 1768193904,
+  "pub_date": 1768711880,
   "project_urls": {
     "homepage": null,
     "repository": null,
     "github": null
-  }
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
 }

@@ -1,13 +1,13 @@
 {
   "name": "discord-shared-db",
-  "version": "1.1.8",
+  "version": "1.2.0",
   "summary": "Shared SQLAlchemy models and DB utilities for Discord bots",
   "license": "AGPL-3.0-only",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768632745,
+  "pub_date": 1768713979,
   "project_urls": {
     "homepage": null,
     "repository": null,

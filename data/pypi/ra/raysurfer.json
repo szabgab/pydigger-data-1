@@ -1,13 +1,13 @@
 {
   "name": "raysurfer",
-  "version": "0.3.1",
+  "version": "0.3.2",
   "summary": "Drop-in replacement for Claude Agent SDK with automatic code caching - just swap your import",
   "license": null,
   "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
   "author": "Raymond Xu",
-  "pub_date": 1768705406,
+  "pub_date": 1768711896,
   "project_urls": {
     "homepage": "https://raysurfer.com",
     "repository": "https://github.com/raymondxu/raysurfer-python",

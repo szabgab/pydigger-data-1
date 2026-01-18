@@ -1,12 +1,19 @@
 {
   "name": "jixia",
-  "version": "1.0.4",
+  "version": "1.0.5",
   "summary": "Python binding for jixia",
   "license": null,
+  "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": "Tony Beta Lambda <tonybetalambda@gmail.com>",
-  "pub_date": 1763525381
+  "pub_date": 1768713563,
+  "project_urls": {
+    "homepage": null,
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
 }

@@ -1,0 +1,19 @@
+{
+  "name": "gemini-research-mcp",
+  "version": "0.1.3",
+  "summary": "MCP server for AI-powered research using Gemini: quick grounded search + Deep Research Agent",
+  "license": null,
+  "license_expression": "MIT",
+  "home_page": null,
+  "maintainer": null,
+  "author": null,
+  "pub_date": 1768711670,
+  "project_urls": {
+    "homepage": "https://github.com/fortaine/gemini-research-mcp",
+    "repository": "https://github.com/fortaine/gemini-research-mcp",
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

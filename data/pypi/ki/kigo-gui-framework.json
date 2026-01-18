@@ -1,17 +1,19 @@
 {
   "name": "kigo-gui-framework",
-  "version": "1.1.0",
-  "summary": "A professional-grade GUI library built on PyQt6 with Touch/Android support, Dark Mode, and advanced widgets",
+  "version": "1.2",
+  "summary": "A professional-grade GUI library built on PyQt6 with Touch/Android support and PyBullet Physics integration ",
   "license": "MIT",
+  "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": "Anand Kumar <swiss.armyknife@github.com>",
-  "pub_date": 1767933304,
+  "pub_date": 1768714571,
   "project_urls": {
-    "homepage": "https://github.com/yourusername/kigo-gui-framework",
+    "homepage": null,
     "repository": null,
     "github": null
-  }
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
 }

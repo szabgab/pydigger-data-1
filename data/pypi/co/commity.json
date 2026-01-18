@@ -1,12 +1,19 @@
 {
   "name": "commity",
-  "version": "0.1.17",
+  "version": "0.1.19",
   "summary": "Generate intelligent Git commit messages with AI. Supports Conventional Commits, emoji, and multiple LLM providers like OpenAI, Ollama, and Gemini.",
   "license": null,
+  "license_expression": "GPL-3.0-or-later",
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": "freboe, skyci",
-  "author_email": null,
-  "pub_date": 1763387557
+  "pub_date": 1768713755,
+  "project_urls": {
+    "homepage": "https://github.com/freboe/commity",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

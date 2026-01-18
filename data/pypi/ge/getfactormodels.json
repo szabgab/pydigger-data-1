@@ -1,13 +1,13 @@
 {
   "name": "getfactormodels",
-  "version": "0.0.16",
+  "version": "0.0.17",
   "summary": "Download datasets for various multifactor asset pricing models.",
   "license": null,
   "license_expression": null,
   "home_page": "https://github.com/x512/getfactormodels",
   "maintainer": null,
   "author": "S. Martin",
-  "pub_date": 1768707198,
+  "pub_date": 1768714310,
   "project_urls": {
     "homepage": "https://github.com/x512/getfactormodels",
     "repository": null,

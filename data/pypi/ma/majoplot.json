@@ -1,0 +1,19 @@
+{
+  "name": "majoplot",
+  "version": "0.1.1",
+  "summary": "Automates scenario-specific data preprocessing and plotting workflows for condensed-matter physics labs (OriginLab COM backend + Matplotlib for preview).",
+  "license": "MIT",
+  "license_expression": null,
+  "home_page": null,
+  "maintainer": null,
+  "author": "ponyofshadows",
+  "pub_date": 1768711694,
+  "project_urls": {
+    "homepage": "https://github.com/ponyofshadows/majoplot",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

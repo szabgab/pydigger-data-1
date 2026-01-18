@@ -1,0 +1,19 @@
+{
+  "name": "delulify",
+  "version": "1.0.2",
+  "summary": "A Python CLI wrapper with emotionally supportive or roasting error messages for crashed scripts.",
+  "license": null,
+  "license_expression": null,
+  "home_page": "https://github.com/VaishJadhavVJ/delulify.git",
+  "maintainer": null,
+  "author": "Vaishnavi Jadhav",
+  "pub_date": 1768714433,
+  "project_urls": {
+    "homepage": "https://github.com/VaishJadhavVJ/delulify.git",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

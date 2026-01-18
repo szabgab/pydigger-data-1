@@ -1,0 +1,19 @@
+{
+  "name": "certbot-dns-ownadmin",
+  "version": "1.0.5",
+  "summary": "OwnAdmin Authenticator plugin for Certbot",
+  "license": "Apache License 2.0",
+  "license_expression": null,
+  "home_page": "https://github.com/Chudeusz/certbot-dns-powerdns-ownadmin",
+  "maintainer": null,
+  "author": "Chudeusz",
+  "pub_date": 1768713882,
+  "project_urls": {
+    "homepage": "https://github.com/Chudeusz/certbot-dns-powerdns-ownadmin",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

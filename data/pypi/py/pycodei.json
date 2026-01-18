@@ -1,18 +1,19 @@
 {
   "name": "pycodei",
-  "version": "0.1.7",
+  "version": "0.1.8",
   "summary": "An interactive Python code interpreter designed to collaborate with OpenAI and Azure AI models.",
   "license": "MIT",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": "Kentaro Aoki",
-  "author_email": null,
-  "pub_date": 1768204585,
+  "pub_date": 1768714342,
   "project_urls": {
     "homepage": "https://github.com/KentaroAOKI/python_code_interpreter",
     "repository": null,
     "github": null
-  }
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

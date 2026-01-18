@@ -1,15 +1,13 @@
 {
   "name": "abagentsdk",
-  "version": "0.2.0",
+  "version": "0.9.2",
   "summary": "The fastest way to build AI agents using Google Gemini & Groq",
   "license": "MIT",
   "license_expression": null,
   "home_page": "https://github.com/ABZAgent/abzagentsdk",
   "maintainer": null,
-  "maintainer_email": null,
   "author": "Abu Bakar",
-  "author_email": null,
-  "pub_date": 1768557278,
+  "pub_date": 1768713294,
   "project_urls": {
     "homepage": "https://github.com/ABZAgent/abzagentsdk",
     "repository": null,

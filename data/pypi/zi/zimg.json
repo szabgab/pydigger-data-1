@@ -1,17 +1,19 @@
 {
   "name": "zimg",
-  "version": "0.9.9",
+  "version": "1.0.2",
   "summary": "Python bindings for Atlas zimg (nanobind)",
   "license": "Apache-2.0",
+  "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": "Feng Lab",
-  "author_email": null,
-  "pub_date": 1767685828,
+  "pub_date": 1768714038,
   "project_urls": {
     "homepage": "https://github.com/feng-lab/atlas",
     "repository": null,
     "github": null
-  }
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

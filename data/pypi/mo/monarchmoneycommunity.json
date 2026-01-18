@@ -1,0 +1,19 @@
+{
+  "name": "monarchmoneycommunity",
+  "version": "1.1.0",
+  "summary": "Monarch Money API for Python",
+  "license": "MIT",
+  "license_expression": null,
+  "home_page": "https://github.com/bradleyseanf/monarchmoneycommunity",
+  "maintainer": null,
+  "author": "bradleyseanf",
+  "pub_date": 1768711794,
+  "project_urls": {
+    "homepage": "https://github.com/bradleyseanf/monarchmoneycommunity",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": true
+}

@@ -1,20 +1,19 @@
 {
   "name": "pyhabitat",
-  "version": "1.1.8",
+  "version": "1.1.21",
   "summary": "A lightweight library for detecting system environment, GUI, and build properties.",
   "license": null,
   "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": "George Clayton Bennett <george.bennett@memphistn.gov>",
   "author": null,
-  "author_email": "George Clayton Bennett <george.bennett@memphistn.gov>",
-  "pub_date": 1768502798,
+  "pub_date": 1768713534,
   "project_urls": {
-    "homepage": null,
-    "repository": null,
+    "homepage": "https://github.com/city-of-memphis-wastewater/pyhabitat",
+    "repository": "https://github.com/city-of-memphis-wastewater/pyhabitat",
     "github": null
   },
-  "has_github_actions": null,
-  "has_gitlab_pipeline": null
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

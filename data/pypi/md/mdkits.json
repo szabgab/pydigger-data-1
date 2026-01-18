@@ -1,17 +1,19 @@
 {
   "name": "mdkits",
-  "version": "1.2.2",
+  "version": "1.2.4",
   "summary": "kits for md or dft",
   "license": "MIT",
+  "license_expression": null,
   "home_page": "https://github.com/jxxcr/mdkits",
   "maintainer": null,
-  "maintainer_email": null,
   "author": "jxxcr",
-  "author_email": "jixxcr@qq.com",
-  "pub_date": 1767940537,
+  "pub_date": 1768714450,
   "project_urls": {
     "homepage": "https://github.com/jxxcr/mdkits",
     "repository": "https://github.com/jxxcr/mdkits",
     "github": null
-  }
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

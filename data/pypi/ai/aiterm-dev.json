@@ -1,12 +1,19 @@
 {
   "name": "aiterm-dev",
-  "version": "0.7.1",
+  "version": "0.7.2",
   "summary": "Terminal optimizer CLI for AI-assisted development with Claude Code and Gemini CLI",
   "license": "MIT",
+  "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": "Data-Wise",
-  "author_email": null,
-  "pub_date": 1767374123
+  "pub_date": 1768714601,
+  "project_urls": {
+    "homepage": "https://github.com/Data-Wise/aiterm",
+    "repository": "https://github.com/Data-Wise/aiterm",
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

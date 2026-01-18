@@ -1,13 +1,13 @@
 {
   "name": "superagentx",
-  "version": "1.0.5b7",
+  "version": "1.0.5b8",
   "summary": "The Ultimate Modular Autonomous Multi AI Agent Framework.",
   "license": "MIT",
   "license_expression": null,
   "home_page": "https://www.superagentx.ai/",
   "maintainer": "SuperAgentX AI",
   "author": "SuperAgentX AI",
-  "pub_date": 1768705285,
+  "pub_date": 1768711642,
   "project_urls": {
     "homepage": "https://www.superagentx.ai/",
     "repository": "https://github.com/superagentxai/superagentx",

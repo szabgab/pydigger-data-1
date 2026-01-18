@@ -1,0 +1,19 @@
+{
+  "name": "gguf-clone",
+  "version": "0.1.1",
+  "summary": "Create optimized quants by using similar GGUFs as templates",
+  "license": "MIT",
+  "license_expression": null,
+  "home_page": null,
+  "maintainer": null,
+  "author": "spicyneuron",
+  "pub_date": 1768711896,
+  "project_urls": {
+    "homepage": null,
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
+}

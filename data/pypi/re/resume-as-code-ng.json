@@ -1,0 +1,19 @@
+{
+  "name": "resume-as-code-ng",
+  "version": "0.1.0",
+  "summary": "CLI tool for git-native resume generation from structured work units",
+  "license": "MIT",
+  "license_expression": null,
+  "home_page": null,
+  "maintainer": null,
+  "author": null,
+  "pub_date": 1768711841,
+  "project_urls": {
+    "homepage": "https://github.com/drbothen/resume-as-code",
+    "repository": "https://github.com/drbothen/resume-as-code",
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

@@ -1,12 +1,19 @@
 {
   "name": "yta-validation",
-  "version": "0.0.35",
+  "version": "0.0.36",
   "summary": "Youtube Autonomous Validation Module",
   "license": null,
+  "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": "danialcala94",
-  "author_email": "danielalcalavalera@gmail.com",
-  "pub_date": 1764654623
+  "pub_date": 1768711785,
+  "project_urls": {
+    "homepage": null,
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
 }
