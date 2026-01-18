@@ -1,12 +1,19 @@
 {
   "name": "dotman-cli",
-  "version": "0.1.2",
+  "version": "0.2.0",
   "summary": "One more dot file manager but an interesting and easy to use one.",
   "license": "MIT",
+  "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": "Nimit Bhardwaj",
-  "author_email": null,
-  "pub_date": 1767440481
+  "pub_date": 1768742056,
+  "project_urls": {
+    "homepage": null,
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
 }

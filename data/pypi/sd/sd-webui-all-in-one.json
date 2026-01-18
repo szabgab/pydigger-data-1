@@ -1,13 +1,13 @@
 {
   "name": "sd-webui-all-in-one",
-  "version": "1.2.13",
+  "version": "1.2.14",
   "summary": "支持部署多个 WebUI 的部署工具",
   "license": null,
   "license_expression": "GPL-3.0",
   "home_page": null,
   "maintainer": null,
   "author": "licyk",
-  "pub_date": 1768734392,
+  "pub_date": 1768742293,
   "project_urls": {
     "homepage": null,
     "repository": null,

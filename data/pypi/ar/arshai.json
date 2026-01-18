@@ -1,12 +1,19 @@
 {
   "name": "arshai",
-  "version": "1.5.8",
+  "version": "1.7.0",
   "summary": "A powerful agent framework for building conversational AI systems",
   "license": "MIT",
+  "license_expression": null,
   "home_page": "https://github.com/nimunzn/arshai",
   "maintainer": null,
-  "maintainer_email": null,
   "author": "Nima Nazarian",
-  "author_email": "nimunzn@gmail.com",
-  "pub_date": 1764754447
+  "pub_date": 1768743080,
+  "project_urls": {
+    "homepage": "https://github.com/nimunzn/arshai",
+    "repository": "https://github.com/nimunzn/arshai",
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

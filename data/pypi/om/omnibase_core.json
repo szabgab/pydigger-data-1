@@ -1,20 +1,19 @@
 {
   "name": "omnibase_core",
-  "version": "0.7.0",
+  "version": "0.8.0",
   "summary": "ONEX Core Framework - Base classes and essential implementations",
   "license": null,
   "license_expression": null,
   "home_page": "https://github.com/OmniNode-ai/omnibase_core",
   "maintainer": null,
-  "maintainer_email": null,
   "author": "OmniNode Team",
-  "author_email": "team@omninode.ai",
-  "pub_date": 1768518549,
+  "pub_date": 1768741772,
   "project_urls": {
     "homepage": "https://github.com/OmniNode-ai/omnibase_core",
     "repository": "https://github.com/OmniNode-ai/omnibase_core",
     "github": null
   },
   "has_github_actions": true,
-  "has_gitlab_pipeline": null
+  "has_gitlab_pipeline": null,
+  "has_dependabot": true
 }

@@ -1,0 +1,19 @@
+{
+  "name": "poetry-core",
+  "version": "2.3.0",
+  "summary": "Poetry PEP 517 Build Backend",
+  "license": null,
+  "license_expression": "MIT",
+  "home_page": null,
+  "maintainer": "Arun Babu Neelicattu",
+  "author": "Sébastien Eustace",
+  "pub_date": 1768741976,
+  "project_urls": {
+    "homepage": "https://github.com/python-poetry/poetry-core",
+    "repository": "https://github.com/python-poetry/poetry-core",
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

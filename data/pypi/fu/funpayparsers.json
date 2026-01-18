@@ -1,12 +1,19 @@
 {
   "name": "funpayparsers",
-  "version": "0.5.7",
+  "version": "0.5.8",
   "summary": "Set of parsers for FunPay website.",
   "license": null,
+  "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": "Qvvonk <qvvonk@gmail.com>",
   "author": null,
-  "author_email": "Qvvonk <qvvonk@gmail.com>",
-  "pub_date": 1765660049
+  "pub_date": 1768742187,
+  "project_urls": {
+    "homepage": null,
+    "repository": "https://github.com/funpayhub/funpayparsers",
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

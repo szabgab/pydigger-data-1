@@ -1,12 +1,19 @@
 {
   "name": "superclaude",
-  "version": "4.1.9",
+  "version": "4.2.0",
   "summary": "AI-enhanced development framework for Claude Code - pytest plugin with optional skills",
   "license": "MIT",
+  "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": "Kazuki Nakai",
-  "author_email": "NomenAK <anton.knoery@gmail.com>, Mithun Gowda B <mithungowda.b7411@gmail.com>",
-  "pub_date": 1763128056
+  "pub_date": 1768741996,
+  "project_urls": {
+    "homepage": "https://github.com/SuperClaude-Org/SuperClaude_Framework",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

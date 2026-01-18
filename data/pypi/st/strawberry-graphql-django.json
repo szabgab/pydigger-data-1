@@ -1,13 +1,13 @@
 {
   "name": "strawberry-graphql-django",
-  "version": "0.74.0",
+  "version": "0.74.1",
   "summary": "Strawberry GraphQL Django extension",
   "license": "MIT",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768652295,
+  "pub_date": 1768741365,
   "project_urls": {
     "homepage": null,
     "repository": null,

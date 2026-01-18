@@ -1,0 +1,19 @@
+{
+  "name": "db-shifter",
+  "version": "0.1.9",
+  "summary": "A smart tool to sync missing rows between two PostgreSQL databases.",
+  "license": null,
+  "license_expression": null,
+  "home_page": "https://github.com/goodness5/db-shifter",
+  "maintainer": null,
+  "author": "superman",
+  "pub_date": 1768742663,
+  "project_urls": {
+    "homepage": "https://github.com/goodness5/db-shifter",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

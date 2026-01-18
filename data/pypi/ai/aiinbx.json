@@ -1,13 +1,13 @@
 {
   "name": "aiinbx",
-  "version": "0.313.0",
+  "version": "0.314.0",
   "summary": "The official Python library for the AIInbx API",
   "license": "Apache-2.0",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": "AI Inbx",
-  "pub_date": 1768684640,
+  "pub_date": 1768742243,
   "project_urls": {
     "homepage": "https://github.com/aiinbx/aiinbx-py",
     "repository": "https://github.com/aiinbx/aiinbx-py",

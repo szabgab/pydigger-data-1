@@ -1,0 +1,19 @@
+{
+  "name": "py-rpautom",
+  "version": "0.0.55b0",
+  "summary": "Conjunto de utilitários para automação de processos.",
+  "license": null,
+  "license_expression": null,
+  "home_page": "https://aranseiki.github.io/py-rpautom/",
+  "maintainer": null,
+  "author": "aranseiki",
+  "pub_date": 1768741894,
+  "project_urls": {
+    "homepage": "https://aranseiki.github.io/py-rpautom/",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
+}

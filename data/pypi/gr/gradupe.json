@@ -1,13 +1,13 @@
 {
   "name": "gradupe",
-  "version": "3.0.4",
+  "version": "3.0.5",
   "summary": "Sobel Gradient Image Deduplication",
   "license": null,
   "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768740539,
+  "pub_date": 1768741624,
   "project_urls": {
     "homepage": null,
     "repository": "https://github.com/wavim/gradupe",

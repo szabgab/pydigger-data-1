@@ -1,0 +1,19 @@
+{
+  "name": "isdn-ld",
+  "version": "0.1.0",
+  "summary": "A tool to generate the Linked Data dataset for ISDN",
+  "license": "MIT",
+  "license_expression": null,
+  "home_page": "https://github.com/Babibubebon/isdn-ld",
+  "maintainer": null,
+  "author": "Babibubebon",
+  "pub_date": 1768742494,
+  "project_urls": {
+    "homepage": "https://github.com/Babibubebon/isdn-ld",
+    "repository": "https://github.com/Babibubebon/isdn-ld",
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

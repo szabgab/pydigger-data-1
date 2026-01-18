@@ -1,13 +1,13 @@
 {
   "name": "prek",
-  "version": "0.2.29",
+  "version": "0.2.30",
   "summary": "Better `pre-commit`, re-engineered in Rust",
   "license": null,
   "license_expression": null,
   "home_page": "https://prek.j178.dev/",
   "maintainer": null,
   "author": null,
-  "pub_date": 1768563559,
+  "pub_date": 1768742568,
   "project_urls": {
     "homepage": "https://prek.j178.dev/",
     "repository": "https://github.com/j178/prek",

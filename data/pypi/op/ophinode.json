@@ -1,0 +1,19 @@
+{
+  "name": "ophinode",
+  "version": "0.0.1a12",
+  "summary": "A static site generator written in Python",
+  "license": null,
+  "license_expression": null,
+  "home_page": null,
+  "maintainer": null,
+  "author": null,
+  "pub_date": 1768742139,
+  "project_urls": {
+    "homepage": "https://github.com/deflatedlatte/ophinode",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

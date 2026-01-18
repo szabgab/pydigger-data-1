@@ -1,0 +1,19 @@
+{
+  "name": "pylibvirt",
+  "version": "0.0.12",
+  "summary": "Python package to orchestrate libvirt API from yaml declaration file",
+  "license": "GPL-2.0-or-later",
+  "license_expression": null,
+  "home_page": "https://gitlab.com/Sevolith/Python-Libvirt/",
+  "maintainer": null,
+  "author": "Sevolith",
+  "pub_date": 1768741486,
+  "project_urls": {
+    "homepage": "https://gitlab.com/Sevolith/Python-Libvirt/",
+    "repository": "https://gitlab.com/Sevolith/Python-Libvirt/",
+    "github": null
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": true,
+  "has_dependabot": null
+}

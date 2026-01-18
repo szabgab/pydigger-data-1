@@ -1,0 +1,19 @@
+{
+  "name": "smallgraphlib",
+  "version": "1.1.0",
+  "summary": "Simple library for handling small graphs, including Tikz code generation.",
+  "license": "GPL-3.0-or-later",
+  "license_expression": null,
+  "home_page": "https://github.com/wxgeo/smallgraphlib",
+  "maintainer": null,
+  "author": "Nicolas Pourcelot",
+  "pub_date": 1768742540,
+  "project_urls": {
+    "homepage": "https://github.com/wxgeo/smallgraphlib",
+    "repository": "https://github.com/wxgeo/smallgraphlib",
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

@@ -1,19 +1,19 @@
 {
   "name": "fivetran-mcp",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "summary": "MCP server for Fivetran API - manage syncs, check status, and control connections",
   "license": null,
   "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": "Yiming Yan",
-  "author_email": null,
-  "pub_date": 1768256935,
+  "pub_date": 1768742579,
   "project_urls": {
     "homepage": "https://github.com/YimingYAN/fivetran-mcp",
     "repository": "https://github.com/YimingYAN/fivetran-mcp",
     "github": null
   },
-  "has_github_actions": false
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

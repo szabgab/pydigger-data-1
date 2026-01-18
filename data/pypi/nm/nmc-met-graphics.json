@@ -1,0 +1,19 @@
+{
+  "name": "nmc-met-graphics",
+  "version": "0.2.0",
+  "summary": "A collection for meteorological graphic functions.",
+  "license": "GPL3",
+  "license_expression": null,
+  "home_page": "https://github.com/nmcdev/nmc_met_graphics",
+  "maintainer": null,
+  "author": "The R & D Center for Weather Forecasting Technology in NMC, CMA",
+  "pub_date": 1768741806,
+  "project_urls": {
+    "homepage": "https://github.com/nmcdev/nmc_met_graphics",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

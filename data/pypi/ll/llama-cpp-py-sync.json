@@ -1,13 +1,13 @@
 {
   "name": "llama-cpp-py-sync",
-  "version": "0.7769",
+  "version": "0.7770",
   "summary": "Auto-synchronized Python bindings for llama.cpp using CFFI ABI mode",
   "license": "MIT",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768726915,
+  "pub_date": 1768743062,
   "project_urls": {
     "homepage": "https://github.com/FarisZahrani/llama-cpp-py-sync",
     "repository": "https://github.com/FarisZahrani/llama-cpp-py-sync",

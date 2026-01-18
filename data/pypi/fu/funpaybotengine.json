@@ -1,17 +1,19 @@
 {
   "name": "funpaybotengine",
-  "version": "0.1.12",
+  "version": "0.1.13",
   "summary": "Framework for creating FunPay bots.",
   "license": null,
+  "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": "Qvvonk <qvvonk@gmail.com>",
   "author": null,
-  "author_email": "Qvvonk <qvvonk@gmail.com>",
-  "pub_date": 1767711001,
+  "pub_date": 1768742876,
   "project_urls": {
     "homepage": null,
     "repository": "https://github.com/funpayhub/funpaybotengine",
     "github": null
-  }
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

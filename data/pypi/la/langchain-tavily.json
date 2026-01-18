@@ -1,12 +1,19 @@
 {
   "name": "langchain-tavily",
-  "version": "0.2.16",
+  "version": "0.2.17",
   "summary": "An integration package connecting Tavily and LangChain",
   "license": "MIT",
+  "license_expression": null,
   "home_page": "https://github.com/tavily-ai/langchain-tavily",
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": null,
-  "pub_date": 1767047658
+  "pub_date": 1768741743,
+  "project_urls": {
+    "homepage": "https://github.com/tavily-ai/langchain-tavily",
+    "repository": "https://github.com/tavily-ai/langchain-tavily",
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }
