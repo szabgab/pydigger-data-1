@@ -304,80 +304,80 @@
   ],
   "license": {
     "licenses": {
-      "EUPL-1.2": 44,
-      "GPL-2.0-only": 42,
-      "AGPL": 35,
-      "BSD-2-Clause": 100,
-      "AGPL 3.0": 16,
-      "GPL-3.0-only": 172,
-      "LGPL-3.0-or-later": 95,
-      "GPL version 2": 93,
-      "Apache 2.0 license": 1,
-      "LGPL 3.0": 3,
-      "MIT License": 699,
-      "GPL-2.0-or-later": 147,
-      "BSD License": 66,
-      "ASL": 3,
-      "Apache-2.0": 4455,
-      "Artistic-2.0": 2,
-      "MIT": 19042,
-      "Apache License 2.0": 815,
-      "FreeBSD": 3,
-      "Apache": 107,
+      "AGPL-3.0-or-later": 168,
       "ISC": 56,
       "Elastic-2.0": 41,
-      "GPLv2+": 31,
-      "GPL-3": 184,
-      "EUPL-1.2-or-later": 2,
-      "Apache License": 20,
-      "MIT license": 82,
-      "LGPL-2.1-or-later": 24,
-      "MIT OR Apache-2.0": 113,
-      "AGPL-3.0-or-later": 168,
-      "Apache 2.0": 730,
-      "LGPL-3.0-only": 31,
-      "BSD-3": 38,
-      "gpl": 10,
-      "Apache 2.0 License": 20,
-      "GPL-3.0": 257,
-      "GNU": 15,
-      "Apache 2": 37,
-      "AGPL-3.0": 164,
-      "GNU GPL v3.0": 4,
-      "AGPL-3.0-only": 107,
-      "ELv2": 14,
-      "GPLv3+": 65,
-      "BSD-3-Clause": 869,
-      "BSD 2-CLAUSE": 2,
-      "CC BY-NC-SA 4.0": 16,
-      "BSD (3-clause)": 10,
-      "Apache v2.0": 8,
-      "LGPLv3": 69,
-      "GPL-3.0-or-later": 664,
-      "BSD-3-clause": 4,
-      "Proprietary": 384,
-      "GPL 3.0": 6,
-      "BSD-3-Clause-Clear": 13,
-      "MPL": 5,
-      "Mulan PSL v2": 1,
-      "AGPL-3": 1292,
-      "BSD": 240,
-      "MPL-2.0": 180,
-      "Apache-2.0 license": 23,
-      "Elastic License 2.0": 8,
-      "EUPL 1.1+": 2,
-      "AFL-3.0": 3,
-      "LGPL-3": 171,
-      "AGPLv3": 28,
-      "GPL License": 22,
-      "GPL-2+": 2,
-      "GPL": 129,
       "GPL-2.0": 17,
-      "GPLv3": 263,
-      "BSD 3-Clause": 67,
+      "GPL License": 22,
+      "LGPL-3": 171,
+      "gpl": 10,
+      "MPL": 5,
+      "GPL version 2": 93,
+      "AGPL-3": 1292,
+      "Apache License 2.0": 815,
       "GPL3": 33,
+      "GPLv3+": 65,
+      "MPL-2.0": 180,
+      "GNU GPL v3.0": 4,
+      "LGPL 3.0": 3,
+      "LGPLv3": 69,
+      "GPL 3.0": 6,
+      "BSD-3": 38,
+      "CC BY-NC-SA 4.0": 16,
+      "LGPL-3.0-or-later": 95,
+      "MIT OR Apache-2.0": 113,
+      "Apache 2.0 License": 20,
+      "Mulan PSL v2": 1,
+      "EUPL-1.2": 44,
+      "GNU": 15,
+      "Apache v2.0": 8,
+      "AGPL-3.0": 164,
+      "LGPL-3.0-only": 31,
+      "GPL-2+": 2,
+      "AGPL-3.0-only": 107,
+      "Elastic License 2.0": 8,
+      "GPL-3.0": 257,
+      "LGPL-2.1-or-later": 24,
+      "BSD-3-Clause": 869,
+      "GPL-2.0-only": 42,
+      "MIT License": 699,
+      "Apache": 107,
+      "BSD (3-clause)": 10,
+      "BSD-2-Clause": 100,
+      "BSD-3-clause": 4,
+      "ELv2": 14,
+      "EUPL-1.2-or-later": 2,
+      "AGPL 3.0": 16,
+      "Apache-2.0 license": 23,
       "BSD-Clause-2": 2,
-      "Apache-2": 16
+      "ASL": 3,
+      "MIT": 19042,
+      "Proprietary": 384,
+      "EUPL 1.1+": 2,
+      "GPLv2+": 31,
+      "Apache-2.0": 4455,
+      "BSD": 240,
+      "AGPL": 35,
+      "Apache 2": 37,
+      "GPL-2.0-or-later": 147,
+      "AFL-3.0": 3,
+      "GPL-3.0-or-later": 664,
+      "GPL": 129,
+      "AGPLv3": 28,
+      "Artistic-2.0": 2,
+      "MIT license": 82,
+      "Apache 2.0 license": 1,
+      "Apache 2.0": 730,
+      "BSD 3-Clause": 67,
+      "BSD-3-Clause-Clear": 13,
+      "BSD 2-CLAUSE": 2,
+      "Apache-2": 16,
+      "GPL-3": 184,
+      "GPL-3.0-only": 172,
+      "BSD License": 66,
+      "FreeBSD": 3,
+      "Apache License": 20,
+      "GPLv3": 263
     },
     "no_license_count": 32786,
     "no_license": [
@@ -1291,9 +1291,9 @@
   },
   "vcs": {
     "hosts": {
+      "gitlab": 357,
       "other": 113,
-      "github": 22920,
-      "gitlab": 357
+      "github": 22920
     },
     "no_vcs_count": 47874,
     "no_vcs": [
@@ -1398,12 +1398,6 @@
         "version": "1.0.1",
         "summary": "A Python package for TOPSIS (Technique for Order Preference by Similarity to Ideal Solution)",
         "pub_date": 1768776303
-      },
-      {
-        "name": "Vho",
-        "version": "0.3.1",
-        "summary": "Vho: İşlevsel ve kolaylaştırılmış görsel oluşturma kütüphanesi",
-        "pub_date": 1768776274
       },
       {
         "name": "omdev-cli",
@@ -1596,6 +1590,12 @@
         "version": "0.11.1",
         "summary": "AI driven sleep monitoring kit for ultra low-power wearables.",
         "pub_date": 1768773766
+      },
+      {
+        "name": "svg-ultralight",
+        "version": "0.91.0",
+        "summary": "a sensible way to create svg files with Python",
+        "pub_date": 1768773672
       }
     ],
     "bad_vcs_count": 4303,
@@ -2156,12 +2156,6 @@
         "pub_date": 1768776409
       },
       {
-        "name": "PraisonAI",
-        "version": "3.9.20",
-        "summary": "PraisonAI is an AI Agents Framework with Self Reflection. PraisonAI application combines PraisonAI Agents, AutoGen, and CrewAI into a low-code solution for building and managing multi-agent LLM systems, focusing on simplicity, customisation, and efficient human-agent collaboration.",
-        "pub_date": 1768776398
-      },
-      {
         "name": "bvwx",
         "version": "0.20.0",
         "summary": "Bit Vectors With Xes",
@@ -2202,6 +2196,12 @@
         "version": "0.2.0",
         "summary": "Evolutionary optimization for Google ADK agents",
         "pub_date": 1768775964
+      },
+      {
+        "name": "tkinterweb",
+        "version": "4.16.3",
+        "summary": "HTML/CSS viewer, editor, and app builder for Tkinter",
+        "pub_date": 1768775912
       }
     ],
     "gitlab_count": 357,
@@ -2507,7 +2507,7 @@
         "pub_date": 1768472999
       }
     ],
-    "no_github_actions_count": 2888,
+    "no_github_actions_count": 2889,
     "no_github_actions": [
       {
         "name": "ReverseBox",
@@ -2975,12 +2975,6 @@
         "pub_date": 1768776496
       },
       {
-        "name": "PraisonAI",
-        "version": "3.9.20",
-        "summary": "PraisonAI is an AI Agents Framework with Self Reflection. PraisonAI application combines PraisonAI Agents, AutoGen, and CrewAI into a low-code solution for building and managing multi-agent LLM systems, focusing on simplicity, customisation, and efficient human-agent collaboration.",
-        "pub_date": 1768776398
-      },
-      {
         "name": "massive-context-mcp",
         "version": "2.0.6",
         "summary": "Handle 10M+ token contexts with chunking, sub-queries, and local Ollama inference",
@@ -3111,9 +3105,15 @@
         "version": "7.2.0",
         "summary": "Pure python3 implementation for working with iDevices (iPhone, etc...)",
         "pub_date": 1768773914
+      },
+      {
+        "name": "odoo-addon-dms-field",
+        "version": "16.0.1.1.7",
+        "summary": "Create DMS View and allow to use them inside a record",
+        "pub_date": 1768773880
       }
     ],
-    "no_dependabot_count": 2761,
+    "no_dependabot_count": 2762,
     "no_dependabot": [
       {
         "name": "csvnorm",
@@ -3332,12 +3332,6 @@
         "pub_date": 1768776409
       },
       {
-        "name": "PraisonAI",
-        "version": "3.9.20",
-        "summary": "PraisonAI is an AI Agents Framework with Self Reflection. PraisonAI application combines PraisonAI Agents, AutoGen, and CrewAI into a low-code solution for building and managing multi-agent LLM systems, focusing on simplicity, customisation, and efficient human-agent collaboration.",
-        "pub_date": 1768776398
-      },
-      {
         "name": "bvwx",
         "version": "0.20.0",
         "summary": "Bit Vectors With Xes",
@@ -3414,6 +3408,12 @@
         "version": "0.3.0",
         "summary": "Prototype interpreter and design docs for the Roc language.",
         "pub_date": 1768775669
+      },
+      {
+        "name": "academic-refchecker",
+        "version": "2.0.12",
+        "summary": "A comprehensive tool for validating reference accuracy in academic papers",
+        "pub_date": 1768775587
       }
     ],
     "has_dependabot_count": 326,
