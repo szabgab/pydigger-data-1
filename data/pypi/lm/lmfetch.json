@@ -1,0 +1,19 @@
+{
+  "name": "lmfetch",
+  "version": "0.2.0",
+  "summary": "Build intelligent context from codebases and URLs for LLMs",
+  "license": null,
+  "license_expression": null,
+  "home_page": null,
+  "maintainer": null,
+  "author": null,
+  "pub_date": 1768736243,
+  "project_urls": {
+    "homepage": "https://github.com/Abdulmumin1/lmfetch",
+    "repository": "https://github.com/Abdulmumin1/lmfetch",
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

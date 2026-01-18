@@ -1,0 +1,19 @@
+{
+  "name": "topsis-garima-102303542",
+  "version": "0.0.2",
+  "summary": "TOPSIS implementation in Python (Command Line Tool)",
+  "license": null,
+  "license_expression": null,
+  "home_page": null,
+  "maintainer": null,
+  "author": "Garima Singla",
+  "pub_date": 1768735910,
+  "project_urls": {
+    "homepage": null,
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
+}

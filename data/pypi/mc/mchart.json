@@ -1,0 +1,19 @@
+{
+  "name": "mchart",
+  "version": "0.2.0",
+  "summary": "A unified Python library for fetching music chart data from multiple sources",
+  "license": "MIT",
+  "license_expression": null,
+  "home_page": null,
+  "maintainer": null,
+  "author": null,
+  "pub_date": 1768736045,
+  "project_urls": {
+    "homepage": "https://github.com/mastaBriX/mchart",
+    "repository": "https://github.com/mastaBriX/mchart",
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

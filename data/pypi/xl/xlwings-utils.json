@@ -1,20 +1,19 @@
 {
   "name": "xlwings-utils",
-  "version": "26.0.3",
+  "version": "26.0.3.post0",
   "summary": "xlwings_utils",
   "license": null,
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": "Ruud van der Ham <rt.van.der.ham@gmail.com>",
-  "pub_date": 1768470579,
+  "pub_date": 1768736123,
   "project_urls": {
     "homepage": "https://github.com/salabim/xlwings_utils",
     "repository": "https://github.com/salabim/xlwings_utils",
     "github": null
   },
   "has_github_actions": false,
-  "has_gitlab_pipeline": null
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

@@ -1,20 +1,19 @@
 {
   "name": "nice_duration",
-  "version": "1.0.7",
+  "version": "1.0.8",
   "summary": "Nice formatting of timedelta instances",
   "license": null,
   "license_expression": "MIT-0",
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": "Tom Koelman",
-  "author_email": null,
-  "pub_date": 1768488655,
+  "pub_date": 1768736285,
   "project_urls": {
     "homepage": null,
     "repository": null,
     "github": null
   },
   "has_github_actions": null,
-  "has_gitlab_pipeline": null
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
 }

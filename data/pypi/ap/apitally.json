@@ -1,19 +1,19 @@
 {
   "name": "apitally",
-  "version": "0.23.0rc2",
+  "version": "0.24.0",
   "summary": "Simple API monitoring & analytics for REST APIs built with FastAPI, Flask, Django, Starlette, Litestar and BlackSheep.",
   "license": "MIT License",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": "Apitally <hello@apitally.io>",
-  "pub_date": 1768290932,
+  "pub_date": 1768736799,
   "project_urls": {
     "homepage": "https://apitally.io",
     "repository": "https://github.com/apitally/apitally-py",
     "github": null
   },
-  "has_github_actions": true
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

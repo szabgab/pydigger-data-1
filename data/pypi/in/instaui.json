@@ -1,13 +1,13 @@
 {
   "name": "instaui",
-  "version": "0.8.3",
+  "version": "0.8.4",
   "summary": "insta-ui is a Python-based UI library for rapidly building user interfaces.",
   "license": null,
   "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768657302,
+  "pub_date": 1768735292,
   "project_urls": {
     "homepage": null,
     "repository": null,

@@ -1,12 +1,19 @@
 {
   "name": "ogcore",
-  "version": "0.14.14",
+  "version": "0.15.1",
   "summary": "A general equilibrium overlapping generations model for fiscal policy analysis",
   "license": "CC0 1.0 Universal (CC0 1.0) Public Domain Dedication",
+  "license_expression": null,
   "home_page": "https://github.com/PSLmodels/OG-Core/",
   "maintainer": null,
-  "maintainer_email": null,
   "author": "Jason DeBacker and Richard W. Evans",
-  "author_email": null,
-  "pub_date": 1764020966
+  "pub_date": 1768736401,
+  "project_urls": {
+    "homepage": "https://github.com/PSLmodels/OG-Core/",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

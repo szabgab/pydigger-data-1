@@ -1,19 +1,19 @@
 {
   "name": "django-flex",
-  "version": "26.1.5",
-  "summary": "A flexible query language for Django - enable frontends to dynamically construct database queries",
+  "version": "26.1.6",
+  "summary": "A flexible query language for Django. Enable the frontend to fetch exactly what it needs",
   "license": "MIT",
   "license_expression": null,
   "home_page": null,
   "maintainer": "Nehemiah Jacob",
-  "maintainer_email": null,
   "author": "Nehemiah Jacob",
-  "author_email": null,
-  "pub_date": 1768252829,
+  "pub_date": 1768736687,
   "project_urls": {
-    "homepage": "https://github.com/your-org/django-flex",
-    "repository": "https://github.com/your-org/django-flex.git",
+    "homepage": "https://github.com/n3h3m/django-flex",
+    "repository": "https://github.com/n3h3m/django-flex.git",
     "github": null
   },
-  "has_github_actions": false
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

@@ -1,13 +1,13 @@
 {
   "name": "antyx",
-  "version": "0.1.7",
+  "version": "0.1.10",
   "summary": "Antyx is an automated EDA engine designed to generate fast, structured and professional exploratory reports from any tabular dataset.",
   "license": "MIT",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768734943,
+  "pub_date": 1768736832,
   "project_urls": {
     "homepage": "https://github.com/drmdata/antyx",
     "repository": null,

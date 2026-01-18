@@ -1,0 +1,19 @@
+{
+  "name": "topsis-saanvi-102483080",
+  "version": "1.0.0",
+  "summary": "TOPSIS implementation for multi-criteria decision making",
+  "license": null,
+  "license_expression": null,
+  "home_page": null,
+  "maintainer": null,
+  "author": "Saanvi Wadhwa",
+  "pub_date": 1768736750,
+  "project_urls": {
+    "homepage": null,
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
+}

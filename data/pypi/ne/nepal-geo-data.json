@@ -1,13 +1,13 @@
 {
   "name": "nepal-geo-data",
-  "version": "0.3.1",
+  "version": "0.3.2",
   "summary": "Comprehensive Python package offering Nepal's geographical data including GeoJSON for all 77 districts and 7 provinces. Ideal for GIS, mapping, and data visualization projects for Nepal.",
   "license": "MIT",
   "license_expression": null,
   "home_page": "https://github.com/bedbyaspokhrel/nepal-geo-data",
   "maintainer": null,
   "author": "Bedbyas Pokhrel",
-  "pub_date": 1768732213,
+  "pub_date": 1768735266,
   "project_urls": {
     "homepage": "https://github.com/bedbyaspokhrel/nepal-geo-data",
     "repository": null,

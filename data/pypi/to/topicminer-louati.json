@@ -1,0 +1,19 @@
+{
+  "name": "topicminer-louati",
+  "version": "0.1.1",
+  "summary": "Advanced topic modeling for Pandas with email auth, metrics, and Plotly visualizations.",
+  "license": null,
+  "license_expression": null,
+  "home_page": "https://github.com/louatimahdi/topicminer",
+  "maintainer": null,
+  "author": "Louati Mahdi",
+  "pub_date": 1768736371,
+  "project_urls": {
+    "homepage": "https://github.com/louatimahdi/topicminer",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

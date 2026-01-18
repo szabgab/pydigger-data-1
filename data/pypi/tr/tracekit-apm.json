@@ -1,12 +1,19 @@
 {
   "name": "tracekit-apm",
-  "version": "1.0.1",
+  "version": "1.1.1",
   "summary": "TraceKit APM for Python - Zero-config distributed tracing and code monitoring for Flask, FastAPI, and Django",
   "license": "MIT",
+  "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": "TraceKit <support@tracekit.dev>",
-  "pub_date": 1763684213
+  "pub_date": 1768736207,
+  "project_urls": {
+    "homepage": "https://tracekit.dev",
+    "repository": "https://github.com/Tracekit-Dev/python-apm",
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }
