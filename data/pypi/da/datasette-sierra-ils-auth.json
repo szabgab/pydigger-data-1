@@ -1,0 +1,19 @@
+{
+  "name": "datasette-sierra-ils-auth",
+  "version": "0.1.0",
+  "summary": "Datasette plugin for authenticating staff users against Sierra ILS REST API",
+  "license": null,
+  "license_expression": "MIT",
+  "home_page": null,
+  "maintainer": null,
+  "author": "Ray Voelker",
+  "pub_date": 1768772188,
+  "project_urls": {
+    "homepage": "https://github.com/chimpy-me/datasette-sierra-ils-auth",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

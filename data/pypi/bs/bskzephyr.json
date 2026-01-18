@@ -1,19 +1,19 @@
 {
   "name": "bskzephyr",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "summary": "Asynchronous library to control BSK Zephyr heat recovery devices using BSK Connect APIs.",
   "license": null,
   "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": "Josh Anderson <andersonshatch@gmail.com>",
-  "pub_date": 1768251360,
+  "pub_date": 1768770845,
   "project_urls": {
     "homepage": null,
     "repository": "https://github.com/andersonshatch/bskzephyr",
     "github": null
   },
-  "has_github_actions": true
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

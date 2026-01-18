@@ -1,12 +1,19 @@
 {
   "name": "operon-ai",
-  "version": "0.9.0",
+  "version": "0.10.0",
   "summary": "Biomimetic wiring diagrams for robust agentic systems.",
   "license": null,
+  "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": "Bogdan Banu <bogdan@banu.be>",
-  "pub_date": 1766787123
+  "pub_date": 1768771970,
+  "project_urls": {
+    "homepage": "https://github.com/coredipper/operon",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

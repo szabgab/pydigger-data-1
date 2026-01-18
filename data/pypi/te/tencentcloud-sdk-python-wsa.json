@@ -1,0 +1,19 @@
+{
+  "name": "tencentcloud-sdk-python-wsa",
+  "version": "3.1.33",
+  "summary": "Tencent Cloud Wsa SDK for Python",
+  "license": "Apache License 2.0",
+  "license_expression": null,
+  "home_page": "https://github.com/TencentCloud/tencentcloud-sdk-python",
+  "maintainer": null,
+  "author": "Tencent Cloud",
+  "pub_date": 1768770656,
+  "project_urls": {
+    "homepage": "https://github.com/TencentCloud/tencentcloud-sdk-python",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

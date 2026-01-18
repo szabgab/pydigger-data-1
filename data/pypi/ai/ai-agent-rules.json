@@ -1,13 +1,13 @@
 {
   "name": "ai-agent-rules",
-  "version": "0.19.4",
+  "version": "0.19.5",
   "summary": "Manage user-level AI agent configurations",
   "license": null,
   "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768717108,
+  "pub_date": 1768770621,
   "project_urls": {
     "homepage": "https://github.com/willpfleger/ai-rules",
     "repository": "https://github.com/willpfleger/ai-rules",

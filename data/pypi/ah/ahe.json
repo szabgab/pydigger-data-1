@@ -1,0 +1,19 @@
+{
+  "name": "ahe",
+  "version": "0.0.1",
+  "summary": "(Adaptive) Histogram Equalization library for Python, written in Rust",
+  "license": null,
+  "license_expression": "GPL-3.0-only",
+  "home_page": null,
+  "maintainer": null,
+  "author": "C.M.T Robert",
+  "pub_date": 1768771941,
+  "project_urls": {
+    "homepage": null,
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
+}

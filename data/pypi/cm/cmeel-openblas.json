@@ -1,0 +1,19 @@
+{
+  "name": "cmeel-openblas",
+  "version": "0.3.31",
+  "summary": "cmeel distribution for OpenBLAS",
+  "license": null,
+  "license_expression": "BSD-3-Clause",
+  "home_page": "https://github.com/cmake-wheel/cmeel-openblas",
+  "maintainer": null,
+  "author": null,
+  "pub_date": 1768771222,
+  "project_urls": {
+    "homepage": "https://github.com/cmake-wheel/cmeel-openblas",
+    "repository": "https://github.com/cmake-wheel/cmeel-openblas.git",
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

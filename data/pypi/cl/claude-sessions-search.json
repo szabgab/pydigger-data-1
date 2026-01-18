@@ -1,0 +1,19 @@
+{
+  "name": "claude-sessions-search",
+  "version": "0.1.0",
+  "summary": "Search and view Claude Code session logs",
+  "license": null,
+  "license_expression": "MIT",
+  "home_page": null,
+  "maintainer": null,
+  "author": "gojira",
+  "pub_date": 1768770763,
+  "project_urls": {
+    "homepage": "https://github.com/gojira/claude-sessions-search",
+    "repository": "https://github.com/gojira/claude-sessions-search",
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

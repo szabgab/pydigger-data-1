@@ -1,0 +1,19 @@
+{
+  "name": "odoo-addon-web-leaflet-draw-lib",
+  "version": "18.0.1.0.0.2",
+  "summary": "Bring leaflet.draw.js library in odoo.",
+  "license": "AGPL-3",
+  "license_expression": null,
+  "home_page": "https://github.com/OCA/geospatial",
+  "maintainer": null,
+  "author": "Advance Insight, Odoo Community Association (OCA)",
+  "pub_date": 1768771979,
+  "project_urls": {
+    "homepage": "https://github.com/OCA/geospatial",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

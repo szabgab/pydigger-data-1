@@ -1,13 +1,13 @@
 {
   "name": "boto3-refresh-session",
-  "version": "7.0.5",
+  "version": "7.0.6",
   "summary": "A simple Python package for refreshing the temporary security credentials in a boto3.session.Session object automatically.",
   "license": "MPL-2.0",
   "license_expression": null,
   "home_page": null,
   "maintainer": "Michael Letts",
   "author": "Mike Letts",
-  "pub_date": 1768770101,
+  "pub_date": 1768771085,
   "project_urls": {
     "homepage": null,
     "repository": "https://github.com/michaelthomasletts/boto3-refresh-session",

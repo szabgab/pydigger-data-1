@@ -1,12 +1,19 @@
 {
   "name": "subarulink",
-  "version": "0.7.17",
+  "version": "0.7.18",
   "summary": "A package for interacting with the MySubaru Connected Services API.",
-  "license": "Apache-2.0",
-  "home_page": "https://github.com/G-Two/subarulink",
+  "license": null,
+  "license_expression": "Apache-2.0",
+  "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": "G-Two",
-  "author_email": null,
-  "pub_date": 1762891449
+  "pub_date": 1768771359,
+  "project_urls": {
+    "homepage": "https://github.com/G-Two/subarulink",
+    "repository": "https://github.com/G-Two/subarulink",
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

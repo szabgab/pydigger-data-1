@@ -1,17 +1,19 @@
 {
   "name": "adv-optm",
-  "version": "2.1.0",
+  "version": "2.2.dev1",
   "summary": "A family of highly efficient, lightweight yet powerful optimizers.",
   "license": "Apache 2.0",
+  "license_expression": null,
   "home_page": "https://github.com/Koratahiu/Advanced_Optimizers",
   "maintainer": null,
-  "maintainer_email": null,
   "author": "Koratahiu",
-  "author_email": "hiuhonor@gmail.com",
-  "pub_date": 1767640455,
+  "pub_date": 1768771138,
   "project_urls": {
     "homepage": "https://github.com/Koratahiu/Advanced_Optimizers",
     "repository": null,
     "github": null
-  }
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

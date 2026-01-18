@@ -1,13 +1,13 @@
 {
   "name": "pythermodb-settings",
-  "version": "0.2.2",
+  "version": "0.2.3",
   "summary": "PyThermoDB Settings is a Python package that acts as an interface between PyThermDB and other applications, providing robust, Pydantic-based data models and configuration structures for managing thermodynamic database (ThermoDB) settings.",
   "license": null,
   "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768715794,
+  "pub_date": 1768771452,
   "project_urls": {
     "homepage": "https://github.com/sinagilassi/PyThermoDB-Settings",
     "repository": null,

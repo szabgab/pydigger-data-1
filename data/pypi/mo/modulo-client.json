@@ -1,13 +1,13 @@
 {
   "name": "modulo-client",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "summary": "Python client for Modulo API with RSA signature authentication for LiveKit agent workers",
   "license": "MIT",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": "Modulo Team",
-  "pub_date": 1768770082,
+  "pub_date": 1768771515,
   "project_urls": {
     "homepage": "https://github.com/modulo-so/modulo-sdk",
     "repository": "https://github.com/modulo-so/modulo-sdk",

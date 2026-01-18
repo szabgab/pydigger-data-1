@@ -1,13 +1,13 @@
 {
   "name": "nextdnsctl",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "summary": "A CLI tool for managing NextDNS profiles",
   "license": "MIT",
   "license_expression": null,
   "home_page": "https://github.com/danielmeint/nextdnsctl",
   "maintainer": null,
   "author": "Daniel Meint",
-  "pub_date": 1768769656,
+  "pub_date": 1768770846,
   "project_urls": {
     "homepage": "https://github.com/danielmeint/nextdnsctl",
     "repository": null,

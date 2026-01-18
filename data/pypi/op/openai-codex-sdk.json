@@ -1,13 +1,13 @@
 {
   "name": "openai-codex-sdk",
-  "version": "0.1.8",
+  "version": "0.1.10",
   "summary": "Python SDK for the OpenAI Codex CLI (wraps the bundled codex binary).",
   "license": "Apache-2.0",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": "OpenAI",
-  "pub_date": 1768768996,
+  "pub_date": 1768770989,
   "project_urls": {
     "homepage": null,
     "repository": null,

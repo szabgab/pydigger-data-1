@@ -1,13 +1,13 @@
 {
   "name": "largefile",
-  "version": "0.1.3",
+  "version": "0.1.4",
   "summary": "MCP server for AI assistants to navigate, search, and edit large codebases, logs, and data files with semantic code analysis",
   "license": "MIT",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768655184,
+  "pub_date": 1768771988,
   "project_urls": {
     "homepage": "https://github.com/peteretelej/largefile",
     "repository": "https://github.com/peteretelej/largefile.git",

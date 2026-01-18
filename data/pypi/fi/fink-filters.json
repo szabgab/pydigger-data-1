@@ -1,13 +1,13 @@
 {
   "name": "fink-filters",
-  "version": "7.13",
+  "version": "7.14",
   "summary": "User-defined filters for the Fink broker.",
   "license": null,
   "license_expression": null,
   "home_page": "https://fink-broker.readthedocs.io/en/latest/",
   "maintainer": null,
   "author": "JulienPeloton",
-  "pub_date": 1768766896,
+  "pub_date": 1768772038,
   "project_urls": {
     "homepage": "https://fink-broker.readthedocs.io/en/latest/",
     "repository": null,
