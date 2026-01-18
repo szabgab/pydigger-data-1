@@ -1,19 +1,19 @@
 {
   "name": "drills-pro-proto",
-  "version": "0.42.0",
+  "version": "0.44.0",
   "summary": "Protocol Buffers for drills.pro",
   "license": null,
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": null,
-  "pub_date": 1768324763,
+  "pub_date": 1768717788,
   "project_urls": {
     "homepage": null,
     "repository": null,
     "github": null
   },
-  "has_github_actions": null
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
 }

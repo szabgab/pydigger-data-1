@@ -1,13 +1,13 @@
 {
   "name": "opes",
-  "version": "0.6.0",
+  "version": "0.8.1",
   "summary": "A research-focused portfolio optimization and backtesting engine.",
   "license": "MIT",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768564107,
+  "pub_date": 1768717248,
   "project_urls": {
     "homepage": null,
     "repository": null,

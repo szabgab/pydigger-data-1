@@ -1,13 +1,13 @@
 {
   "name": "rapid-pe",
-  "version": "0.1.2.dev20260117",
+  "version": "0.1.2.dev20260118",
   "summary": "RapidPE: The original low-latency gravitational wave parameter estimation code.",
   "license": "GPL-2+",
   "license_expression": null,
   "home_page": "https://git.ligo.org/rapidpe-rift/rapidpe/",
   "maintainer": null,
   "author": null,
-  "pub_date": 1768630000,
+  "pub_date": 1768716340,
   "project_urls": {
     "homepage": "https://git.ligo.org/rapidpe-rift/rapidpe/",
     "repository": null,

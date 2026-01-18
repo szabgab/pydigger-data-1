@@ -1,0 +1,19 @@
+{
+  "name": "pardox",
+  "version": "0.1.0",
+  "summary": "High-Performance DataFrame Engine powered by Rust (The PardoX Project)",
+  "license": "MIT",
+  "license_expression": null,
+  "home_page": null,
+  "maintainer": null,
+  "author": null,
+  "pub_date": 1768715563,
+  "project_urls": {
+    "homepage": "https://www.albertocardenas.com",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
+}

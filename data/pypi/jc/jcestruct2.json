@@ -1,0 +1,19 @@
+{
+  "name": "jcestruct2",
+  "version": "1.0.0",
+  "summary": "基于 Pydantic v2 的现代化 JCE (Tars) 协议 Python 实现",
+  "license": "MIT",
+  "license_expression": null,
+  "home_page": null,
+  "maintainer": null,
+  "author": null,
+  "pub_date": 1768717326,
+  "project_urls": {
+    "homepage": "https://github.com/L-1124/JceStruct",
+    "repository": "https://github.com/L-1124/JceStruct",
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

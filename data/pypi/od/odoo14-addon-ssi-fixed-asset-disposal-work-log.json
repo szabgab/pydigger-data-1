@@ -1,0 +1,19 @@
+{
+  "name": "odoo14-addon-ssi-fixed-asset-disposal-work-log",
+  "version": "14.0.1.1.0",
+  "summary": "Fixed Asset Disposal - Work Log Integration",
+  "license": "AGPL-3",
+  "license_expression": null,
+  "home_page": "https://simetri-sinergi.id",
+  "maintainer": null,
+  "author": "OpenSynergy Indonesia, PT. Simetri Sinergi Indonesia",
+  "pub_date": 1768716275,
+  "project_urls": {
+    "homepage": "https://simetri-sinergi.id",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
+}

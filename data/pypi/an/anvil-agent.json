@@ -1,0 +1,19 @@
+{
+  "name": "anvil-agent",
+  "version": "0.1.0",
+  "summary": "JIT Infrastructure & Self-Healing SDK for AI Agents - Generate tools on the fly with BYO API keys",
+  "license": null,
+  "license_expression": "MIT",
+  "home_page": null,
+  "maintainer": null,
+  "author": "Anvil Team",
+  "pub_date": 1768715526,
+  "project_urls": {
+    "homepage": "https://github.com/Kart-ing/anvil-sdk",
+    "repository": "https://github.com/Kart-ing/anvil-sdk",
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

@@ -1,13 +1,13 @@
 {
   "name": "libcalab-ogre3d",
-  "version": "0.1.9",
+  "version": "0.2.0",
   "summary": "Library for character animation and rendering based on ogre3d",
   "license": "MIT",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768653769,
+  "pub_date": 1768714813,
   "project_urls": {
     "homepage": null,
     "repository": null,

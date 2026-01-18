@@ -1,13 +1,13 @@
 {
   "name": "fake-bpy-module",
-  "version": "20260117",
+  "version": "20260118",
   "summary": "Collection of the fake Blender Python API module for the code completion.",
   "license": null,
   "license_expression": null,
   "home_page": null,
   "maintainer": "nutti",
   "author": "nutti",
-  "pub_date": 1768630795,
+  "pub_date": 1768717197,
   "project_urls": {
     "homepage": "https://github.com/nutti/fake-bpy-module",
     "repository": null,

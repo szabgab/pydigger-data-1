@@ -1,0 +1,19 @@
+{
+  "name": "odoo14-addon-ssi-fixed-asset-report",
+  "version": "14.0.1.8.0",
+  "summary": "Fixed Asset Report",
+  "license": "AGPL-3",
+  "license_expression": null,
+  "home_page": "https://simetri-sinergi.id",
+  "maintainer": null,
+  "author": "PT. Simetri Sinergi Indonesia, OpenSynergy Indonesia",
+  "pub_date": 1768716263,
+  "project_urls": {
+    "homepage": "https://simetri-sinergi.id",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
+}

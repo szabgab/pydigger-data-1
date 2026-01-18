@@ -1,0 +1,19 @@
+{
+  "name": "pdf-to-markdown-llm",
+  "version": "0.1.13",
+  "summary": "This project contains a command line tool to convert PDF to markdown. It uses image conversion and a LLM to convert the images to markdown.",
+  "license": null,
+  "license_expression": null,
+  "home_page": null,
+  "maintainer": null,
+  "author": "Gil Fernandes",
+  "pub_date": 1768715843,
+  "project_urls": {
+    "homepage": null,
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
+}

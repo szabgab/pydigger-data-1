@@ -1,17 +1,19 @@
 {
   "name": "atlas-agent",
-  "version": "0.9.9",
-  "summary": "Multi-agent CLI to operate Atlas via gRPC, with LLM-powered planning and tooling.",
+  "version": "1.0.2",
+  "summary": "CLI to operate Atlas via gRPC, with LLM-powered planning, tooling, and verification.",
   "license": "Apache-2.0",
+  "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": "Feng Lab",
-  "author_email": null,
-  "pub_date": 1767669984,
+  "pub_date": 1768717469,
   "project_urls": {
     "homepage": "https://github.com/feng-lab/atlas",
     "repository": null,
     "github": null
-  }
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

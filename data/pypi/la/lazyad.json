@@ -1,19 +1,19 @@
 {
   "name": "lazyad",
-  "version": "0.0.98",
+  "version": "0.0.99",
   "summary": "make it easy to use ad api",
   "license": null,
   "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": "ZeroSeeker <zeroseeker@foxmail.com>",
-  "pub_date": 1768235143,
+  "pub_date": 1768716630,
   "project_urls": {
     "homepage": "https://gitee.com/ZeroSeeker/lazyad",
     "repository": null,
     "github": null
   },
-  "has_github_actions": null
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
 }

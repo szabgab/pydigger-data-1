@@ -1,13 +1,13 @@
 {
   "name": "shap-monitor",
-  "version": "0.0.4",
+  "version": "0.0.5",
   "summary": "A monitoring tool for SHAP values in machine learning models.",
   "license": "Apache-2.0",
   "license_expression": null,
   "home_page": null,
   "maintainer": "Avik Basu",
   "author": "Avik Basu",
-  "pub_date": 1768604485,
+  "pub_date": 1768716367,
   "project_urls": {
     "homepage": "https://github.com/ab93/shap-monitor",
     "repository": null,

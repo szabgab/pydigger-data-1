@@ -1,20 +1,19 @@
 {
   "name": "devrev-Python-SDK",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "summary": "A modern, type-safe Python SDK for the DevRev API",
   "license": null,
   "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": "\"Matthew G. Monteleone\" <matthewm@augmentcode.com>",
-  "pub_date": 1768332078,
+  "pub_date": 1768715244,
   "project_urls": {
     "homepage": "https://github.com/mgmonteleone/py-dev-rev",
     "repository": "https://github.com/mgmonteleone/py-dev-rev.git",
     "github": null
   },
   "has_github_actions": false,
-  "has_gitlab_pipeline": null
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

@@ -1,18 +1,19 @@
 {
   "name": "hanzo-mcp",
-  "version": "0.10.39",
+  "version": "0.11.0",
   "summary": "The Zen of Hanzo MCP: One server to rule them all. The ultimate MCP that orchestrates all others.",
   "license": "MIT",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": "Hanzo Industries Inc <dev@hanzo.ai>",
-  "pub_date": 1768193202,
+  "pub_date": 1768715368,
   "project_urls": {
     "homepage": "https://github.com/hanzoai/mcp",
     "repository": null,
     "github": null
-  }
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

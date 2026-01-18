@@ -1,20 +1,19 @@
 {
   "name": "mcp-souschef",
-  "version": "2.5.3",
+  "version": "2.8.0",
   "summary": "AI-powered MCP server for Chef to Ansible conversion",
   "license": "MIT",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": "SousChef Contributors",
-  "author_email": null,
-  "pub_date": 1768516020,
+  "pub_date": 1768716360,
   "project_urls": {
-    "homepage": null,
-    "repository": null,
+    "homepage": "https://github.com/kpeacocke/souschef",
+    "repository": "https://github.com/kpeacocke/souschef",
     "github": null
   },
-  "has_github_actions": null,
-  "has_gitlab_pipeline": null
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": true
 }

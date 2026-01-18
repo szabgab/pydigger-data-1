@@ -1,13 +1,13 @@
 {
   "name": "velocity-python",
-  "version": "0.0.188",
+  "version": "0.0.189",
   "summary": "A rapid application development library for interfacing with data storage",
   "license": null,
   "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768699857,
+  "pub_date": 1768715089,
   "project_urls": {
     "homepage": "https://codeclubs.org/projects/velocity",
     "repository": null,

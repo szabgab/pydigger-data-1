@@ -1,12 +1,19 @@
 {
   "name": "tauro",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "summary": "Tauro - Data pipeline framework for batch, streaming, and hybrid workflows",
   "license": "MIT",
+  "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": "Faustino Lopez Ramos",
-  "author_email": "faustinolopezramos@gmail.com",
-  "pub_date": 1767158819
+  "pub_date": 1768715618,
+  "project_urls": {
+    "homepage": "https://github.com/faustino125/tauro",
+    "repository": "https://github.com/faustino125/tauro",
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

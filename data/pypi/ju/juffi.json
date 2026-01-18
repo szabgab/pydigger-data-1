@@ -1,20 +1,19 @@
 {
   "name": "juffi",
-  "version": "0.4.0",
+  "version": "0.4.1",
   "summary": "A feature rich TUI JSON log file viewer",
   "license": null,
   "license_expression": "GPL-3.0",
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": "Yotam Alon <yotam.alon@gmail.com>",
   "author": null,
-  "author_email": "Yotam Alon <yotam.alon@gmail.com>",
-  "pub_date": 1768467046,
+  "pub_date": 1768717794,
   "project_urls": {
     "homepage": "https://github.com/YotamAlon/juffi",
     "repository": "https://github.com/YotamAlon/juffi.git",
     "github": null
   },
   "has_github_actions": false,
-  "has_gitlab_pipeline": null
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }
