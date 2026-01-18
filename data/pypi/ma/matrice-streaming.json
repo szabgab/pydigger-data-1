@@ -1,13 +1,13 @@
 {
   "name": "matrice-streaming",
-  "version": "0.1.70",
+  "version": "0.1.71",
   "summary": "Common server utilities for Matrice.ai services",
   "license": null,
   "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768676222,
+  "pub_date": 1768733147,
   "project_urls": {
     "homepage": null,
     "repository": null,

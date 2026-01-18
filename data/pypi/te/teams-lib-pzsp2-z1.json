@@ -1,13 +1,13 @@
 {
   "name": "teams-lib-pzsp2-z1",
-  "version": "0.1.17",
+  "version": "0.1.18",
   "summary": "Bridge to Go client for Teams API",
   "license": null,
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768654062,
+  "pub_date": 1768732931,
   "project_urls": {
     "homepage": null,
     "repository": null,

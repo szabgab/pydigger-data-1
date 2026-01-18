@@ -1,12 +1,19 @@
 {
   "name": "html2docxconverter",
-  "version": "0.1.7",
+  "version": "0.1.8",
   "summary": "Конвертирует HTML в DOCX с сохранением стилей: списков, таблиц, шрифтов, цветов и т.д.",
   "license": "MIT",
+  "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": "pew",
-  "author_email": null,
-  "pub_date": 1766813460
+  "pub_date": 1768734001,
+  "project_urls": {
+    "homepage": "https://github.com/Dnnbg123/html2docxconverter",
+    "repository": "https://github.com/Dnnbg123/html2docxconverter",
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

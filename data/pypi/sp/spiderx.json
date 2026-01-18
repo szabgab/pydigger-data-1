@@ -1,13 +1,13 @@
 {
   "name": "spiderx",
-  "version": "1.12.42",
+  "version": "1.12.43",
   "summary": "爬虫函数集 爬虫工具类",
   "license": "https://pypi.org/project/spiderx/",
   "license_expression": null,
   "home_page": "https://pypi.org/project/spiderx/",
   "maintainer": null,
   "author": "wgnms",
-  "pub_date": 1768723131,
+  "pub_date": 1768733152,
   "project_urls": {
     "homepage": "https://pypi.org/project/spiderx/",
     "repository": null,

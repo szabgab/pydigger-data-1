@@ -1,13 +1,13 @@
 {
   "name": "mcp-gemini-search",
-  "version": "0.2.3",
+  "version": "0.2.4",
   "summary": "MCP Server for web search via Gemini's grounding API",
   "license": null,
   "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
   "author": "cubase",
-  "pub_date": 1768732681,
+  "pub_date": 1768733029,
   "project_urls": {
     "homepage": "https://github.com/cubase/mcp-search-server",
     "repository": "https://github.com/cubase/mcp-search-server",

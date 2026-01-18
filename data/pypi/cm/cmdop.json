@@ -1,13 +1,13 @@
 {
   "name": "cmdop",
-  "version": "0.1.19",
+  "version": "0.1.20",
   "summary": "Python SDK for CMDOP agent interaction",
   "license": "MIT",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": "CMDOP Team",
-  "pub_date": 1768732671,
+  "pub_date": 1768733808,
   "project_urls": {
     "homepage": "https://cmdop.com",
     "repository": "https://github.com/markolofsen/cmdop-client",

@@ -1,0 +1,19 @@
+{
+  "name": "srp6",
+  "version": "0.1.1",
+  "summary": "Pure Python SRP-6a client implementation with GSA mode support",
+  "license": null,
+  "license_expression": "MIT",
+  "home_page": null,
+  "maintainer": null,
+  "author": null,
+  "pub_date": 1768733971,
+  "project_urls": {
+    "homepage": "https://github.com/bigbag/srp6",
+    "repository": "https://github.com/bigbag/srp6",
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

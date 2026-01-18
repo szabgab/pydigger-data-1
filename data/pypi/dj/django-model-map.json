@@ -1,0 +1,19 @@
+{
+  "name": "django-model-map",
+  "version": "0.1.0",
+  "summary": "A CLI tool to map Django model relationships for optimizing queries (select_related vs prefetch_related).",
+  "license": "MIT",
+  "license_expression": null,
+  "home_page": "https://github.com/swayll/django-model-map/",
+  "maintainer": null,
+  "author": "Nikolay Fedorov",
+  "pub_date": 1768734160,
+  "project_urls": {
+    "homepage": "https://github.com/swayll/django-model-map/",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

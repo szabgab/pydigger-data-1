@@ -1,17 +1,19 @@
 {
   "name": "bokeh",
-  "version": "3.8.2",
+  "version": "3.9.0.dev8",
   "summary": "Interactive plots and applications in the browser from Python",
   "license": null,
+  "license_expression": "BSD-3-Clause",
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": "Bokeh Team",
-  "author_email": "info@bokeh.org",
-  "pub_date": 1767658804,
+  "pub_date": 1768733895,
   "project_urls": {
     "homepage": null,
     "repository": null,
     "github": null
-  }
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
 }

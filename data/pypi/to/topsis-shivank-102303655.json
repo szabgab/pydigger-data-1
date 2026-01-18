@@ -1,0 +1,19 @@
+{
+  "name": "topsis-shivank-102303655",
+  "version": "0.2.0",
+  "summary": "Command line implementation of TOPSIS for MCDM problems",
+  "license": "MIT",
+  "license_expression": null,
+  "home_page": null,
+  "maintainer": null,
+  "author": "Shivank Bhatia",
+  "pub_date": 1768733992,
+  "project_urls": {
+    "homepage": null,
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
+}

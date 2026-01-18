@@ -1,13 +1,13 @@
 {
   "name": "lingxingapi",
-  "version": "1.4.7",
+  "version": "1.4.8",
   "summary": "An async API client for LingXing (领星) ERP",
   "license": "MIT license",
   "license_expression": null,
   "home_page": "https://github.com/AresJef/LingXingApi",
   "maintainer": null,
   "author": "Jiefu Chen",
-  "pub_date": 1768724354,
+  "pub_date": 1768733560,
   "project_urls": {
     "homepage": "https://github.com/AresJef/LingXingApi",
     "repository": null,

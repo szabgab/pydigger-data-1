@@ -1,0 +1,19 @@
+{
+  "name": "etsi-etna",
+  "version": "0.1.0",
+  "summary": "High-performance neural network framework with a Rust core",
+  "license": "BSD-2-Clause",
+  "license_expression": null,
+  "home_page": "https://github.com/etsi-ai/etna",
+  "maintainer": null,
+  "author": null,
+  "pub_date": 1768733063,
+  "project_urls": {
+    "homepage": "https://github.com/etsi-ai/etna",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

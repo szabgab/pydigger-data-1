@@ -1,12 +1,19 @@
 {
   "name": "parcellate",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "summary": "A simple tool for extracting regional statistics from scalar neuroimaging maps.",
   "license": null,
+  "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": "Gal Kepler <galkepler@gmail.com>",
-  "pub_date": 1766063154
+  "pub_date": 1768732837,
+  "project_urls": {
+    "homepage": "https://GalKepler.github.io/parcellate/",
+    "repository": "https://github.com/GalKepler/parcellate",
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }
