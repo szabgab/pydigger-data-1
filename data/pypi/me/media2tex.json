@@ -1,13 +1,13 @@
 {
   "name": "media2tex",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "summary": "A library which converts 2D arrays and image paths into valid LaTeX code",
   "license": null,
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": "Amir Gizzatullin",
-  "pub_date": 1768754853,
+  "pub_date": 1768760042,
   "project_urls": {
     "homepage": null,
     "repository": null,

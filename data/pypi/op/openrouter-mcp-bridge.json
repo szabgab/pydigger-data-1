@@ -1,0 +1,19 @@
+{
+  "name": "openrouter-mcp-bridge",
+  "version": "1.0.0",
+  "summary": "Lightweight MCP server bridging Claude Code to OpenRouter API",
+  "license": null,
+  "license_expression": "MIT",
+  "home_page": null,
+  "maintainer": null,
+  "author": null,
+  "pub_date": 1768760079,
+  "project_urls": {
+    "homepage": "https://github.com/htooayelwinict/open-bridge",
+    "repository": "https://github.com/htooayelwinict/open-bridge",
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

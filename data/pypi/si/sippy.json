@@ -1,0 +1,19 @@
+{
+  "name": "sippy",
+  "version": "2.2.3",
+  "summary": "RFC3261 SIP Stack and Back-to-Back User Agent (B2BUA)",
+  "license": "BSD",
+  "license_expression": null,
+  "home_page": "http://www.b2bua.org/",
+  "maintainer": null,
+  "author": "Sippy Software, Inc.",
+  "pub_date": 1768760138,
+  "project_urls": {
+    "homepage": "http://www.b2bua.org/",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
+}

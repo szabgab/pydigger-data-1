@@ -1,13 +1,13 @@
 {
   "name": "pyscf-sidereus",
-  "version": "0.35",
+  "version": "0.4",
   "summary": "SIDEREUS module for PySCF - Enhanced quantum chemistry calculations",
   "license": "Apache-2.0",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768756491,
+  "pub_date": 1768760131,
   "project_urls": {
     "homepage": null,
     "repository": null,

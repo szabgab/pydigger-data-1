@@ -1,13 +1,13 @@
 {
   "name": "agentform-cli",
-  "version": "0.0.807",
+  "version": "0.0.809",
   "summary": "CLI interface for Agentform",
   "license": "Apache-2.0",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": "Agentform Team",
-  "pub_date": 1768609013,
+  "pub_date": 1768760545,
   "project_urls": {
     "homepage": "https://github.com/agentform-team/agentform",
     "repository": "https://github.com/agentform-team/agentform",

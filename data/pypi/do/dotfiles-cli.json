@@ -1,13 +1,13 @@
 {
   "name": "dotfiles-cli",
-  "version": "0.1.1",
+  "version": "0.1.4",
   "summary": "CLI tool to sync and manage dotfiles across machines",
   "license": null,
   "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768700199,
+  "pub_date": 1768760308,
   "project_urls": {
     "homepage": "https://github.com/FlynnOConnell/dotfiles-cli",
     "repository": "https://github.com/FlynnOConnell/dotfiles-cli",

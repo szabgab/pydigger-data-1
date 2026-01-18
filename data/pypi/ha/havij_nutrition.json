@@ -1,12 +1,19 @@
 {
   "name": "havij_nutrition",
-  "version": "1.1.0",
+  "version": "1.2.1",
   "summary": "Hit your daily nutrition goals with Havij!",
   "license": "Apache 2.0",
+  "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": "Farideh Tavakoli",
-  "author_email": "farideh.tavakoli@studio.unibo.it",
-  "pub_date": 1766437127
+  "pub_date": 1768760413,
+  "project_urls": {
+    "homepage": null,
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
 }

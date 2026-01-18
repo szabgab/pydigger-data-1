@@ -1,17 +1,19 @@
 {
   "name": "versalign",
-  "version": "2.1.0",
+  "version": "2.2.0",
   "summary": "Naive alignment for lists of arbitrary objects",
   "license": null,
+  "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": "David Meijer <david.meijer@wur.nl>",
-  "pub_date": 1767905139,
+  "pub_date": 1768759241,
   "project_urls": {
     "homepage": "https://github.com/moltools/versalign",
     "repository": "https://github.com/moltools/versalign",
     "github": null
-  }
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

@@ -1,13 +1,13 @@
 {
   "name": "botapi-py",
-  "version": "1.4.8",
+  "version": "1.4.9",
   "summary": "A simple and flexible Python library to conveniently build fast Telegram bots using the Bot API.",
   "license": null,
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768685584,
+  "pub_date": 1768760475,
   "project_urls": {
     "homepage": null,
     "repository": null,

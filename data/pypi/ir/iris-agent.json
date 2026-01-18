@@ -1,13 +1,13 @@
 {
   "name": "iris-agent",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "summary": "A lightweight Python AI agent framework for building autonomous agents.",
   "license": "MIT",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768708920,
+  "pub_date": 1768760163,
   "project_urls": {
     "homepage": "https://github.com/mrgehlot/iris-agent",
     "repository": "https://github.com/mrgehlot/iris-agent",

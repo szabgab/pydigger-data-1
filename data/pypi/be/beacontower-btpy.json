@@ -1,0 +1,19 @@
+{
+  "name": "beacontower-btpy",
+  "version": "0.3.0",
+  "summary": null,
+  "license": null,
+  "license_expression": null,
+  "home_page": null,
+  "maintainer": null,
+  "author": "Fredrik Svensson",
+  "pub_date": 1768759372,
+  "project_urls": {
+    "homepage": null,
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
+}

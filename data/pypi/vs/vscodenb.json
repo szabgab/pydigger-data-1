@@ -1,12 +1,19 @@
 {
   "name": "vscodenb",
-  "version": "0.1.26",
+  "version": "0.1.29",
   "summary": "Utilities and styling for notebooks in vscode",
   "license": "MIT",
+  "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": "Kasper Munch <kaspermunch@birc.au.dk>",
-  "pub_date": 1767036068
+  "pub_date": 1768759535,
+  "project_urls": {
+    "homepage": "https://github.com/munch-group/vscodenb",
+    "repository": "https://github.com/munch-group/vscodenb",
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

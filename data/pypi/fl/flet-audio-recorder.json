@@ -1,13 +1,13 @@
 {
   "name": "flet-audio-recorder",
-  "version": "0.81.0.dev7223",
+  "version": "0.81.0.dev7241",
   "summary": "Adds audio recording support to Flet apps.",
   "license": null,
   "license_expression": "Apache-2.0",
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768697996,
+  "pub_date": 1768760287,
   "project_urls": {
     "homepage": "https://flet.dev",
     "repository": "https://github.com/flet-dev/flet/tree/main/sdk/python/packages/flet-audio-recorder",

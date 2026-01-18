@@ -1,13 +1,13 @@
 {
   "name": "mrzerocore",
-  "version": "0.4.2",
+  "version": "0.4.3",
   "summary": "Core functionality of MRzero",
   "license": null,
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768583058,
+  "pub_date": 1768760621,
   "project_urls": {
     "homepage": null,
     "repository": "https://github.com/MRsources/MRzero-Core",

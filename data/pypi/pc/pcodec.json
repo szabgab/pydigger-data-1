@@ -1,0 +1,19 @@
+{
+  "name": "pcodec",
+  "version": "1.0.0",
+  "summary": "Good compression for numerical sequences",
+  "license": null,
+  "license_expression": null,
+  "home_page": null,
+  "maintainer": null,
+  "author": null,
+  "pub_date": 1768760370,
+  "project_urls": {
+    "homepage": null,
+    "repository": "https://github.com/pcodec/pcodec",
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

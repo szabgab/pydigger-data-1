@@ -1,13 +1,13 @@
 {
   "name": "auto-round-nightly",
-  "version": "0.9.5.dev20260116",
+  "version": "0.9.5.dev20260118",
   "summary": "Repository of AutoRound: Advanced Weight-Only Quantization Algorithm for LLMs",
   "license": "Apache 2.0",
   "license_expression": null,
   "home_page": "https://github.com/intel/auto-round",
   "maintainer": null,
   "author": "Intel AIPT Team",
-  "pub_date": 1768587200,
+  "pub_date": 1768759860,
   "project_urls": {
     "homepage": "https://github.com/intel/auto-round",
     "repository": null,

@@ -1,12 +1,19 @@
 {
   "name": "aioslsk",
-  "version": "1.6.2",
+  "version": "1.6.3",
   "summary": "Asyncio based SoulSeek client",
   "license": "GPL-3.0-or-later",
+  "license_expression": null,
   "home_page": "https://github.com/JurgenR/aioslsk/",
   "maintainer": null,
-  "maintainer_email": null,
   "author": "JurgenR",
-  "author_email": "1249228+JurgenR@users.noreply.github.com",
-  "pub_date": 1767024286
+  "pub_date": 1768759547,
+  "project_urls": {
+    "homepage": "https://github.com/JurgenR/aioslsk/",
+    "repository": "https://github.com/JurgenR/aioslsk/",
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": true
 }

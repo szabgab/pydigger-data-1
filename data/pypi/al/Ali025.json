@@ -1,0 +1,19 @@
+{
+  "name": "Ali025",
+  "version": "0.1.0",
+  "summary": "My first python library",
+  "license": null,
+  "license_expression": null,
+  "home_page": null,
+  "maintainer": null,
+  "author": "ali tarrab",
+  "pub_date": 1768759266,
+  "project_urls": {
+    "homepage": null,
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
+}

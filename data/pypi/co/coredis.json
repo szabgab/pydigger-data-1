@@ -1,12 +1,19 @@
 {
   "name": "coredis",
-  "version": "5.4.0",
-  "summary": "Python async client for Redis key-value store",
+  "version": "6.0.0rc1",
+  "summary": "Fast, async, fully-typed Redis client with support for cluster and sentinel",
   "license": null,
+  "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": "Ali-Akber Saifee <ali@indydevs.org>",
   "author": null,
-  "author_email": "Ali-Akber Saifee <ali@indydevs.org>",
-  "pub_date": 1766021336
+  "pub_date": 1768760651,
+  "project_urls": {
+    "homepage": "https://github.com/alisaifee/coredis",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": true
 }

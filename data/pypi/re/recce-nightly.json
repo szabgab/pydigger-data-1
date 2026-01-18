@@ -1,20 +1,19 @@
 {
   "name": "recce-nightly",
-  "version": "1.33.0.20260115.post1",
+  "version": "1.33.0.20260118",
   "summary": "Environment diff tool for dbt",
   "license": "Apache-2.0",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": "InfuseAI Dev Team <dev@infuseai.io>",
-  "pub_date": 1768500779,
+  "pub_date": 1768759710,
   "project_urls": {
     "homepage": "https://github.com/InfuseAI/recce",
     "repository": null,
     "github": null
   },
   "has_github_actions": true,
-  "has_gitlab_pipeline": null
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

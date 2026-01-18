@@ -1,13 +1,13 @@
 {
   "name": "emhass",
-  "version": "0.15.5",
+  "version": "0.15.6",
   "summary": "An Energy Management System for Home Assistant",
   "license": "MIT",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768560198,
+  "pub_date": 1768760637,
   "project_urls": {
     "homepage": "https://github.com/davidusb-geek/emhass",
     "repository": null,
