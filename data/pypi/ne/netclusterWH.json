@@ -1,13 +1,13 @@
 {
   "name": "netclusterWH",
-  "version": "0.2.1",
+  "version": "0.2.0",
   "summary": "Distributed compute network using WebSockets. Clients are also workers.",
   "license": null,
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": "Your Name",
-  "pub_date": 1768753945,
+  "pub_date": 1768753284,
   "project_urls": {
     "homepage": null,
     "repository": null,
