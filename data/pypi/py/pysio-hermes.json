@@ -1,12 +1,19 @@
 {
   "name": "pysio-hermes",
-  "version": "0.1.8",
+  "version": "0.2.0",
   "summary": "A realtime physiological sensing and edge AI processing framework",
   "license": null,
+  "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": "Maxim Yudayev <maxim.yudayev@gmail.com>, \"e-Media Research Lab @ KU Leuven\" <emedia@kuleuven.be>",
-  "pub_date": 1767189970
+  "pub_date": 1768737242,
+  "project_urls": {
+    "homepage": "https://yudayev.com/hermes",
+    "repository": "https://github.com/maximyudayev/hermes.git",
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

@@ -1,0 +1,19 @@
+{
+  "name": "mlhp",
+  "version": "0.1.2",
+  "summary": "A work-in-progress finite element library.",
+  "license": null,
+  "license_expression": null,
+  "home_page": null,
+  "maintainer": null,
+  "author": "Philipp Kopp",
+  "pub_date": 1768737073,
+  "project_urls": {
+    "homepage": "https://gitlab.com/phmkopp/mlhp",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": true,
+  "has_dependabot": null
+}

@@ -1,13 +1,13 @@
 {
   "name": "doclify",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "summary": "AI-powered documentation generator for Python projects",
   "license": "GNU AFFERO GENERAL PUBLIC LICENSE",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768711119,
+  "pub_date": 1768737120,
   "project_urls": {
     "homepage": null,
     "repository": "https://github.com/KalyanM45/Doclify",
