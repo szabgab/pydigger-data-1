@@ -1,19 +1,19 @@
 {
   "name": "narada-pyodide",
-  "version": "0.0.32",
+  "version": "0.0.33",
   "summary": "Pyodide-compatible Python client SDK for Narada",
   "license": null,
   "license_expression": "Apache-2.0",
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": "Narada <support@narada.ai>",
-  "pub_date": 1768258194,
+  "pub_date": 1768763596,
   "project_urls": {
     "homepage": "https://github.com/NaradaAI/narada-python-sdk/packages/narada-pyodide",
     "repository": "https://github.com/NaradaAI/narada-python-sdk",
     "github": null
   },
-  "has_github_actions": true
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

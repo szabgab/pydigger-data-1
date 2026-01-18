@@ -1,13 +1,13 @@
 {
   "name": "windmouse",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "summary": "Human-like mouse movement library implementing the WindMouse algorithm for bot detection avoidance",
-  "license": "MIT",
+  "license": "GPL-3.0-only",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": "WindMouse Contributors",
-  "pub_date": 1768757812,
+  "pub_date": 1768764092,
   "project_urls": {
     "homepage": "https://github.com/AsfhtgkDavid/windmouse",
     "repository": "https://github.com/AsfhtgkDavid/windmouse",

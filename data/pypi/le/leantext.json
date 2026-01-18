@@ -1,18 +1,19 @@
 {
   "name": "leantext",
-  "version": "1.0.3",
+  "version": "1.0.5",
   "summary": "Testing",
   "license": null,
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": "Carlo Moro <cnmoro@gmail.com>",
-  "pub_date": 1768154201,
+  "pub_date": 1768763745,
   "project_urls": {
     "homepage": null,
     "repository": "https://github.com/cnmoro",
     "github": null
-  }
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
 }

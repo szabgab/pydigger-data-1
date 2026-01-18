@@ -1,0 +1,19 @@
+{
+  "name": "skyfield",
+  "version": "1.54",
+  "summary": "Elegant astronomy for Python",
+  "license": "MIT",
+  "license_expression": null,
+  "home_page": "http://github.com/brandon-rhodes/python-skyfield/",
+  "maintainer": null,
+  "author": "Brandon Rhodes",
+  "pub_date": 1768763773,
+  "project_urls": {
+    "homepage": "http://github.com/brandon-rhodes/python-skyfield/",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

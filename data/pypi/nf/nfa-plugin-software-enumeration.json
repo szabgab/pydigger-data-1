@@ -1,13 +1,13 @@
 {
   "name": "nfa-plugin-software-enumeration",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "summary": "Software Enumeration report plugin for LimberDuck NFA (nessus file analyzer)",
   "license": null,
   "license_expression": null,
   "home_page": "https://limberduck.org/en/latest/tools/nessus-file-analyzer/advanced-reports/software-enumeration/",
   "maintainer": null,
   "author": "Damian Krawczyk",
-  "pub_date": 1768745303,
+  "pub_date": 1768763707,
   "project_urls": {
     "homepage": "https://limberduck.org/en/latest/tools/nessus-file-analyzer/advanced-reports/software-enumeration/",
     "repository": null,

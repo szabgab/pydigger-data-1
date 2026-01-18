@@ -1,0 +1,19 @@
+{
+  "name": "swiftbat",
+  "version": "0.1.6",
+  "summary": "Routines for dealing with data from BAT on the Neil Gehrels Swift Observatory",
+  "license": "BSD-3-Clause",
+  "license_expression": null,
+  "home_page": "https://github.com/lanl/swiftbat_python/",
+  "maintainer": null,
+  "author": "David M. Palmer",
+  "pub_date": 1768763948,
+  "project_urls": {
+    "homepage": "https://github.com/lanl/swiftbat_python/",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

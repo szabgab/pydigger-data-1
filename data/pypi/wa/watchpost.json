@@ -1,0 +1,19 @@
+{
+  "name": "watchpost",
+  "version": "0.1.0",
+  "summary": "Code driven monitoring checks for Checkmk",
+  "license": null,
+  "license_expression": "Apache-2.0",
+  "home_page": null,
+  "maintainer": null,
+  "author": "Pit Kleyersburg",
+  "pub_date": 1768763982,
+  "project_urls": {
+    "homepage": "https://github.com/pitkley/watchpost",
+    "repository": "https://github.com/pitkley/watchpost.git",
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

@@ -1,0 +1,19 @@
+{
+  "name": "cashy",
+  "version": "1.0.0",
+  "summary": "A simple Live currency converter using the Frankfurter API",
+  "license": null,
+  "license_expression": null,
+  "home_page": "https://github.com/mohsin-nasir/cashy",
+  "maintainer": null,
+  "author": "Mohsin Nasir",
+  "pub_date": 1768763435,
+  "project_urls": {
+    "homepage": "https://github.com/mohsin-nasir/cashy",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

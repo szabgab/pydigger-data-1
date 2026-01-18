@@ -1,13 +1,13 @@
 {
   "name": "osprey-framework",
-  "version": "0.10.5",
+  "version": "0.10.6",
   "summary": "An open-source, domain-agnostic, capability-based architecture for building intelligent agents",
   "license": "BSD-3-Clause",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768605753,
+  "pub_date": 1768763238,
   "project_urls": {
     "homepage": "https://als-apg.github.io/osprey",
     "repository": "https://github.com/als-apg/osprey",
