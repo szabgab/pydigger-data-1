@@ -1,13 +1,13 @@
 {
   "name": "layrz-sdk",
-  "version": "4.1.13",
+  "version": "4.1.14",
   "summary": "Layrz SDK for Python",
   "license": null,
   "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768627125,
+  "pub_date": 1768711527,
   "project_urls": {
     "homepage": null,
     "repository": "https://github.com/goldenm-software/layrz-sdk",

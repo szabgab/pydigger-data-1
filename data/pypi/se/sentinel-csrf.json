@@ -1,20 +1,19 @@
 {
   "name": "sentinel-csrf",
-  "version": "1.0.5",
+  "version": "1.0.7",
   "summary": "A verification-driven CSRF exploitation assistant for VAPT teams",
   "license": "MIT",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": "N15H <nisanthsmpupi@gmail.com>",
-  "pub_date": 1768543442,
+  "pub_date": 1768711106,
   "project_urls": {
     "homepage": "https://github.com/NI54NTH/sentinel-csrf",
     "repository": "https://github.com/NI54NTH/sentinel-csrf",
     "github": null
   },
   "has_github_actions": false,
-  "has_gitlab_pipeline": null
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

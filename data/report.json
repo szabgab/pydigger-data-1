@@ -1,5 +1,5 @@
 {
-  "total": 75101,
+  "total": 75105,
   "projects": [
     {
       "name": "inputless-models",
@@ -304,82 +304,82 @@
   ],
   "license": {
     "licenses": {
-      "Apache-2.0 license": 23,
-      "LGPL-3.0-only": 31,
-      "BSD License": 65,
-      "GNU GPL v3.0": 4,
-      "GPL-2.0-only": 42,
-      "LGPLv3": 69,
-      "BSD-3-Clause-Clear": 13,
-      "Apache-2": 16,
-      "EUPL-1.2": 43,
-      "LGPL-2.1-or-later": 22,
-      "LGPL-3.0-or-later": 95,
-      "Apache License 2.0": 813,
-      "AGPLv3": 28,
-      "FreeBSD": 3,
-      "AGPL 3.0": 16,
-      "Apache-2.0": 4413,
-      "GPL-3.0-only": 168,
-      "BSD": 238,
-      "AGPL-3": 1288,
-      "Mulan PSL v2": 1,
-      "GPL-3.0-or-later": 649,
-      "MIT License": 698,
-      "BSD-3-Clause": 861,
       "EUPL-1.2-or-later": 2,
-      "Apache 2.0": 725,
-      "Elastic-2.0": 41,
-      "AGPL": 35,
+      "BSD": 238,
+      "GPL License": 22,
+      "FreeBSD": 3,
+      "GPLv2+": 31,
+      "GPL-2.0-or-later": 145,
+      "GPLv3+": 64,
+      "ISC": 56,
+      "MIT": 18806,
+      "BSD 3-Clause": 67,
+      "Mulan PSL v2": 1,
+      "Apache-2": 16,
+      "LGPL-2.1-or-later": 22,
+      "GPL-3.0": 255,
+      "Apache v2.0": 8,
       "LGPL-3": 170,
-      "Artistic-2.0": 2,
-      "gpl": 10,
+      "AGPL 3.0": 16,
+      "GPL-3.0-only": 168,
+      "BSD-2-Clause": 98,
+      "Apache 2": 37,
+      "AFL-3.0": 3,
       "GPL-2+": 2,
-      "GPL-3": 184,
+      "Apache 2.0 license": 1,
+      "BSD (3-clause)": 10,
+      "MPL": 5,
+      "MIT license": 81,
+      "AGPL-3": 1288,
       "Proprietary": 383,
+      "GPL": 129,
+      "Apache 2.0": 725,
+      "Apache License 2.0": 813,
+      "EUPL 1.1+": 2,
+      "LGPLv3": 69,
+      "LGPL-3.0-only": 31,
+      "GPL-2.0-only": 42,
+      "GPLv3": 260,
+      "GPL-3": 184,
+      "BSD-3-Clause": 861,
+      "Apache": 107,
+      "Apache 2.0 License": 20,
+      "ELv2": 14,
+      "CC BY-NC-SA 4.0": 16,
       "MIT OR Apache-2.0": 113,
+      "BSD License": 65,
+      "Apache License": 20,
+      "gpl": 10,
+      "BSD-Clause-2": 2,
+      "GPL version 2": 93,
+      "GPL-3.0-or-later": 649,
+      "AGPLv3": 28,
+      "Elastic-2.0": 41,
+      "BSD-3-Clause-Clear": 13,
+      "GNU GPL v3.0": 4,
+      "GNU": 15,
+      "GPL3": 32,
+      "LGPL 3.0": 3,
+      "GPL 3.0": 6,
+      "Artistic-2.0": 2,
+      "MPL-2.0": 178,
+      "BSD-3-clause": 4,
+      "Apache-2.0": 4413,
+      "EUPL-1.2": 43,
+      "Apache-2.0 license": 23,
       "BSD 2-CLAUSE": 2,
+      "AGPL-3.0": 162,
       "BSD-3": 38,
       "Elastic License 2.0": 8,
-      "Apache": 107,
-      "AFL-3.0": 3,
-      "MPL-2.0": 178,
-      "ISC": 56,
-      "MPL": 5,
-      "BSD-3-clause": 4,
-      "MIT": 18806,
-      "LGPL 3.0": 3,
-      "GPL-2.0": 17,
-      "GPL License": 22,
-      "Apache 2": 37,
-      "GPLv3": 260,
-      "GPL-3.0": 255,
-      "AGPL-3.0-or-later": 167,
-      "BSD 3-Clause": 67,
-      "BSD (3-clause)": 10,
-      "GPL 3.0": 6,
-      "ELv2": 14,
-      "GPL": 129,
-      "Apache License": 20,
-      "BSD-2-Clause": 98,
-      "GPL3": 32,
-      "BSD-Clause-2": 2,
-      "MIT license": 81,
-      "GNU": 15,
-      "Apache v2.0": 8,
-      "AGPL-3.0": 162,
-      "EUPL 1.1+": 2,
-      "GPL-2.0-or-later": 145,
-      "Apache 2.0 License": 20,
       "ASL": 3,
-      "Apache 2.0 license": 1,
+      "AGPL": 35,
       "AGPL-3.0-only": 107,
-      "CC BY-NC-SA 4.0": 16,
-      "GPL version 2": 93,
-      "GPLv2+": 31,
-      "GPLv3+": 64
+      "AGPL-3.0-or-later": 167,
+      "GPL-2.0": 17,
+      "LGPL-3.0-or-later": 95,
+      "MIT License": 698
     },
-    "no_license_count": 32700,
+    "no_license_count": 32704,
     "no_license": [
       {
         "name": "inputless-models",
@@ -1072,6 +1072,18 @@
         "pub_date": 1768712025
       },
       {
+        "name": "redbot",
+        "version": "2.3.6",
+        "summary": "REDbot is lint for HTTP.",
+        "pub_date": 1768711406
+      },
+      {
+        "name": "doclify",
+        "version": "0.2.0",
+        "summary": "AI-powered documentation generator for Python projects",
+        "pub_date": 1768711119
+      },
+      {
         "name": "jupyterlab-judge",
         "version": "1.29.1",
         "summary": "A simple online judge for Jupyter Lab.",
@@ -1274,28 +1286,16 @@
         "version": "1.5.0",
         "summary": null,
         "pub_date": 1768691547
-      },
-      {
-        "name": "py-queue-bus",
-        "version": "0.1.1",
-        "summary": "Python port of queue-bus compatible with node-queue-bus and resque-bus",
-        "pub_date": 1768691035
-      },
-      {
-        "name": "xlwings-server",
-        "version": "1.0.0a8",
-        "summary": "Modern Excel add-ins with Python, running on your self-hosted server.",
-        "pub_date": 1768691031
       }
     ]
   },
   "vcs": {
     "hosts": {
       "other": 113,
-      "github": 22564,
+      "github": 22565,
       "gitlab": 349
     },
-    "no_vcs_count": 47816,
+    "no_vcs_count": 47818,
     "no_vcs": [
       {
         "name": "inputless-models",
@@ -1598,7 +1598,7 @@
         "pub_date": 1768714841
       }
     ],
-    "bad_vcs_count": 4259,
+    "bad_vcs_count": 4260,
     "bad_vcs": [
       {
         "name": "anise",
@@ -1731,6 +1731,12 @@
         "version": "2026.1.18.0",
         "summary": "Rybby's Python tools.",
         "pub_date": 1768714502
+      },
+      {
+        "name": "biomedisa",
+        "version": "25.8.8",
+        "summary": "Segmentation of 3D volumetric image data.",
+        "pub_date": 1768711054
       },
       {
         "name": "pymud",
@@ -1893,15 +1899,9 @@
         "version": "2026.1.18",
         "summary": "Homogeneous Transformation Matrices and Quaternions",
         "pub_date": 1768690186
-      },
-      {
-        "name": "GenUTCStamp",
-        "version": "1.0.0",
-        "summary": "Dependency-free UTC timestamp string generation helper (YYYY-MM-DDTHH:MM:SSZ).",
-        "pub_date": 1768689083
       }
     ],
-    "github_count": 22564,
+    "github_count": 22565,
     "github_projects": [
       {
         "name": "ai-atlasforge",
@@ -2810,7 +2810,7 @@
         "pub_date": 1768712629
       }
     ],
-    "has_github_actions_count": 4429,
+    "has_github_actions_count": 4432,
     "has_github_actions": [
       {
         "name": "mpesakit",
@@ -3113,7 +3113,7 @@
         "pub_date": 1768714529
       }
     ],
-    "no_dependabot_count": 2188,
+    "no_dependabot_count": 2193,
     "no_dependabot": [
       {
         "name": "ai-atlasforge",
@@ -3491,6 +3491,24 @@
         "pub_date": 1768711794
       },
       {
+        "name": "gepa-adk",
+        "version": "0.1.2",
+        "summary": "Evolutionary optimization for Google ADK agents",
+        "pub_date": 1768711542
+      },
+      {
+        "name": "keras-nlp-nightly",
+        "version": "0.26.0.dev202601180441",
+        "summary": "Pretrained models for Keras.",
+        "pub_date": 1768711331
+      },
+      {
+        "name": "keras-hub-nightly",
+        "version": "0.26.0.dev202601180441",
+        "summary": "Pretrained models for Keras.",
+        "pub_date": 1768711325
+      },
+      {
         "name": "survival",
         "version": "1.1.27",
         "summary": "A high-performance survival analysis library written in Rust with Python bindings",
@@ -3647,12 +3665,6 @@
         "pub_date": 1768688177
       },
       {
-        "name": "gepa-adk",
-        "version": "0.1.1",
-        "summary": "Evolutionary optimization for Google ADK agents",
-        "pub_date": 1768687914
-      },
-      {
         "name": "geoparquet-io",
         "version": "0.9.0",
         "summary": "Fast I/O and transformation tools for GeoParquet files",
@@ -3705,18 +3717,6 @@
         "version": "0.3.2",
         "summary": "A modern, lightweight and robust task manager with a user-friendly interface and a wide range of features, using the low-level asyncio API and more.",
         "pub_date": 1768681266
-      },
-      {
-        "name": "kglab",
-        "version": "1.0.0",
-        "summary": "a simple abstraction layer in Python for building knowledge graphs",
-        "pub_date": 1768680570
-      },
-      {
-        "name": "pollination-point-in-time-view",
-        "version": "0.5.0",
-        "summary": "Point-in-time view-based recipe for Pollination.",
-        "pub_date": 1768680281
       }
     ],
     "has_gitlab_pipeline_count": 33,

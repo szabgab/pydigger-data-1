@@ -1,17 +1,19 @@
 {
   "name": "fastdevcli-slim",
-  "version": "0.19.9",
+  "version": "0.20.1",
   "summary": "Python project development tool.",
   "license": null,
+  "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": "Waket Zheng <waketzheng@gmail.com>>",
-  "pub_date": 1767711285,
+  "pub_date": 1768710758,
   "project_urls": {
     "homepage": "https://github.com/waketzheng/fast-dev-cli",
     "repository": null,
     "github": null
-  }
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

@@ -1,13 +1,13 @@
 {
   "name": "keras-nlp-nightly",
-  "version": "0.26.0.dev202601170438",
+  "version": "0.26.0.dev202601180441",
   "summary": "Pretrained models for Keras.",
   "license": null,
   "license_expression": "Apache-2.0",
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768624738,
+  "pub_date": 1768711331,
   "project_urls": {
     "homepage": null,
     "repository": "https://github.com/keras-team/keras/keras_hub",

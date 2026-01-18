@@ -1,12 +1,19 @@
 {
   "name": "biomedisa",
-  "version": "25.8.7",
+  "version": "25.8.8",
   "summary": "Segmentation of 3D volumetric image data.",
   "license": "EUPL-1.2",
+  "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": "Philipp Lösel",
-  "author_email": "philipp.loesel@anu.edu.au",
-  "pub_date": 1765977113
+  "pub_date": 1768711054,
+  "project_urls": {
+    "homepage": "https://biomedisa.info",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
 }

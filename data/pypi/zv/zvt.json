@@ -1,0 +1,19 @@
+{
+  "name": "zvt",
+  "version": "0.13.5",
+  "summary": "unified,modular quant framework for human beings ",
+  "license": null,
+  "license_expression": null,
+  "home_page": "https://github.com/zvtvz/zvt",
+  "maintainer": null,
+  "author": "foolcage",
+  "pub_date": 1768710927,
+  "project_urls": {
+    "homepage": "https://github.com/zvtvz/zvt",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}
