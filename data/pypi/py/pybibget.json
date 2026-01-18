@@ -1,0 +1,19 @@
+{
+  "name": "pybibget",
+  "version": "0.2.0",
+  "summary": "Command line utility to automatically retrieve BibTeX citations from MathSciNet, arXiv, PubMed and doi.org",
+  "license": "MIT License",
+  "license_expression": null,
+  "home_page": null,
+  "maintainer": null,
+  "author": null,
+  "pub_date": 1768743407,
+  "project_urls": {
+    "homepage": "https://github.com/wirhabenzeit/pybibget",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

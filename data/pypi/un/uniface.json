@@ -1,17 +1,19 @@
 {
   "name": "uniface",
-  "version": "2.2.0",
+  "version": "2.2.1",
   "summary": "UniFace: A Comprehensive Library for Face Detection, Recognition, Landmark Analysis, Face Parsing, Gaze Estimation, Age, and Gender Detection",
   "license": null,
+  "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": "Yakhyokhuja Valikhujaev <yakhyo9696@gmail.com>",
   "author": null,
-  "author_email": "Yakhyokhuja Valikhujaev <yakhyo9696@gmail.com>",
-  "pub_date": 1767713681,
+  "pub_date": 1768743651,
   "project_urls": {
     "homepage": "https://github.com/yakhyo/uniface",
     "repository": "https://github.com/yakhyo/uniface",
     "github": null
-  }
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

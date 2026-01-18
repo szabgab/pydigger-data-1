@@ -1,19 +1,19 @@
 {
   "name": "yap-torrent",
-  "version": "0.0.6",
+  "version": "0.1.0",
   "summary": "BitTorrent client implemented in python",
   "license": null,
   "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": "Angelovich <angel777da@gmail.com>",
-  "pub_date": 1768341448,
+  "pub_date": 1768743206,
   "project_urls": {
     "homepage": "https://github.com/Angel777d/yap_torrent",
     "repository": null,
     "github": null
   },
-  "has_github_actions": false
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

@@ -1,13 +1,13 @@
 {
   "name": "dayanara",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "summary": "A lightweight peer-to-peer networking protocol implementation in Python with bootstrap server support for peer discovery and room-based connections.",
   "license": null,
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": "Olaf Pedersen",
-  "pub_date": 1768742785,
+  "pub_date": 1768744095,
   "project_urls": {
     "homepage": null,
     "repository": null,

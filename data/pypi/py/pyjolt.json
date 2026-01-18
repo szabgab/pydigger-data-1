@@ -1,13 +1,13 @@
 {
   "name": "pyjolt",
-  "version": "0.111.5",
+  "version": "0.111.7",
   "summary": "A batteries included async-first python webframework",
   "license": null,
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768630703,
+  "pub_date": 1768743540,
   "project_urls": {
     "homepage": "https://github.com/MarkoSterk/PyJolt",
     "repository": null,

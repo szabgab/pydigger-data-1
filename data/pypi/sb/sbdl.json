@@ -1,19 +1,19 @@
 {
   "name": "sbdl",
-  "version": "1.19.4",
+  "version": "1.20.1",
   "summary": "System Behaviour Description Language (Compiler)",
   "license": "Proprietary",
   "license_expression": null,
   "home_page": "https://sbdl.dev",
   "maintainer": null,
-  "maintainer_email": null,
   "author": "Michael A. Hicks",
-  "author_email": "michael@mahicks.org",
-  "pub_date": 1768332089,
+  "pub_date": 1768743546,
   "project_urls": {
     "homepage": "https://sbdl.dev",
     "repository": null,
     "github": null
   },
-  "has_github_actions": null
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
 }

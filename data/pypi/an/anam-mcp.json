@@ -1,12 +1,19 @@
 {
   "name": "anam-mcp",
-  "version": "0.1.5",
+  "version": "0.1.7",
   "summary": "Official Anam AI MCP server for managing AI personas",
   "license": null,
+  "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": "Anam AI <support@anam.ai>",
-  "pub_date": 1767598878
+  "pub_date": 1768743798,
+  "project_urls": {
+    "homepage": "https://github.com/anam-org/anam-mcp",
+    "repository": "https://github.com/anam-org/anam-mcp",
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

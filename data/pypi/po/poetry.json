@@ -1,0 +1,19 @@
+{
+  "name": "poetry",
+  "version": "2.3.0",
+  "summary": "Python dependency management and packaging made easy.",
+  "license": null,
+  "license_expression": "MIT",
+  "home_page": null,
+  "maintainer": "Arun Babu Neelicattu",
+  "author": "Sébastien Eustace",
+  "pub_date": 1768743989,
+  "project_urls": {
+    "homepage": "https://python-poetry.org/",
+    "repository": "https://github.com/python-poetry/poetry",
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": true
+}

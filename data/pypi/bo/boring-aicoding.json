@@ -1,13 +1,13 @@
 {
   "name": "boring-aicoding",
-  "version": "14.0.0",
+  "version": "15.0.0",
   "summary": "Boring: An AI-powered development support tool for autonomous reasoning, planning, and verification. Optimized for uv and agentic workflows.",
   "license": null,
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768589899,
+  "pub_date": 1768743587,
   "project_urls": {
     "homepage": "https://github.com/Boring206/boring-gemini",
     "repository": "https://github.com/Boring206/boring-gemini",

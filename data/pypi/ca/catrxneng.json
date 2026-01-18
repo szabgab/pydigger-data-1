@@ -1,12 +1,19 @@
 {
   "name": "catrxneng",
-  "version": "1.20251225.1",
+  "version": "1.20260118.2",
   "summary": "A collection of Python utilities for catalysis and reaction engineering.",
   "license": null,
+  "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": "Gordon Brezicki",
-  "author_email": null,
-  "pub_date": 1766692960
+  "pub_date": 1768743424,
+  "project_urls": {
+    "homepage": "https://github.com/gpbrez/catrxneng",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

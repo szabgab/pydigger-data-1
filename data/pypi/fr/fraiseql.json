@@ -1,13 +1,13 @@
 {
   "name": "fraiseql",
-  "version": "1.9.13",
+  "version": "1.9.15",
   "summary": "GraphQL for the LLM era. Simple. Powerful. Rust-fast. Production-ready GraphQL API framework for PostgreSQL with CQRS, JSONB optimization, and type-safe mutations",
   "license": "MIT",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768733323,
+  "pub_date": 1768743959,
   "project_urls": {
     "homepage": "https://github.com/fraiseql/fraiseql",
     "repository": "https://github.com/fraiseql/fraiseql",

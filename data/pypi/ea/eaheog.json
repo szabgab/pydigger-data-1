@@ -1,13 +1,13 @@
 {
   "name": "eaheog",
-  "version": "0.2.8",
+  "version": "0.2.9",
   "summary": "EOG-HPO Client SDK for intelligent hyperparameter recommendations",
   "license": null,
   "license_expression": null,
   "home_page": "https://www.eaheog.com",
   "maintainer": null,
   "author": "HK Pandey",
-  "pub_date": 1768739907,
+  "pub_date": 1768743615,
   "project_urls": {
     "homepage": "https://www.eaheog.com",
     "repository": null,

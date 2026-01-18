@@ -1,13 +1,13 @@
 {
   "name": "meetliveinfo",
-  "version": "1.0.1",
+  "version": "1.0.3",
   "summary": "Python client for Splash Meet Manager Live Info Server (HTTP/UDP)",
   "license": "MIT",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": "LordCode",
-  "pub_date": 1768736141,
+  "pub_date": 1768744130,
   "project_urls": {
     "homepage": null,
     "repository": null,

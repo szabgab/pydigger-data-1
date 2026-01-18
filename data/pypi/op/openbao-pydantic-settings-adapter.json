@@ -1,13 +1,13 @@
 {
   "name": "openbao-pydantic-settings-adapter",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "summary": "OpenBao/Vault secrets source for pydantic-settings with AppRole authentication",
   "license": null,
   "license_expression": "LicenseRef-PolyForm-Noncommercial-1.0.0",
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768742724,
+  "pub_date": 1768743336,
   "project_urls": {
     "homepage": "https://github.com/itstandart/openbao-pydantic-settings-adapter",
     "repository": "https://github.com/itstandart/openbao-pydantic-settings-adapter",

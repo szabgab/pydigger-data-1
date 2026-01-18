@@ -1,20 +1,19 @@
 {
   "name": "trajax",
-  "version": "0.1.14",
+  "version": "0.1.15",
   "summary": "A library providing performant NumPy & JAX implementations of an MPPI planner, along with implementation of related algorithms/tools.",
   "license": null,
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": "Zurab Mujirishvili <zurab.mujirishvili@fau.de>",
-  "pub_date": 1768390337,
+  "pub_date": 1768743192,
   "project_urls": {
     "homepage": null,
     "repository": null,
     "github": null
   },
   "has_github_actions": null,
-  "has_gitlab_pipeline": null
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
 }

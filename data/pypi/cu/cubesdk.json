@@ -1,13 +1,13 @@
 {
   "name": "cubesdk",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "summary": "CubeSDK: Secure secret management client",
   "license": "MIT",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768692216,
+  "pub_date": 1768743141,
   "project_urls": {
     "homepage": null,
     "repository": null,

@@ -1,12 +1,19 @@
 {
   "name": "multitaskflow",
-  "version": "0.1.5",
-  "summary": "一个用于管理和监控多个任务执行的Python工具",
+  "version": "1.0.0",
+  "summary": "一个用于管理和监控多个任务执行的Python工具，支持CLI和Web UI",
   "license": null,
+  "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": "Polaris <polaris0532@outlook.com>",
-  "pub_date": 1762781310
+  "pub_date": 1768743344,
+  "project_urls": {
+    "homepage": "https://github.com/Polaris-F/MultiTaskFlow",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

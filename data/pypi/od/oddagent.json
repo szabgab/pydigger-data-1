@@ -1,17 +1,19 @@
 {
   "name": "oddagent",
-  "version": "1.2.29",
+  "version": "1.2.30",
   "summary": "A General-Purpose Intent and Command Recognition Framework",
   "license": null,
+  "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": "Catherine Wei <catherine@oddmeta.com>, Jacky Wei <jacky@oddmeta.com>",
-  "pub_date": 1767715811,
+  "pub_date": 1768743639,
   "project_urls": {
     "homepage": "https://oddmeta.net/oddagent",
     "repository": "https://github.com/oddmeta/oddagent",
     "github": null
-  }
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

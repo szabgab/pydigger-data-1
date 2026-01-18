@@ -1,0 +1,19 @@
+{
+  "name": "remarshal",
+  "version": "1.3.0",
+  "summary": "Convert between CBOR, JSON, MessagePack, TOML, and YAML",
+  "license": "MIT",
+  "license_expression": null,
+  "home_page": "https://github.com/remarshal-project/remarshal",
+  "maintainer": null,
+  "author": "D. Bohdan",
+  "pub_date": 1768743731,
+  "project_urls": {
+    "homepage": "https://github.com/remarshal-project/remarshal",
+    "repository": "https://github.com/remarshal-project/remarshal",
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}
