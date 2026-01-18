@@ -1,13 +1,13 @@
 {
   "name": "pymud",
-  "version": "0.22.3",
+  "version": "0.22.3.post1",
   "summary": "a MUD Client written in Python",
   "license": null,
   "license_expression": "GPL-3.0-or-later",
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768703375,
+  "pub_date": 1768708115,
   "project_urls": {
     "homepage": "https://www.pymud.cn/",
     "repository": null,

@@ -1,0 +1,19 @@
+{
+  "name": "bolt-expressions",
+  "version": "0.19.1",
+  "summary": "Provides pandas-like expressions capabilities to the bolt extension of mecha",
+  "license": null,
+  "license_expression": "MIT",
+  "home_page": null,
+  "maintainer": null,
+  "author": "rx97, TheWii",
+  "pub_date": 1768706345,
+  "project_urls": {
+    "homepage": "https://github.com/rx-modules/bolt-expressions",
+    "repository": "https://github.com/rx-modules/bolt-expressions",
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": true
+}

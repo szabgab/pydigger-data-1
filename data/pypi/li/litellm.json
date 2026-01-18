@@ -1,19 +1,19 @@
 {
   "name": "litellm",
-  "version": "1.80.16",
+  "version": "1.81.0",
   "summary": "Library to easily interface with LLM API providers",
   "license": "MIT",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": "BerriAI",
-  "author_email": null,
-  "pub_date": 1768294339,
+  "pub_date": 1768708156,
   "project_urls": {
     "homepage": "https://litellm.ai",
     "repository": "https://github.com/BerriAI/litellm",
     "github": null
   },
-  "has_github_actions": true
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

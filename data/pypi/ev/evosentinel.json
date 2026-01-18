@@ -1,0 +1,19 @@
+{
+  "name": "evosentinel",
+  "version": "0.1.0",
+  "summary": "Advanced Python Runtime Guard & Self-Healing Engine",
+  "license": "MIT",
+  "license_expression": null,
+  "home_page": null,
+  "maintainer": null,
+  "author": null,
+  "pub_date": 1768708005,
+  "project_urls": {
+    "homepage": "https://github.com/dakshdubey/evoSentinel",
+    "repository": "https://github.com/dakshdubey/evoSentinel",
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

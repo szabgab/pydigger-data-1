@@ -1,13 +1,13 @@
 {
   "name": "unitysvc-services",
-  "version": "0.2.20",
+  "version": "0.2.21",
   "summary": "SDK for digital service providers on UnitySVC",
   "license": null,
   "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768703399,
+  "pub_date": 1768706655,
   "project_urls": {
     "homepage": null,
     "repository": null,

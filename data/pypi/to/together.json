@@ -1,18 +1,19 @@
 {
   "name": "together",
-  "version": "2.0.0a15",
+  "version": "2.0.0a16",
   "summary": "The official Python library for the together API",
   "license": "Apache-2.0",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": "Together <dev-feedback@TogetherAI.com>",
-  "pub_date": 1768042171,
+  "pub_date": 1768707036,
   "project_urls": {
     "homepage": "https://github.com/togethercomputer/together-py",
     "repository": "https://github.com/togethercomputer/together-py",
     "github": null
-  }
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

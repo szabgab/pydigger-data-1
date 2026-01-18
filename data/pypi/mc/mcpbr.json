@@ -1,13 +1,13 @@
 {
   "name": "mcpbr",
-  "version": "0.1.0",
-  "summary": "Model Context Protocol Benchmark Runner - evaluate MCP servers against SWE-bench",
+  "version": "0.2.0",
+  "summary": "Model Context Protocol Benchmark Runner - evaluate MCP servers against software engineering benchmarks",
   "license": null,
   "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
   "author": "mcpbr Contributors",
-  "pub_date": 1768675937,
+  "pub_date": 1768706614,
   "project_urls": {
     "homepage": "https://github.com/greynewell/mcpbr",
     "repository": "https://github.com/greynewell/mcpbr",
@@ -15,5 +15,5 @@
   },
   "has_github_actions": true,
   "has_gitlab_pipeline": null,
-  "has_dependabot": false
+  "has_dependabot": true
 }

@@ -1,12 +1,19 @@
 {
   "name": "artificer-agents",
-  "version": "0.1.0a21",
+  "version": "0.1.0a22",
   "summary": "A library for creating agents",
   "license": null,
+  "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": "Scott",
-  "author_email": null,
-  "pub_date": 1766948959
+  "pub_date": 1768708110,
+  "project_urls": {
+    "homepage": null,
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
 }

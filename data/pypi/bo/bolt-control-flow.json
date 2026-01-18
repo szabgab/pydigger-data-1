@@ -1,0 +1,19 @@
+{
+  "name": "bolt-control-flow",
+  "version": "0.4.0",
+  "summary": "Utilities and helpers for overriding control flow behaviour in Bolt",
+  "license": null,
+  "license_expression": "MIT",
+  "home_page": null,
+  "maintainer": null,
+  "author": "Stefan van der Velden",
+  "pub_date": 1768706609,
+  "project_urls": {
+    "homepage": "https://vdvman1.github.io/bolt-control-flow/",
+    "repository": "https://github.com/vdvman1/bolt-control-flow",
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": true
+}

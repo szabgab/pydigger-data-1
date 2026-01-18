@@ -1,13 +1,13 @@
 {
   "name": "boviz",
-  "version": "0.3.2",
+  "version": "0.3.3",
   "summary": "An advanced and flexible scientific plotting toolkit.",
   "license": "GNU General Public License v3 (GPLv3)",
   "license_expression": null,
   "home_page": "https://github.com/bo-qian/boviz",
   "maintainer": null,
   "author": "Bo Qian",
-  "pub_date": 1768645734,
+  "pub_date": 1768706637,
   "project_urls": {
     "homepage": "https://github.com/bo-qian/boviz",
     "repository": "https://github.com/bo-qian/boviz",

@@ -1,0 +1,19 @@
+{
+  "name": "envis",
+  "version": "0.0.1",
+  "summary": "Secure, simple, and powerful secret management.",
+  "license": null,
+  "license_expression": "MIT",
+  "home_page": null,
+  "maintainer": null,
+  "author": null,
+  "pub_date": 1768707978,
+  "project_urls": {
+    "homepage": "https://envisible.dev",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
+}

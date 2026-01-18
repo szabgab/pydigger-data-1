@@ -1,20 +1,19 @@
 {
   "name": "basilisk-engine",
-  "version": "0.2.6",
+  "version": "0.2.8",
   "summary": "Python bindings for the Basilisk C++ library",
   "license": "MIT",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": "Jonah Coffelt <coffelt.jonah0918@gmail.com>, Isaac Lagoy <isaacblagoy@gmail.com>",
   "author": null,
-  "author_email": "Jonah Coffelt <coffelt.jonah0918@gmail.com>, Isaac Lagoy <isaacblagoy@gmail.com>",
-  "pub_date": 1768508733,
+  "pub_date": 1768707067,
   "project_urls": {
     "homepage": "https://github.com/BasiliskGroup/BasiliskEngine",
     "repository": "https://github.com/BasiliskGroup/BasiliskEngine",
     "github": null
   },
   "has_github_actions": true,
-  "has_gitlab_pipeline": null
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

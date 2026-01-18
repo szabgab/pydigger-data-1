@@ -1,13 +1,13 @@
 {
   "name": "ai-atlasforge",
-  "version": "1.2.2",
+  "version": "1.2.3",
   "summary": "Autonomous AI research and development platform powered by Claude",
   "license": "MIT",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768697862,
+  "pub_date": 1768706413,
   "project_urls": {
     "homepage": "https://github.com/DragonShadows1978/AI-AtlasForge",
     "repository": "https://github.com/DragonShadows1978/AI-AtlasForge.git",

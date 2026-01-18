@@ -1,0 +1,19 @@
+{
+  "name": "odoo14-addon-ssi-hr-employee-personal-from-work-address",
+  "version": "14.0.1.3.0",
+  "summary": "Employee Personal Information From Home Address",
+  "license": "AGPL-3",
+  "license_expression": null,
+  "home_page": "https://simetri-sinergi.id",
+  "maintainer": null,
+  "author": "OpenSynergy Indonesia, PT. Simetri Sinergi Indonesia",
+  "pub_date": 1768707814,
+  "project_urls": {
+    "homepage": "https://simetri-sinergi.id",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
+}

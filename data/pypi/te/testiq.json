@@ -1,13 +1,13 @@
 {
   "name": "testiq",
-  "version": "0.2.0",
+  "version": "0.2.2",
   "summary": "TestIQ - Intelligent test analysis for finding duplicate and redundant tests using coverage analysis",
   "license": null,
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": "Kiran K Kotari",
-  "pub_date": 1768604800,
+  "pub_date": 1768708193,
   "project_urls": {
     "homepage": "https://github.com/testiq-dev/testiq",
     "repository": "https://github.com/testiq-dev/testiq",

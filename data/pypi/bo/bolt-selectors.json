@@ -1,0 +1,19 @@
+{
+  "name": "bolt-selectors",
+  "version": "0.4.0",
+  "summary": "A library that allows selectors to be manipulated in a pythonic way",
+  "license": null,
+  "license_expression": "MIT",
+  "home_page": null,
+  "maintainer": null,
+  "author": "TheNuclearNexus",
+  "pub_date": 1768706504,
+  "project_urls": {
+    "homepage": "https://github.com/TheNuclearNexus/bolt-selectors",
+    "repository": "https://github.com/TheNuclearNexus/bolt-selectors",
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

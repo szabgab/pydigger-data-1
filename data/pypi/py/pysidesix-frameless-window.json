@@ -1,0 +1,19 @@
+{
+  "name": "pysidesix-frameless-window",
+  "version": "0.7.6",
+  "summary": "A cross-platform frameless window based on pyside6, support Win32, Linux and macOS.",
+  "license": "LGPLv3",
+  "license_expression": null,
+  "home_page": "https://github.com/zhiyiYo/PyQt-Frameless-Window/tree/PySide6",
+  "maintainer": null,
+  "author": "zhiyiYo",
+  "pub_date": 1768707852,
+  "project_urls": {
+    "homepage": "https://github.com/zhiyiYo/PyQt-Frameless-Window/tree/PySide6",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

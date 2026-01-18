@@ -1,13 +1,13 @@
 {
   "name": "nonebot-plugin-osugreek",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "summary": "在图片中央贴上神秘4k希腊字母并添加色散效果的 NoneBot2 插件",
   "license": null,
   "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768676383,
+  "pub_date": 1768706603,
   "project_urls": {
     "homepage": "https://github.com/YakumoZn/nonebot-plugin-osugreek",
     "repository": null,

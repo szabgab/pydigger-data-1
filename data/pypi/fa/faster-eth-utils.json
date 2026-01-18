@@ -1,19 +1,19 @@
 {
   "name": "faster-eth-utils",
-  "version": "5.3.21",
+  "version": "5.3.22",
   "summary": "A faster fork of eth-utils: Common utility functions for python code that interacts with Ethereum. Implemented in C",
   "license": "MIT",
   "license_expression": null,
   "home_page": "https://github.com/BobTheBuidler/faster-eth-utils",
   "maintainer": null,
-  "maintainer_email": null,
   "author": "The Ethereum Foundation",
-  "author_email": "snakecharmers@ethereum.org",
-  "pub_date": 1768333241,
+  "pub_date": 1768707179,
   "project_urls": {
     "homepage": "https://github.com/BobTheBuidler/faster-eth-utils",
     "repository": null,
     "github": null
   },
-  "has_github_actions": true
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": true
 }

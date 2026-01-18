@@ -1,12 +1,19 @@
 {
   "name": "device-fingerprinting-pro",
-  "version": "2.2.1",
+  "version": "2.2.2",
   "summary": "Hardware device fingerprinting with post-quantum cryptography, TPM support, and ML-based anomaly detection",
   "license": null,
+  "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": "Johnsonajibi <ajibijohnson@jtnetsolutions.com>",
   "author": null,
-  "author_email": "Johnsonajibi <ajibijohnson@jtnetsolutions.com>",
-  "pub_date": 1766293548
+  "pub_date": 1768707409,
+  "project_urls": {
+    "homepage": "https://github.com/Johnsonajibi/DeviceFingerprinting",
+    "repository": "https://github.com/Johnsonajibi/DeviceFingerprinting",
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

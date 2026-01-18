@@ -1,13 +1,13 @@
 {
   "name": "envdrift",
-  "version": "10.1.0",
+  "version": "10.2.0",
   "summary": "Prevent environment variable drift with Pydantic schema validation, pre-commit hooks, and dotenvx encryption",
   "license": null,
   "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768701390,
+  "pub_date": 1768707475,
   "project_urls": {
     "homepage": "https://github.com/jainal09/envdrift",
     "repository": "https://github.com/jainal09/envdrift",
