@@ -1,6 +1,90 @@
 {
-  "total": 75539,
+  "total": 75543,
   "projects": [
+    {
+      "name": "mu-inference",
+      "version": "0.1.0",
+      "summary": "Mu-Guided High-Performance LLM Inference Engine",
+      "pub_date": 1768774101
+    },
+    {
+      "name": "age-mcp-server",
+      "version": "0.2.39",
+      "summary": "Apache AGE MCP Server",
+      "pub_date": 1768774056
+    },
+    {
+      "name": "justhtml",
+      "version": "0.39.0",
+      "summary": "A pure Python HTML5 parser that just works.",
+      "pub_date": 1768774048
+    },
+    {
+      "name": "wx-ocr",
+      "version": "0.1.0",
+      "summary": "超级简单的微信 OCR - 一行代码识别图片文字 | Super simple WeChat OCR",
+      "pub_date": 1768774045
+    },
+    {
+      "name": "python-cqrs",
+      "version": "4.5.1",
+      "summary": "Python CQRS pattern implementation",
+      "pub_date": 1768774034
+    },
+    {
+      "name": "heroshot",
+      "version": "0.5.0",
+      "summary": "Screenshot automation integrations for Python documentation tools",
+      "pub_date": 1768773975
+    },
+    {
+      "name": "my-react-agent",
+      "version": "0.1.0",
+      "summary": "ReAct plan-execute agent with memory",
+      "pub_date": 1768773972
+    },
+    {
+      "name": "anycubic-cloud-mcp",
+      "version": "0.2.0",
+      "summary": "MCP server and CLI for Anycubic Cloud printers.",
+      "pub_date": 1768773946
+    },
+    {
+      "name": "profound",
+      "version": "0.18.1",
+      "summary": "The official Python library for the profound API",
+      "pub_date": 1768773915
+    },
+    {
+      "name": "pymobiledevice3",
+      "version": "7.2.0",
+      "summary": "Pure python3 implementation for working with iDevices (iPhone, etc...)",
+      "pub_date": 1768773914
+    },
+    {
+      "name": "ailoos",
+      "version": "2.4.0",
+      "summary": "Unified SDK experience for computer nodes only",
+      "pub_date": 1768773881
+    },
+    {
+      "name": "odoo-addon-dms-field",
+      "version": "16.0.1.1.7",
+      "summary": "Create DMS View and allow to use them inside a record",
+      "pub_date": 1768773880
+    },
+    {
+      "name": "hgitaly",
+      "version": "18.7.2",
+      "summary": "Server-side implementation of Gitaly protocol for Mercurial",
+      "pub_date": 1768773878
+    },
+    {
+      "name": "odoo-addon-account-dms-field",
+      "version": "16.0.1.0.2",
+      "summary": "Add dms field for account",
+      "pub_date": 1768773877
+    },
     {
       "name": "mgrs",
       "version": "1.5.3",
@@ -216,171 +300,99 @@
       "version": "0.1.9",
       "summary": "The missing observability dashboard for Django.",
       "pub_date": 1768773089
-    },
-    {
-      "name": "utils4plans",
-      "version": "0.1.12",
-      "summary": "Helpers for manipulating floorplan geometries",
-      "pub_date": 1768773040
-    },
-    {
-      "name": "valet-agent",
-      "version": "2026.1.19",
-      "summary": "DeviceValet Linux Agent - Fleet management daemon for Linux desktops, servers, and IoT devices",
-      "pub_date": 1768773009
-    },
-    {
-      "name": "quatint",
-      "version": "0.0.3",
-      "summary": "A quatint class, for using quaternions backed by integers and half-integers (Hurwitz integers).",
-      "pub_date": 1768772999
-    },
-    {
-      "name": "gymnasium-sudoku",
-      "version": "0.3.2",
-      "summary": "A Sudoku environment for Reinforcement Learning research",
-      "pub_date": 1768772958
-    },
-    {
-      "name": "olscheck",
-      "version": "0.1.8",
-      "summary": "A library to check OLS assumptions.",
-      "pub_date": 1768772899
-    },
-    {
-      "name": "timetracer",
-      "version": "1.3.0",
-      "summary": "Time-travel debugging for FastAPI and Flask - record API cassettes, replay with mocked dependencies",
-      "pub_date": 1768772884
-    },
-    {
-      "name": "dotman-cli",
-      "version": "0.2.5",
-      "summary": "One more dot file manager but an interesting and easy to use one.",
-      "pub_date": 1768772856
-    },
-    {
-      "name": "comfy-test",
-      "version": "0.0.30",
-      "summary": "Installation testing infrastructure for ComfyUI custom nodes",
-      "pub_date": 1768772788
-    },
-    {
-      "name": "pactown",
-      "version": "0.1.54",
-      "summary": "Decentralized Service Ecosystem Orchestrator - Build interconnected microservices from Markdown using markpact",
-      "pub_date": 1768772760
-    },
-    {
-      "name": "safeexecute",
-      "version": "0.0.21",
-      "summary": "Safe way to execute Python code with containerization.",
-      "pub_date": 1768772743
-    },
-    {
-      "name": "sphinxcontrib-confluencebuilder",
-      "version": "3.0.0",
-      "summary": "Sphinx extension to build Atlassian Confluence Storage Markup",
-      "pub_date": 1768772723
-    },
-    {
-      "name": "async-kernel",
-      "version": "0.11.2",
-      "summary": "A concurrent python kernel for Jupyter supporting AnyIO, AsyncIO and Trio.",
-      "pub_date": 1768772681
-    },
-    {
-      "name": "moose-cli",
-      "version": "0.6.328",
-      "summary": "Build tool for moose apps",
-      "pub_date": 1768772678
-    },
-    {
-      "name": "agent-cli",
-      "version": "0.61.4",
-      "summary": "A suite of AI-powered command-line tools for text correction, audio transcription, and voice assistance.",
-      "pub_date": 1768772639
     }
   ],
   "license": {
     "licenses": {
-      "Mulan PSL v2": 1,
-      "BSD 2-CLAUSE": 2,
-      "GPL version 2": 93,
-      "GPL License": 22,
+      "GPLv3": 263,
+      "GPL-3.0-or-later": 663,
       "Apache 2.0": 730,
-      "GPL-2.0-only": 42,
-      "AGPL": 35,
-      "Apache-2.0 license": 23,
-      "Apache 2.0 License": 20,
-      "BSD-3-clause": 4,
-      "LGPL-2.1-or-later": 24,
+      "GNU": 15,
+      "Artistic-2.0": 2,
+      "Apache": 107,
       "Proprietary": 384,
-      "ASL": 3,
-      "GPL-3": 184,
+      "Apache License": 20,
+      "AGPLv3": 28,
+      "GPL 3.0": 6,
+      "GPL-2.0-or-later": 147,
+      "AGPL-3": 1292,
+      "LGPL-2.1-or-later": 24,
+      "Apache 2.0 License": 20,
+      "LGPLv3": 69,
+      "GPL3": 33,
+      "BSD 2-CLAUSE": 2,
+      "Apache License 2.0": 815,
+      "gpl": 10,
+      "AGPL-3.0": 164,
+      "AGPL": 35,
+      "BSD-3-clause": 4,
+      "BSD-3-Clause-Clear": 13,
       "BSD-Clause-2": 2,
-      "ELv2": 14,
-      "BSD 3-Clause": 67,
-      "LGPL-3.0-only": 31,
-      "EUPL-1.2-or-later": 2,
-      "GPL-3.0-only": 172,
-      "MIT license": 82,
-      "AGPL-3.0-or-later": 168,
+      "AFL-3.0": 3,
+      "EUPL 1.1+": 2,
+      "BSD License": 66,
+      "CC BY-NC-SA 4.0": 16,
+      "ISC": 56,
+      "GPL version 2": 93,
+      "BSD": 240,
+      "Elastic-2.0": 41,
+      "Apache-2": 16,
       "GNU GPL v3.0": 4,
       "AGPL-3.0-only": 107,
-      "BSD (3-clause)": 10,
-      "LGPL-3": 170,
-      "GPLv2+": 31,
-      "AGPL-3": 1292,
-      "GPL": 129,
-      "GPL3": 33,
-      "MPL": 5,
-      "MIT OR Apache-2.0": 113,
-      "Apache License": 20,
-      "CC BY-NC-SA 4.0": 16,
-      "BSD License": 66,
-      "LGPL-3.0-or-later": 95,
-      "MIT": 19026,
-      "FreeBSD": 3,
-      "BSD-2-Clause": 100,
-      "Apache": 107,
-      "Apache-2.0": 4451,
-      "Artistic-2.0": 2,
-      "Apache 2.0 license": 1,
-      "GNU": 15,
-      "MPL-2.0": 179,
-      "EUPL 1.1+": 2,
-      "ISC": 56,
-      "LGPLv3": 69,
-      "Apache 2": 37,
-      "gpl": 10,
-      "MIT License": 700,
-      "Elastic-2.0": 41,
-      "AGPL-3.0": 164,
-      "AFL-3.0": 3,
-      "BSD": 240,
       "AGPL 3.0": 16,
-      "LGPL 3.0": 3,
-      "EUPL-1.2": 44,
-      "GPL-3.0": 257,
-      "BSD-3-Clause": 868,
-      "AGPLv3": 28,
-      "Apache License 2.0": 815,
       "Apache v2.0": 8,
-      "BSD-3-Clause-Clear": 13,
-      "GPL-2.0": 17,
-      "BSD-3": 38,
-      "GPLv3": 263,
-      "GPL-2.0-or-later": 147,
-      "Apache-2": 16,
-      "GPLv3+": 65,
-      "GPL 3.0": 6,
+      "MIT OR Apache-2.0": 113,
       "Elastic License 2.0": 8,
+      "MIT": 19027,
+      "Mulan PSL v2": 1,
+      "BSD 3-Clause": 67,
+      "LGPL-3.0-only": 31,
+      "MIT License": 700,
       "GPL-2+": 2,
-      "GPL-3.0-or-later": 662
+      "MIT license": 82,
+      "MPL": 5,
+      "Apache-2.0 license": 23,
+      "GPL-2.0": 17,
+      "GPL License": 22,
+      "Apache 2.0 license": 1,
+      "LGPL 3.0": 3,
+      "BSD-2-Clause": 100,
+      "Apache-2.0": 4452,
+      "ELv2": 14,
+      "GPLv3+": 65,
+      "GPL-3": 184,
+      "GPLv2+": 31,
+      "ASL": 3,
+      "EUPL-1.2": 44,
+      "GPL": 129,
+      "FreeBSD": 3,
+      "GPL-3.0": 257,
+      "BSD (3-clause)": 10,
+      "EUPL-1.2-or-later": 2,
+      "MPL-2.0": 179,
+      "Apache 2": 37,
+      "LGPL-3": 171,
+      "LGPL-3.0-or-later": 95,
+      "AGPL-3.0-or-later": 168,
+      "BSD-3": 38,
+      "GPL-2.0-only": 42,
+      "GPL-3.0-only": 172,
+      "BSD-3-Clause": 868
     },
-    "no_license_count": 32784,
+    "no_license_count": 32783,
     "no_license": [
+      {
+        "name": "justhtml",
+        "version": "0.39.0",
+        "summary": "A pure Python HTML5 parser that just works.",
+        "pub_date": 1768774048
+      },
+      {
+        "name": "python-cqrs",
+        "version": "4.5.1",
+        "summary": "Python CQRS pattern implementation",
+        "pub_date": 1768774034
+      },
       {
         "name": "semistaticsim",
         "version": "0.5.17",
@@ -550,12 +562,6 @@
         "pub_date": 1768770196
       },
       {
-        "name": "justhtml",
-        "version": "0.38.0",
-        "summary": "A pure Python HTML5 parser that just works.",
-        "pub_date": 1768769436
-      },
-      {
         "name": "netbox-contract",
         "version": "2.4.4",
         "summary": "Contract management plugin for Netbox",
@@ -674,12 +680,6 @@
         "version": "0.4.11",
         "summary": "Utility functions for the binbot project.",
         "pub_date": 1768767068
-      },
-      {
-        "name": "tico",
-        "version": "0.1.0.dev260118",
-        "summary": "Convert exported Torch module to circle",
-        "pub_date": 1768766857
       }
     ],
     "bad_license_count": 1947,
@@ -985,8 +985,26 @@
         "pub_date": 1768639135
       }
     ],
-    "long_license_count": 8130,
+    "long_license_count": 8131,
     "long_license": [
+      {
+        "name": "age-mcp-server",
+        "version": "0.2.39",
+        "summary": "Apache AGE MCP Server",
+        "pub_date": 1768774056
+      },
+      {
+        "name": "my-react-agent",
+        "version": "0.1.0",
+        "summary": "ReAct plan-execute agent with memory",
+        "pub_date": 1768773972
+      },
+      {
+        "name": "ailoos",
+        "version": "2.4.0",
+        "summary": "Unified SDK experience for computer nodes only",
+        "pub_date": 1768773881
+      },
       {
         "name": "mgrs",
         "version": "1.5.3",
@@ -1268,35 +1286,35 @@
         "version": "0.2.1",
         "summary": "Full-text search with Manticore Search.",
         "pub_date": 1768763794
-      },
-      {
-        "name": "biolmai",
-        "version": "0.2.10",
-        "summary": "BioLM Python client",
-        "pub_date": 1768763751
-      },
-      {
-        "name": "coreason-codex",
-        "version": "0.1.0",
-        "summary": "coreason-codex",
-        "pub_date": 1768763531
-      },
-      {
-        "name": "python-qlv-helper",
-        "version": "0.8.7",
-        "summary": "qlv helper python package",
-        "pub_date": 1768763492
       }
     ]
   },
   "vcs": {
     "hosts": {
       "other": 113,
-      "github": 22898,
+      "github": 22902,
       "gitlab": 357
     },
     "no_vcs_count": 47871,
     "no_vcs": [
+      {
+        "name": "wx-ocr",
+        "version": "0.1.0",
+        "summary": "超级简单的微信 OCR - 一行代码识别图片文字 | Super simple WeChat OCR",
+        "pub_date": 1768774045
+      },
+      {
+        "name": "my-react-agent",
+        "version": "0.1.0",
+        "summary": "ReAct plan-execute agent with memory",
+        "pub_date": 1768773972
+      },
+      {
+        "name": "anycubic-cloud-mcp",
+        "version": "0.2.0",
+        "summary": "MCP server and CLI for Anycubic Cloud printers.",
+        "pub_date": 1768773946
+      },
       {
         "name": "mgrs",
         "version": "1.5.3",
@@ -1422,12 +1440,6 @@
         "version": "0.1.413",
         "summary": "Athena Intelligence Python Library",
         "pub_date": 1768771403
-      },
-      {
-        "name": "anycubic-cloud-mcp",
-        "version": "0.1.0",
-        "summary": "MCP server and CLI for Anycubic Cloud printers.",
-        "pub_date": 1768771390
       },
       {
         "name": "f1-mcp",
@@ -1584,22 +1596,16 @@
         "version": "0.1.6",
         "summary": "Scientific algorithm developed by the Wellfrei research group",
         "pub_date": 1768768499
-      },
-      {
-        "name": "pianosdk",
-        "version": "16.670.0",
-        "summary": "Piano API SDK",
-        "pub_date": 1768768488
-      },
-      {
-        "name": "SBT-STR998",
-        "version": "1.0",
-        "summary": "Converts String SBT-STR998",
-        "pub_date": 1768768415
       }
     ],
     "bad_vcs_count": 4300,
     "bad_vcs": [
+      {
+        "name": "hgitaly",
+        "version": "18.7.2",
+        "summary": "Server-side implementation of Gitaly protocol for Mercurial",
+        "pub_date": 1768773878
+      },
       {
         "name": "async-kernel",
         "version": "0.11.2",
@@ -1893,16 +1899,70 @@
         "version": "0.5.0",
         "summary": "DEPRECATED: This package has been renamed to rsm-lang",
         "pub_date": 1768751321
-      },
-      {
-        "name": "rsm-lang",
-        "version": "0.5.0",
-        "summary": "Readable Science Markup (RSM) - A language for semantic research publishing",
-        "pub_date": 1768751115
       }
     ],
-    "github_count": 22898,
+    "github_count": 22902,
     "github_projects": [
+      {
+        "name": "mu-inference",
+        "version": "0.1.0",
+        "summary": "Mu-Guided High-Performance LLM Inference Engine",
+        "pub_date": 1768774101
+      },
+      {
+        "name": "age-mcp-server",
+        "version": "0.2.39",
+        "summary": "Apache AGE MCP Server",
+        "pub_date": 1768774056
+      },
+      {
+        "name": "justhtml",
+        "version": "0.39.0",
+        "summary": "A pure Python HTML5 parser that just works.",
+        "pub_date": 1768774048
+      },
+      {
+        "name": "python-cqrs",
+        "version": "4.5.1",
+        "summary": "Python CQRS pattern implementation",
+        "pub_date": 1768774034
+      },
+      {
+        "name": "heroshot",
+        "version": "0.5.0",
+        "summary": "Screenshot automation integrations for Python documentation tools",
+        "pub_date": 1768773975
+      },
+      {
+        "name": "profound",
+        "version": "0.18.1",
+        "summary": "The official Python library for the profound API",
+        "pub_date": 1768773915
+      },
+      {
+        "name": "pymobiledevice3",
+        "version": "7.2.0",
+        "summary": "Pure python3 implementation for working with iDevices (iPhone, etc...)",
+        "pub_date": 1768773914
+      },
+      {
+        "name": "ailoos",
+        "version": "2.4.0",
+        "summary": "Unified SDK experience for computer nodes only",
+        "pub_date": 1768773881
+      },
+      {
+        "name": "odoo-addon-dms-field",
+        "version": "16.0.1.1.7",
+        "summary": "Create DMS View and allow to use them inside a record",
+        "pub_date": 1768773880
+      },
+      {
+        "name": "odoo-addon-account-dms-field",
+        "version": "16.0.1.0.2",
+        "summary": "Add dms field for account",
+        "pub_date": 1768773877
+      },
       {
         "name": "pyr34",
         "version": "0.2.1",
@@ -2142,66 +2202,6 @@
         "version": "0.2.0",
         "summary": "Prototype interpreter and design docs for the Roc language.",
         "pub_date": 1768772494
-      },
-      {
-        "name": "hfortix",
-        "version": "0.5.111",
-        "summary": "Python SDK for Fortinet products (FortiOS, FortiManager, FortiAnalyzer)",
-        "pub_date": 1768772483
-      },
-      {
-        "name": "hfortix-fortios",
-        "version": "0.5.111",
-        "summary": "FortiOS SDK - Part of HFortix",
-        "pub_date": 1768772470
-      },
-      {
-        "name": "hfortix-core",
-        "version": "0.5.111",
-        "summary": "Core foundation for HFortix - Fortinet SDK",
-        "pub_date": 1768772456
-      },
-      {
-        "name": "devops-aws-costlens",
-        "version": "1.3.7",
-        "summary": "AWS Cost Intelligence Tool - Terminal-based cost and resource dashboard.",
-        "pub_date": 1768772397
-      },
-      {
-        "name": "ARC-Alkali-Rydberg-Calculator",
-        "version": "3.10.0",
-        "summary": "Alkali Rydberg Calculator",
-        "pub_date": 1768772360
-      },
-      {
-        "name": "solveig",
-        "version": "0.6.1",
-        "summary": "An AI assistant that enables secure and extensible agentic behavior from any LLM in your terminal",
-        "pub_date": 1768772328
-      },
-      {
-        "name": "raquet-io",
-        "version": "0.3.0",
-        "summary": "RaQuet - Raster data in Parquet format with QUADBIN spatial indexing",
-        "pub_date": 1768772319
-      },
-      {
-        "name": "PocketTRC20",
-        "version": "1.0.6",
-        "summary": "Python TRON Blockchain Explorer",
-        "pub_date": 1768772318
-      },
-      {
-        "name": "eftoolkit",
-        "version": "2.3.0",
-        "summary": "A streamlined Python toolkit for everyday programming tasks and utilities",
-        "pub_date": 1768772292
-      },
-      {
-        "name": "pymdtools",
-        "version": "1.0.21",
-        "summary": "Markdown Tools developed for Guichet Entreprises",
-        "pub_date": 1768772276
       }
     ],
     "gitlab_count": 357,
@@ -2507,8 +2507,26 @@
         "pub_date": 1768472999
       }
     ],
-    "no_github_actions_count": 2874,
+    "no_github_actions_count": 2876,
     "no_github_actions": [
+      {
+        "name": "mu-inference",
+        "version": "0.1.0",
+        "summary": "Mu-Guided High-Performance LLM Inference Engine",
+        "pub_date": 1768774101
+      },
+      {
+        "name": "age-mcp-server",
+        "version": "0.2.39",
+        "summary": "Apache AGE MCP Server",
+        "pub_date": 1768774056
+      },
+      {
+        "name": "ailoos",
+        "version": "2.4.0",
+        "summary": "Unified SDK experience for computer nodes only",
+        "pub_date": 1768773881
+      },
       {
         "name": "pyr34",
         "version": "0.2.1",
@@ -2790,28 +2808,52 @@
         "version": "0.1.7",
         "summary": "A Python library for simulating quantum computers and quantum algorithms",
         "pub_date": 1768770582
-      },
-      {
-        "name": "tencentcloud-sdk-python-tdmq",
-        "version": "3.1.33",
-        "summary": "Tencent Cloud Tdmq SDK for Python",
-        "pub_date": 1768770568
-      },
-      {
-        "name": "tencentcloud-sdk-python-tcr",
-        "version": "3.1.33",
-        "summary": "Tencent Cloud Tcr SDK for Python",
-        "pub_date": 1768770554
-      },
-      {
-        "name": "tencentcloud-sdk-python-rum",
-        "version": "3.1.33",
-        "summary": "Tencent Cloud Rum SDK for Python",
-        "pub_date": 1768770540
       }
     ],
-    "has_github_actions_count": 4667,
+    "has_github_actions_count": 4671,
     "has_github_actions": [
+      {
+        "name": "justhtml",
+        "version": "0.39.0",
+        "summary": "A pure Python HTML5 parser that just works.",
+        "pub_date": 1768774048
+      },
+      {
+        "name": "python-cqrs",
+        "version": "4.5.1",
+        "summary": "Python CQRS pattern implementation",
+        "pub_date": 1768774034
+      },
+      {
+        "name": "heroshot",
+        "version": "0.5.0",
+        "summary": "Screenshot automation integrations for Python documentation tools",
+        "pub_date": 1768773975
+      },
+      {
+        "name": "profound",
+        "version": "0.18.1",
+        "summary": "The official Python library for the profound API",
+        "pub_date": 1768773915
+      },
+      {
+        "name": "pymobiledevice3",
+        "version": "7.2.0",
+        "summary": "Pure python3 implementation for working with iDevices (iPhone, etc...)",
+        "pub_date": 1768773914
+      },
+      {
+        "name": "odoo-addon-dms-field",
+        "version": "16.0.1.1.7",
+        "summary": "Create DMS View and allow to use them inside a record",
+        "pub_date": 1768773880
+      },
+      {
+        "name": "odoo-addon-account-dms-field",
+        "version": "16.0.1.0.2",
+        "summary": "Add dms field for account",
+        "pub_date": 1768773877
+      },
       {
         "name": "dialoghelper",
         "version": "0.1.11",
@@ -3069,52 +3111,70 @@
         "version": "0.7.18",
         "summary": "A package for interacting with the MySubaru Connected Services API.",
         "pub_date": 1768771359
-      },
-      {
-        "name": "JenkinsfileGenerator",
-        "version": "1.7.0",
-        "summary": "Module that generates Jenkins pipeline files from YAML configuration files using a modular feature-based approach",
-        "pub_date": 1768771299
-      },
-      {
-        "name": "oca-odoo-pre-commit-hooks",
-        "version": "0.2.18",
-        "summary": "odoo-pre-commit-hooks to use in pre-commit-config.yml files",
-        "pub_date": 1768771235
-      },
-      {
-        "name": "confluence-assistant-skills-lib",
-        "version": "0.3.1",
-        "summary": "Python library for Confluence Cloud REST API - shared utilities for Confluence automation",
-        "pub_date": 1768771172
-      },
-      {
-        "name": "gridvoting-jax",
-        "version": "0.41.0",
-        "summary": "Spatial voting simulations on a grid with random challengers (with float32 JAX backend)",
-        "pub_date": 1768771165
-      },
-      {
-        "name": "PraisonAI",
-        "version": "3.9.18",
-        "summary": "PraisonAI is an AI Agents Framework with Self Reflection. PraisonAI application combines PraisonAI Agents, AutoGen, and CrewAI into a low-code solution for building and managing multi-agent LLM systems, focusing on simplicity, customisation, and efficient human-agent collaboration.",
-        "pub_date": 1768771158
-      },
-      {
-        "name": "boto3-refresh-session",
-        "version": "7.0.6",
-        "summary": "A simple Python package for refreshing the temporary security credentials in a boto3.session.Session object automatically.",
-        "pub_date": 1768771085
-      },
-      {
-        "name": "soccer-info",
-        "version": "0.2.1",
-        "summary": "Python SDK for Soccer Football Info API via RapidAPI",
-        "pub_date": 1768771026
       }
     ],
-    "no_dependabot_count": 2725,
+    "no_dependabot_count": 2733,
     "no_dependabot": [
+      {
+        "name": "mu-inference",
+        "version": "0.1.0",
+        "summary": "Mu-Guided High-Performance LLM Inference Engine",
+        "pub_date": 1768774101
+      },
+      {
+        "name": "age-mcp-server",
+        "version": "0.2.39",
+        "summary": "Apache AGE MCP Server",
+        "pub_date": 1768774056
+      },
+      {
+        "name": "justhtml",
+        "version": "0.39.0",
+        "summary": "A pure Python HTML5 parser that just works.",
+        "pub_date": 1768774048
+      },
+      {
+        "name": "python-cqrs",
+        "version": "4.5.1",
+        "summary": "Python CQRS pattern implementation",
+        "pub_date": 1768774034
+      },
+      {
+        "name": "heroshot",
+        "version": "0.5.0",
+        "summary": "Screenshot automation integrations for Python documentation tools",
+        "pub_date": 1768773975
+      },
+      {
+        "name": "profound",
+        "version": "0.18.1",
+        "summary": "The official Python library for the profound API",
+        "pub_date": 1768773915
+      },
+      {
+        "name": "pymobiledevice3",
+        "version": "7.2.0",
+        "summary": "Pure python3 implementation for working with iDevices (iPhone, etc...)",
+        "pub_date": 1768773914
+      },
+      {
+        "name": "ailoos",
+        "version": "2.4.0",
+        "summary": "Unified SDK experience for computer nodes only",
+        "pub_date": 1768773881
+      },
+      {
+        "name": "odoo-addon-dms-field",
+        "version": "16.0.1.1.7",
+        "summary": "Create DMS View and allow to use them inside a record",
+        "pub_date": 1768773880
+      },
+      {
+        "name": "odoo-addon-account-dms-field",
+        "version": "16.0.1.0.2",
+        "summary": "Add dms field for account",
+        "pub_date": 1768773877
+      },
       {
         "name": "pyr34",
         "version": "0.2.1",
@@ -3354,66 +3414,6 @@
         "version": "3.10.0",
         "summary": "Alkali Rydberg Calculator",
         "pub_date": 1768772360
-      },
-      {
-        "name": "solveig",
-        "version": "0.6.1",
-        "summary": "An AI assistant that enables secure and extensible agentic behavior from any LLM in your terminal",
-        "pub_date": 1768772328
-      },
-      {
-        "name": "raquet-io",
-        "version": "0.3.0",
-        "summary": "RaQuet - Raster data in Parquet format with QUADBIN spatial indexing",
-        "pub_date": 1768772319
-      },
-      {
-        "name": "PocketTRC20",
-        "version": "1.0.6",
-        "summary": "Python TRON Blockchain Explorer",
-        "pub_date": 1768772318
-      },
-      {
-        "name": "eftoolkit",
-        "version": "2.3.0",
-        "summary": "A streamlined Python toolkit for everyday programming tasks and utilities",
-        "pub_date": 1768772292
-      },
-      {
-        "name": "pymdtools",
-        "version": "1.0.21",
-        "summary": "Markdown Tools developed for Guichet Entreprises",
-        "pub_date": 1768772276
-      },
-      {
-        "name": "juno-kanban",
-        "version": "1.23.0",
-        "summary": "A shell-based kanban task manager with NDJSON storage and high-performance search",
-        "pub_date": 1768772250
-      },
-      {
-        "name": "datasette-sierra-ils-auth",
-        "version": "0.1.0",
-        "summary": "Datasette plugin for authenticating staff users against Sierra ILS REST API",
-        "pub_date": 1768772188
-      },
-      {
-        "name": "massive-context-mcp",
-        "version": "2.0.5",
-        "summary": "Handle 10M+ token contexts with chunking, sub-queries, and local Ollama inference",
-        "pub_date": 1768772128
-      },
-      {
-        "name": "flatagents",
-        "version": "0.7.3",
-        "summary": "A lightweight framework for building LLM-powered agents and composable state machines with pluggable backends.",
-        "pub_date": 1768772043
-      },
-      {
-        "name": "largefile",
-        "version": "0.1.4",
-        "summary": "MCP server for AI assistants to navigate, search, and edit large codebases, logs, and data files with semantic code analysis",
-        "pub_date": 1768771988
       }
     ],
     "has_dependabot_count": 322,

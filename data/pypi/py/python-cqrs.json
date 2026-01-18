@@ -1,18 +1,19 @@
 {
   "name": "python-cqrs",
-  "version": "4.5.0",
+  "version": "4.5.1",
   "summary": "Python CQRS pattern implementation",
   "license": null,
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": "Vadim Kozyrevskiy <vadikko2@mail.ru>",
   "author": null,
-  "author_email": "Vadim Kozyrevskiy <vadikko2@mail.ru>, Dmitry Kutlubaev <kutlubaev00@mail.ru>",
-  "pub_date": 1768136683,
+  "pub_date": 1768774034,
   "project_urls": {
     "homepage": null,
     "repository": "https://github.com/vadikko2/python-cqrs",
     "github": null
-  }
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

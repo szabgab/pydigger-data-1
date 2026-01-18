@@ -1,13 +1,13 @@
 {
   "name": "anycubic-cloud-mcp",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "summary": "MCP server and CLI for Anycubic Cloud printers.",
   "license": null,
   "license_expression": "GPL-3.0-or-later",
   "home_page": null,
   "maintainer": null,
   "author": "Anycubic MCP Contributors",
-  "pub_date": 1768771390,
+  "pub_date": 1768773946,
   "project_urls": {
     "homepage": null,
     "repository": null,

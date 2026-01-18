@@ -1,20 +1,19 @@
 {
   "name": "odoo-addon-dms-field",
-  "version": "18.0.1.1.1",
+  "version": "16.0.1.1.7",
   "summary": "Create DMS View and allow to use them inside a record",
   "license": "LGPL-3",
   "license_expression": null,
   "home_page": "https://github.com/OCA/dms",
   "maintainer": null,
-  "maintainer_email": null,
   "author": "Creu Blanca,Odoo Community Association (OCA)",
-  "author_email": "support@odoo-community.org",
-  "pub_date": 1768374947,
+  "pub_date": 1768773880,
   "project_urls": {
     "homepage": "https://github.com/OCA/dms",
     "repository": null,
     "github": null
   },
   "has_github_actions": true,
-  "has_gitlab_pipeline": null
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

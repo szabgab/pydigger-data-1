@@ -1,12 +1,19 @@
 {
   "name": "pymobiledevice3",
-  "version": "7.0.7",
+  "version": "7.2.0",
   "summary": "Pure python3 implementation for working with iDevices (iPhone, etc...)",
   "license": null,
+  "license_expression": "GPL-3.0-or-later",
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": "doronz88 <doron88@gmail.com>, matan <matan1008@gmail.com>",
   "author": null,
-  "author_email": "doronz88 <doron88@gmail.com>, matan <matan1008@gmail.com>",
-  "pub_date": 1767009284
+  "pub_date": 1768773914,
+  "project_urls": {
+    "homepage": "https://github.com/doronz88/pymobiledevice3",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }
