@@ -1,20 +1,19 @@
 {
   "name": "heaven",
-  "version": "1.2.0",
+  "version": "1.2.2",
   "summary": "Extremely Stupid Simple, Blazing Fast, Get Out of your way immediately Microframework for building Python Web Applications.",
   "license": "MIT",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": "Raymond Ortserga",
-  "author_email": "ortserga@gmail.com",
-  "pub_date": 1768393710,
+  "pub_date": 1768697260,
   "project_urls": {
     "homepage": null,
     "repository": null,
     "github": null
   },
   "has_github_actions": null,
-  "has_gitlab_pipeline": null
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
 }

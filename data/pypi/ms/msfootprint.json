@@ -1,13 +1,13 @@
 {
   "name": "msfootprint",
-  "version": "0.1.30",
+  "version": "0.1.31",
   "summary": "A tool to extract the microsoft building footprints with user defined boundary.",
   "license": null,
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": "supathdhitalGEO",
-  "pub_date": 1768692506,
+  "pub_date": 1768695895,
   "project_urls": {
     "homepage": null,
     "repository": "https://github.com/supathdhitalGEO/msfootprint",

@@ -1,12 +1,19 @@
 {
   "name": "symqnet-molopt",
-  "version": "3.0.22",
+  "version": "3.4.4",
   "summary": "SymQNet Molecular Optimization via Hamiltonian Estimation",
   "license": "MIT",
+  "license_expression": null,
   "home_page": "https://github.com/YTomar79/symqnet-molopt",
   "maintainer": null,
-  "maintainer_email": null,
   "author": "YTomar79",
-  "author_email": "yashm.tomar@gmail.com",
-  "pub_date": 1763862454
+  "pub_date": 1768698156,
+  "project_urls": {
+    "homepage": "https://github.com/YTomar79/symqnet-molopt",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

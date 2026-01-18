@@ -1,0 +1,19 @@
+{
+  "name": "medfl",
+  "version": "2.0.5.dev9",
+  "summary": "Python Open-source package for simulating federated learning and differential privacy",
+  "license": null,
+  "license_expression": null,
+  "home_page": "https://github.com/MEDomics-UdeS/MEDfl",
+  "maintainer": null,
+  "author": "MEDomics consortium",
+  "pub_date": 1768697072,
+  "project_urls": {
+    "homepage": "https://github.com/MEDomics-UdeS/MEDfl",
+    "repository": null,
+    "github": "https://github.com/MEDomics-UdeS/MEDfl"
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

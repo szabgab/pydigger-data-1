@@ -1,13 +1,13 @@
 {
   "name": "milasdk",
-  "version": "2026.1.1",
+  "version": "2026.1.2",
   "summary": "Python SDK for Mila Air Purifiers",
   "license": "MIT",
   "license_expression": null,
   "home_page": "https://github.com/simbaja/milasdk",
   "maintainer": null,
   "author": "Jack Simbach",
-  "pub_date": 1768573178,
+  "pub_date": 1768696170,
   "project_urls": {
     "homepage": "https://github.com/simbaja/milasdk",
     "repository": null,

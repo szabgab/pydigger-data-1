@@ -1,12 +1,19 @@
 {
   "name": "pdf2md-ocr",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "summary": "Simple CLI tool to convert PDFs to Markdown using Marker AI",
   "license": "GPL-3.0-or-later",
+  "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": "Carlos Castillo <castillo.st+pdf2md-ocr@gmail.com>",
-  "pub_date": 1765653878
+  "pub_date": 1768698184,
+  "project_urls": {
+    "homepage": "https://github.com/carloscasalar/pdf2md-ocr",
+    "repository": "https://github.com/carloscasalar/pdf2md-ocr",
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

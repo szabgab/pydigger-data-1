@@ -1,13 +1,13 @@
 {
   "name": "checkngn",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "summary": "A lightweight Python DSL for setting up business intelligence rules that can be configured without code.",
   "license": null,
   "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
   "author": "AhnafCodes",
-  "pub_date": 1768676725,
+  "pub_date": 1768696802,
   "project_urls": {
     "homepage": "https://github.com/AhnafCodes/checkngn",
     "repository": null,

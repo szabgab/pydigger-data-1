@@ -1,18 +1,19 @@
 {
   "name": "lightning",
-  "version": "2.6.0.dev20260111",
+  "version": "2.6.0.dev20260118",
   "summary": "The Deep Learning framework to train, deploy, and ship AI products Lightning fast.",
   "license": "Apache-2.0",
   "license_expression": null,
   "home_page": "https://github.com/Lightning-AI/lightning",
   "maintainer": null,
-  "maintainer_email": null,
   "author": "Lightning AI et al.",
-  "author_email": "developer@lightning.ai",
-  "pub_date": 1768091669,
+  "pub_date": 1768696435,
   "project_urls": {
     "homepage": "https://github.com/Lightning-AI/lightning",
     "repository": null,
     "github": null
-  }
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": true
 }

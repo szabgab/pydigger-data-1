@@ -1,0 +1,19 @@
+{
+  "name": "steam-playtime-to-sqlite",
+  "version": "0.2.1",
+  "summary": "Track and analyze Steam playtime statistics",
+  "license": null,
+  "license_expression": "GPL-3.0-only",
+  "home_page": null,
+  "maintainer": null,
+  "author": null,
+  "pub_date": 1768697476,
+  "project_urls": {
+    "homepage": "https://github.com/manuelgrabowski/steam-playtime-to-sqlite",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

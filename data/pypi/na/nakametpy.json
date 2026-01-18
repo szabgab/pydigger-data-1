@@ -1,0 +1,19 @@
+{
+  "name": "nakametpy",
+  "version": "2026.1.0",
+  "summary": "Meteorological modules for calculation and colormap.",
+  "license": "BSD 3-clause",
+  "license_expression": null,
+  "home_page": "https://github.com/muchojp/NakaMetPy",
+  "maintainer": null,
+  "author": "muchojp",
+  "pub_date": 1768696787,
+  "project_urls": {
+    "homepage": "https://github.com/muchojp/NakaMetPy",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": true
+}

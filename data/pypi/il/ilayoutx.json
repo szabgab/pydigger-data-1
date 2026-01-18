@@ -1,12 +1,19 @@
 {
   "name": "ilayoutx",
-  "version": "0.1.2",
+  "version": "0.2.0",
   "summary": "Universal library for network node layout and edge routing.",
   "license": "MIT",
+  "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": "Fabio Zanini <fabio.zanini@unsw.edu.au>",
   "author": null,
-  "author_email": "Fabio Zanini <fabio.zanini@unsw.edu.au>",
-  "pub_date": 1764715727
+  "pub_date": 1768697133,
+  "project_urls": {
+    "homepage": "https://github.com/fabilab/ilayoutx",
+    "repository": "https://github.com/fabilab/ilayoutx.git",
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

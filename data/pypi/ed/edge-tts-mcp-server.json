@@ -1,0 +1,19 @@
+{
+  "name": "edge-tts-mcp-server",
+  "version": "0.1.0",
+  "summary": "Minimal cross-platform MCP server for text-to-speech using Microsoft Edge TTS",
+  "license": null,
+  "license_expression": "MIT",
+  "home_page": null,
+  "maintainer": null,
+  "author": null,
+  "pub_date": 1768698258,
+  "project_urls": {
+    "homepage": "https://github.com/s-n-n/edge-tts-mcp",
+    "repository": "https://github.com/s-n-n/edge-tts-mcp",
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

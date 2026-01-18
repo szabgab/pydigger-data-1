@@ -1,20 +1,19 @@
 {
   "name": "c2cwsgiutils",
-  "version": "6.2.0.dev214",
+  "version": "6.0.11.dev58",
   "summary": "Common utilities for Camptocamp WSGI applications",
-  "license": null,
-  "license_expression": "BSD-2-Clause",
-  "home_page": null,
+  "license": "BSD-2-Clause",
+  "license_expression": null,
+  "home_page": "https://github.com/camptocamp/c2cwsgiutils",
   "maintainer": null,
-  "maintainer_email": null,
   "author": "Camptocamp",
-  "author_email": "info@camptocamp.com",
-  "pub_date": 1768448497,
+  "pub_date": 1768697680,
   "project_urls": {
-    "homepage": null,
+    "homepage": "https://github.com/camptocamp/c2cwsgiutils",
     "repository": "https://github.com/camptocamp/c2cwsgiutils",
     "github": null
   },
   "has_github_actions": true,
-  "has_gitlab_pipeline": null
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

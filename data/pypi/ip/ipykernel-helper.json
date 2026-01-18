@@ -1,13 +1,13 @@
 {
   "name": "ipykernel-helper",
-  "version": "0.0.27",
+  "version": "0.0.28",
   "summary": "Helpers for ipykernel and friends",
   "license": "Apache Software License 2.0",
   "license_expression": null,
   "home_page": "https://github.com/AnswerDotAI/ipykernel-helper",
   "maintainer": null,
   "author": "Jeremy Howard",
-  "pub_date": 1768602495,
+  "pub_date": 1768697534,
   "project_urls": {
     "homepage": "https://github.com/AnswerDotAI/ipykernel-helper",
     "repository": null,

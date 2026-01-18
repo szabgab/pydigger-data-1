@@ -1,0 +1,19 @@
+{
+  "name": "simple-python-utils",
+  "version": "1.5.0",
+  "summary": "A minimalist Python library with basic utility functions",
+  "license": null,
+  "license_expression": null,
+  "home_page": "https://github.com/fjmpereira20/simple-python-utils",
+  "maintainer": null,
+  "author": "fjmpereira20",
+  "pub_date": 1768696598,
+  "project_urls": {
+    "homepage": "https://github.com/fjmpereira20/simple-python-utils",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

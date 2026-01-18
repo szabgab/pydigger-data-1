@@ -1,13 +1,13 @@
 {
   "name": "my-libs-py",
-  "version": "0.0.15",
+  "version": "0.0.16",
   "summary": "Commons utilitários para projetos Spark",
   "license": "MIT",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": "Felipe Pegoraro",
-  "pub_date": 1768689109,
+  "pub_date": 1768697092,
   "project_urls": {
     "homepage": null,
     "repository": null,
