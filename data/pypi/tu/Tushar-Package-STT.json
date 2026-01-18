@@ -1,13 +1,13 @@
 {
   "name": "Tushar-Package-STT",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "summary": "A package for Speech-to-Text conversion using Selenium and a web-based STT helper, created by Tushar Varshney.",
   "license": null,
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": "Tushar Varshney",
-  "pub_date": 1768721723,
+  "pub_date": 1768756014,
   "project_urls": {
     "homepage": null,
     "repository": null,

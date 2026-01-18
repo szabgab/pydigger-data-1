@@ -1,19 +1,19 @@
 {
   "name": "elastro-client",
-  "version": "1.2.3",
+  "version": "1.2.8",
   "summary": "A comprehensive Python library for Elasticsearch management with both programmatic and CLI interfaces",
   "license": null,
   "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
   "author": "Austin Jorgensen",
-  "pub_date": 1768681112,
+  "pub_date": 1768755608,
   "project_urls": {
     "homepage": "https://github.com/Fremen-Labs",
     "repository": "https://github.com/Fremen-Labs/elastro",
     "github": null
   },
-  "has_github_actions": false,
+  "has_github_actions": true,
   "has_gitlab_pipeline": null,
   "has_dependabot": false
 }

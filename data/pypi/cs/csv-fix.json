@@ -1,0 +1,19 @@
+{
+  "name": "csv-fix",
+  "version": "0.3.0",
+  "summary": "A command line tool for CSV file processing",
+  "license": "MIT",
+  "license_expression": null,
+  "home_page": null,
+  "maintainer": null,
+  "author": null,
+  "pub_date": 1768754814,
+  "project_urls": {
+    "homepage": "https://github.com/yourusername/csv_fix",
+    "repository": "https://github.com/yourusername/csv_fix",
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

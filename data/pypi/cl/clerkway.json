@@ -1,0 +1,19 @@
+{
+  "name": "clerkway",
+  "version": "0.1.1",
+  "summary": "Clerk authentication proxy for custom domains (ngrok, tunnels, etc.)",
+  "license": "MIT",
+  "license_expression": null,
+  "home_page": null,
+  "maintainer": null,
+  "author": "brYGG-z",
+  "pub_date": 1768755514,
+  "project_urls": {
+    "homepage": "https://github.com/brYGG-z/clerkway",
+    "repository": "https://github.com/brYGG-z/clerkway",
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

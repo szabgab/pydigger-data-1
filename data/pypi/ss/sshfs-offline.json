@@ -1,0 +1,19 @@
+{
+  "name": "sshfs-offline",
+  "version": "0.0.9",
+  "summary": "SSH File System with offline access to cached files.",
+  "license": "MIT",
+  "license_expression": null,
+  "home_page": null,
+  "maintainer": null,
+  "author": null,
+  "pub_date": 1768755461,
+  "project_urls": {
+    "homepage": null,
+    "repository": "https://github.com/davechri/sshfs-offline",
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

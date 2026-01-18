@@ -1,12 +1,19 @@
 {
   "name": "gold-dl",
-  "version": "2025.12.34",
+  "version": "2026.1.18",
   "summary": "Library GoLD YouTube downloader (video / audio / shorts / playlists) with smart caching and auto quality handling",
   "license": "MIT",
+  "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": "VOLT5775",
-  "author_email": "VOLT5775@users.noreply.github.com",
-  "pub_date": 1766282686
+  "pub_date": 1768755373,
+  "project_urls": {
+    "homepage": "https://github.com/VOLT5775/VoLTGoLD-YT",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

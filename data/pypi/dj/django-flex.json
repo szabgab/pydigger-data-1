@@ -1,13 +1,13 @@
 {
   "name": "django-flex",
-  "version": "26.1.6",
+  "version": "26.1.7",
   "summary": "A flexible query language for Django. Enable the frontend to fetch exactly what it needs",
   "license": "MIT",
   "license_expression": null,
   "home_page": null,
   "maintainer": "Nehemiah Jacob",
   "author": "Nehemiah Jacob",
-  "pub_date": 1768736687,
+  "pub_date": 1768754417,
   "project_urls": {
     "homepage": "https://github.com/n3h3m/django-flex",
     "repository": "https://github.com/n3h3m/django-flex.git",

@@ -1,0 +1,19 @@
+{
+  "name": "sentry-dingtalk-notify",
+  "version": "1.1.1",
+  "summary": "A sentry extension integrates DingTalk robot webhook",
+  "license": "MIT",
+  "license_expression": null,
+  "home_page": "https://github.com/lanxuexing/sentry-dingtalk-notify",
+  "maintainer": null,
+  "author": "lanxuexing",
+  "pub_date": 1768754786,
+  "project_urls": {
+    "homepage": "https://github.com/lanxuexing/sentry-dingtalk-notify",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

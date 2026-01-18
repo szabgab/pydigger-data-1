@@ -1,13 +1,13 @@
 {
   "name": "pyarazzo",
-  "version": "0.0.1",
+  "version": "0.0.2",
   "summary": "CLI to manipulate and build on top of the Arazzo Specification",
   "license": "Apache-2.0",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768745121,
+  "pub_date": 1768755021,
   "project_urls": {
     "homepage": "https://b-lab-io.github.io/pyarazzo",
     "repository": "https://github.com/b-lab-io/pyarazzo",

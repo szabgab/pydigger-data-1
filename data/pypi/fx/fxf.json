@@ -1,0 +1,19 @@
+{
+  "name": "fxf",
+  "version": "0.1.0",
+  "summary": "FXF — Files X Folders. Simple and safe filesystem helper.",
+  "license": "MIT",
+  "license_expression": null,
+  "home_page": null,
+  "maintainer": null,
+  "author": "maksalmaz",
+  "pub_date": 1768754854,
+  "project_urls": {
+    "homepage": null,
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
+}

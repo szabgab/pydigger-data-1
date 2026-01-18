@@ -1,13 +1,13 @@
 {
   "name": "minecode-mcp",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "summary": "MCP Server for Minecraft datapack development with wiki, Spyglass, Misode, and Mojira integrations",
   "license": null,
   "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768736521,
+  "pub_date": 1768755639,
   "project_urls": {
     "homepage": "https://github.com/yourusername/minecode-mcp",
     "repository": "https://github.com/yourusername/minecode-mcp",

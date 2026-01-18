@@ -1,18 +1,19 @@
 {
   "name": "gammarers.aws-secure-bucket",
-  "version": "2.5.8",
+  "version": "2.5.9",
   "summary": "This is a Simple S3 Secure Bucket.",
   "license": "Apache-2.0",
   "license_expression": null,
   "home_page": "https://github.com/gammarers/aws-secure-bucket.git",
   "maintainer": null,
-  "maintainer_email": null,
   "author": "yicr<yicr@users.noreply.github.com>",
-  "author_email": null,
-  "pub_date": 1768149767,
+  "pub_date": 1768754536,
   "project_urls": {
     "homepage": "https://github.com/gammarers/aws-secure-bucket.git",
     "repository": null,
     "github": null
-  }
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

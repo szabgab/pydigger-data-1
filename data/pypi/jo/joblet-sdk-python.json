@@ -1,18 +1,19 @@
 {
   "name": "joblet-sdk-python",
-  "version": "2.5.0",
+  "version": "2.5.1",
   "summary": "Python SDK for Joblet - A distributed task execution system",
   "license": null,
   "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": "Jay Ehsaniara",
-  "author_email": null,
-  "pub_date": 1767982225,
+  "pub_date": 1768755946,
   "project_urls": {
     "homepage": "https://github.com/ehsaniara/joblet-sdk-python",
     "repository": null,
     "github": null
-  }
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": true
 }

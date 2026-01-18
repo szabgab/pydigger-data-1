@@ -1,17 +1,19 @@
 {
   "name": "uninstall-dot",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "summary": "Uninstall .",
   "license": null,
+  "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": "Taben Malik <tabenjmalik@gmail.com>",
-  "pub_date": 1767840725,
+  "pub_date": 1768754882,
   "project_urls": {
     "homepage": "https://github.com/tabenmalik/uninstall-dot",
     "repository": null,
     "github": null
-  }
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }
