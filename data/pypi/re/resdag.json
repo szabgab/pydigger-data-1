@@ -1,20 +1,19 @@
 {
   "name": "resdag",
-  "version": "0.1.3",
+  "version": "0.2.0",
   "summary": "PyTorch-native reservoir computing library with GPU acceleration",
   "license": null,
   "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": "Daniel Estevez-Moya <kemossabee@gmail.com>",
-  "pub_date": 1768418995,
+  "pub_date": 1768764601,
   "project_urls": {
     "homepage": "https://github.com/El3ssar/resdag",
     "repository": "https://github.com/El3ssar/resdag",
     "github": null
   },
   "has_github_actions": true,
-  "has_gitlab_pipeline": null
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

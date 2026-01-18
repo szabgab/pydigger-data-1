@@ -1,0 +1,19 @@
+{
+  "name": "mcp-oignon",
+  "version": "0.1.2",
+  "summary": "A lightweight, hand-crafted MCP server for exploring related literature and research",
+  "license": null,
+  "license_expression": "MIT",
+  "home_page": null,
+  "maintainer": null,
+  "author": null,
+  "pub_date": 1768765734,
+  "project_urls": {
+    "homepage": "https://github.com/hballington12/mcp-oignon",
+    "repository": "https://github.com/hballington12/mcp-oignon",
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

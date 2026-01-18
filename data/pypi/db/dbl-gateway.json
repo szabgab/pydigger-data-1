@@ -1,13 +1,13 @@
 {
   "name": "dbl-gateway",
-  "version": "0.4.1",
+  "version": "0.4.2",
   "summary": "DBL Gateway",
   "license": "MIT",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768761077,
+  "pub_date": 1768764341,
   "project_urls": {
     "homepage": null,
     "repository": null,

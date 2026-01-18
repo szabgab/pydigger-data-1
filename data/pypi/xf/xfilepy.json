@@ -1,0 +1,19 @@
+{
+  "name": "xfilepy",
+  "version": "0.2.1",
+  "summary": "Cross-platform, file handler using native pickers and security models.",
+  "license": null,
+  "license_expression": "GPL-3.0-or-later",
+  "home_page": null,
+  "maintainer": "Moritz R. Schäfer",
+  "author": "Moritz R. Schäfer",
+  "pub_date": 1768764453,
+  "project_urls": {
+    "homepage": null,
+    "repository": "https://gitlab.com/M0M097/xfilepy",
+    "github": null
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": true,
+  "has_dependabot": null
+}

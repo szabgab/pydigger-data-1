@@ -1,13 +1,13 @@
 {
   "name": "redc",
-  "version": "0.1.12",
+  "version": "0.1.13",
   "summary": "RedC is a high-performance, asynchronous HTTP client library for Python, built on top of the powerful curl library",
   "license": "MIT",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768642112,
+  "pub_date": 1768764762,
   "project_urls": {
     "homepage": null,
     "repository": null,

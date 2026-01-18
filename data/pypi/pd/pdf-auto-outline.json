@@ -1,13 +1,13 @@
 {
   "name": "pdf-auto-outline",
-  "version": "0.1.3",
+  "version": "0.1.4",
   "summary": "Automatically generate and edit PDF table of contents / outline",
   "license": null,
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": "Rossikos",
-  "pub_date": 1768759398,
+  "pub_date": 1768765591,
   "project_urls": {
     "homepage": "https://github.com/rossikos/pdf-auto-outline",
     "repository": null,

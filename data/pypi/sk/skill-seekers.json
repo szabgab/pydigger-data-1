@@ -1,15 +1,15 @@
 {
   "name": "skill-seekers",
-  "version": "2.7.0",
+  "version": "2.7.1",
   "summary": "Convert documentation websites, GitHub repositories, and PDFs into Claude AI skills",
   "license": "MIT",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": "Yusuf Karaaslan",
-  "pub_date": 1768736226,
+  "pub_date": 1768765234,
   "project_urls": {
-    "homepage": "https://github.com/yusufkaraaslan/Skill_Seekers",
+    "homepage": "https://skillseekersweb.com/",
     "repository": "https://github.com/yusufkaraaslan/Skill_Seekers",
     "github": null
   },

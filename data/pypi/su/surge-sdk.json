@@ -1,20 +1,19 @@
 {
   "name": "surge-sdk",
-  "version": "0.6.0",
+  "version": "0.7.0",
   "summary": "The official Python library for the surge API",
   "license": "Apache-2.0",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": "Surge <support@surge.app>",
-  "pub_date": 1768517208,
+  "pub_date": 1768764723,
   "project_urls": {
     "homepage": "https://github.com/surgeapi/python-sdk",
     "repository": "https://github.com/surgeapi/python-sdk",
     "github": null
   },
   "has_github_actions": true,
-  "has_gitlab_pipeline": null
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

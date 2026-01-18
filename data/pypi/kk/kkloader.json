@@ -1,13 +1,13 @@
 {
   "name": "kkloader",
-  "version": "0.1.13",
+  "version": "0.1.15",
   "summary": "a simple deserializer / serializer for Koikatu / EmotionCreators / Honeycome / SummerVacationScramble data.",
   "license": null,
   "license_expression": null,
-  "home_page": "https://github.com/great-majority/KoikatuCharaLoader",
+  "home_page": null,
   "maintainer": null,
   "author": "great-majority",
-  "pub_date": 1768679577,
+  "pub_date": 1768764711,
   "project_urls": {
     "homepage": "https://github.com/great-majority/KoikatuCharaLoader",
     "repository": null,

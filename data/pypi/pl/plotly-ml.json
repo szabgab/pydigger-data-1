@@ -1,0 +1,19 @@
+{
+  "name": "plotly-ml",
+  "version": "0.1.17",
+  "summary": "Interactive ML Visualizations with Plotly",
+  "license": null,
+  "license_expression": null,
+  "home_page": null,
+  "maintainer": null,
+  "author": null,
+  "pub_date": 1768765057,
+  "project_urls": {
+    "homepage": null,
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
+}

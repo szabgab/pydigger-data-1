@@ -1,0 +1,19 @@
+{
+  "name": "scak",
+  "version": "1.1.0",
+  "summary": "Self-Correcting Agent Kernel: Automated alignment via differential auditing and semantic memory hygiene for production AI agents",
+  "license": "MIT",
+  "license_expression": null,
+  "home_page": "https://github.com/imran-siddique/self-correcting-agent-kernel",
+  "maintainer": null,
+  "author": "Self-Correcting Agent Team",
+  "pub_date": 1768765669,
+  "project_urls": {
+    "homepage": "https://github.com/imran-siddique/self-correcting-agent-kernel",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

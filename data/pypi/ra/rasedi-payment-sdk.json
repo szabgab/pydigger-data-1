@@ -1,13 +1,13 @@
 {
   "name": "rasedi-payment-sdk",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "summary": "Official Python SDK for the Rasedi API",
   "license": null,
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768721009,
+  "pub_date": 1768765416,
   "project_urls": {
     "homepage": null,
     "repository": null,

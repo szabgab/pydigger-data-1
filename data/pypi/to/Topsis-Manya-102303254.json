@@ -1,19 +1,19 @@
 {
   "name": "Topsis-Manya-102303254",
-  "version": "0.1",
-  "summary": "TOPSIS Multi-Criteria Decision Making Tool",
+  "version": "0.1.1",
+  "summary": "TOPSIS command line tool for MCDM problems.",
   "license": null,
   "license_expression": null,
-  "home_page": "https://github.com/yourusername/Topsis-Manya-102303254",
+  "home_page": null,
   "maintainer": null,
-  "author": "Manya Garg",
-  "pub_date": 1768755051,
+  "author": null,
+  "pub_date": 1768764659,
   "project_urls": {
-    "homepage": "https://github.com/yourusername/Topsis-Manya-102303254",
+    "homepage": null,
     "repository": null,
     "github": null
   },
-  "has_github_actions": false,
+  "has_github_actions": null,
   "has_gitlab_pipeline": null,
-  "has_dependabot": false
+  "has_dependabot": null
 }

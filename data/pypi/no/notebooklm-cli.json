@@ -1,13 +1,13 @@
 {
   "name": "notebooklm-cli",
-  "version": "0.1.10",
+  "version": "0.1.11",
   "summary": "Command-line interface for Google NotebookLM",
   "license": "MIT",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768701155,
+  "pub_date": 1768764611,
   "project_urls": {
     "homepage": "https://github.com/jacob-bd/notebooklm-cli",
     "repository": "https://github.com/jacob-bd/notebooklm-cli",

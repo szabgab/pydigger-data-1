@@ -1,0 +1,19 @@
+{
+  "name": "metadv",
+  "version": "0.1.0",
+  "summary": "Metadata-Driven Data Vault Generator for dbt",
+  "license": null,
+  "license_expression": "MIT",
+  "home_page": null,
+  "maintainer": null,
+  "author": "MetaDV Contributors",
+  "pub_date": 1768765596,
+  "project_urls": {
+    "homepage": "https://github.com/data-diving/metadv",
+    "repository": "https://github.com/data-diving/metadv",
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

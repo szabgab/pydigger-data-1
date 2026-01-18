@@ -1,0 +1,19 @@
+{
+  "name": "fedrf4panod",
+  "version": "0.0.2",
+  "summary": "Federated Random Forest for non overlapping features python package.",
+  "license": "MIT",
+  "license_expression": null,
+  "home_page": "https://gitlab.gwdg.de/cdss/fairpact/fedrf4panod_pip",
+  "maintainer": null,
+  "author": "Amirreza Aleyasin - Youngjun Park - Cord Schmidt - Lion Philip Wolf",
+  "pub_date": 1768765098,
+  "project_urls": {
+    "homepage": "https://gitlab.gwdg.de/cdss/fairpact/fedrf4panod_pip",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
+}

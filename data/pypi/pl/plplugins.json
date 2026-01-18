@@ -1,13 +1,13 @@
 {
   "name": "plplugins",
-  "version": "1.0",
+  "version": "1.1",
   "summary": "Collection of utilities for working with Polars",
   "license": null,
   "license_expression": "EUPL-1.2",
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768763415,
+  "pub_date": 1768765684,
   "project_urls": {
     "homepage": null,
     "repository": "https://github.com/slietar/plplugins",

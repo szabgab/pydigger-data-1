@@ -1,12 +1,19 @@
 {
   "name": "pyt2s",
-  "version": "0.0.5",
+  "version": "0.0.6",
   "summary": "Python library you need for text to speech.",
   "license": null,
+  "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": "Sumanth Perambuduri <sumanthpera444@gmail.com>",
-  "pub_date": 1767285028
+  "pub_date": 1768764735,
+  "project_urls": {
+    "homepage": "https://github.com/supersu-man/pyt2s",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

@@ -1,20 +1,19 @@
 {
   "name": "podman-mcp-server",
-  "version": "0.0.13",
+  "version": "0.0.14",
   "summary": "Model Context Protocol (MCP) server for container runtimes (Podman and Docker)",
   "license": null,
   "license_expression": "Apache-2.0",
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": "Marc Nuri <marc@marcnuri.com>",
-  "pub_date": 1768496309,
+  "pub_date": 1768764715,
   "project_urls": {
     "homepage": "https://github.com/manusa/podman-mcp-server",
     "repository": "https://github.com/manusa/podman-mcp-server",
     "github": null
   },
   "has_github_actions": true,
-  "has_gitlab_pipeline": null
+  "has_gitlab_pipeline": null,
+  "has_dependabot": true
 }

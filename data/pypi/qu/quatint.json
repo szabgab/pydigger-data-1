@@ -1,13 +1,13 @@
 {
   "name": "quatint",
-  "version": "0.0.1",
+  "version": "0.0.2",
   "summary": "A quatint class, for using quaternions backed by integers and half-integers (Hurwitz integers).",
   "license": "MIT",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768755695,
+  "pub_date": 1768764832,
   "project_urls": {
     "homepage": null,
     "repository": "https://github.com/rheard/quatint",

@@ -1,0 +1,19 @@
+{
+  "name": "kuma-sentinel",
+  "version": "0.0.1",
+  "summary": "Extensible monitoring agent with Uptime Kuma integration. Includes port scanning with heartbeat monitoring.",
+  "license": null,
+  "license_expression": null,
+  "home_page": null,
+  "maintainer": null,
+  "author": null,
+  "pub_date": 1768764954,
+  "project_urls": {
+    "homepage": "https://go.hugobatista.com/gh/kuma-sentinel",
+    "repository": "https://go.hugobatista.com/gh/kuma-sentinel.git",
+    "github": null
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
+}

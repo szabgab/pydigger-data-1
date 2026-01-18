@@ -1,13 +1,13 @@
 {
   "name": "libsrg_log2web",
-  "version": "0.9.0",
+  "version": "0.9.1",
   "summary": "Multithreded logging to webpage",
   "license": "MIT",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768763551,
+  "pub_date": 1768764197,
   "project_urls": {
     "homepage": null,
     "repository": null,

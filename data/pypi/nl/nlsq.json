@@ -1,20 +1,19 @@
 {
   "name": "nlsq",
-  "version": "0.6.4",
+  "version": "0.6.5",
   "summary": "GPU/TPU accelerated nonlinear least-squares curve fitting using JAX",
   "license": null,
   "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": "Wei Chen <wchen@anl.gov>",
   "author": "Lucas Hofer (Original JAXFit), Milan Krstajić (Original JAXFit), Robert P. Smith (Original JAXFit)",
-  "author_email": "Wei Chen <wchen@anl.gov>",
-  "pub_date": 1768406733,
+  "pub_date": 1768765577,
   "project_urls": {
     "homepage": "https://github.com/imewei/NLSQ",
     "repository": "https://github.com/imewei/NLSQ.git",
     "github": null
   },
   "has_github_actions": false,
-  "has_gitlab_pipeline": null
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

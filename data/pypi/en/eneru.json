@@ -1,17 +1,19 @@
 {
   "name": "eneru",
-  "version": "4.9",
+  "version": "4.10",
   "summary": "Intelligent UPS Monitoring & Shutdown Orchestration for NUT",
   "license": "MIT",
+  "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": "Eneru Maintainers <noreply@github.com>",
-  "pub_date": 1767699240,
+  "pub_date": 1768764376,
   "project_urls": {
     "homepage": "https://github.com/m4r1k/Eneru",
     "repository": "https://github.com/m4r1k/Eneru.git",
     "github": null
-  }
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

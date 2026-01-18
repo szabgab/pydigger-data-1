@@ -1,12 +1,19 @@
 {
   "name": "PyFT8",
-  "version": "0.3.0",
+  "version": "1.0.0",
   "summary": "FT8 Decoding and Encoding in Python with test/loopback code",
   "license": null,
+  "license_expression": "GPL-3.0-or-later",
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": "G1OJS <g1ojs@yahoo.com>",
-  "pub_date": 1766927404
+  "pub_date": 1768764693,
+  "project_urls": {
+    "homepage": "https://github.com/G1OJS/PyFT8",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

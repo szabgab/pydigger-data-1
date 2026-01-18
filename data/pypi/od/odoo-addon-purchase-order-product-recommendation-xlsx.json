@@ -1,0 +1,19 @@
+{
+  "name": "odoo-addon-purchase-order-product-recommendation-xlsx",
+  "version": "18.0.1.0.0.2",
+  "summary": "Add a way to print recommended products for supplier",
+  "license": "AGPL-3",
+  "license_expression": null,
+  "home_page": "https://github.com/OCA/purchase-workflow",
+  "maintainer": null,
+  "author": "Tecnativa, Odoo Community Association (OCA)",
+  "pub_date": 1768764830,
+  "project_urls": {
+    "homepage": "https://github.com/OCA/purchase-workflow",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

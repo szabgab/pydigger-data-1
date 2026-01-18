@@ -1,13 +1,13 @@
 {
   "name": "langrepl",
-  "version": "1.10.9",
+  "version": "1.10.10",
   "summary": "Interactive terminal CLI for building and running LLM agents. Built with LangChain, LangGraph, Prompt Toolkit, and Rich.",
   "license": "MIT",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768753241,
+  "pub_date": 1768764261,
   "project_urls": {
     "homepage": "https://github.com/midodimori/langrepl",
     "repository": "https://github.com/midodimori/langrepl",
