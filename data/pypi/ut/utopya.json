@@ -1,0 +1,19 @@
+{
+  "name": "utopya",
+  "version": "1.3.11",
+  "summary": "A simulation management and evaluation framework",
+  "license": null,
+  "license_expression": null,
+  "home_page": "https://gitlab.com/utopia-project/utopya",
+  "maintainer": null,
+  "author": "utopya developers",
+  "pub_date": 1768769202,
+  "project_urls": {
+    "homepage": "https://gitlab.com/utopia-project/utopya",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": true,
+  "has_dependabot": null
+}

@@ -1,0 +1,19 @@
+{
+  "name": "rocm-sdk-libraries-gfx120x-all",
+  "version": "0.0.1",
+  "summary": "rocm-sdk-libraries-gfx120x-all PyPI uploads",
+  "license": "MIT",
+  "license_expression": null,
+  "home_page": null,
+  "maintainer": null,
+  "author": null,
+  "pub_date": 1768770138,
+  "project_urls": {
+    "homepage": "https://rocm.nightlies.amd.com/v2/gfx120X-all/",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
+}

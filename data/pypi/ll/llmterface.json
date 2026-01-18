@@ -1,12 +1,19 @@
 {
   "name": "llmterface",
-  "version": "0.1.2",
+  "version": "0.2.1",
   "summary": "Intentionally Simple. Generic LLM interface",
   "license": null,
+  "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": "\"D. Zachary Wheeler\" <celestialswashbuckler@gmail.com>",
-  "pub_date": 1767461422
+  "pub_date": 1768769494,
+  "project_urls": {
+    "homepage": null,
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
 }

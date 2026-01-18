@@ -1,0 +1,19 @@
+{
+  "name": "pydebflow",
+  "version": "0.1.0",
+  "summary": "Advanced Two-Phase Mass Flow Simulation Software for debris flows, avalanches, and lahars",
+  "license": "AGPL-3.0",
+  "license_expression": null,
+  "home_page": null,
+  "maintainer": null,
+  "author": null,
+  "pub_date": 1768769415,
+  "project_urls": {
+    "homepage": "https://github.com/ankitdutta428/PyDebFlow",
+    "repository": "https://github.com/ankitdutta428/PyDebFlow.git",
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

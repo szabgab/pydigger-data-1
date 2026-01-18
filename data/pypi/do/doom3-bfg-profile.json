@@ -1,0 +1,19 @@
+{
+  "name": "doom3-bfg-profile",
+  "version": "1.0.0",
+  "summary": "A package for editing DOOM 3 BFG Edition profile.bin",
+  "license": "MIT",
+  "license_expression": null,
+  "home_page": null,
+  "maintainer": null,
+  "author": null,
+  "pub_date": 1768769139,
+  "project_urls": {
+    "homepage": "https://github.com/andshrew/DOOM3-BFG-Profile",
+    "repository": "https://github.com/andshrew/DOOM3-BFG-Profile.git",
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

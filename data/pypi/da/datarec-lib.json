@@ -1,13 +1,13 @@
 {
   "name": "datarec-lib",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "summary": "Standardized & reproducible data management for recommender systems.",
   "license": "MIT",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768593561,
+  "pub_date": 1768770341,
   "project_urls": {
     "homepage": "https://sisinflab.github.io/DataRec/",
     "repository": "https://github.com/sisinflab/DataRec",

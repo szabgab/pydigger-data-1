@@ -1,20 +1,19 @@
 {
   "name": "schemathesis",
-  "version": "4.9.1",
+  "version": "4.9.2",
   "summary": "Property-based testing framework for Open API and GraphQL based apps",
   "license": null,
   "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": "Dmitry Dygalo <dmitry@dygalo.dev>",
   "author": null,
-  "author_email": "Dmitry Dygalo <dmitry@dygalo.dev>",
-  "pub_date": 1768486279,
+  "pub_date": 1768769318,
   "project_urls": {
     "homepage": null,
     "repository": null,
     "github": null
   },
   "has_github_actions": null,
-  "has_gitlab_pipeline": null
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
 }

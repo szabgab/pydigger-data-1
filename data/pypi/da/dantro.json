@@ -1,7 +1,19 @@
 {
   "name": "dantro",
-  "version": "0.21.1",
+  "version": "0.21.2",
   "summary": "Handle, transform, and visualize hierarchically structured data",
   "license": "LGPL-3.0-or-later",
-  "pub_date": 1762515689
+  "license_expression": null,
+  "home_page": "https://gitlab.com/utopia-project/dantro",
+  "maintainer": null,
+  "author": "dantro developers",
+  "pub_date": 1768769715,
+  "project_urls": {
+    "homepage": "https://gitlab.com/utopia-project/dantro",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": true,
+  "has_dependabot": null
 }

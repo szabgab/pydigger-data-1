@@ -1,13 +1,13 @@
 {
   "name": "sudosu",
-  "version": "0.1.3",
+  "version": "0.1.4",
   "summary": "Your AI Coworker - that can actually get work done. Unlike chatbots that just talk, these teammates can read your files, write code, create documents, connect to all your tools (Gmail, Calendar, GitHub, Linear, Slack), and run commands - all while you stay in control",
   "license": null,
   "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
   "author": "Akash Munshi",
-  "pub_date": 1768739840,
+  "pub_date": 1768769214,
   "project_urls": {
     "homepage": "https://github.com/csakash/sudosu-cli",
     "repository": "https://github.com/csakash/sudosu-cli",

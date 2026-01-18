@@ -1,0 +1,19 @@
+{
+  "name": "rocm-sdk-libraries-gfx1151",
+  "version": "0.0.1",
+  "summary": "rocm-sdk-libraries-gfx1151 PyPI uploads",
+  "license": "MIT",
+  "license_expression": null,
+  "home_page": null,
+  "maintainer": null,
+  "author": null,
+  "pub_date": 1768770045,
+  "project_urls": {
+    "homepage": "https://rocm.nightlies.amd.com/v2/gfx1151/",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
+}

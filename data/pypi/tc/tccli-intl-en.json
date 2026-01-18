@@ -1,20 +1,19 @@
 {
   "name": "tccli-intl-en",
-  "version": "3.1.31.1",
+  "version": "3.1.32.1",
   "summary": "Universal Command Line Environment for Tencent Cloud",
   "license": null,
   "license_expression": null,
   "home_page": "https://github.com/TencentCloud/tencentcloud-cli-intl-en.git",
   "maintainer": null,
-  "maintainer_email": "TencentCloudApi@tencent.com",
   "author": "Tencent Cloud",
-  "author_email": null,
-  "pub_date": 1768423821,
+  "pub_date": 1768769275,
   "project_urls": {
     "homepage": "https://github.com/TencentCloud/tencentcloud-cli-intl-en.git",
     "repository": null,
     "github": null
   },
   "has_github_actions": false,
-  "has_gitlab_pipeline": null
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

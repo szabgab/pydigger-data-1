@@ -1,20 +1,19 @@
 {
   "name": "luminescent",
-  "version": "3.1.2",
+  "version": "3.1.3",
   "summary": "GPU-accelerated fully differentiable FDTD for photonics and RF",
   "license": null,
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": "Paul Shen",
-  "author_email": "pxshen@alumni.stanford.edu",
-  "pub_date": 1768427307,
+  "pub_date": 1768768836,
   "project_urls": {
     "homepage": null,
     "repository": null,
     "github": null
   },
   "has_github_actions": null,
-  "has_gitlab_pipeline": null
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
 }

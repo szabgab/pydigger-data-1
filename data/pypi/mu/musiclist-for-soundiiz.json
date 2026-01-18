@@ -1,0 +1,19 @@
+{
+  "name": "musiclist-for-soundiiz",
+  "version": "1.0.8",
+  "summary": "Extract music file metadata for Soundiiz import",
+  "license": "MIT",
+  "license_expression": null,
+  "home_page": "https://github.com/lucmuss/musiclist-for-soundiiz",
+  "maintainer": null,
+  "author": "Luc Muss",
+  "pub_date": 1768769821,
+  "project_urls": {
+    "homepage": "https://github.com/lucmuss/musiclist-for-soundiiz",
+    "repository": "https://github.com/lucmuss/musiclist-for-soundiiz",
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

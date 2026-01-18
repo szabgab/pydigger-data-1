@@ -1,12 +1,19 @@
 {
   "name": "homecom-alt",
-  "version": "1.4.14",
+  "version": "1.4.16",
   "summary": "Python wrapper for controlling devices managed by HomeCom Easy APP.",
   "license": "MIT",
+  "license_expression": null,
   "home_page": "https://github.com/serbanb11/homecom-alt",
   "maintainer": null,
-  "maintainer_email": null,
   "author": "serbanb11",
-  "author_email": null,
-  "pub_date": 1764271176
+  "pub_date": 1768769481,
+  "project_urls": {
+    "homepage": "https://github.com/serbanb11/homecom-alt",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

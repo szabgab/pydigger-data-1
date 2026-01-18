@@ -1,13 +1,13 @@
 {
   "name": "justhtml",
-  "version": "0.37.0",
+  "version": "0.38.0",
   "summary": "A pure Python HTML5 parser that just works.",
   "license": null,
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768751427,
+  "pub_date": 1768769436,
   "project_urls": {
     "homepage": "https://github.com/emilstenstrom/justhtml",
     "repository": null,

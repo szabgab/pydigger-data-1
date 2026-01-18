@@ -1,12 +1,19 @@
 {
   "name": "Products.urban",
-  "version": "2.5.0.dev25",
+  "version": "2.8.0",
   "summary": "Urban Certificate Management",
   "license": "GPL",
+  "license_expression": null,
   "home_page": "http://www.communesplone.org/les-outils/applications-metier/gestion-des-permis-durbanisme",
   "maintainer": null,
-  "maintainer_email": null,
   "author": "Simon Delcourt",
-  "author_email": "simon.delcourt@imio.be",
-  "pub_date": 1765835668
+  "pub_date": 1768769306,
+  "project_urls": {
+    "homepage": "http://www.communesplone.org/les-outils/applications-metier/gestion-des-permis-durbanisme",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
 }

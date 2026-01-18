@@ -1,13 +1,13 @@
 {
   "name": "stellars-jupyterlab-extensions",
-  "version": "1.0.23",
+  "version": "1.0.24",
   "summary": "Metapackage aggregating all Stellars JupyterLab extensions",
   "license": "MIT",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768765871,
+  "pub_date": 1768769605,
   "project_urls": {
     "homepage": "https://github.com/stellarshenson",
     "repository": "https://github.com/stellarshenson",

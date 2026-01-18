@@ -1,18 +1,19 @@
 {
   "name": "pyreqwest",
-  "version": "0.9.0",
+  "version": "0.10.0",
   "summary": "Powerful and fast Rust based HTTP client",
   "license": null,
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": "Markus Sintonen <pyreqwest@gmail.com>",
-  "pub_date": 1767980148,
+  "pub_date": 1768770196,
   "project_urls": {
     "homepage": "https://github.com/MarkusSintonen/pyreqwest",
     "repository": null,
     "github": null
-  }
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": true
 }

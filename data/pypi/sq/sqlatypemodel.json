@@ -1,12 +1,19 @@
 {
   "name": "sqlatypemodel",
-  "version": "0.8.0",
+  "version": "0.8.4",
   "summary": "Typed JSON fields for SQLAlchemy with automatic mutation tracking",
   "license": "MIT",
-  "home_page": "https://github.com/GrehBan/sqlatypemodel/",
+  "license_expression": null,
+  "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": "grehban",
-  "author_email": "maximfeedback19@gmail.com",
-  "pub_date": 1766532927
+  "pub_date": 1768769056,
+  "project_urls": {
+    "homepage": "https://github.com/GrehBan/sqlatypemodel/",
+    "repository": "https://github.com/GrehBan/sqlatypemodel/",
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

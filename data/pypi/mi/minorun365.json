@@ -1,0 +1,19 @@
+{
+  "name": "minorun365",
+  "version": "1.0.10",
+  "summary": "minorun365のプロフィールを表示するカードパッケージ",
+  "license": "MIT",
+  "license_expression": null,
+  "home_page": null,
+  "maintainer": null,
+  "author": "minorun365",
+  "pub_date": 1768770001,
+  "project_urls": {
+    "homepage": "https://github.com/minorun365/minorun365-card",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

@@ -1,12 +1,19 @@
 {
   "name": "ptmanager",
-  "version": "0.0.41",
+  "version": "0.0.42",
   "summary": "Penterep Script Management Tool",
   "license": "GPLv3",
+  "license_expression": null,
   "home_page": "https://www.penterep.com/",
   "maintainer": null,
-  "maintainer_email": null,
   "author": "Penterep",
-  "author_email": "info@penterep.com",
-  "pub_date": 1765902369
+  "pub_date": 1768770352,
+  "project_urls": {
+    "homepage": "https://www.penterep.com/",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
 }
