@@ -1,13 +1,13 @@
 {
   "name": "gridvoting-jax",
-  "version": "0.31.0",
+  "version": "0.32.0",
   "summary": "Spatial voting simulations on a grid with random challengers (with float32 JAX backend)",
   "license": "MIT",
   "license_expression": null,
   "home_page": "https://github.com/drpaulbrewer/gridvoting-jax",
   "maintainer": null,
   "author": "Paul Brewer",
-  "pub_date": 1768569835,
+  "pub_date": 1768744206,
   "project_urls": {
     "homepage": "https://github.com/drpaulbrewer/gridvoting-jax",
     "repository": null,

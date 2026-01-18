@@ -1,12 +1,19 @@
 {
   "name": "nonebot-adapter-yunhu",
-  "version": "0.1.3",
+  "version": "0.1.4",
   "summary": "A NoneBot adapter for YunHu",
   "license": "MIT",
+  "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": "molanp",
-  "author_email": "molanpp@outlook.com",
-  "pub_date": 1767186994
+  "pub_date": 1768744249,
+  "project_urls": {
+    "homepage": "https://github.com/molanp/nonebot-adapter-yunhu",
+    "repository": "https://github.com/molanp/nonebot-adapter-yunhu",
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }
