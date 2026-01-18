@@ -1,13 +1,13 @@
 {
   "name": "pactown",
-  "version": "0.1.48",
+  "version": "0.1.49",
   "summary": "Decentralized Service Ecosystem Orchestrator - Build interconnected microservices from Markdown using markpact",
   "license": null,
   "license_expression": "Apache-2.0",
   "home_page": null,
   "maintainer": null,
   "author": "wronai",
-  "pub_date": 1768764301,
+  "pub_date": 1768766588,
   "project_urls": {
     "homepage": "https://github.com/wronai/pactown",
     "repository": "https://github.com/wronai/pactown",

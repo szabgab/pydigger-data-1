@@ -1,13 +1,13 @@
 {
   "name": "pasek",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "summary": "Biblioteka w pythonie która służy do robienia czegoś podobnego do tqdm ale owiele łatwiej.",
   "license": null,
   "license_expression": null,
   "home_page": "https://github.com/superbest14/pasek",
   "maintainer": null,
   "author": "Alexander",
-  "pub_date": 1768763004,
+  "pub_date": 1768766473,
   "project_urls": {
     "homepage": "https://github.com/superbest14/pasek",
     "repository": null,

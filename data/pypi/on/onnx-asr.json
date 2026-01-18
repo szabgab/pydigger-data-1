@@ -1,12 +1,19 @@
 {
   "name": "onnx-asr",
-  "version": "0.10.1",
+  "version": "0.10.2",
   "summary": "A lightweight Python package for Automatic Speech Recognition using ONNX models",
   "license": null,
+  "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": "Ilya Stupakov <istupakov@gmail.com>",
-  "pub_date": 1767133051
+  "pub_date": 1768766161,
+  "project_urls": {
+    "homepage": null,
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
 }

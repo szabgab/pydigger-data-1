@@ -1,17 +1,19 @@
 {
   "name": "langwatch",
-  "version": "0.8.1",
+  "version": "0.9.0",
   "summary": "LangWatch Python SDK, for monitoring your LLMs",
   "license": "MIT",
+  "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": "Langwatch Engineers <engineering@langwatch.ai>",
-  "pub_date": 1767700004,
+  "pub_date": 1768766723,
   "project_urls": {
     "homepage": null,
     "repository": null,
     "github": null
-  }
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
 }

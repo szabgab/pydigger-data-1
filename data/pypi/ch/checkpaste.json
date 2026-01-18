@@ -1,13 +1,13 @@
 {
   "name": "checkpaste",
-  "version": "0.1.12",
+  "version": "0.1.13",
   "summary": "A cross-platform tool to sync text and files between devices on the same local network.",
   "license": null,
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768759220,
+  "pub_date": 1768765809,
   "project_urls": {
     "homepage": "https://github.com/mithunbarath/checkpaste",
     "repository": null,

@@ -1,13 +1,13 @@
 {
   "name": "django-forms-workflows",
-  "version": "0.5.12",
+  "version": "0.5.13",
   "summary": "Enterprise-grade, database-driven form builder with approval workflows and external data integration",
   "license": "LGPL-3.0-only",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": "Matt Davis",
-  "pub_date": 1768764591,
+  "pub_date": 1768766525,
   "project_urls": {
     "homepage": "https://github.com/opensensor/django-forms-workflows",
     "repository": "https://github.com/opensensor/django-forms-workflows",

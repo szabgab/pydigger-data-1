@@ -1,13 +1,13 @@
 {
   "name": "openenv-dipg-safety",
-  "version": "0.1.22",
+  "version": "0.1.24",
   "summary": "DIPG Safety Environment for OpenEnv",
   "license": "BSD-3-Clause",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": "surfiniaburger",
-  "pub_date": 1768568986,
+  "pub_date": 1768766942,
   "project_urls": {
     "homepage": "https://github.com/surfiniaburger/med-safety-gym",
     "repository": "https://github.com/surfiniaburger/med-safety-gym",

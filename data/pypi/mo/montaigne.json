@@ -1,13 +1,13 @@
 {
   "name": "montaigne",
-  "version": "0.9.3",
+  "version": "0.9.5",
   "summary": "Media processing toolkit for presentation localization",
   "license": "MIT",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": "Yann Debray",
-  "pub_date": 1768758136,
+  "pub_date": 1768766902,
   "project_urls": {
     "homepage": "https://github.com/yanndebray/montaigne",
     "repository": "https://github.com/yanndebray/montaigne",

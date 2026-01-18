@@ -1,13 +1,13 @@
 {
   "name": "ExcelCSVParseHelper",
-  "version": "1.2.2",
+  "version": "1.2.3",
   "summary": "Lightweight helper library for parsing and manipulating Excel and CSV files easily.",
   "license": null,
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": "Marcin Kowalczyk",
-  "pub_date": 1768756802,
+  "pub_date": 1768765925,
   "project_urls": {
     "homepage": null,
     "repository": null,

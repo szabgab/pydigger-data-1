@@ -1,12 +1,19 @@
 {
   "name": "memvai",
-  "version": "0.1.2",
-  "summary": "MemV AI client library for video processing and knowledge management.",
-  "license": null,
+  "version": "0.1.0",
+  "summary": "The official Python library for the memv API",
+  "license": "Apache-2.0",
+  "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": "MemV <hello@memv.ai>",
-  "pub_date": 1763419685
+  "pub_date": 1768766656,
+  "project_urls": {
+    "homepage": "https://github.com/mem-v/memv-python",
+    "repository": "https://github.com/mem-v/memv-python",
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

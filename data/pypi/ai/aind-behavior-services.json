@@ -1,7 +1,19 @@
 {
   "name": "aind-behavior-services",
-  "version": "0.12.4",
+  "version": "0.13.0rc1",
   "summary": "A library for defining and maintaining behavior tasks.",
   "license": null,
-  "pub_date": 1762379489
+  "license_expression": "MIT",
+  "home_page": null,
+  "maintainer": null,
+  "author": "Bruno Cruz",
+  "pub_date": 1768766839,
+  "project_urls": {
+    "homepage": null,
+    "repository": "https://github.com/AllenNeuralDynamics/Aind.Behavior.Services/",
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

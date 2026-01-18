@@ -1,20 +1,19 @@
 {
   "name": "zoopipe",
-  "version": "2026.1.14",
+  "version": "2026.1.18",
   "summary": "ZooPipe is a data processing framework that allows you to process data in a declarative way.",
   "license": null,
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": "Alberto Daniel Badia <alberto_badia@enlacepatagonia.com>",
-  "pub_date": 1768392491,
+  "pub_date": 1768766791,
   "project_urls": {
     "homepage": "https://github.com/albertobadia/zoopipe",
     "repository": null,
     "github": null
   },
   "has_github_actions": true,
-  "has_gitlab_pipeline": null
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

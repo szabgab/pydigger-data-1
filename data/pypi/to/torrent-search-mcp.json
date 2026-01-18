@@ -1,20 +1,19 @@
 {
   "name": "torrent-search-mcp",
-  "version": "2.0.2",
+  "version": "2.0.3",
   "summary": "Torrent Search MCP Server",
   "license": null,
   "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": "philogicae",
-  "author_email": null,
-  "pub_date": 1768456661,
+  "pub_date": 1768766566,
   "project_urls": {
     "homepage": null,
     "repository": "https://github.com/philogicae/torrent-search-mcp",
     "github": null
   },
   "has_github_actions": true,
-  "has_gitlab_pipeline": null
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }
