@@ -1,13 +1,13 @@
 {
   "name": "harbor",
-  "version": "0.1.38",
+  "version": "0.1.40",
   "summary": "A framework for evaluating and optimizing agents and models using sandboxed environments.",
   "license": null,
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": "Alex Shaw",
-  "pub_date": 1768606641,
+  "pub_date": 1768721076,
   "project_urls": {
     "homepage": null,
     "repository": null,

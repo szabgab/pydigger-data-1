@@ -1,12 +1,19 @@
 {
   "name": "byzh-ai",
-  "version": "0.0.9.41",
+  "version": "0.0.9.43",
   "summary": "更方便的深度学习",
   "license": "MIT",
+  "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": "byzh_rc",
-  "author_email": null,
-  "pub_date": 1766549242
+  "pub_date": 1768720473,
+  "project_urls": {
+    "homepage": null,
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
 }

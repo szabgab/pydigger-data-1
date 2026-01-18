@@ -1,13 +1,13 @@
 {
   "name": "bigocheck",
-  "version": "0.7.1",
+  "version": "0.7.2",
   "summary": "Zero-dependency, AI-assisted Big-O complexity checker. Static analysis + empirical benchmarking for Python.",
   "license": "MIT",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": "gadwant",
-  "pub_date": 1768717212,
+  "pub_date": 1768720033,
   "project_urls": {
     "homepage": "https://github.com/adwantg/bigocheck",
     "repository": "https://github.com/adwantg/bigocheck",

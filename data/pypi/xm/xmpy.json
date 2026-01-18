@@ -1,12 +1,19 @@
 {
   "name": "xmpy",
-  "version": "1.0.6",
+  "version": "1.0.7",
   "summary": "专为中文母语开发者打造的量化交易研发框架。",
   "license": "MIT",
+  "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": "bhzy <2024305928@qq.com>",
-  "pub_date": 1765911249
+  "pub_date": 1768719824,
+  "project_urls": {
+    "homepage": "https://github.com/InkAbyss/xmpy",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

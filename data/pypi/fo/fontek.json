@@ -1,13 +1,13 @@
 {
   "name": "fontek",
-  "version": "1.0.0",
-  "summary": "Festival-style multi-purpose terminal toolkit",
+  "version": "1.1.0",
+  "summary": "A powerful fonting library for better experience in the field of terminal fonting. It has Rich at it's backend.",
   "license": null,
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": "Swastik",
-  "pub_date": 1768645040,
+  "pub_date": 1768719819,
   "project_urls": {
     "homepage": null,
     "repository": null,

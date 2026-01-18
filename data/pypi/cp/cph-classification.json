@@ -1,13 +1,13 @@
 {
   "name": "cph-classification",
-  "version": "0.1.0",
+  "version": "0.2.1",
   "summary": "A generic, reusable PyTorch Lightning pipeline for classification tasks",
   "license": "MIT",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768656888,
+  "pub_date": 1768721137,
   "project_urls": {
     "homepage": "https://github.com/imchandra11/cph-classification",
     "repository": "https://github.com/imchandra11/cph-classification",

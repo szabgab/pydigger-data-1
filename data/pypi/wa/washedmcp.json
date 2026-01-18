@@ -1,0 +1,19 @@
+{
+  "name": "washedmcp",
+  "version": "0.1.0",
+  "summary": "Token-optimized semantic code search MCP server for AI coding assistants",
+  "license": "MIT",
+  "license_expression": null,
+  "home_page": null,
+  "maintainer": null,
+  "author": "Pratham",
+  "pub_date": 1768720693,
+  "project_urls": {
+    "homepage": "https://github.com/pratham/washedmcp",
+    "repository": "https://github.com/pratham/washedmcp",
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

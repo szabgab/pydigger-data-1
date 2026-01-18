@@ -1,12 +1,19 @@
 {
   "name": "yemot-api",
-  "version": "0.1.12",
+  "version": "0.1.13",
   "summary": "python client for yemot api module and yemot rest api",
   "license": "GPL-3.0-or-later",
+  "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": "zevisvei <zszszszs491@gmail.com>",
-  "pub_date": 1767478730
+  "pub_date": 1768719463,
+  "project_urls": {
+    "homepage": "https://github.com/zevisvei/yemot_api",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

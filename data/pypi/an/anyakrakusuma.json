@@ -1,0 +1,19 @@
+{
+  "name": "anyakrakusuma",
+  "version": "0.0.1",
+  "summary": "2D Schrödinger Bridge Solver via Entropic Optimal Transport with Log-Domain Sinkhorn",
+  "license": "MIT",
+  "license_expression": null,
+  "home_page": null,
+  "maintainer": null,
+  "author": "Sandy H. S. Herho",
+  "pub_date": 1768720749,
+  "project_urls": {
+    "homepage": null,
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
+}

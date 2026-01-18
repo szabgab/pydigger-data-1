@@ -1,12 +1,19 @@
 {
   "name": "KalturaApiClient",
-  "version": "22.10.0",
+  "version": "22.11.0",
   "summary": "A Python module for accessing the Kaltura API.",
   "license": "AGPLv3+",
+  "license_expression": null,
   "home_page": "https://github.com/kaltura/KalturaGeneratedAPIClientsPython",
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": null,
-  "pub_date": 1767598872
+  "pub_date": 1768721014,
+  "project_urls": {
+    "homepage": "https://github.com/kaltura/KalturaGeneratedAPIClientsPython",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

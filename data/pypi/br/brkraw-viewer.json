@@ -1,19 +1,19 @@
 {
   "name": "brkraw-viewer",
-  "version": "0.2.3",
+  "version": "0.2.4",
   "summary": "BrkRaw scan viewer plugin for brkraw CLI.",
   "license": "MIT",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": "BrkRaw",
-  "author_email": null,
-  "pub_date": 1768277472,
+  "pub_date": 1768719801,
   "project_urls": {
     "homepage": null,
     "repository": null,
     "github": null
   },
-  "has_github_actions": null
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
 }

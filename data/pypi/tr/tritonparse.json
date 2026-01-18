@@ -1,20 +1,19 @@
 {
   "name": "tritonparse",
-  "version": "0.3.3.dev20260116071618",
+  "version": "0.3.3.dev20260118071531",
   "summary": "TritonParse: A Compiler Tracer, Visualizer, and mini-Reproducer Generator for Triton Kernels",
   "license": null,
   "license_expression": "BSD-3-Clause",
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": "Yueming Hao <yhao@meta.com>",
-  "pub_date": 1768547800,
+  "pub_date": 1768720554,
   "project_urls": {
     "homepage": "https://github.com/meta-pytorch/tritonparse",
     "repository": null,
     "github": null
   },
   "has_github_actions": true,
-  "has_gitlab_pipeline": null
+  "has_gitlab_pipeline": null,
+  "has_dependabot": true
 }

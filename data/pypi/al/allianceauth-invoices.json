@@ -1,12 +1,19 @@
 {
   "name": "allianceauth-invoices",
-  "version": "0.1.7",
+  "version": "0.1.8",
   "summary": "Invoice module for AllianceAuth with simplicity and extendability in mind.",
   "license": null,
+  "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": "AaronKable <aaronkable@gmail.com>",
-  "pub_date": 1763295763
+  "pub_date": 1768719780,
+  "project_urls": {
+    "homepage": null,
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
 }

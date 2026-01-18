@@ -1,13 +1,13 @@
 {
   "name": "streamlit-nightly",
-  "version": "1.53.1.dev20260116",
+  "version": "1.53.1.dev20260117",
   "summary": "A faster way to build and share data apps",
   "license": "Apache License 2.0",
   "license_expression": null,
   "home_page": "https://streamlit.io",
   "maintainer": null,
   "author": "Snowflake Inc",
-  "pub_date": 1768633400,
+  "pub_date": 1768720076,
   "project_urls": {
     "homepage": "https://streamlit.io",
     "repository": null,
