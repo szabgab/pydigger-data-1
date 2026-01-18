@@ -1,0 +1,19 @@
+{
+  "name": "opencv-python-headless",
+  "version": "4.13.0.90",
+  "summary": "Wrapper package for OpenCV python bindings.",
+  "license": "Apache 2.0",
+  "license_expression": null,
+  "home_page": "https://github.com/opencv/opencv-python",
+  "maintainer": "OpenCV Team",
+  "author": null,
+  "pub_date": 1768727230,
+  "project_urls": {
+    "homepage": "https://github.com/opencv/opencv-python",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

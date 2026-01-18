@@ -1,13 +1,13 @@
 {
   "name": "togo",
-  "version": "0.3.1",
+  "version": "0.3.2",
   "summary": "Lightweight Python bindings for the TG geometry library",
   "license": "MIT",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768681894,
+  "pub_date": 1768727586,
   "project_urls": {
     "homepage": "https://github.com/mindflayer/togo",
     "repository": null,

@@ -1,0 +1,19 @@
+{
+  "name": "userbot-auth",
+  "version": "1.0.7",
+  "summary": "Ryzenth UBT | Enterprise Security Framework.",
+  "license": "MIT",
+  "license_expression": null,
+  "home_page": null,
+  "maintainer": null,
+  "author": "TeamKillerX",
+  "pub_date": 1768726049,
+  "project_urls": {
+    "homepage": null,
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
+}

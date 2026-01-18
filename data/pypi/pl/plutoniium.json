@@ -1,0 +1,19 @@
+{
+  "name": "plutoniium",
+  "version": "0.1.0",
+  "summary": "Plutoniium AI SDK - Python API Client",
+  "license": "MIT",
+  "license_expression": null,
+  "home_page": null,
+  "maintainer": null,
+  "author": null,
+  "pub_date": 1768727785,
+  "project_urls": {
+    "homepage": "https://plutoniium.com",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
+}

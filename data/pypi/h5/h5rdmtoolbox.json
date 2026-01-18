@@ -1,13 +1,13 @@
 {
   "name": "h5rdmtoolbox",
-  "version": "2.6.0",
+  "version": "2.6.1",
   "summary": "Supporting a FAIR Research Data lifecycle using Python and HDF5.",
   "license": null,
   "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768567573,
+  "pub_date": 1768726840,
   "project_urls": {
     "homepage": "https://h5rdmtoolbox.readthedocs.io/en/latest/",
     "repository": "https://github.com/matthiasprobst/h5rdmtoolbox",

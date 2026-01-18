@@ -1,13 +1,13 @@
 {
   "name": "yamlgraph",
-  "version": "0.1.3",
+  "version": "0.1.4",
   "summary": "YAML-first framework for building LLM pipelines with LangGraph",
   "license": "MIT",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768721755,
+  "pub_date": 1768728267,
   "project_urls": {
     "homepage": null,
     "repository": null,

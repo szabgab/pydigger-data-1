@@ -1,12 +1,19 @@
 {
   "name": "decart",
-  "version": "0.0.15",
+  "version": "0.0.16",
   "summary": "Decart's Python SDK",
   "license": "MIT",
+  "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": "Adir Amsalem <adir@decart.ai>",
-  "pub_date": 1764839753
+  "pub_date": 1768726227,
+  "project_urls": {
+    "homepage": "https://github.com/decartai/decart-python",
+    "repository": "https://github.com/decartai/decart-python",
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

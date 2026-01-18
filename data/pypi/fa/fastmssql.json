@@ -1,13 +1,13 @@
 {
   "name": "fastmssql",
-  "version": "0.5.9",
+  "version": "0.6.0",
   "summary": "A high-performance async Python library for Microsoft SQL Server built on Rust for heavy workloads and low latency.",
   "license": null,
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768724716,
+  "pub_date": 1768726777,
   "project_urls": {
     "homepage": "https://github.com/Rivendael/FastMssql",
     "repository": "https://github.com/Rivendael/FastMssql",

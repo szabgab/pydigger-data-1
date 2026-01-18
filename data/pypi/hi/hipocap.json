@@ -1,13 +1,13 @@
 {
   "name": "hipocap",
-  "version": "0.0.1b0",
+  "version": "0.0.2b0",
   "summary": "Python SDK for Hipocap",
   "license": null,
   "license_expression": "Apache-2.0",
   "home_page": null,
   "maintainer": null,
   "author": "hipocap.com",
-  "pub_date": 1768677140,
+  "pub_date": 1768727359,
   "project_urls": {
     "homepage": null,
     "repository": null,

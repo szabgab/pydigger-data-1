@@ -1,12 +1,19 @@
 {
   "name": "gqlitedb",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "summary": "Python bindings for GQLite, a Graph Query library",
   "license": null,
+  "license_expression": null,
   "home_page": "https://gqlite.org",
   "maintainer": null,
-  "maintainer_email": null,
   "author": "Cyrille Berger",
-  "author_email": null,
-  "pub_date": 1762897407
+  "pub_date": 1768726585,
+  "project_urls": {
+    "homepage": "https://gitlab.com/auksys/gqlite",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": true,
+  "has_dependabot": null
 }

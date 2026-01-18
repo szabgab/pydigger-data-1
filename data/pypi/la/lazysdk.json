@@ -1,12 +1,19 @@
 {
   "name": "lazysdk",
-  "version": "0.1.129",
+  "version": "0.2.1",
   "summary": "基于Python的懒人包",
   "license": null,
+  "license_expression": null,
   "home_page": "https://gitee.com/ZeroSeeker/lazysdk",
   "maintainer": null,
-  "maintainer_email": null,
   "author": "ZeroSeeker",
-  "author_email": "zeroseeker@foxmail.com",
-  "pub_date": 1763994872
+  "pub_date": 1768727489,
+  "project_urls": {
+    "homepage": "https://gitee.com/ZeroSeeker/lazysdk",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
 }

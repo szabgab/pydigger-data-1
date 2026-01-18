@@ -1,18 +1,19 @@
 {
   "name": "satnogs-decoders",
-  "version": "1.112.2",
+  "version": "1.113.0",
   "summary": "SatNOGS Decoders",
   "license": "AGPLv3",
   "license_expression": null,
   "home_page": "https://gitlab.com/librespacefoundation/satnogs/satnogs-decoders",
   "maintainer": null,
-  "maintainer_email": null,
   "author": "SatNOGS project",
-  "author_email": "dev@satnogs.org",
-  "pub_date": 1767991903,
+  "pub_date": 1768728346,
   "project_urls": {
     "homepage": "https://gitlab.com/librespacefoundation/satnogs/satnogs-decoders",
     "repository": null,
     "github": null
-  }
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": false,
+  "has_dependabot": null
 }

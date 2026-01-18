@@ -1,15 +1,15 @@
 {
   "name": "file-brain",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "summary": "Advanced file search engine powered by AI",
   "license": "GPL-3.0-or-later",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": "Hamza Abbad",
-  "pub_date": 1768681419,
+  "pub_date": 1768726576,
   "project_urls": {
-    "homepage": "https://github.com/Hamza5/file-brain",
+    "homepage": "https://file-brain.com",
     "repository": "https://github.com/Hamza5/file-brain",
     "github": null
   },

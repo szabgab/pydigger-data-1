@@ -1,0 +1,19 @@
+{
+  "name": "loopwn",
+  "version": "0.1.0",
+  "summary": "A CTF pwn helper library for easy libc address calculation",
+  "license": null,
+  "license_expression": null,
+  "home_page": "https://github.com/loophatch/loopwn",
+  "maintainer": null,
+  "author": "loophatch",
+  "pub_date": 1768726724,
+  "project_urls": {
+    "homepage": "https://github.com/loophatch/loopwn",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

@@ -1,13 +1,13 @@
 {
   "name": "nipyapi",
-  "version": "1.4.0",
+  "version": "1.4.1",
   "summary": "A rich Apache NiFi Python Client SDK",
   "license": null,
   "license_expression": "Apache-2.0",
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768579927,
+  "pub_date": 1768726951,
   "project_urls": {
     "homepage": "https://github.com/Chaffelson/nipyapi",
     "repository": "https://github.com/Chaffelson/nipyapi.git",

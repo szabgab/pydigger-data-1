@@ -1,0 +1,19 @@
+{
+  "name": "django-turnstile",
+  "version": "0.1.3",
+  "summary": "Add Cloudflare Turnstile validator widget to the forms of your django project",
+  "license": "MIT",
+  "license_expression": null,
+  "home_page": "https://github.com/zmh-program",
+  "maintainer": null,
+  "author": "zmh-program",
+  "pub_date": 1768727891,
+  "project_urls": {
+    "homepage": "https://github.com/zmh-program",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
+}
