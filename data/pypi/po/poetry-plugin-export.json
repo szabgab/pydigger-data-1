@@ -1,0 +1,19 @@
+{
+  "name": "poetry-plugin-export",
+  "version": "1.10.0",
+  "summary": "Poetry plugin to export the dependencies to various formats",
+  "license": null,
+  "license_expression": "MIT",
+  "home_page": null,
+  "maintainer": null,
+  "author": "Sébastien Eustace",
+  "pub_date": 1768748123,
+  "project_urls": {
+    "homepage": "https://python-poetry.org/",
+    "repository": "https://github.com/python-poetry/poetry-plugin-export",
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

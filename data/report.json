@@ -1,5 +1,5 @@
 {
-  "total": 75337,
+  "total": 75340,
   "projects": [
     {
       "name": "robustlabs",
@@ -304,82 +304,82 @@
   ],
   "license": {
     "licenses": {
-      "GPL-3.0-or-later": 655,
-      "LGPL 3.0": 3,
-      "Elastic License 2.0": 8,
+      "AGPL 3.0": 16,
+      "Proprietary": 384,
       "LGPL-3.0-only": 31,
-      "Apache 2.0 license": 1,
-      "AGPL-3.0-or-later": 167,
-      "Apache v2.0": 8,
-      "EUPL 1.1+": 2,
-      "FreeBSD": 3,
-      "EUPL-1.2": 43,
-      "gpl": 10,
-      "BSD 2-CLAUSE": 2,
-      "GPL-2.0": 17,
-      "GPL-3": 184,
-      "MIT License": 700,
-      "AGPL": 35,
-      "CC BY-NC-SA 4.0": 16,
-      "AGPLv3": 28,
-      "Apache-2.0": 4431,
       "BSD-3-Clause-Clear": 13,
-      "MIT OR Apache-2.0": 113,
-      "BSD License": 66,
+      "AGPL": 35,
+      "Apache 2": 37,
+      "BSD-2-Clause": 99,
+      "BSD 3-Clause": 67,
+      "BSD-3": 38,
+      "GPL-2+": 2,
+      "MIT license": 82,
+      "GPLv3": 261,
+      "BSD 2-CLAUSE": 2,
+      "GPL License": 22,
+      "LGPL 3.0": 3,
+      "FreeBSD": 3,
+      "ISC": 56,
+      "GNU": 15,
+      "GPL-2.0-only": 42,
+      "GPL-3.0-or-later": 655,
+      "ASL": 3,
+      "Mulan PSL v2": 1,
+      "GPL-3.0": 256,
+      "Elastic License 2.0": 8,
+      "LGPL-3": 170,
+      "BSD (3-clause)": 10,
+      "MPL": 5,
+      "Apache v2.0": 8,
+      "Apache-2": 16,
+      "CC BY-NC-SA 4.0": 16,
+      "AGPL-3": 1290,
+      "GPL-3": 184,
+      "GPL": 129,
+      "BSD-3-clause": 4,
+      "LGPLv3": 69,
+      "EUPL 1.1+": 2,
+      "BSD-3-Clause": 865,
+      "Apache 2.0": 730,
+      "Apache License 2.0": 813,
+      "GPL-2.0-or-later": 147,
+      "MIT License": 700,
+      "Apache 2.0 license": 1,
+      "AGPL-3.0-only": 107,
+      "EUPL-1.2-or-later": 2,
+      "AFL-3.0": 3,
+      "LGPL-3.0-or-later": 95,
       "Artistic-2.0": 2,
       "GPLv2+": 31,
-      "BSD-3-Clause": 865,
-      "MIT": 18923,
-      "GPL3": 33,
-      "BSD-2-Clause": 99,
-      "LGPL-3.0-or-later": 95,
-      "BSD 3-Clause": 67,
-      "GPLv3": 261,
-      "BSD-3-clause": 4,
-      "GPL License": 22,
-      "AGPL-3.0": 162,
-      "Apache-2": 16,
-      "GPL": 129,
-      "GPLv3+": 65,
-      "MPL": 5,
-      "GPL-2.0-or-later": 147,
-      "AGPL 3.0": 16,
-      "BSD-3": 38,
+      "MIT": 18925,
+      "gpl": 10,
+      "AGPLv3": 28,
+      "Elastic-2.0": 41,
+      "GPL-2.0": 17,
       "MPL-2.0": 178,
-      "GPL 3.0": 6,
-      "ASL": 3,
-      "Apache": 107,
-      "Apache License 2.0": 813,
-      "Apache 2.0": 730,
-      "AFL-3.0": 3,
-      "Apache-2.0 license": 23,
-      "GPL-2.0-only": 42,
+      "Apache-2.0": 4431,
+      "GPL version 2": 93,
       "GPL-3.0-only": 168,
-      "GNU": 15,
-      "ISC": 56,
-      "MIT license": 82,
       "BSD": 238,
+      "GNU GPL v3.0": 4,
+      "Apache-2.0 license": 23,
+      "Apache License": 20,
+      "ELv2": 14,
+      "Apache": 107,
+      "AGPL-3.0-or-later": 167,
+      "EUPL-1.2": 43,
+      "AGPL-3.0": 162,
       "Apache 2.0 License": 20,
       "BSD-Clause-2": 2,
-      "EUPL-1.2-or-later": 2,
-      "LGPLv3": 69,
-      "GNU GPL v3.0": 4,
-      "GPL-2+": 2,
-      "Mulan PSL v2": 1,
-      "GPL version 2": 93,
-      "BSD (3-clause)": 10,
-      "AGPL-3": 1290,
-      "Proprietary": 384,
-      "Elastic-2.0": 41,
-      "Apache 2": 37,
-      "GPL-3.0": 256,
+      "GPLv3+": 65,
+      "BSD License": 66,
+      "GPL 3.0": 6,
       "LGPL-2.1-or-later": 23,
-      "Apache License": 20,
-      "AGPL-3.0-only": 107,
-      "ELv2": 14,
-      "LGPL-3": 170
+      "MIT OR Apache-2.0": 113,
+      "GPL3": 33
     },
-    "no_license_count": 32758,
+    "no_license_count": 32759,
     "no_license": [
       {
         "name": "robustlabs",
@@ -1120,6 +1120,12 @@
         "pub_date": 1768748611
       },
       {
+        "name": "py-queue-bus",
+        "version": "0.1.2",
+        "summary": "Python port of queue-bus compatible with node-queue-bus and resque-bus",
+        "pub_date": 1768748179
+      },
+      {
         "name": "gitlint-rai",
         "version": "0.1.6",
         "summary": "Gitlint plugin for RAI footer validation",
@@ -1280,12 +1286,6 @@
         "version": "0.24.3",
         "summary": "Коллекция полезных модулей от DUB1401.",
         "pub_date": 1768734016
-      },
-      {
-        "name": "gwc-pybundle",
-        "version": "1.2.1",
-        "summary": "Deterministic Python project context bundling for humans, automation, and AI",
-        "pub_date": 1768733971
       }
     ]
   },
@@ -1293,9 +1293,9 @@
     "hosts": {
       "gitlab": 354,
       "other": 113,
-      "github": 22733
+      "github": 22735
     },
-    "no_vcs_count": 47855,
+    "no_vcs_count": 47856,
     "no_vcs": [
       {
         "name": "robustlabs",
@@ -1703,10 +1703,22 @@
         "pub_date": 1768748410
       },
       {
-        "name": "django-polls-pulya",
+        "name": "roksta",
+        "version": "0.4.13",
+        "summary": "An AI coding assistant",
+        "pub_date": 1768748287
+      },
+      {
+        "name": "py-queue-bus",
         "version": "0.1.2",
+        "summary": "Python port of queue-bus compatible with node-queue-bus and resque-bus",
+        "pub_date": 1768748179
+      },
+      {
+        "name": "django-polls-pulya",
+        "version": "0.1.3",
         "summary": "A Django app to conduct web-based polls.",
-        "pub_date": 1768746871
+        "pub_date": 1768748077
       },
       {
         "name": "bongram",
@@ -1887,21 +1899,9 @@
         "version": "0.1.1",
         "summary": "A lightweight framework for building AI Agents using Google Gemini API.",
         "pub_date": 1768726264
-      },
-      {
-        "name": "proj-flow",
-        "version": "0.19.0",
-        "summary": "C++ project maintenance, automated",
-        "pub_date": 1768723220
-      },
-      {
-        "name": "anise",
-        "version": "0.9.1",
-        "summary": "ANISE provides a toolkit and files for Attitude, Navigation, Instrument, Spacecraft, and Ephemeris data. It's a modern replacement of NAIF SPICE file.",
-        "pub_date": 1768720779
       }
     ],
-    "github_count": 22733,
+    "github_count": 22735,
     "github_projects": [
       {
         "name": "checkpaste",
@@ -2507,7 +2507,7 @@
         "pub_date": 1768464194
       }
     ],
-    "no_github_actions_count": 2761,
+    "no_github_actions_count": 2762,
     "no_github_actions": [
       {
         "name": "checkpaste",
@@ -2804,13 +2804,13 @@
         "pub_date": 1768748315
       },
       {
-        "name": "SwapLayer",
-        "version": "0.2.6",
-        "summary": "Swap providers with zero vendor lock-in. For Django SaaS.",
-        "pub_date": 1768746984
+        "name": "setiastrosuitepro",
+        "version": "1.7.2",
+        "summary": "Seti Astro Suite Pro - Advanced astrophotography toolkit for image calibration, stacking, registration, photometry, and visualization",
+        "pub_date": 1768748256
       }
     ],
-    "has_github_actions_count": 4556,
+    "has_github_actions_count": 4558,
     "has_github_actions": [
       {
         "name": "lsp-types",
@@ -3113,7 +3113,7 @@
         "pub_date": 1768750294
       }
     ],
-    "no_dependabot_count": 2452,
+    "no_dependabot_count": 2458,
     "no_dependabot": [
       {
         "name": "checkpaste",

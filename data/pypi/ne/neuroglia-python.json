@@ -1,12 +1,19 @@
 {
   "name": "neuroglia-python",
-  "version": "0.7.10",
+  "version": "0.8.0",
   "summary": "Port from .NET to Python of the Neuroglia Framework",
   "license": "Apache",
+  "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": "Charles d'Avernas",
-  "author_email": "charles.davernas@neuroglia.io",
-  "pub_date": 1767486897
+  "pub_date": 1768748201,
+  "project_urls": {
+    "homepage": null,
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
 }

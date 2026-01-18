@@ -1,17 +1,19 @@
 {
   "name": "zen-temple",
-  "version": "0.9.0",
+  "version": "0.9.1.dev1",
   "summary": "The visualization plattform for ZEN-garden",
   "license": null,
+  "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": "ZEN-garden developers <zen-garden@ethz.ch>",
-  "pub_date": 1767681621,
+  "pub_date": 1768748062,
   "project_urls": {
     "homepage": "https://github.com/ZEN-universe/ZEN-temple",
     "repository": null,
     "github": null
-  }
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }
