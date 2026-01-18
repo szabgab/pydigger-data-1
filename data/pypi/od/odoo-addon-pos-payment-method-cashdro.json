@@ -1,0 +1,19 @@
+{
+  "name": "odoo-addon-pos-payment-method-cashdro",
+  "version": "17.0.1.0.0.4",
+  "summary": "Allows to pay with CashDro Terminals on the Point of Sale",
+  "license": "AGPL-3",
+  "license_expression": null,
+  "home_page": "https://github.com/OCA/pos",
+  "maintainer": null,
+  "author": "Tecnativa, Odoo Community Association (OCA)",
+  "pub_date": 1768745786,
+  "project_urls": {
+    "homepage": "https://github.com/OCA/pos",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

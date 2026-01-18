@@ -1,0 +1,19 @@
+{
+  "name": "gamebanking",
+  "version": "1.0.0",
+  "summary": "gamebanking is a module that makes coding currency in games easier.",
+  "license": null,
+  "license_expression": null,
+  "home_page": "https://www.youtube.com/@CorruptDragon24",
+  "maintainer": null,
+  "author": "CorruptDragon24",
+  "pub_date": 1768745257,
+  "project_urls": {
+    "homepage": "https://www.youtube.com/@CorruptDragon24",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
+}

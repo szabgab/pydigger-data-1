@@ -1,13 +1,13 @@
 {
   "name": "tror-yong-lm",
-  "version": "0.0.3",
+  "version": "0.0.4",
   "summary": "Small Language Model with RoPE",
   "license": null,
   "license_expression": null,
   "home_page": "https://github.com/kimang18/KrorngAI",
   "maintainer": null,
   "author": "KHUN Kimang",
-  "pub_date": 1768666633,
+  "pub_date": 1768745492,
   "project_urls": {
     "homepage": "https://github.com/kimang18/KrorngAI",
     "repository": null,

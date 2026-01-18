@@ -1,0 +1,19 @@
+{
+  "name": "blockkit",
+  "version": "2.1.3",
+  "summary": "A fast way to build Block Kit interfaces in Python",
+  "license": null,
+  "license_expression": null,
+  "home_page": null,
+  "maintainer": null,
+  "author": null,
+  "pub_date": 1768745477,
+  "project_urls": {
+    "homepage": "https://github.com/imryche/blockkit",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

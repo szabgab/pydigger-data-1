@@ -1,19 +1,19 @@
 {
   "name": "wesamoyo",
-  "version": "1.0.4",
-  "summary": "Wesamoyo AI SDK for transformer architectures",
+  "version": "1.0.5",
+  "summary": "Official SDK for Wesamoyo-293M-MoE: 293M parameter Mixture-of-Experts transformer",
   "license": null,
   "license_expression": null,
-  "home_page": "https://github.com/houndtid/wesamoyo",
+  "home_page": "https://github.com/houndtidlabs",
   "maintainer": null,
   "author": "Houndtid Labs",
-  "pub_date": 1768726975,
+  "pub_date": 1768746966,
   "project_urls": {
-    "homepage": "https://github.com/houndtid/wesamoyo",
+    "homepage": "https://github.com/houndtidlabs",
     "repository": null,
     "github": null
   },
-  "has_github_actions": false,
+  "has_github_actions": null,
   "has_gitlab_pipeline": null,
-  "has_dependabot": false
+  "has_dependabot": null
 }

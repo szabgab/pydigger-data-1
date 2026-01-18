@@ -1,17 +1,19 @@
 {
   "name": "bplusplus",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "summary": "A simple method to create AI models for biodiversity, with collect and prepare pipeline",
   "license": "MIT",
+  "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": "Titus Venverloo",
-  "author_email": "tvenver@mit.edu",
-  "pub_date": 1767781603,
+  "pub_date": 1768745546,
   "project_urls": {
     "homepage": null,
     "repository": null,
     "github": null
-  }
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
 }

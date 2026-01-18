@@ -1,0 +1,19 @@
+{
+  "name": "raps-bindings",
+  "version": "4.3.0",
+  "summary": "Python bindings for RAPS - programmatic access to Autodesk Platform Services",
+  "license": "Apache-2.0",
+  "license_expression": null,
+  "home_page": null,
+  "maintainer": null,
+  "author": "Dmytro Yemelianov",
+  "pub_date": 1768746514,
+  "project_urls": {
+    "homepage": "https://rapscli.xyz",
+    "repository": "https://github.com/dmytro-yemelianov/raps",
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": true
+}

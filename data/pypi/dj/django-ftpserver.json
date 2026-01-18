@@ -1,13 +1,13 @@
 {
   "name": "django-ftpserver",
-  "version": "0.10.0",
+  "version": "1.0.0",
   "summary": "FTP server application for Django.",
   "license": null,
   "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768637594,
+  "pub_date": 1768745234,
   "project_urls": {
     "homepage": "https://github.com/tokibito/django-ftpserver",
     "repository": null,

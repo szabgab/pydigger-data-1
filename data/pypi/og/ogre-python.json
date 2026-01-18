@@ -1,18 +1,19 @@
 {
   "name": "ogre-python",
-  "version": "14.5.0",
+  "version": "14.5.1",
   "summary": "Object-Oriented Graphics Rendering Engine - python package",
   "license": "MIT",
   "license_expression": null,
   "home_page": "https://www.ogre3d.org",
   "maintainer": "Pavel Rojtberg",
-  "maintainer_email": null,
   "author": null,
-  "author_email": null,
-  "pub_date": 1768077637,
+  "pub_date": 1768745213,
   "project_urls": {
     "homepage": "https://www.ogre3d.org",
     "repository": null,
     "github": null
-  }
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
 }

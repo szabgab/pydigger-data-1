@@ -1,19 +1,19 @@
 {
   "name": "SwapLayer",
-  "version": "0.2.5",
+  "version": "0.2.6",
   "summary": "Swap providers with zero vendor lock-in. For Django SaaS.",
   "license": null,
   "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": "Alex C <alex@coded.uk>",
-  "pub_date": 1768313889,
+  "pub_date": 1768746984,
   "project_urls": {
     "homepage": "https://github.com/Tunet-xyz/swap_layer",
     "repository": "https://github.com/Tunet-xyz/swap_layer",
     "github": null
   },
-  "has_github_actions": false
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

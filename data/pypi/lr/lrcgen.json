@@ -1,13 +1,13 @@
 {
   "name": "lrcgen",
-  "version": "0.1.4",
+  "version": "0.2.0",
   "summary": "AI-powered LRC generator with Whisper and LLM correction",
   "license": null,
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": "lihan3238",
-  "pub_date": 1768740679,
+  "pub_date": 1768746865,
   "project_urls": {
     "homepage": null,
     "repository": null,

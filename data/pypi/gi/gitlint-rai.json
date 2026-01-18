@@ -1,13 +1,13 @@
 {
   "name": "gitlint-rai",
-  "version": "0.1.5",
+  "version": "0.1.6",
   "summary": "Gitlint plugin for RAI footer validation",
   "license": null,
   "license_expression": "LicenseRef-PolyForm-Shield-1.0.0",
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768735881,
+  "pub_date": 1768746263,
   "project_urls": {
     "homepage": "https://github.com/ChecKMarKDevTools/rai-lint",
     "repository": "https://github.com/ChecKMarKDevTools/rai-lint",

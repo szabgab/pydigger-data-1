@@ -1,0 +1,19 @@
+{
+  "name": "bongram",
+  "version": "0.1.1",
+  "summary": "Фреймворк для мгновенного создания Telegram-ботов на готовых шаблонах",
+  "license": null,
+  "license_expression": null,
+  "home_page": "https://github.com/THWEDOKA/bongram",
+  "maintainer": null,
+  "author": "Triazov Kirill",
+  "pub_date": 1768746328,
+  "project_urls": {
+    "homepage": "https://triazov.ru",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
+}

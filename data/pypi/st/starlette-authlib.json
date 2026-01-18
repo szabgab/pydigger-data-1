@@ -1,12 +1,19 @@
 {
   "name": "starlette-authlib",
-  "version": "0.3.14",
+  "version": "0.3.15",
   "summary": "A drop-in replacement for Starlette session middleware, using authlib's jwt",
   "license": null,
-  "home_page": "https://github.com/aogier/starlette-authlib",
+  "license_expression": null,
+  "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": "Alessandro Ogier",
-  "author_email": "alessandro.ogier@gmail.com",
-  "pub_date": 1763207884
+  "pub_date": 1768746773,
+  "project_urls": {
+    "homepage": null,
+    "repository": "https://github.com/aogier/starlette-authlib",
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": true
 }

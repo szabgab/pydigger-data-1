@@ -1,0 +1,19 @@
+{
+  "name": "linux-profiler-mcp",
+  "version": "1.1.0",
+  "summary": "Linux Performance Profiler with MCP Protocol Support and Process Profiling",
+  "license": "Apache-2.0",
+  "license_expression": null,
+  "home_page": null,
+  "maintainer": null,
+  "author": "Linux Profiler Contributors",
+  "pub_date": 1768746918,
+  "project_urls": {
+    "homepage": "https://github.com/yuezhongtao/linux-profiler-tool",
+    "repository": "https://github.com/yuezhongtao/linux-profiler-tool",
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

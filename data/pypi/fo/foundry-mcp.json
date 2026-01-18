@@ -1,13 +1,13 @@
 {
   "name": "foundry-mcp",
-  "version": "0.8.24",
-  "summary": "MCP server for SDD toolkit spec management",
+  "version": "0.8.25",
+  "summary": "MCP server for spec-driven development management",
   "license": null,
   "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
   "author": "Tyler Burleigh",
-  "pub_date": 1768686654,
+  "pub_date": 1768746785,
   "project_urls": {
     "homepage": "https://github.com/tylerburleigh/foundry-mcp",
     "repository": "https://github.com/tylerburleigh/foundry-mcp",

@@ -1,0 +1,19 @@
+{
+  "name": "django-polls-pulya",
+  "version": "0.1.2",
+  "summary": "A Django app to conduct web-based polls.",
+  "license": null,
+  "license_expression": "BSD-3-Clause",
+  "home_page": null,
+  "maintainer": null,
+  "author": null,
+  "pub_date": 1768746871,
+  "project_urls": {
+    "homepage": "https://www.example.com/",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
+}

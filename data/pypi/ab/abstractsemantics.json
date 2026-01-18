@@ -1,0 +1,19 @@
+{
+  "name": "abstractsemantics",
+  "version": "0.0.1",
+  "summary": "Semantics registry (predicates/types) for AbstractFramework.",
+  "license": "MIT",
+  "license_expression": null,
+  "home_page": null,
+  "maintainer": null,
+  "author": "Laurent-Philippe Albou",
+  "pub_date": 1768745888,
+  "project_urls": {
+    "homepage": null,
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
+}

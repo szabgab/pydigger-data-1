@@ -1,0 +1,19 @@
+{
+  "name": "comfy-headless",
+  "version": "2.5.1",
+  "summary": "Production-ready headless client for ComfyUI with AI-powered prompt intelligence, video generation, and modular architecture",
+  "license": null,
+  "license_expression": "MIT",
+  "home_page": null,
+  "maintainer": null,
+  "author": "Mikey Frilot",
+  "pub_date": 1768745136,
+  "project_urls": {
+    "homepage": "https://github.com/mcp-tool-shop/comfy-headless",
+    "repository": "https://github.com/mcp-tool-shop/comfy-headless",
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

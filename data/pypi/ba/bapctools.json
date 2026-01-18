@@ -1,0 +1,19 @@
+{
+  "name": "bapctools",
+  "version": "0.2",
+  "summary": "Tools for developing ICPC-style programming contest problems.",
+  "license": null,
+  "license_expression": "GPL-3.0",
+  "home_page": null,
+  "maintainer": null,
+  "author": null,
+  "pub_date": 1768745620,
+  "project_urls": {
+    "homepage": "https://github.com/ragnargrootkoerkamp/bapctools",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

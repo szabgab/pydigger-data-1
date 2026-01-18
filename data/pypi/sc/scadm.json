@@ -1,12 +1,19 @@
 {
   "name": "scadm",
-  "version": "0.4.3",
+  "version": "0.4.4",
   "summary": "OpenSCAD dependency manager - Install OpenSCAD and manage library dependencies",
   "license": null,
+  "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": "Patrick Pötz <kellervater@gmail.com>",
-  "pub_date": 1767595751
+  "pub_date": 1768746959,
+  "project_urls": {
+    "homepage": "https://github.com/kellerlabs/homeracker",
+    "repository": "https://github.com/kellerlabs/homeracker",
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

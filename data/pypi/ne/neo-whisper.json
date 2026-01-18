@@ -1,13 +1,13 @@
 {
   "name": "neo-whisper",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "summary": "Improve Whisper with RoPE and latest tokenizers of OpenAI",
   "license": null,
   "license_expression": null,
   "home_page": "https://github.com/kimang18/KrorngAI",
   "maintainer": null,
   "author": "KHUN Kimang",
-  "pub_date": 1768666654,
+  "pub_date": 1768745532,
   "project_urls": {
     "homepage": "https://github.com/kimang18/KrorngAI",
     "repository": null,

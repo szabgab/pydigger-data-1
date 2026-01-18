@@ -1,13 +1,13 @@
 {
   "name": "odoo-addon-l10n-es-aeat-mod303",
-  "version": "17.0.1.10.5",
+  "version": "18.0.1.0.4",
   "summary": "AEAT modelo 303",
   "license": "AGPL-3",
   "license_expression": null,
   "home_page": "https://github.com/OCA/l10n-spain",
   "maintainer": null,
   "author": "Guadaltech,AvanzOSC,Tecnativa,ForgeFlow,Odoo Community Association (OCA)",
-  "pub_date": 1768596741,
+  "pub_date": 1768745665,
   "project_urls": {
     "homepage": "https://github.com/OCA/l10n-spain",
     "repository": null,

@@ -1,0 +1,19 @@
+{
+  "name": "mcp-ocr",
+  "version": "0.1.4",
+  "summary": "MCP server for OCR functionality using Tesseract",
+  "license": "MIT",
+  "license_expression": null,
+  "home_page": null,
+  "maintainer": null,
+  "author": null,
+  "pub_date": 1768746187,
+  "project_urls": {
+    "homepage": "https://github.com/yourusername/mcp-ocr",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

@@ -1,13 +1,13 @@
 {
   "name": "ok_palette_lab",
-  "version": "0.1.0",
-  "summary": "Smooth color maps using Oklch color space.",
+  "version": "0.2.0",
+  "summary": "Smooth color maps using Oklch color space for Plotly and matplotlib.",
   "license": null,
   "license_expression": null,
   "home_page": "https://gitlab.com/MusicScience37Projects/utility-libraries/OKPaletteLab",
   "maintainer": null,
   "author": "Kenta Kabashima",
-  "pub_date": 1768661647,
+  "pub_date": 1768745308,
   "project_urls": {
     "homepage": "https://gitlab.com/MusicScience37Projects/utility-libraries/OKPaletteLab",
     "repository": "https://gitlab.com/MusicScience37Projects/utility-libraries/OKPaletteLab",

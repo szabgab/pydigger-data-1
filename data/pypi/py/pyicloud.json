@@ -1,12 +1,19 @@
 {
   "name": "pyicloud",
-  "version": "2.2.0",
+  "version": "2.3.0",
   "summary": "PyiCloud is a module which allows pythonistas to interact with iCloud webservices.",
   "license": null,
+  "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": "The PyiCloud Authors",
-  "author_email": null,
-  "pub_date": 1762983328
+  "pub_date": 1768746467,
+  "project_urls": {
+    "homepage": null,
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
 }

@@ -1,13 +1,13 @@
 {
   "name": "synapse-a2a",
-  "version": "0.2.26",
+  "version": "0.2.27",
   "summary": "Agent-to-Agent communication protocol for CLI agents",
   "license": "MIT",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": "Synapse A2A Team",
-  "pub_date": 1768712220,
+  "pub_date": 1768745151,
   "project_urls": {
     "homepage": null,
     "repository": null,

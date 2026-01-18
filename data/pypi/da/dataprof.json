@@ -1,18 +1,19 @@
 {
   "name": "dataprof",
-  "version": "0.4.85",
+  "version": "0.5.0",
   "summary": "Fast, lightweight data profiling and quality assessment library",
   "license": null,
   "license_expression": null,
   "home_page": "https://github.com/AndreaBozzo/dataprof",
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": "Andrea Bozzo <andreabozzo92@gmail.com>",
-  "pub_date": 1767968728,
+  "pub_date": 1768746288,
   "project_urls": {
     "homepage": "https://github.com/AndreaBozzo/dataprof",
     "repository": "https://github.com/AndreaBozzo/dataprof",
     "github": null
-  }
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": true
 }

@@ -1,0 +1,19 @@
+{
+  "name": "pillowstrap",
+  "version": "1.0.1",
+  "summary": "A Bootstrap-like semantic wrapper for Python Pillow",
+  "license": null,
+  "license_expression": null,
+  "home_page": "https://github.com/rnclvr13/",
+  "maintainer": null,
+  "author": "Clever",
+  "pub_date": 1768746378,
+  "project_urls": {
+    "homepage": "https://github.com/rnclvr13/",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
+}

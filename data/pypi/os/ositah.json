@@ -1,17 +1,19 @@
 {
   "name": "ositah",
-  "version": "26.1.dev4",
+  "version": "26.1.dev5",
   "summary": "Outils de Suivi d'Activités basé sur Hito",
   "license": null,
+  "license_expression": null,
   "home_page": "https://gitlab.in2p3.fr/hito/ositah",
   "maintainer": null,
-  "maintainer_email": null,
   "author": "Michel Jouvin",
-  "author_email": "michel.jouvin@ijclab.in2p3.fr",
-  "pub_date": 1767868335,
+  "pub_date": 1768745377,
   "project_urls": {
     "homepage": "https://gitlab.in2p3.fr/hito/ositah",
     "repository": null,
     "github": null
-  }
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
 }

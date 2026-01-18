@@ -1,19 +1,19 @@
 {
   "name": "trendspyg",
-  "version": "0.4.1",
+  "version": "0.4.2",
   "summary": "Free, open-source Python library for real-time Google Trends data with CLI and API - pytrends alternative with 188K+ configurations",
   "license": "MIT",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": "flack0x <ali.marodis2@gmail.com>",
-  "pub_date": 1768240411,
+  "pub_date": 1768746877,
   "project_urls": {
     "homepage": "https://github.com/flack0x/trendspyg",
     "repository": "https://github.com/flack0x/trendspyg",
     "github": null
   },
-  "has_github_actions": true
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

@@ -1,0 +1,19 @@
+{
+  "name": "gptcomet",
+  "version": "2.2.3",
+  "summary": "GPTComet: AI-Powered Git Commit Message Generator.",
+  "license": "MIT license",
+  "license_expression": null,
+  "home_page": null,
+  "maintainer": null,
+  "author": null,
+  "pub_date": 1768745931,
+  "project_urls": {
+    "homepage": "https://github.com/belingud/gptcomet",
+    "repository": "https://github.com/belingud/gptcomet",
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}
