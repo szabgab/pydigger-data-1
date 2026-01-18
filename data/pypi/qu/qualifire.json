@@ -1,17 +1,19 @@
 {
   "name": "qualifire",
-  "version": "0.12.0",
+  "version": "0.13.0",
   "summary": "Qualifire Python SDK",
-  "license": "MIT",
+  "license": null,
+  "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
-  "author": "qualifire-dev",
-  "author_email": "dror@qualifire.ai",
-  "pub_date": 1767796628,
+  "author": null,
+  "pub_date": 1768751607,
   "project_urls": {
-    "homepage": "https://github.com/qualifire_dev/qualifire",
-    "repository": "https://github.com/qualifire_dev/qualifire",
+    "homepage": "https://github.com/qualifire-dev/qualifire",
+    "repository": "https://github.com/qualifire-dev/qualifire",
     "github": null
-  }
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

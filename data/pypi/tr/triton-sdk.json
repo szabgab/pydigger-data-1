@@ -1,0 +1,19 @@
+{
+  "name": "triton-sdk",
+  "version": "0.1.0",
+  "summary": "Enterprise-grade LLM middleware for monitoring and metadata tracking",
+  "license": "MIT",
+  "license_expression": null,
+  "home_page": "https://github.com/triton/sdk",
+  "maintainer": null,
+  "author": "Triton Team",
+  "pub_date": 1768751960,
+  "project_urls": {
+    "homepage": "https://github.com/triton/sdk",
+    "repository": "https://github.com/triton/sdk",
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

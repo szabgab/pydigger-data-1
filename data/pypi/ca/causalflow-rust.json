@@ -1,0 +1,19 @@
+{
+  "name": "causalflow-rust",
+  "version": "0.1.7",
+  "summary": "High-performance Causal Inference engine powered by Rust",
+  "license": "MIT",
+  "license_expression": null,
+  "home_page": null,
+  "maintainer": null,
+  "author": "CausalFlow Contributors",
+  "pub_date": 1768751877,
+  "project_urls": {
+    "homepage": "https://github.com/taka-data/CausalFlow",
+    "repository": "https://github.com/taka-data/CausalFlow",
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

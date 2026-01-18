@@ -1,12 +1,19 @@
 {
   "name": "qdesc",
-  "version": "1.0.8.7",
+  "version": "1.0.8.8",
   "summary": "Quick and Easy way to do descriptive analysis.",
   "license": null,
+  "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": "Paolo Hilado",
-  "author_email": "datasciencepgh@proton.me",
-  "pub_date": 1767369230
+  "pub_date": 1768751682,
+  "project_urls": {
+    "homepage": null,
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
 }

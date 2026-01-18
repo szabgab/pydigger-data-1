@@ -1,13 +1,13 @@
 {
   "name": "robhan-cdk-lib.aws-grafana",
-  "version": "0.0.226",
+  "version": "0.0.227",
   "summary": "AWS CDK Construct Library for Amazon Managed Grafana",
   "license": "MIT",
   "license_expression": null,
   "home_page": "https://github.com/robert-hanuschke/cdk-aws_grafana",
   "maintainer": null,
   "author": "Robert Hanuschke<robhan-cdk-lib@hanuschke.eu>",
-  "pub_date": 1768632538,
+  "pub_date": 1768751325,
   "project_urls": {
     "homepage": "https://github.com/robert-hanuschke/cdk-aws_grafana",
     "repository": null,

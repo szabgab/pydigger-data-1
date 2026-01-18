@@ -1,0 +1,19 @@
+{
+  "name": "cloudflare-request-cert",
+  "version": "0.1.3",
+  "summary": "SSL/TLS certificate automation using Cloudflare DNS",
+  "license": "MIT",
+  "license_expression": null,
+  "home_page": null,
+  "maintainer": null,
+  "author": null,
+  "pub_date": 1768751763,
+  "project_urls": {
+    "homepage": "https://github.com/hellqvio86/cloudflare-request-cert",
+    "repository": "https://github.com/hellqvio86/cloudflare-request-cert",
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": true
+}

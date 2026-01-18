@@ -1,12 +1,19 @@
 {
   "name": "certbot-dns-regru",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "summary": "Reg.ru DNS authenticator plugin for Certbot",
   "license": null,
+  "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": "Percifal <percifal@shpw.ru>",
-  "pub_date": 1763641786
+  "pub_date": 1768751065,
+  "project_urls": {
+    "homepage": "https://github.com/shadowpercifal/certbot-dns-regru",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

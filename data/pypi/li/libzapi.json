@@ -1,12 +1,19 @@
 {
   "name": "libzapi",
-  "version": "0.4.0",
+  "version": "0.5.1",
   "summary": "Python client for the Zendesk API",
   "license": null,
+  "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": "Leandro Meili <leandro.meili@bcrcx.com>",
-  "pub_date": 1766892876
+  "pub_date": 1768751048,
+  "project_urls": {
+    "homepage": "https://github.com/BCR-CX/libzapi",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

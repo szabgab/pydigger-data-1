@@ -1,18 +1,19 @@
 {
   "name": "MapleX",
-  "version": "2.2.0b1",
+  "version": "2.2.0",
   "summary": "A Python library for Maple file format operations, with logging and console color utilities",
   "license": null,
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": "RyujiHazama",
-  "author_email": null,
-  "pub_date": 1768120380,
+  "pub_date": 1768750752,
   "project_urls": {
     "homepage": "https://github.com/Ryuji-Hazama",
     "repository": "https://github.com/Ryuji-Hazama/MapleTree",
     "github": null
-  }
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

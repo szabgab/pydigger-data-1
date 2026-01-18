@@ -1,0 +1,19 @@
+{
+  "name": "ruvrics",
+  "version": "0.2.1",
+  "summary": "AI Behavioral Stability & Reliability Engine - Measure LLM consistency and reliability",
+  "license": null,
+  "license_expression": "Apache-2.0",
+  "home_page": null,
+  "maintainer": null,
+  "author": "Ruvrics Team",
+  "pub_date": 1768751201,
+  "project_urls": {
+    "homepage": "https://github.com/ruvrics-ai/ruvrics",
+    "repository": "https://github.com/ruvrics-ai/ruvrics",
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

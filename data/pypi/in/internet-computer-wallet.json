@@ -1,13 +1,13 @@
 {
   "name": "internet-computer-wallet",
-  "version": "0.3.2",
+  "version": "0.3.3",
   "summary": "CLI for ICRC-1 tokens (ckBTC, ckETH, ICP, ckUSDC, ckUSDT) on the Internet Computer",
   "license": "MIT",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768669427,
+  "pub_date": 1768751139,
   "project_urls": {
     "homepage": null,
     "repository": "https://github.com/smart-social-contracts/icw",

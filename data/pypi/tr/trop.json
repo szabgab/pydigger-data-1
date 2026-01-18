@@ -1,0 +1,19 @@
+{
+  "name": "trop",
+  "version": "0.1.1",
+  "summary": "Triply Robust Panel (TROP) estimator: weighted TWFE with optional low-rank adjustment.",
+  "license": null,
+  "license_expression": "MIT",
+  "home_page": null,
+  "maintainer": null,
+  "author": "Susan Athey, Guido Imbens, Zhaonan Qu, Davide Viviano",
+  "pub_date": 1768752211,
+  "project_urls": {
+    "homepage": "https://github.com/zhaonanq/TROP",
+    "repository": "https://github.com/zhaonanq/TROP",
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

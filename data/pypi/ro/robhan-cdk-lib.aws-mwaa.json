@@ -1,13 +1,13 @@
 {
   "name": "robhan-cdk-lib.aws-mwaa",
-  "version": "0.0.68",
+  "version": "0.0.69",
   "summary": "AWS CDK Construct Library for Amazon Managed Workflows for Apache Airflow",
   "license": "MIT",
   "license_expression": null,
   "home_page": "https://github.com/robert-hanuschke/cdk-aws_mwaa.git",
   "maintainer": null,
   "author": "Robert Hanuschke<robhan-cdk-lib@hanuschke.eu>",
-  "pub_date": 1768632529,
+  "pub_date": 1768751319,
   "project_urls": {
     "homepage": "https://github.com/robert-hanuschke/cdk-aws_mwaa.git",
     "repository": null,

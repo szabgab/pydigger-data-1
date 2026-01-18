@@ -1,13 +1,13 @@
 {
   "name": "finchvox",
-  "version": "0.0.3",
+  "version": "0.0.4",
   "summary": "Voice AI observability dev tool for Pipecat",
   "license": null,
   "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768601196,
+  "pub_date": 1768751331,
   "project_urls": {
     "homepage": null,
     "repository": null,

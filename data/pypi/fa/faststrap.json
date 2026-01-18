@@ -1,13 +1,13 @@
 {
   "name": "faststrap",
-  "version": "0.5.2",
+  "version": "0.5.3",
   "summary": "Modern Bootstrap 5 components for FastHTML - Build beautiful UIs in pure Python",
   "license": "MIT",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768742726,
+  "pub_date": 1768751349,
   "project_urls": {
     "homepage": "https://github.com/Faststrap-org/Faststrap",
     "repository": "https://github.com/Faststrap-org/Faststrap",

@@ -1,13 +1,13 @@
 {
   "name": "etlplus",
-  "version": "0.12.10",
+  "version": "0.12.11",
   "summary": "A Swiss Army knife for simple ETL operations",
   "license": "MIT",
   "license_expression": null,
   "home_page": "https://github.com/Dagitali/ETLPlus",
   "maintainer": null,
   "author": "ETLPlus Team",
-  "pub_date": 1768677173,
+  "pub_date": 1768752207,
   "project_urls": {
     "homepage": "https://github.com/Dagitali/ETLPlus",
     "repository": "https://github.com/Dagitali/ETLPlus",

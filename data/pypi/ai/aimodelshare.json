@@ -1,20 +1,19 @@
 {
   "name": "aimodelshare",
-  "version": "0.5.76",
+  "version": "0.5.77",
   "summary": "Deploy locally saved machine learning models to a live REST API and integrated dashboard.",
   "license": "Proprietary License\n        \n        Copyright (c) 2025 Model Share Labs,Inc. (And all affiliated organizations and individuals)\n        \n        ",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": "Michael Parrott <mikedparrott@modelshare.ai>",
-  "pub_date": 1768463752,
+  "pub_date": 1768751391,
   "project_urls": {
     "homepage": null,
     "repository": null,
     "github": null
   },
   "has_github_actions": null,
-  "has_gitlab_pipeline": null
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
 }
