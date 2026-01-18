@@ -1,12 +1,19 @@
 {
   "name": "most-client",
-  "version": "1.0.78",
+  "version": "1.0.80",
   "summary": "Most AI API for https://the-most.ai",
   "license": null,
+  "license_expression": null,
   "home_page": "https://github.com/the-most-ai/most-client",
   "maintainer": null,
-  "maintainer_email": null,
   "author": "George Kasparyants",
-  "author_email": "george@the-most.ai",
-  "pub_date": 1767305080
+  "pub_date": 1768731904,
+  "project_urls": {
+    "homepage": "https://github.com/the-most-ai/most-client",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

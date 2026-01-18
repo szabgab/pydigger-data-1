@@ -1,13 +1,13 @@
 {
   "name": "nachos",
-  "version": "0.1.12",
+  "version": "0.1.14",
   "summary": "A CLI tool to manage Nagios Core via HTTP REST API",
   "license": "MIT",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768682048,
+  "pub_date": 1768732526,
   "project_urls": {
     "homepage": "https://github.com/lduchosal/nagioscli",
     "repository": null,

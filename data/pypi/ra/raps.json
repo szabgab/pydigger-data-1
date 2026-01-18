@@ -1,13 +1,13 @@
 {
   "name": "raps",
-  "version": "4.1.0",
+  "version": "4.2.3",
   "summary": "Rust CLI for Autodesk Platform Services",
   "license": "Apache-2.0",
   "license_expression": null,
   "home_page": "https://rapscli.xyz",
   "maintainer": null,
   "author": "Dmytro Yemelianov",
-  "pub_date": 1768725590,
+  "pub_date": 1768731829,
   "project_urls": {
     "homepage": "https://rapscli.xyz",
     "repository": "https://github.com/dmytro-yemelianov/raps",

@@ -1,13 +1,13 @@
 {
   "name": "twaddle",
-  "version": "1.7.0",
+  "version": "1.7.1",
   "summary": "Text generation and templating",
   "license": "MIT",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": "Chris Hengler",
-  "pub_date": 1768667666,
+  "pub_date": 1768731354,
   "project_urls": {
     "homepage": null,
     "repository": "https://github.com/chrishengler/twaddle",

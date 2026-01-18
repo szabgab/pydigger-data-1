@@ -1,0 +1,19 @@
+{
+  "name": "open-science-assistant",
+  "version": "0.3.2a0",
+  "summary": "Open Science Assistant - An extensible AI assistant platform for open science projects",
+  "license": "MIT",
+  "license_expression": null,
+  "home_page": null,
+  "maintainer": null,
+  "author": "Open Science Collective",
+  "pub_date": 1768731897,
+  "project_urls": {
+    "homepage": "https://github.com/OpenScience-Collective/osa",
+    "repository": "https://github.com/OpenScience-Collective/osa",
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

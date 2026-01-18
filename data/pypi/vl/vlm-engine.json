@@ -1,19 +1,19 @@
 {
   "name": "vlm-engine",
-  "version": "0.6.0",
+  "version": "0.6.1",
   "summary": "Advanced Vision-Language Model Engine for content tagging",
   "license": null,
   "license_expression": null,
   "home_page": "https://github.com/Haven-hvn/haven-vlm-engine-package",
   "maintainer": null,
-  "maintainer_email": null,
   "author": "HAVEN Network",
-  "author_email": "officialhavennetwork@gmail.com",
-  "pub_date": 1768290998,
+  "pub_date": 1768731689,
   "project_urls": {
     "homepage": "https://github.com/Haven-hvn/haven-vlm-engine-package",
     "repository": null,
     "github": null
   },
-  "has_github_actions": true
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

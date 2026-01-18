@@ -1,12 +1,19 @@
 {
   "name": "chaoschain-sdk",
-  "version": "0.3.1",
-  "summary": "Production SDK for building verifiable AI agents with ChaosChain Protocol - Studios, Proof of Agency, ERC-8004, x402",
+  "version": "0.3.2",
+  "summary": "Production SDK for building verifiable AI agents with ChaosChain Protocol - Studios, Proof of Agency, ERC-8004 (Jan 2026), x402",
   "license": null,
+  "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": "ChaosChain <sumeet@chaoscha.in>",
   "author": null,
-  "author_email": "ChaosChain <sumeet@chaoscha.in>",
-  "pub_date": 1766401779
+  "pub_date": 1768732194,
+  "project_urls": {
+    "homepage": "https://chaoschain.io",
+    "repository": "https://github.com/ChaosChain/chaoschain",
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

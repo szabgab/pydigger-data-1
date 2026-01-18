@@ -1,13 +1,13 @@
 {
   "name": "jsonschema-rs",
-  "version": "0.39.0",
+  "version": "0.40.0",
   "summary": "A high-performance JSON Schema validator for Python",
   "license": "MIT",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768574641,
+  "pub_date": 1768732332,
   "project_urls": {
     "homepage": "https://github.com/Stranger6667/jsonschema/tree/master/crates/jsonschema-py",
     "repository": null,

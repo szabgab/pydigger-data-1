@@ -1,0 +1,19 @@
+{
+  "name": "autoengineer-cli",
+  "version": "0.1.0",
+  "summary": "Autonomous Software Engineering Multi-Agent System using AI agents to analyze, implement, test, and review code",
+  "license": null,
+  "license_expression": "MIT",
+  "home_page": null,
+  "maintainer": null,
+  "author": "AutoEngineer Team",
+  "pub_date": 1768732154,
+  "project_urls": {
+    "homepage": "https://github.com/autoengineer/autoengineer-cli",
+    "repository": "https://github.com/autoengineer/autoengineer-cli",
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

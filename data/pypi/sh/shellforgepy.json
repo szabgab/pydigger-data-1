@@ -1,12 +1,19 @@
 {
   "name": "shellforgepy",
-  "version": "3.2.0",
+  "version": "3.3.0",
   "summary": "Python tooling for backend-agnostic 3D modeling and fabrication",
   "license": "MIT",
+  "license_expression": null,
   "home_page": "https://github.com/m-emm/shellforgepy",
   "maintainer": null,
-  "maintainer_email": null,
   "author": "Markus Emmenegger",
-  "author_email": "markus.emmenegger@poemai.ch",
-  "pub_date": 1763928948
+  "pub_date": 1768731425,
+  "project_urls": {
+    "homepage": "https://github.com/m-emm/shellforgepy",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }
