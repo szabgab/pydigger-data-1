@@ -1,0 +1,19 @@
+{
+  "name": "aribot",
+  "version": "1.0.0",
+  "summary": "Aribot Security Platform SDK by Aristiun & Ayurak - Threat modeling, compliance, and cloud security APIs",
+  "license": null,
+  "license_expression": "MIT",
+  "home_page": null,
+  "maintainer": null,
+  "author": null,
+  "pub_date": 1768768314,
+  "project_urls": {
+    "homepage": "https://developer.ayurak.com",
+    "repository": "https://github.com/Aristiun/aribot-python",
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

@@ -1,20 +1,19 @@
 {
   "name": "django-insider",
-  "version": "0.1.6",
+  "version": "0.1.7",
   "summary": "The missing observability dashboard for Django.",
   "license": null,
   "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": "Morakinyo Joseph <jmoraks03@gmail.com>",
-  "pub_date": 1768505668,
+  "pub_date": 1768768426,
   "project_urls": {
     "homepage": "https://github.com/Morakinyo-Joseph/django-insider",
     "repository": "https://github.com/Morakinyo-Joseph/django-insider",
     "github": null
   },
   "has_github_actions": false,
-  "has_gitlab_pipeline": null
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

@@ -1,20 +1,19 @@
 {
   "name": "rustystats",
-  "version": "0.1.22",
+  "version": "0.2.1",
   "summary": "Fast Generalized Linear Models with a Rust backend - statsmodels compatible",
   "license": "MIT",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": null,
-  "pub_date": 1768429471,
+  "pub_date": 1768768360,
   "project_urls": {
     "homepage": null,
     "repository": "https://github.com/PricingFrontier/rustystats",
     "github": null
   },
   "has_github_actions": false,
-  "has_gitlab_pipeline": null
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

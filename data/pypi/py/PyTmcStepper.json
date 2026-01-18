@@ -1,13 +1,13 @@
 {
   "name": "PyTmcStepper",
-  "version": "0.15.0",
+  "version": "0.16.0",
   "summary": "This is a Python libary to drive a stepper motor with a Trinamic stepper driver and a single board computer like a Raspberry Pi",
   "license": null,
   "license_expression": "GPL-3.0",
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768679354,
+  "pub_date": 1768768290,
   "project_urls": {
     "homepage": "https://github.com/Chr157i4n/PyTmcStepper",
     "repository": null,

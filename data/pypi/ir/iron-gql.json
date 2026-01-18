@@ -1,13 +1,13 @@
 {
   "name": "iron-gql",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "summary": "iron_gql generates typed async GraphQL clients and runtime helpers from schemas for Python services",
   "license": null,
   "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
   "author": "Ilia Ablamonov",
-  "pub_date": 1768676046,
+  "pub_date": 1768768475,
   "project_urls": {
     "homepage": "https://github.com/Flamefork/iron_gql",
     "repository": "https://github.com/Flamefork/iron_gql.git",

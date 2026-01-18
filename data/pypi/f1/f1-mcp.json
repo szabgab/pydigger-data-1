@@ -1,13 +1,13 @@
 {
   "name": "f1-mcp",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "summary": "MCP server for Formula 1 data - provides F1 telemetry, race results, standings, and analytics for Claude Desktop",
   "license": "MIT",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768685770,
+  "pub_date": 1768768212,
   "project_urls": {
     "homepage": null,
     "repository": null,

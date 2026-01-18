@@ -1,20 +1,19 @@
 {
   "name": "kib-lap",
-  "version": "0.7.12",
+  "version": "0.8",
   "summary": "A package for structural engineering calculations",
   "license": "MIT",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": "leoth",
-  "author_email": "thomas.leonard@outlook.de",
-  "pub_date": 1768423367,
+  "pub_date": 1768768732,
   "project_urls": {
     "homepage": null,
     "repository": null,
     "github": null
   },
   "has_github_actions": null,
-  "has_gitlab_pipeline": null
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
 }
