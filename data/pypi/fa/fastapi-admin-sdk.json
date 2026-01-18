@@ -1,19 +1,19 @@
 {
   "name": "fastapi-admin-sdk",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "summary": "A FastAPI admin SDK for building admin interfaces with resource management, permissions, and CRUD operations",
   "license": "MIT",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768723659,
+  "pub_date": 1768725220,
   "project_urls": {
-    "homepage": "https://github.com/yourusername/fastapi-admin-sdk",
-    "repository": "https://github.com/yourusername/fastapi-admin-sdk",
+    "homepage": "https://github.com/Ohuru-Tech/fastapi-admin-sdk",
+    "repository": "https://github.com/Ohuru-Tech/fastapi-admin-sdk",
     "github": null
   },
-  "has_github_actions": false,
+  "has_github_actions": true,
   "has_gitlab_pipeline": null,
   "has_dependabot": false
 }

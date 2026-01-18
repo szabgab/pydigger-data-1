@@ -1,12 +1,19 @@
 {
   "name": "export_to_obsidian",
-  "version": "0.3.20",
+  "version": "0.3.24",
   "summary": "A tool to export all you need to obsidian",
   "license": "AGPL-3.0",
+  "license_expression": null,
   "home_page": "https://github.com/bGZo/playground/tree/2025/07/export-to-obsidian",
   "maintainer": null,
-  "maintainer_email": null,
   "author": "hx",
-  "author_email": "im@bgzo.cc",
-  "pub_date": 1766906344
+  "pub_date": 1768725088,
+  "project_urls": {
+    "homepage": "https://github.com/bGZo/playground/tree/2025/07/export-to-obsidian",
+    "repository": "https://github.com/bGZo/playground/tree/2025/07/export-to-obsidian",
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

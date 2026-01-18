@@ -1,0 +1,19 @@
+{
+  "name": "toolm",
+  "version": "0.1.0",
+  "summary": "A lightweight framework for building AI Agents using Google Gemini API.",
+  "license": null,
+  "license_expression": null,
+  "home_page": "https://github.com/mahdi123-tech",
+  "maintainer": null,
+  "author": "Louati Mahdi",
+  "pub_date": 1768725299,
+  "project_urls": {
+    "homepage": "https://github.com/mahdi123-tech",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
+}

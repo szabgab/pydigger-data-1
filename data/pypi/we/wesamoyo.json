@@ -1,0 +1,19 @@
+{
+  "name": "wesamoyo",
+  "version": "1.0.2",
+  "summary": "Wesamoyo AI SDK for transformer architectures",
+  "license": null,
+  "license_expression": null,
+  "home_page": "https://github.com/houndtid/wesamoyo",
+  "maintainer": null,
+  "author": "Houndtid Labs",
+  "pub_date": 1768725648,
+  "project_urls": {
+    "homepage": "https://github.com/houndtid/wesamoyo",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

@@ -1,0 +1,19 @@
+{
+  "name": "pychord",
+  "version": "1.2.3",
+  "summary": "A library to handle musical chords in python.",
+  "license": null,
+  "license_expression": "MIT",
+  "home_page": null,
+  "maintainer": null,
+  "author": null,
+  "pub_date": 1768725276,
+  "project_urls": {
+    "homepage": "https://github.com/yuma-m/pychord",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

@@ -1,13 +1,13 @@
 {
   "name": "simplepyble",
-  "version": "0.11.0.dev15",
+  "version": "0.11.0.dev16",
   "summary": "The ultimate fully-fledged cross-platform BLE library, designed for simplicity and ease of use.",
   "license": null,
   "license_expression": null,
   "home_page": "https://github.com/simpleble/simpleble",
   "maintainer": null,
   "author": "Kevin Dewald",
-  "pub_date": 1768723372,
+  "pub_date": 1768724898,
   "project_urls": {
     "homepage": "https://github.com/simpleble/simpleble",
     "repository": null,

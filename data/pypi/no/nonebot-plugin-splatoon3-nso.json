@@ -1,13 +1,13 @@
 {
   "name": "nonebot-plugin-splatoon3-nso",
-  "version": "1.9.0",
+  "version": "1.9.1",
   "summary": "一个基于nonebot2框架的splatoon3游戏nso数据查询插件",
   "license": null,
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": "cypas",
-  "pub_date": 1768674279,
+  "pub_date": 1768725532,
   "project_urls": {
     "homepage": null,
     "repository": null,
