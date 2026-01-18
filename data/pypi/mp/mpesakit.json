@@ -1,12 +1,19 @@
 {
   "name": "mpesakit",
-  "version": "2.0.4",
+  "version": "2.0.5",
   "summary": "A Python SDK for integrating with M-Pesa APIs",
   "license": "APACHE-2.0",
+  "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": "John Kagunda <johnmkagunda@gmail.com>",
   "author": null,
-  "author_email": "John Kagunda <johnmkagunda@gmail.com>",
-  "pub_date": 1763243336
+  "pub_date": 1768722188,
+  "project_urls": {
+    "homepage": "https://github.com/Byte-Barn/mpesakit",
+    "repository": "https://github.com/Byte-Barn/mpesakit",
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

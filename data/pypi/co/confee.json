@@ -1,13 +1,13 @@
 {
   "name": "confee",
-  "version": "0.3.4",
+  "version": "0.3.5",
   "summary": "Configuration Enhanced & Easy ☕️ - A Hydra-like configuration parser helper package",
   "license": "MIT",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768720656,
+  "pub_date": 1768722077,
   "project_urls": {
     "homepage": "https://github.com/bestend/confee",
     "repository": "https://github.com/bestend/confee.git",

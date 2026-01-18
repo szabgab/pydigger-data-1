@@ -1,19 +1,19 @@
 {
   "name": "nepal-geo-data",
-  "version": "0.1.0",
+  "version": "0.1.2",
   "summary": "A Python package providing geographical data (GeoJSON) for Nepal's districts and provinces.",
   "license": "MIT",
   "license_expression": null,
-  "home_page": "https://github.com/yourusername/nepal-geo-data",
+  "home_page": "https://github.com/bedbyaspokhrel/nepal-geo-data",
   "maintainer": null,
   "author": "Your Name",
-  "pub_date": 1768720707,
+  "pub_date": 1768721886,
   "project_urls": {
-    "homepage": "https://github.com/yourusername/nepal-geo-data",
+    "homepage": "https://github.com/bedbyaspokhrel/nepal-geo-data",
     "repository": null,
     "github": null
   },
-  "has_github_actions": false,
+  "has_github_actions": true,
   "has_gitlab_pipeline": null,
   "has_dependabot": false
 }

@@ -1,12 +1,19 @@
 {
   "name": "ipulse-shared-data-eng-ftredge",
-  "version": "12.8.9",
+  "version": "12.8.10",
   "summary": "Shared Data Engineering functions for the Pulse platform project. Using AI for financial advisory and investment management.",
   "license": null,
+  "license_expression": null,
   "home_page": "https://github.com/TheFutureEdge/ipulse_shared_data_eng",
   "maintainer": null,
-  "maintainer_email": null,
   "author": "Russlan Ramdowar",
-  "author_email": null,
-  "pub_date": 1767009423
+  "pub_date": 1768721711,
+  "project_urls": {
+    "homepage": "https://github.com/TheFutureEdge/ipulse_shared_data_eng",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

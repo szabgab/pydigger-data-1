@@ -1,13 +1,13 @@
 {
   "name": "slack-notifier-mcp",
-  "version": "0.2.1",
+  "version": "0.3.0",
   "summary": "MCP server for Slack notifications with bidirectional communication",
   "license": "MIT",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": "Oded Falik",
-  "pub_date": 1768699330,
+  "pub_date": 1768721147,
   "project_urls": {
     "homepage": "https://github.com/strand-ai/slack-notifier-mcp",
     "repository": "https://github.com/strand-ai/slack-notifier-mcp",

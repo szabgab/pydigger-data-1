@@ -1,13 +1,13 @@
 {
   "name": "niemafs",
-  "version": "0.0.7",
+  "version": "0.0.8",
   "summary": "Niema's Python library for reading data from various file system standards",
   "license": null,
   "license_expression": null,
   "home_page": "https://github.com/niemasd/NiemaFS",
   "maintainer": null,
   "author": "Niema Moshiri",
-  "pub_date": 1768697926,
+  "pub_date": 1768721499,
   "project_urls": {
     "homepage": "https://github.com/niemasd/NiemaFS",
     "repository": null,

@@ -1,19 +1,19 @@
 {
   "name": "error-align-fix",
-  "version": "0.1.1",
+  "version": "0.1.4",
   "summary": "Text-to-text alignment algorithm for speech recognition error analysis.",
   "license": "MIT",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": "Lasse Borgholt <lb@corti.ai>",
-  "pub_date": 1768364402,
+  "pub_date": 1768721686,
   "project_urls": {
     "homepage": "https://github.com/corticph/error-align",
     "repository": null,
     "github": null
   },
-  "has_github_actions": true
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

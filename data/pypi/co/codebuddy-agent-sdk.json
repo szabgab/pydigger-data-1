@@ -1,13 +1,13 @@
 {
   "name": "codebuddy-agent-sdk",
-  "version": "0.1.30",
+  "version": "0.2.0",
   "summary": "CodeBuddy Code SDK for Python",
   "license": null,
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768651002,
+  "pub_date": 1768721799,
   "project_urls": {
     "homepage": null,
     "repository": null,

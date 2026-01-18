@@ -1,0 +1,19 @@
+{
+  "name": "inputless-ingestion",
+  "version": "1.0.2",
+  "summary": "Document processing and knowledge extraction for Inputless Analytics SDK",
+  "license": null,
+  "license_expression": null,
+  "home_page": null,
+  "maintainer": null,
+  "author": "Inputless Team",
+  "pub_date": 1768722511,
+  "project_urls": {
+    "homepage": null,
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
+}
