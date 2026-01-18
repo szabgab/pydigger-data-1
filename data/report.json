@@ -260,12 +260,6 @@
       "pub_date": 1768720664
     },
     {
-      "name": "devrev-Python-SDK",
-      "version": "2.1.0",
-      "summary": "A modern, type-safe Python SDK for the DevRev API",
-      "pub_date": 1768720611
-    },
-    {
       "name": "wtg-cli",
       "version": "0.2.0",
       "summary": "What The Git CLI – snarky Git history sleuth packaged for Python",
@@ -300,84 +294,90 @@
       "version": "0.0.1",
       "summary": "Add search to Textual SelectionList.",
       "pub_date": 1768720299
+    },
+    {
+      "name": "skillhub-mcp",
+      "version": "1.0.1",
+      "summary": "MCP server that exposes Claude-style skills to any MCP client.",
+      "pub_date": 1768720253
     }
   ],
   "license": {
     "licenses": {
-      "GPLv3+": 64,
-      "Mulan PSL v2": 1,
-      "GPL version 2": 93,
-      "GPL 3.0": 6,
-      "BSD-3-Clause": 861,
-      "GPL3": 32,
-      "Apache 2": 37,
-      "BSD 2-CLAUSE": 2,
-      "Apache License 2.0": 813,
-      "AFL-3.0": 3,
-      "LGPLv3": 69,
-      "MPL-2.0": 178,
-      "LGPL-3.0-or-later": 95,
-      "AGPL": 35,
-      "Elastic License 2.0": 8,
-      "BSD": 238,
-      "GPLv2+": 31,
-      "LGPL-3": 170,
-      "Apache 2.0 license": 1,
-      "GPL-2.0": 17,
-      "BSD-3": 38,
-      "Apache 2.0 License": 20,
-      "GPL-2.0-only": 42,
-      "GPL-3": 184,
-      "Apache v2.0": 8,
-      "Artistic-2.0": 2,
-      "BSD (3-clause)": 10,
-      "EUPL-1.2-or-later": 2,
-      "AGPL-3.0-only": 107,
-      "GNU GPL v3.0": 4,
-      "AGPLv3": 28,
-      "Apache-2": 16,
-      "LGPL-2.1-or-later": 22,
-      "gpl": 10,
-      "FreeBSD": 3,
-      "MIT": 18806,
-      "ELv2": 14,
-      "Apache 2.0": 725,
-      "GPL-2+": 2,
-      "ASL": 3,
-      "BSD License": 65,
-      "Apache-2.0": 4413,
-      "BSD-2-Clause": 98,
-      "MIT License": 698,
-      "Proprietary": 383,
-      "GPL-2.0-or-later": 145,
-      "BSD-3-Clause-Clear": 13,
-      "BSD 3-Clause": 67,
-      "GPL License": 22,
-      "EUPL 1.1+": 2,
-      "LGPL 3.0": 3,
-      "GPL": 129,
-      "AGPL-3": 1288,
-      "AGPL-3.0-or-later": 167,
-      "Apache": 107,
+      "Apache-2.0 license": 23,
       "LGPL-3.0-only": 31,
+      "BSD License": 65,
+      "GNU GPL v3.0": 4,
+      "GPL-2.0-only": 42,
+      "LGPLv3": 69,
+      "BSD-3-Clause-Clear": 13,
+      "Apache-2": 16,
+      "EUPL-1.2": 43,
+      "LGPL-2.1-or-later": 22,
+      "LGPL-3.0-or-later": 95,
+      "Apache License 2.0": 813,
+      "AGPLv3": 28,
+      "FreeBSD": 3,
+      "AGPL 3.0": 16,
+      "Apache-2.0": 4413,
+      "GPL-3.0-only": 168,
+      "BSD": 238,
+      "AGPL-3": 1288,
+      "Mulan PSL v2": 1,
+      "GPL-3.0-or-later": 649,
+      "MIT License": 698,
+      "BSD-3-Clause": 861,
+      "EUPL-1.2-or-later": 2,
+      "Apache 2.0": 725,
       "Elastic-2.0": 41,
+      "AGPL": 35,
+      "LGPL-3": 170,
+      "Artistic-2.0": 2,
+      "gpl": 10,
+      "GPL-2+": 2,
+      "GPL-3": 184,
+      "Proprietary": 383,
+      "MIT OR Apache-2.0": 113,
+      "BSD 2-CLAUSE": 2,
+      "BSD-3": 38,
+      "Elastic License 2.0": 8,
+      "Apache": 107,
+      "AFL-3.0": 3,
+      "MPL-2.0": 178,
+      "ISC": 56,
+      "MPL": 5,
+      "BSD-3-clause": 4,
+      "MIT": 18806,
+      "LGPL 3.0": 3,
+      "GPL-2.0": 17,
+      "GPL License": 22,
+      "Apache 2": 37,
       "GPLv3": 260,
       "GPL-3.0": 255,
-      "EUPL-1.2": 43,
-      "Apache-2.0 license": 23,
-      "GPL-3.0-or-later": 649,
-      "AGPL-3.0": 162,
+      "AGPL-3.0-or-later": 167,
+      "BSD 3-Clause": 67,
+      "BSD (3-clause)": 10,
+      "GPL 3.0": 6,
+      "ELv2": 14,
+      "GPL": 129,
       "Apache License": 20,
-      "ISC": 56,
-      "BSD-3-clause": 4,
+      "BSD-2-Clause": 98,
+      "GPL3": 32,
       "BSD-Clause-2": 2,
-      "MIT OR Apache-2.0": 113,
-      "AGPL 3.0": 16,
-      "CC BY-NC-SA 4.0": 16,
-      "MPL": 5,
       "MIT license": 81,
       "GNU": 15,
-      "GPL-3.0-only": 168
+      "Apache v2.0": 8,
+      "AGPL-3.0": 162,
+      "EUPL 1.1+": 2,
+      "GPL-2.0-or-later": 145,
+      "Apache 2.0 License": 20,
+      "ASL": 3,
+      "Apache 2.0 license": 1,
+      "AGPL-3.0-only": 107,
+      "CC BY-NC-SA 4.0": 16,
+      "GPL version 2": 93,
+      "GPLv2+": 31,
+      "GPLv3+": 64
     },
     "no_license_count": 32700,
     "no_license": [
@@ -1291,9 +1291,9 @@
   },
   "vcs": {
     "hosts": {
-      "gitlab": 349,
       "other": 113,
-      "github": 22564
+      "github": 22564,
+      "gitlab": 349
     },
     "no_vcs_count": 47816,
     "no_vcs": [
@@ -2048,12 +2048,6 @@
         "pub_date": 1768720664
       },
       {
-        "name": "devrev-Python-SDK",
-        "version": "2.1.0",
-        "summary": "A modern, type-safe Python SDK for the DevRev API",
-        "pub_date": 1768720611
-      },
-      {
         "name": "tritonparse",
         "version": "0.3.3.dev20260118071531",
         "summary": "TritonParse: A Compiler Tracer, Visualizer, and mini-Reproducer Generator for Triton Kernels",
@@ -2202,6 +2196,12 @@
         "version": "1.2.2",
         "summary": "PostgreSQL Wire Protocol Server for InterSystems IRIS - Connect BI tools, Python frameworks, and PostgreSQL clients to IRIS databases",
         "pub_date": 1768718329
+      },
+      {
+        "name": "py-mercury-switch-api",
+        "version": "0.3.0",
+        "summary": "A library for interacting with Mercury switches.",
+        "pub_date": 1768718328
       }
     ],
     "gitlab_count": 349,
@@ -2582,12 +2582,6 @@
         "pub_date": 1768720691
       },
       {
-        "name": "devrev-Python-SDK",
-        "version": "2.1.0",
-        "summary": "A modern, type-safe Python SDK for the DevRev API",
-        "pub_date": 1768720611
-      },
-      {
         "name": "attribution-lib",
         "version": "0.4.0",
         "summary": "A library for constructing citable prompts and attributing contributions of context sources in RAG systems",
@@ -2736,6 +2730,12 @@
         "version": "2.6.0",
         "summary": "A retro game engine for Python",
         "pub_date": 1768715503
+      },
+      {
+        "name": "devrev-Python-SDK",
+        "version": "2.0.0",
+        "summary": "A modern, type-safe Python SDK for the DevRev API",
+        "pub_date": 1768715244
       },
       {
         "name": "secure-cartography",
@@ -2999,12 +2999,6 @@
         "pub_date": 1768718104
       },
       {
-        "name": "KekikStream",
-        "version": "2.3.7",
-        "summary": "terminal üzerinden medya içeriği aramanızı ve VLC/MPV gibi popüler medya oynatıcılar aracılığıyla doğrudan izlemenizi sağlayan modüler ve genişletilebilir bir bıdı bıdı",
-        "pub_date": 1768717996
-      },
-      {
         "name": "holoviz-mcp",
         "version": "0.11.0",
         "summary": "A Model Context Protocol (MCP) server for the HoloViz ecosystem",
@@ -3087,6 +3081,12 @@
         "version": "0.16.4",
         "summary": "A Python library for getting historical and forecasted usage/cost from utilities that use opower.com such as PG&E",
         "pub_date": 1768715074
+      },
+      {
+        "name": "KekikStream",
+        "version": "2.3.5",
+        "summary": "terminal üzerinden medya içeriği aramanızı ve VLC/MPV gibi popüler medya oynatıcılar aracılığıyla doğrudan izlemenizi sağlayan modüler ve genişletilebilir bir bıdı bıdı",
+        "pub_date": 1768714930
       },
       {
         "name": "larsql",
@@ -3248,12 +3248,6 @@
         "pub_date": 1768720691
       },
       {
-        "name": "devrev-Python-SDK",
-        "version": "2.1.0",
-        "summary": "A modern, type-safe Python SDK for the DevRev API",
-        "pub_date": 1768720611
-      },
-      {
         "name": "models-dev",
         "version": "1.0.18",
         "summary": "Typed Python interface to models.dev API data",
@@ -3398,12 +3392,6 @@
         "pub_date": 1768718104
       },
       {
-        "name": "KekikStream",
-        "version": "2.3.7",
-        "summary": "terminal üzerinden medya içeriği aramanızı ve VLC/MPV gibi popüler medya oynatıcılar aracılığıyla doğrudan izlemenizi sağlayan modüler ve genişletilebilir bir bıdı bıdı",
-        "pub_date": 1768717996
-      },
-      {
         "name": "juffi",
         "version": "0.4.1",
         "summary": "A feature rich TUI JSON log file viewer",
@@ -3414,6 +3402,18 @@
         "version": "0.1.38",
         "summary": "Fuse - Workflow automation. A powerful local-first automation platform with visual builder, AI integration, and extensive node library.",
         "pub_date": 1768717780
+      },
+      {
+        "name": "m3wal",
+        "version": "1.1.4",
+        "summary": "Material 3 wallpaper color scheme generator",
+        "pub_date": 1768717627
+      },
+      {
+        "name": "atlas-agent",
+        "version": "1.0.2",
+        "summary": "CLI to operate Atlas via gRPC, with LLM-powered planning, tooling, and verification.",
+        "pub_date": 1768717469
       }
     ],
     "has_dependabot_count": 266,
