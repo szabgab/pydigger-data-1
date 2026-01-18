@@ -1,13 +1,13 @@
 {
   "name": "mlops-project-generator",
-  "version": "1.0.2",
+  "version": "1.0.6",
   "summary": "A CLI tool that generates production-ready MLOps project templates for Scikit-learn, PyTorch, and TensorFlow",
   "license": "MIT",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768630857,
+  "pub_date": 1768749408,
   "project_urls": {
     "homepage": "https://github.com/NotHarshhaa/MLOps-Project-Generator",
     "repository": "https://github.com/NotHarshhaa/MLOps-Project-Generator.git",

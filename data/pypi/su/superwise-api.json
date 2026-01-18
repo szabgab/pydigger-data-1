@@ -1,13 +1,13 @@
 {
   "name": "superwise-api",
-  "version": "4.13.0",
+  "version": "4.13.2",
   "summary": "Superwise SDK for Python",
   "license": "MIT",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": "Superwise",
-  "pub_date": 1768746795,
+  "pub_date": 1768749015,
   "project_urls": {
     "homepage": null,
     "repository": null,

@@ -1,13 +1,13 @@
 {
   "name": "mangleframes",
-  "version": "0.2.6",
+  "version": "0.2.7",
   "summary": "PySpark DataFrame viewer with modern web UI",
   "license": "MIT",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768674655,
+  "pub_date": 1768750284,
   "project_urls": {
     "homepage": null,
     "repository": null,

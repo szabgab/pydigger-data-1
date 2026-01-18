@@ -1,13 +1,13 @@
 {
   "name": "Topsis-Siddharth-102303592",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "summary": "A command-line implementation of TOPSIS (MCDM) in Python",
   "license": "MIT",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768652000,
+  "pub_date": 1768748626,
   "project_urls": {
     "homepage": null,
     "repository": null,

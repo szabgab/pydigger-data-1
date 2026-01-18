@@ -1,0 +1,19 @@
+{
+  "name": "sl-gme",
+  "version": "0.1.0",
+  "summary": "Semantic-Load-Guided Model Evolution",
+  "license": "Apache 2.0",
+  "license_expression": null,
+  "home_page": null,
+  "maintainer": null,
+  "author": null,
+  "pub_date": 1768749057,
+  "project_urls": {
+    "homepage": "https://github.com/roberto-jimenez/sl-gme",
+    "repository": "https://github.com/roberto-jimenez/sl-gme.git",
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

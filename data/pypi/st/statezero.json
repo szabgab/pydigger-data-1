@@ -1,17 +1,19 @@
 {
   "name": "statezero",
-  "version": "0.1.0b47",
+  "version": "0.1.0b48",
   "summary": "Connect your Python backend to a modern JavaScript SPA frontend with 90% less complexity.",
   "license": null,
+  "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": "Robert <robert.herring@statezero.dev>",
-  "pub_date": 1767883398,
+  "pub_date": 1768748504,
   "project_urls": {
     "homepage": null,
     "repository": null,
     "github": null
-  }
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
 }

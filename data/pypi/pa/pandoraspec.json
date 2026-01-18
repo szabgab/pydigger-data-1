@@ -1,13 +1,13 @@
 {
   "name": "pandoraspec",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "summary": "DORA Compliance Auditor for OpenAPI Specs",
   "license": "MIT",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768746700,
+  "pub_date": 1768750608,
   "project_urls": {
     "homepage": null,
     "repository": null,

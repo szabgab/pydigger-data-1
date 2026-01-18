@@ -1,13 +1,13 @@
 {
   "name": "KekikStream",
-  "version": "2.3.5",
+  "version": "2.3.8",
   "summary": "terminal üzerinden medya içeriği aramanızı ve VLC/MPV gibi popüler medya oynatıcılar aracılığıyla doğrudan izlemenizi sağlayan modüler ve genişletilebilir bir bıdı bıdı",
   "license": "GPLv3+",
   "license_expression": null,
   "home_page": "https://github.com/keyiflerolsun/KekikStream",
   "maintainer": null,
   "author": "keyiflerolsun",
-  "pub_date": 1768714930,
+  "pub_date": 1768749415,
   "project_urls": {
     "homepage": "https://github.com/keyiflerolsun/KekikStream",
     "repository": null,

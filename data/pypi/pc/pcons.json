@@ -1,13 +1,13 @@
 {
   "name": "pcons",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "summary": "A Python-based build system that generates Ninja files",
   "license": "MIT",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768706870,
+  "pub_date": 1768749789,
   "project_urls": {
     "homepage": "https://github.com/garyo/pcons",
     "repository": "https://github.com/garyo/pcons",

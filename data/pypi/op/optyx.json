@@ -1,12 +1,19 @@
 {
   "name": "optyx",
-  "version": "1.2.0",
+  "version": "1.2.2",
   "summary": "Intuitive symbolic interface for constrained optimization problems",
   "license": null,
+  "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": "Dagmawi B. Tadesse",
-  "author_email": "Dagmawi B. Tadesse <daggbt@gmail.com>",
-  "pub_date": 1767279341
+  "pub_date": 1768750288,
+  "project_urls": {
+    "homepage": "https://daggbt.github.io/optyx/",
+    "repository": "https://github.com/daggbt/optyx",
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

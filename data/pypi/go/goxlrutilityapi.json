@@ -1,0 +1,19 @@
+{
+  "name": "goxlrutilityapi",
+  "version": "1.2.5",
+  "summary": "GoXLR Utility API",
+  "license": "MIT",
+  "license_expression": null,
+  "home_page": "https://github.com/timmo001/goxlr-utility-api-py",
+  "maintainer": null,
+  "author": "Aidan Timson (Timmo)",
+  "pub_date": 1768749544,
+  "project_urls": {
+    "homepage": "https://github.com/timmo001/goxlr-utility-api-py",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

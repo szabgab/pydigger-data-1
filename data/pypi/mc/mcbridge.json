@@ -1,13 +1,13 @@
 {
   "name": "mcbridge",
-  "version": "0.1.3",
+  "version": "0.1.4",
   "summary": "Lightweight Minecraft Wi-Fi bridge appliance with AP and DNS management",
   "license": "MIT",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": "mcbridge maintainers",
-  "pub_date": 1768733649,
+  "pub_date": 1768750139,
   "project_urls": {
     "homepage": null,
     "repository": null,

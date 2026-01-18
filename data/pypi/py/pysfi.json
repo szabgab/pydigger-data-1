@@ -1,13 +1,13 @@
 {
   "name": "pysfi",
-  "version": "0.1.5",
+  "version": "0.1.6",
   "summary": "Single File commands for Interactive python.",
   "license": null,
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768728878,
+  "pub_date": 1768749225,
   "project_urls": {
     "homepage": null,
     "repository": null,

@@ -1,0 +1,19 @@
+{
+  "name": "s3cd",
+  "version": "0.0.1",
+  "summary": "S3 Content Delivery tool",
+  "license": "MIT",
+  "license_expression": null,
+  "home_page": null,
+  "maintainer": null,
+  "author": null,
+  "pub_date": 1768750507,
+  "project_urls": {
+    "homepage": null,
+    "repository": "https://gitlab.com/rocshers/python/s3cd",
+    "github": null
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": false,
+  "has_dependabot": null
+}

@@ -1,13 +1,13 @@
 {
   "name": "oscura",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "summary": "Unified hardware reverse engineering framework. Extract all information from any system through signals and data. Unknown protocol discovery, state machine extraction, CRC recovery, security analysis. 16+ protocols, IEEE-compliant measurements.",
   "license": null,
   "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768743086,
+  "pub_date": 1768748991,
   "project_urls": {
     "homepage": "https://github.com/oscura-re/oscura",
     "repository": "https://github.com/oscura-re/oscura",

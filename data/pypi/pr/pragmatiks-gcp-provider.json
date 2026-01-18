@@ -1,13 +1,13 @@
 {
   "name": "pragmatiks-gcp-provider",
-  "version": "0.8.0",
+  "version": "0.9.0",
   "summary": "GCP provider for Pragmatiks",
   "license": null,
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": "Pragmatiks",
-  "pub_date": 1768585302,
+  "pub_date": 1768748749,
   "project_urls": {
     "homepage": null,
     "repository": null,

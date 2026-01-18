@@ -1,15 +1,15 @@
 {
   "name": "devops-aws-costlens",
-  "version": "1.0.0",
+  "version": "1.0.2",
   "summary": "AWS Cost Intelligence Tool - Terminal-based cost and resource dashboard.",
   "license": "MIT",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": "Ernesto Calzadilla Martínez",
-  "pub_date": 1768746356,
+  "pub_date": 1768749147,
   "project_urls": {
-    "homepage": "https://github.com/your-org/aws-costlens",
+    "homepage": "https://github.com/Calza36/aws-costlens",
     "repository": null,
     "github": null
   },

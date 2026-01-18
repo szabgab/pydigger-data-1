@@ -1,0 +1,19 @@
+{
+  "name": "gh-game-of-life",
+  "version": "0.1.0",
+  "summary": "Transform your GitHub contribution graph into Conway's Game of Life.",
+  "license": null,
+  "license_expression": "MIT",
+  "home_page": null,
+  "maintainer": null,
+  "author": null,
+  "pub_date": 1768749417,
+  "project_urls": {
+    "homepage": null,
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
+}

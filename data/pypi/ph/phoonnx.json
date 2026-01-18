@@ -1,20 +1,19 @@
 {
   "name": "phoonnx",
-  "version": "1.3.2a4",
+  "version": "1.3.2a5",
   "summary": null,
   "license": null,
   "license_expression": null,
   "home_page": "https://github.com/TigreGotico/phoonnx",
   "maintainer": null,
-  "maintainer_email": null,
   "author": "JarbasAi",
-  "author_email": "jarbasai@mailfence.com",
-  "pub_date": 1768392710,
+  "pub_date": 1768750234,
   "project_urls": {
     "homepage": "https://github.com/TigreGotico/phoonnx",
     "repository": null,
     "github": null
   },
   "has_github_actions": true,
-  "has_gitlab_pipeline": null
+  "has_gitlab_pipeline": null,
+  "has_dependabot": true
 }

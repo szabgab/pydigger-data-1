@@ -1,13 +1,13 @@
 {
   "name": "dbn-cache",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "summary": "Download and cache historical market data from Databento",
   "license": null,
   "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
   "author": "Aziz Uysal",
-  "pub_date": 1768603681,
+  "pub_date": 1768749698,
   "project_urls": {
     "homepage": "https://github.com/azizuysal/dbn-cache",
     "repository": "https://github.com/azizuysal/dbn-cache",

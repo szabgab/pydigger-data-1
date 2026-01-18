@@ -1,0 +1,19 @@
+{
+  "name": "packserver",
+  "version": "1.0.0",
+  "summary": "A simple Minecraft Resource Pack server",
+  "license": null,
+  "license_expression": "GPL-3.0-or-later",
+  "home_page": null,
+  "maintainer": "Jone",
+  "author": "Jone",
+  "pub_date": 1768748617,
+  "project_urls": {
+    "homepage": null,
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
+}

@@ -1,18 +1,19 @@
 {
   "name": "aider-ce",
-  "version": "0.95.11",
+  "version": "0.96.0",
   "summary": "⚠️ DEPRECATED: This package has been renamed to 'cecli-dev'.",
   "license": null,
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": null,
-  "pub_date": 1767947472,
+  "pub_date": 1768750113,
   "project_urls": {
     "homepage": "https://github.com/dwash96/cecli",
     "repository": null,
     "github": null
-  }
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

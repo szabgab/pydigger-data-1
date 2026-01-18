@@ -1,13 +1,13 @@
 {
   "name": "py-docker-admin",
-  "version": "0.2.5",
+  "version": "0.2.6",
   "summary": "A Python package for automating Docker and Portainer installation",
   "license": "GNU General Public License v3.0",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768745519,
+  "pub_date": 1768748611,
   "project_urls": {
     "homepage": null,
     "repository": "https://gitlab.com/grenzfall/py-docker-admin",

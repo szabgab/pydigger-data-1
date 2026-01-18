@@ -1,0 +1,19 @@
+{
+  "name": "streamlit-reasoning-visualizer",
+  "version": "0.1.0",
+  "summary": "A Streamlit component to visualize LLM reasoning processes with collapsible thought sections and rich markdown/LaTeX rendering",
+  "license": "Apache-2.0",
+  "license_expression": null,
+  "home_page": "https://github.com/ketanmahandule/streamlit-reasoning-visualizer",
+  "maintainer": null,
+  "author": "Ketan Mahandule",
+  "pub_date": 1768748675,
+  "project_urls": {
+    "homepage": "https://github.com/ketanmahandule/streamlit-reasoning-visualizer",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

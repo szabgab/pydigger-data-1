@@ -1,0 +1,19 @@
+{
+  "name": "byteit",
+  "version": "0.1.0",
+  "summary": "AI-powered document intelligence platform - Turn your data into structured data with a single line of code.",
+  "license": "Apache-2.0",
+  "license_expression": null,
+  "home_page": null,
+  "maintainer": null,
+  "author": null,
+  "pub_date": 1768750196,
+  "project_urls": {
+    "homepage": "https://byteit.ai",
+    "repository": "https://github.com/byteit-ai/byteit-api",
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

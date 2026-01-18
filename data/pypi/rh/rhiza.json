@@ -1,18 +1,19 @@
 {
   "name": "rhiza",
-  "version": "0.8.8",
+  "version": "0.9.0",
   "summary": "Reusable configuration templates for modern Python projects",
   "license": "MIT",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": "Thomas Schmelzer",
-  "author_email": null,
-  "pub_date": 1768154693,
+  "pub_date": 1768750352,
   "project_urls": {
     "homepage": "https://github.com/jebel-quant/rhiza-cli",
     "repository": "https://github.com/jebel-quant/rhiza-cli",
     "github": null
-  }
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

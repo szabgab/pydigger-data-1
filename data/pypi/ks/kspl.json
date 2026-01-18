@@ -1,0 +1,19 @@
+{
+  "name": "kspl",
+  "version": "1.9.0",
+  "summary": "KConfig GUI for Software Product Lines with multiple variants.",
+  "license": "MIT",
+  "license_expression": null,
+  "home_page": null,
+  "maintainer": null,
+  "author": "Cuinixam",
+  "pub_date": 1768750196,
+  "project_urls": {
+    "homepage": null,
+    "repository": "https://github.com/cuinixam/kspl",
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

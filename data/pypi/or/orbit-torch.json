@@ -1,18 +1,19 @@
 {
   "name": "orbit-torch",
-  "version": "0.1.0a1",
+  "version": "0.1.0a6",
   "summary": "A PyTorch training engine with plugin system and advanced model components",
   "license": null,
   "license_expression": null,
   "home_page": "https://github.com/A03HCY/Orbit",
   "maintainer": null,
-  "maintainer_email": null,
   "author": "Aiden Hopkins",
-  "author_email": "acdphc@qq.com",
-  "pub_date": 1768121800,
+  "pub_date": 1768749125,
   "project_urls": {
     "homepage": "https://github.com/A03HCY/Orbit",
     "repository": null,
     "github": null
-  }
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

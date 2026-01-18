@@ -1,20 +1,19 @@
 {
   "name": "pgconnect",
-  "version": "0.6.9",
+  "version": "0.7.0",
   "summary": "A PostgreSQL connection and ORM library",
   "license": null,
   "license_expression": null,
   "home_page": "https://github.com/AdnanBinPulok/PgConnect",
   "maintainer": null,
-  "maintainer_email": null,
   "author": "AdnanBinPulok",
-  "author_email": "Adnan Bin Pulok <adnanbinpulok@gmail.com>",
-  "pub_date": 1768418106,
+  "pub_date": 1768749192,
   "project_urls": {
     "homepage": "https://github.com/adnanbinpulok",
     "repository": null,
     "github": null
   },
   "has_github_actions": null,
-  "has_gitlab_pipeline": null
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
 }

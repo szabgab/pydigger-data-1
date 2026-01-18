@@ -1,13 +1,13 @@
 {
   "name": "pytbox",
-  "version": "0.5.8",
+  "version": "0.5.9",
   "summary": "A collection of Python integrations and utilities (Feishu, Dida365, VictoriaMetrics, ...)",
   "license": null,
   "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768634526,
+  "pub_date": 1768750530,
   "project_urls": {
     "homepage": null,
     "repository": null,

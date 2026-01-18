@@ -1,20 +1,19 @@
 {
   "name": "certapi",
-  "version": "1.0.0",
+  "version": "1.0.2",
   "summary": "Python Package for managing keys, request SSL certificates from ACME.",
   "license": null,
   "license_expression": null,
   "home_page": "https://github.com/mesudip/certapi",
   "maintainer": null,
-  "maintainer_email": null,
   "author": "Sudip Bhattarai",
-  "author_email": "sudipbhattarai100@gmail.com",
-  "pub_date": 1768480667,
+  "pub_date": 1768749600,
   "project_urls": {
     "homepage": "https://github.com/mesudip/certapi",
     "repository": null,
     "github": null
   },
   "has_github_actions": true,
-  "has_gitlab_pipeline": null
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }
