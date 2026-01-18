@@ -1,12 +1,19 @@
 {
   "name": "q2gui",
-  "version": "0.1.201",
+  "version": "0.1.203",
   "summary": "Python GUI toolkit",
   "license": "Apache 2.0",
+  "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": "Andrei Puchko",
-  "author_email": "andrei.puchko@gmx.de",
-  "pub_date": 1767522717
+  "pub_date": 1768775974,
+  "project_urls": {
+    "homepage": null,
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
 }

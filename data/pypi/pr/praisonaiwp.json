@@ -1,12 +1,19 @@
 {
   "name": "praisonaiwp",
-  "version": "1.9.1",
+  "version": "1.9.2",
   "summary": "AI-powered WordPress content management with PraisonAI integration and production-ready features",
   "license": "MIT",
+  "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": "Praison <your.email@example.com>",
-  "pub_date": 1766960144
+  "pub_date": 1768776149,
+  "project_urls": {
+    "homepage": "https://github.com/MervinPraison/praisonaiwp",
+    "repository": "https://github.com/MervinPraison/praisonaiwp",
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

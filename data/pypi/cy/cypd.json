@@ -1,0 +1,19 @@
+{
+  "name": "cypd",
+  "version": "0.1.0",
+  "summary": "A Cython wrapper for libpd (Pure Data) with built-in audio support",
+  "license": null,
+  "license_expression": "GPL-3.0-or-later",
+  "home_page": null,
+  "maintainer": null,
+  "author": null,
+  "pub_date": 1768776427,
+  "project_urls": {
+    "homepage": "https://github.com/shakfu/cypd",
+    "repository": "https://github.com/shakfu/cypd",
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

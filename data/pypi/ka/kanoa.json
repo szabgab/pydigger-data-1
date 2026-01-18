@@ -1,19 +1,19 @@
 {
   "name": "kanoa",
-  "version": "0.4.3",
+  "version": "0.5.0",
   "summary": "AI-powered interpretation of data science outputs with multi-backend support",
   "license": null,
   "license_expression": null,
   "home_page": "https://github.com/lhzn-io/kanoa",
   "maintainer": null,
-  "maintainer_email": null,
   "author": "Daniel Fry",
-  "author_email": "dfry@lhzn.io",
-  "pub_date": 1768235829,
+  "pub_date": 1768775141,
   "project_urls": {
     "homepage": "https://github.com/lhzn-io/kanoa",
     "repository": null,
     "github": null
   },
-  "has_github_actions": true
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

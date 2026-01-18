@@ -1,13 +1,13 @@
 {
   "name": "hfortix-fortios",
-  "version": "0.5.111",
+  "version": "0.5.112",
   "summary": "FortiOS SDK - Part of HFortix",
   "license": "Proprietary",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768772470,
+  "pub_date": 1768774916,
   "project_urls": {
     "homepage": "https://github.com/hermanwjacobsen/hfortix",
     "repository": "https://github.com/hermanwjacobsen/hfortix",

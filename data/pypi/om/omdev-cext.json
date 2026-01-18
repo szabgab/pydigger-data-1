@@ -1,19 +1,19 @@
 {
   "name": "omdev-cext",
-  "version": "0.0.0.dev505",
+  "version": "0.0.0.dev506",
   "summary": "omdev",
   "license": null,
   "license_expression": "BSD-3-Clause",
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": "wrmsr",
-  "author_email": null,
-  "pub_date": 1768281369,
+  "pub_date": 1768775962,
   "project_urls": {
     "homepage": null,
     "repository": null,
     "github": null
   },
-  "has_github_actions": null
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
 }

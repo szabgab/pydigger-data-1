@@ -1,16 +1,16 @@
 {
   "name": "chronos-lab",
-  "version": "0.1.2",
+  "version": "0.1.4",
   "summary": "Time series research laboratory",
   "license": "MIT",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768686575,
+  "pub_date": 1768775747,
   "project_urls": {
-    "homepage": "https://github.com/vitaliknet/chronos-lab",
-    "repository": null,
+    "homepage": "https://chronos-lab.vitalik.net/",
+    "repository": "https://github.com/vitaliknet/chronos-lab",
     "github": null
   },
   "has_github_actions": true,

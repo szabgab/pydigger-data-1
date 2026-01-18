@@ -1,0 +1,19 @@
+{
+  "name": "leashline",
+  "version": "0.1.1",
+  "summary": "local-first dog escape detection.",
+  "license": null,
+  "license_expression": "MIT",
+  "home_page": null,
+  "maintainer": null,
+  "author": null,
+  "pub_date": 1768775052,
+  "project_urls": {
+    "homepage": "https://github.com/zgazak/leashline",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

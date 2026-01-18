@@ -1,0 +1,19 @@
+{
+  "name": "xm2live",
+  "version": "3.0.0",
+  "summary": "Convert FastTracker 2 XM and Amiga ProTracker MOD files to Ableton Live projects",
+  "license": null,
+  "license_expression": "MIT",
+  "home_page": null,
+  "maintainer": null,
+  "author": "Sam Kieffer",
+  "pub_date": 1768776462,
+  "project_urls": {
+    "homepage": "https://github.com/samkieffer/xm2live",
+    "repository": "https://github.com/samkieffer/xm2live",
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

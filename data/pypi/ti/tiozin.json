@@ -1,0 +1,19 @@
+{
+  "name": "tiozin",
+  "version": "1.1.0",
+  "summary": "Tiozin, your friendly ETL framework",
+  "license": null,
+  "license_expression": "MPL-2.0",
+  "home_page": null,
+  "maintainer": null,
+  "author": null,
+  "pub_date": 1768776505,
+  "project_urls": {
+    "homepage": "https://github.com/fdmorison/tiozin",
+    "repository": "https://github.com/fdmorison/tiozin",
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

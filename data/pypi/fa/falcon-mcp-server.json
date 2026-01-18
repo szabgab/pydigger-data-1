@@ -1,13 +1,13 @@
 {
   "name": "falcon-mcp-server",
-  "version": "0.0.1",
+  "version": "0.1.0rc1",
   "summary": "MCP server component for Falcon apps.",
   "license": null,
   "license_expression": "Apache-2.0",
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768649878,
+  "pub_date": 1768776211,
   "project_urls": {
     "homepage": null,
     "repository": null,

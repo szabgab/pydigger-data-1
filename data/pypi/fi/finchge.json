@@ -1,13 +1,13 @@
 {
   "name": "finchge",
-  "version": "0.1.0a2",
+  "version": "1.0.1a1",
   "summary": "FinchGE is a grammatical evolution library.",
-  "license": "MIT License",
-  "license_expression": null,
+  "license": null,
+  "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768588147,
+  "pub_date": 1768774589,
   "project_urls": {
     "homepage": "https://github.com/finchge/finchge",
     "repository": "https://github.com/finchge/finchge",

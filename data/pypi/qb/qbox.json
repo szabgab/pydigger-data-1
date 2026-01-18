@@ -1,0 +1,19 @@
+{
+  "name": "qbox",
+  "version": "0.1.1",
+  "summary": "A lazily awaited container for async operations - Schrödinger's box for futures",
+  "license": null,
+  "license_expression": "MIT",
+  "home_page": null,
+  "maintainer": null,
+  "author": "Greg Twohig",
+  "pub_date": 1768774790,
+  "project_urls": {
+    "homepage": "https://github.com/gtwohig/qbox",
+    "repository": "https://github.com/gtwohig/qbox",
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": true
+}

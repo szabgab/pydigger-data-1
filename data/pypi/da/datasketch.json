@@ -1,7 +1,19 @@
 {
   "name": "datasketch",
-  "version": "1.7.0",
+  "version": "1.9.0",
   "summary": "Probabilistic data structures for processing and searching very large datasets",
   "license": "MIT",
-  "pub_date": 1762321670
+  "license_expression": null,
+  "home_page": null,
+  "maintainer": null,
+  "author": null,
+  "pub_date": 1768776404,
+  "project_urls": {
+    "homepage": "https://ekzhu.github.io/datasketch",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
 }

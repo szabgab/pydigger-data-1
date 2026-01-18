@@ -1,12 +1,19 @@
 {
   "name": "pytincture",
-  "version": "0.9.25",
+  "version": "0.9.26",
   "summary": "UI Builder",
   "license": "MIT",
+  "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": "Your Name <schapman1974@gmail.com>",
-  "pub_date": 1764952948
+  "pub_date": 1768775341,
+  "project_urls": {
+    "homepage": "https://github.com/pytincture/pytincture",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": true
 }

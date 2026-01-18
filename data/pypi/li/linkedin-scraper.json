@@ -1,12 +1,19 @@
 {
   "name": "linkedin-scraper",
-  "version": "3.0.0",
+  "version": "3.0.2",
   "summary": "Async LinkedIn scraper for profiles, companies, and jobs",
   "license": "Apache 2.0",
+  "license_expression": null,
   "home_page": "https://github.com/joeyism/linkedin_scraper",
   "maintainer": null,
-  "maintainer_email": null,
   "author": "Joey Sham",
-  "author_email": "Joey Sham <sham.joey@gmail.com>",
-  "pub_date": 1767578581
+  "pub_date": 1768775704,
+  "project_urls": {
+    "homepage": "https://github.com/joeyism/linkedin_scraper",
+    "repository": "https://github.com/joeyism/linkedin_scraper",
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

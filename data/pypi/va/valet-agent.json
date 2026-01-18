@@ -1,13 +1,13 @@
 {
   "name": "valet-agent",
-  "version": "2026.1.19",
+  "version": "2026.1.20",
   "summary": "DeviceValet Linux Agent - Fleet management daemon for Linux desktops, servers, and IoT devices",
   "license": "MIT",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768773009,
+  "pub_date": 1768775863,
   "project_urls": {
     "homepage": "https://github.com/supported-systems/devicevalet",
     "repository": "https://github.com/supported-systems/devicevalet",

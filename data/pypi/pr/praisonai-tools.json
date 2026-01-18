@@ -1,12 +1,19 @@
 {
   "name": "praisonai-tools",
-  "version": "0.2.3",
+  "version": "0.2.6",
   "summary": "Extended tools for PraisonAI Agents",
   "license": "MIT",
+  "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": "Mervin Praison",
-  "author_email": null,
-  "pub_date": 1767025563
+  "pub_date": 1768775387,
+  "project_urls": {
+    "homepage": "https://docs.praison.ai",
+    "repository": "https://github.com/MervinPraison/PraisonAI-Tools",
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

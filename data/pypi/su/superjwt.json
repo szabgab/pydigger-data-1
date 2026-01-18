@@ -1,19 +1,19 @@
 {
   "name": "superjwt",
-  "version": "0.6.0",
+  "version": "0.7.0",
   "summary": "A super simple JWT library for Python",
   "license": null,
   "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": "ixunio <ixunio.dev@gmail.com>",
-  "pub_date": 1768360348,
+  "pub_date": 1768775180,
   "project_urls": {
     "homepage": "https://github.com/ixunio/superjwt",
     "repository": "https://github.com/ixunio/superjwt.git",
     "github": null
   },
-  "has_github_actions": false
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

@@ -1,13 +1,13 @@
 {
   "name": "hfortix-core",
-  "version": "0.5.111",
+  "version": "0.5.113",
   "summary": "Core foundation for HFortix - Fortinet SDK",
   "license": "Proprietary",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768772456,
+  "pub_date": 1768776554,
   "project_urls": {
     "homepage": "https://github.com/hermanwjacobsen/hfortix",
     "repository": "https://github.com/hermanwjacobsen/hfortix",

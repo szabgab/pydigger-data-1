@@ -1,13 +1,13 @@
 {
   "name": "imap-mailbox",
-  "version": "0.3.0.dev2",
+  "version": "0.3.0",
   "summary": "mailbox over IMAP",
   "license": null,
   "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
   "author": "Pedro Rodrigues",
-  "pub_date": 1768727234,
+  "pub_date": 1768776558,
   "project_urls": {
     "homepage": "https://medecau.github.io/imap_mailbox/",
     "repository": "https://github.com/medecau/imap_mailbox",

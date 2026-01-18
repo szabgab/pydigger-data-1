@@ -1,0 +1,19 @@
+{
+  "name": "topsis-yash-102303796",
+  "version": "1.0.1",
+  "summary": "A Python package for TOPSIS (Technique for Order Preference by Similarity to Ideal Solution)",
+  "license": null,
+  "license_expression": null,
+  "home_page": null,
+  "maintainer": null,
+  "author": "Yash",
+  "pub_date": 1768776303,
+  "project_urls": {
+    "homepage": null,
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
+}
