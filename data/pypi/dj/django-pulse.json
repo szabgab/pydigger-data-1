@@ -1,0 +1,19 @@
+{
+  "name": "django-pulse",
+  "version": "1.0.0",
+  "summary": "Backend sync engine for pulse-rn",
+  "license": null,
+  "license_expression": null,
+  "home_page": "https://github.com/JesusM15/django-pulse",
+  "maintainer": null,
+  "author": "Jesus M.",
+  "pub_date": 1768772603,
+  "project_urls": {
+    "homepage": "https://github.com/JesusM15/django-pulse",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

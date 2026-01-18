@@ -1,12 +1,19 @@
 {
   "name": "async-kernel",
-  "version": "0.11.0",
+  "version": "0.11.2",
   "summary": "A concurrent python kernel for Jupyter supporting AnyIO, AsyncIO and Trio.",
   "license": null,
+  "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": "Alan Fleming <async-python@proton.me>",
-  "pub_date": 1767499853
+  "pub_date": 1768772681,
+  "project_urls": {
+    "homepage": "https://fleming79.github.io/async-kernel",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
 }

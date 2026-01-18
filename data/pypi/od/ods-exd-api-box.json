@@ -1,13 +1,13 @@
 {
   "name": "ods-exd-api-box",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "summary": "Helper package to build ASAM ODS EXD API grpc plugins.",
   "license": "MIT",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768765792,
+  "pub_date": 1768773208,
   "project_urls": {
     "homepage": "https://github.com/totonga/ods-exd-api-box",
     "repository": "https://github.com/totonga/ods-exd-api-box",

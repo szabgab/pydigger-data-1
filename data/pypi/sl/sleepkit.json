@@ -1,13 +1,13 @@
 {
   "name": "sleepkit",
-  "version": "0.10.0",
+  "version": "0.11.1",
   "summary": "AI driven sleep monitoring kit for ultra low-power wearables.",
   "license": "BSD-3-Clause",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768608442,
+  "pub_date": 1768773766,
   "project_urls": {
     "homepage": null,
     "repository": null,

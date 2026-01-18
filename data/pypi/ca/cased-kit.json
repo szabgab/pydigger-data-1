@@ -1,17 +1,19 @@
 {
   "name": "cased-kit",
-  "version": "3.5.0",
+  "version": "3.5.1",
   "summary": "A modular toolkit for LLM-powered codebase understanding.",
   "license": "MIT",
+  "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": "Cased <ted@cased.com>",
-  "pub_date": 1767818007,
+  "pub_date": 1768773638,
   "project_urls": {
     "homepage": "https://github.com/cased/kit",
     "repository": null,
     "github": null
-  }
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

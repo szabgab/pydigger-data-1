@@ -1,13 +1,13 @@
 {
   "name": "peritype",
-  "version": "0.5.0",
+  "version": "0.5.1",
   "summary": "Peritype helps you explore Python types at runtime with ease.",
   "license": null,
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768771708,
+  "pub_date": 1768773423,
   "project_urls": {
     "homepage": null,
     "repository": null,

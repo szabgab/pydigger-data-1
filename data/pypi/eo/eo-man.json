@@ -1,13 +1,13 @@
 {
   "name": "eo-man",
-  "version": "0.1.51",
+  "version": "0.1.52",
   "summary": "Tool to managed EnOcean Devices and to generate Home Assistant Configuration.",
   "license": "MIT",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": "Philipp Grimm",
-  "pub_date": 1768770209,
+  "pub_date": 1768773637,
   "project_urls": {
     "homepage": "https://github.com/grimmpp/enocean-device-manager",
     "repository": "https://github.com/grimmpp/enocean-device-manager.git",

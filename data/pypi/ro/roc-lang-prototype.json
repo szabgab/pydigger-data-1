@@ -1,0 +1,19 @@
+{
+  "name": "roc-lang-prototype",
+  "version": "0.2.0",
+  "summary": "Prototype interpreter and design docs for the Roc language.",
+  "license": null,
+  "license_expression": "MIT",
+  "home_page": null,
+  "maintainer": null,
+  "author": "lexluger",
+  "pub_date": 1768772494,
+  "project_urls": {
+    "homepage": "https://github.com/JROChub/roc-lang-prototype",
+    "repository": "https://github.com/JROChub/roc-lang-prototype",
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

@@ -1,0 +1,19 @@
+{
+  "name": "raquet-io",
+  "version": "0.3.0",
+  "summary": "RaQuet - Raster data in Parquet format with QUADBIN spatial indexing",
+  "license": "BSD-3-Clause",
+  "license_expression": null,
+  "home_page": null,
+  "maintainer": null,
+  "author": null,
+  "pub_date": 1768772319,
+  "project_urls": {
+    "homepage": "https://raquet.io",
+    "repository": "https://github.com/CartoDB/raquet",
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

@@ -1,0 +1,19 @@
+{
+  "name": "olscheck",
+  "version": "0.1.8",
+  "summary": "A library to check OLS assumptions.",
+  "license": null,
+  "license_expression": null,
+  "home_page": "https://github.com/janrth/olscheck",
+  "maintainer": null,
+  "author": "Jan Rathfelder",
+  "pub_date": 1768772899,
+  "project_urls": {
+    "homepage": "https://github.com/janrth/olscheck",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

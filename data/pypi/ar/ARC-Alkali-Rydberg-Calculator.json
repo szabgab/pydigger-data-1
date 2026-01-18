@@ -1,0 +1,19 @@
+{
+  "name": "ARC-Alkali-Rydberg-Calculator",
+  "version": "3.10.0",
+  "summary": "Alkali Rydberg Calculator",
+  "license": "BSD3",
+  "license_expression": null,
+  "home_page": null,
+  "maintainer": null,
+  "author": "Elizabeth J. Robertson, Jonathan D. Pritchard, Robert M. Potvliege, Matthew P. A. Jones, Charles S. Adams, Kevin J. Weatherill, and contributors",
+  "pub_date": 1768772360,
+  "project_urls": {
+    "homepage": "https://atomcalc.org/",
+    "repository": "https://github.com/nikolasibalic/ARC-Alkali-Rydberg-Calculator",
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

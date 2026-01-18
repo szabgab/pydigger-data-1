@@ -1,13 +1,13 @@
 {
   "name": "memvai",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "summary": "The official Python library for the memv API",
   "license": "Apache-2.0",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768766656,
+  "pub_date": 1768773211,
   "project_urls": {
     "homepage": "https://github.com/mem-v/memv-python",
     "repository": "https://github.com/mem-v/memv-python",

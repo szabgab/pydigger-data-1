@@ -1,13 +1,13 @@
 {
   "name": "nelux",
-  "version": "0.8.3",
+  "version": "0.8.4",
   "summary": "Lightspeed video decoding directly into tensors!",
   "license": "AGPL-3.0",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768597380,
+  "pub_date": 1768773561,
   "project_urls": {
     "homepage": "https://github.com/NevermindNilas/CeLux",
     "repository": "https://github.com/NevermindNilas/CeLux",

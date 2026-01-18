@@ -1,13 +1,13 @@
 {
   "name": "juno-kanban",
-  "version": "1.21.1",
+  "version": "1.23.0",
   "summary": "A shell-based kanban task manager with NDJSON storage and high-performance search",
   "license": null,
   "license_expression": null,
   "home_page": "https://github.com/askbudi/feedback-shell",
   "maintainer": null,
   "author": "Juno AI",
-  "pub_date": 1768706776,
+  "pub_date": 1768772250,
   "project_urls": {
     "homepage": "https://github.com/askbudi/feedback-shell",
     "repository": null,

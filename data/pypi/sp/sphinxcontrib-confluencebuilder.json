@@ -1,12 +1,19 @@
 {
   "name": "sphinxcontrib-confluencebuilder",
-  "version": "2.17.1",
+  "version": "3.0.0",
   "summary": "Sphinx extension to build Atlassian Confluence Storage Markup",
   "license": null,
+  "license_expression": "BSD-2-Clause",
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": "James Knight <git@jdknight.me>",
   "author": null,
-  "author_email": "Anthony Shaw <anthonyshaw@apache.org>, James Knight <git@jdknight.me>",
-  "pub_date": 1766163119
+  "pub_date": 1768772723,
+  "project_urls": {
+    "homepage": null,
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
 }

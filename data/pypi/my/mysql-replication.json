@@ -1,12 +1,19 @@
 {
   "name": "mysql-replication",
-  "version": "1.0.12",
+  "version": "1.0.13",
   "summary": "Pure Python Implementation of MySQL replication protocol build on top of PyMYSQL.",
   "license": "Apache 2",
+  "license_expression": null,
   "home_page": "https://github.com/julien-duponchelle/python-mysql-replication",
   "maintainer": null,
-  "maintainer_email": null,
   "author": "Julien Duponchelle",
-  "author_email": "julien@duponchelle.info",
-  "pub_date": 1763307317
+  "pub_date": 1768773481,
+  "project_urls": {
+    "homepage": "https://github.com/julien-duponchelle/python-mysql-replication",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

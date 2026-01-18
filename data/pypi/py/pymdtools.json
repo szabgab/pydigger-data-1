@@ -1,0 +1,19 @@
+{
+  "name": "pymdtools",
+  "version": "1.0.21",
+  "summary": "Markdown Tools developed for Guichet Entreprises",
+  "license": "License :: OSI Approved :: MIT License",
+  "license_expression": null,
+  "home_page": "https://github.com/IIXIXII/pymdtools",
+  "maintainer": null,
+  "author": "Florent Tournois",
+  "pub_date": 1768772276,
+  "project_urls": {
+    "homepage": "https://github.com/IIXIXII/pymdtools",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

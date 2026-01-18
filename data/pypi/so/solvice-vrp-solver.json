@@ -1,0 +1,19 @@
+{
+  "name": "solvice-vrp-solver",
+  "version": "0.1.0a5",
+  "summary": "The official Python library for the solvice-vrp-solver API",
+  "license": "Apache-2.0",
+  "license_expression": null,
+  "home_page": null,
+  "maintainer": null,
+  "author": null,
+  "pub_date": 1768773382,
+  "project_urls": {
+    "homepage": "https://github.com/solvice/vrp-solver-sdk-python",
+    "repository": "https://github.com/solvice/vrp-solver-sdk-python",
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

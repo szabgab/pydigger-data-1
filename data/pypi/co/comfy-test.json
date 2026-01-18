@@ -1,13 +1,13 @@
 {
   "name": "comfy-test",
-  "version": "0.0.29",
+  "version": "0.0.30",
   "summary": "Installation testing infrastructure for ComfyUI custom nodes",
   "license": "MIT",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": "Andrea Pozzetti",
-  "pub_date": 1768771945,
+  "pub_date": 1768772788,
   "project_urls": {
     "homepage": "https://github.com/PozzettiAndrea/comfy-test",
     "repository": "https://github.com/PozzettiAndrea/comfy-test",

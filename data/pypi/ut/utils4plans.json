@@ -1,13 +1,13 @@
 {
   "name": "utils4plans",
-  "version": "0.1.11b0",
+  "version": "0.1.12",
   "summary": "Helpers for manipulating floorplan geometries",
   "license": null,
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768772025,
+  "pub_date": 1768773040,
   "project_urls": {
     "homepage": null,
     "repository": null,

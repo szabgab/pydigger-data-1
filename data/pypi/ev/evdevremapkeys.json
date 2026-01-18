@@ -1,0 +1,19 @@
+{
+  "name": "evdevremapkeys",
+  "version": "1.0.2",
+  "summary": "A daemon to remap key events on linux input devices",
+  "license": null,
+  "license_expression": "MIT",
+  "home_page": null,
+  "maintainer": null,
+  "author": null,
+  "pub_date": 1768773201,
+  "project_urls": {
+    "homepage": "https://github.com/philipl/evdevremapkeys",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}
