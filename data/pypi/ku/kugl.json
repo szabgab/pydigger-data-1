@@ -1,0 +1,19 @@
+{
+  "name": "kugl",
+  "version": "0.6.0",
+  "summary": "Explore Kubernetes resources using SQLite",
+  "license": "MIT",
+  "license_expression": null,
+  "home_page": null,
+  "maintainer": null,
+  "author": null,
+  "pub_date": 1768774208,
+  "project_urls": {
+    "homepage": "https://github.com/jonross/kugl",
+    "repository": "https://github.com/jonross/kugl",
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

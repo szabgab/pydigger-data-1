@@ -1,0 +1,19 @@
+{
+  "name": "py-tlsh",
+  "version": "4.12.1",
+  "summary": "TLSH (C++ Python extension)",
+  "license": "Apache or BSD",
+  "license_expression": null,
+  "home_page": "https://github.com/trendmicro/tlsh",
+  "maintainer": null,
+  "author": "Jonathan Oliver / Chun Cheng / Yanggui Chen",
+  "pub_date": 1768774208,
+  "project_urls": {
+    "homepage": "https://github.com/trendmicro/tlsh",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

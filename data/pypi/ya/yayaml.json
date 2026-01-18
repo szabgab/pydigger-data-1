@@ -1,7 +1,19 @@
 {
   "name": "yayaml",
-  "version": "0.2.4",
+  "version": "0.3.0",
   "summary": "yayaml makes yaml nicer. yay!",
-  "license": null,
-  "pub_date": 1762512681
+  "license": "BSD-2-Clause",
+  "license_expression": null,
+  "home_page": null,
+  "maintainer": null,
+  "author": null,
+  "pub_date": 1768774174,
+  "project_urls": {
+    "homepage": "https://gitlab.com/blsqr/yayaml",
+    "repository": "https://gitlab.com/blsqr/yayaml",
+    "github": null
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": true,
+  "has_dependabot": null
 }

@@ -1,12 +1,19 @@
 {
   "name": "pymammotion",
-  "version": "0.5.69",
+  "version": "0.5.70",
   "summary": null,
   "license": null,
+  "license_expression": "GPL-3.0",
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": "jLynx",
-  "author_email": "Michael Arthur <michael@jumblesoft.co.nz>",
-  "pub_date": 1767049375
+  "pub_date": 1768774261,
+  "project_urls": {
+    "homepage": null,
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
 }

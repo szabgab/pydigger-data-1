@@ -1,20 +1,19 @@
 {
   "name": "brynq-sdk-bob",
-  "version": "2.6.2.dev9",
+  "version": "2.9.3.dev0",
   "summary": "Bob wrapper from BrynQ",
   "license": "BrynQ License",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": "BrynQ",
-  "author_email": "support@brynq.com",
-  "pub_date": 1768390606,
+  "pub_date": 1768774141,
   "project_urls": {
     "homepage": null,
     "repository": null,
     "github": null
   },
   "has_github_actions": null,
-  "has_gitlab_pipeline": null
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
 }

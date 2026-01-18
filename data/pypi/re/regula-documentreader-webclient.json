@@ -1,13 +1,13 @@
 {
   "name": "regula-documentreader-webclient",
-  "version": "9.2.668rc0",
+  "version": "9.2.669.dev0",
   "summary": "Regula's Document Reader python client",
   "license": null,
   "license_expression": null,
   "home_page": "https://regulaforensics.com",
   "maintainer": null,
   "author": "Regula Forensics, Inc.",
-  "pub_date": 1768609593,
+  "pub_date": 1768774258,
   "project_urls": {
     "homepage": "https://regulaforensics.com",
     "repository": null,
