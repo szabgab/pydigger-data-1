@@ -1,13 +1,13 @@
 {
   "name": "jewei-mcp-nacos",
-  "version": "0.1.6",
+  "version": "0.1.8",
   "summary": "MCP Server for Nacos configuration management",
   "license": null,
   "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
   "author": "Jeweis",
-  "pub_date": 1768746516,
+  "pub_date": 1768747891,
   "project_urls": {
     "homepage": "https://github.com/jeweis/jewei-mcp-nacos",
     "repository": "https://github.com/jeweis/jewei-mcp-nacos",

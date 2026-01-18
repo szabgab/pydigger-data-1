@@ -1,12 +1,19 @@
 {
   "name": "language-pipes",
-  "version": "0.16.0",
+  "version": "0.17.0",
   "summary": "Easily distribute language models across multiple systems",
   "license": null,
+  "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": "Erin Clemmer <erin.c.clemmer@gmail.com>",
-  "pub_date": 1767481412
+  "pub_date": 1768747220,
+  "project_urls": {
+    "homepage": "https://github.com/erinclemmer/language-pipes",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

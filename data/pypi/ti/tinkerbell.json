@@ -1,0 +1,19 @@
+{
+  "name": "tinkerbell",
+  "version": "0.1.0",
+  "summary": "Tinkerbell is a lightweight, educational deep learning framework built entirely from scratch",
+  "license": null,
+  "license_expression": null,
+  "home_page": null,
+  "maintainer": null,
+  "author": null,
+  "pub_date": 1768747323,
+  "project_urls": {
+    "homepage": null,
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
+}

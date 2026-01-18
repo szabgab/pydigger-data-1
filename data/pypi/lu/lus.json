@@ -1,12 +1,19 @@
 {
   "name": "lus",
-  "version": "0.2.1",
+  "version": "0.3.0",
   "summary": "A simple task-runner using KDL for configuration",
   "license": null,
+  "license_expression": null,
   "home_page": "https://github.com/jhasse/lus",
   "maintainer": null,
-  "maintainer_email": null,
   "author": "Jan Niklas Hasse",
-  "author_email": "jhasse@bixense.com",
-  "pub_date": 1767354182
+  "pub_date": 1768747248,
+  "project_urls": {
+    "homepage": "https://github.com/jhasse/lus",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

@@ -1,12 +1,19 @@
 {
   "name": "hcom",
-  "version": "0.6.10",
-  "summary": "Launch multiple Claude Code instances (terminal, headless, or subagents) that communicate together in real time via hooks.",
+  "version": "0.6.11",
+  "summary": "Realtime messaging and context sharing for AI coding agents (Claude Code, Gemini CLI, Codex)",
   "license": null,
+  "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": "aannoo",
-  "author_email": null,
-  "pub_date": 1766233846
+  "pub_date": 1768747887,
+  "project_urls": {
+    "homepage": "https://github.com/aannoo/hcom",
+    "repository": "https://github.com/aannoo/hcom",
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

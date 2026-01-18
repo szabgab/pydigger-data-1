@@ -1,20 +1,19 @@
 {
   "name": "django-smart-ratelimit",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "summary": "A flexible and efficient rate limiting library for Django applications",
   "license": null,
   "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": "Yasser Shkeir <shkeiryasser@gmail.com>",
-  "pub_date": 1768466832,
+  "pub_date": 1768747584,
   "project_urls": {
     "homepage": "https://github.com/YasserShkeir/django-smart-ratelimit",
     "repository": "https://github.com/YasserShkeir/django-smart-ratelimit",
     "github": null
   },
   "has_github_actions": true,
-  "has_gitlab_pipeline": null
+  "has_gitlab_pipeline": null,
+  "has_dependabot": true
 }

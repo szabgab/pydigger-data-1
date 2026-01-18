@@ -1,12 +1,19 @@
 {
   "name": "tenro",
-  "version": "0.1.5",
+  "version": "0.2.0",
   "summary": "A modern multi-agent AI testing framework",
   "license": null,
+  "license_expression": "Apache-2.0",
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": "Tenro <support@tenro.ai>",
   "author": null,
-  "author_email": "Tenro <support@tenro.ai>",
-  "pub_date": 1767181860
+  "pub_date": 1768747183,
+  "project_urls": {
+    "homepage": "https://github.com/tenro-ai/tenro-python",
+    "repository": "https://github.com/tenro-ai/tenro-python",
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": true
 }

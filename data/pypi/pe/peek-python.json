@@ -1,13 +1,13 @@
 {
   "name": "peek-python",
-  "version": "26.0.2",
+  "version": "26.0.3",
   "summary": "peek - like print, but easy",
   "license": null,
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768649551,
+  "pub_date": 1768747482,
   "project_urls": {
     "homepage": "https://github.com/salabim/peek",
     "repository": "https://github.com/salabim/peek",

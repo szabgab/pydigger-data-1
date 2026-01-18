@@ -1,13 +1,13 @@
 {
   "name": "fbgemm-gpu-hstu-nightly",
-  "version": "2026.1.17",
+  "version": "2026.1.18",
   "summary": null,
   "license": "BSD-3",
   "license_expression": null,
   "home_page": "https://github.com/pytorch/fbgemm",
   "maintainer": null,
   "author": "FBGEMM Team",
-  "pub_date": 1768661051,
+  "pub_date": 1768747472,
   "project_urls": {
     "homepage": "https://github.com/pytorch/fbgemm",
     "repository": null,

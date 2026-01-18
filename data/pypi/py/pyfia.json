@@ -1,12 +1,19 @@
 {
   "name": "pyfia",
-  "version": "1.1.0b7",
-  "summary": "High-performance Python library for Forest Inventory Analysis (FIA) data analysis",
+  "version": "1.2.0",
+  "summary": "High-performance Python library for Forest Inventory and Analysis (FIA) data analysis",
   "license": "MIT",
+  "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": "Chris Mihiar <28452317+mihiarc@users.noreply.github.com>",
-  "pub_date": 1766922645
+  "pub_date": 1768747481,
+  "project_urls": {
+    "homepage": "https://fiatools.org/tools/pyfia/",
+    "repository": "https://github.com/mihiarc/pyfia",
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

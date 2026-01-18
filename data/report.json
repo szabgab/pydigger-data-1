@@ -1,5 +1,5 @@
 {
-  "total": 75340,
+  "total": 75346,
   "projects": [
     {
       "name": "robustlabs",
@@ -304,82 +304,82 @@
   ],
   "license": {
     "licenses": {
-      "AGPL 3.0": 16,
-      "Proprietary": 384,
-      "LGPL-3.0-only": 31,
-      "BSD-3-Clause-Clear": 13,
-      "AGPL": 35,
-      "Apache 2": 37,
-      "BSD-2-Clause": 99,
-      "BSD 3-Clause": 67,
-      "BSD-3": 38,
-      "GPL-2+": 2,
-      "MIT license": 82,
-      "GPLv3": 261,
-      "BSD 2-CLAUSE": 2,
-      "GPL License": 22,
-      "LGPL 3.0": 3,
-      "FreeBSD": 3,
-      "ISC": 56,
-      "GNU": 15,
-      "GPL-2.0-only": 42,
-      "GPL-3.0-or-later": 655,
-      "ASL": 3,
-      "Mulan PSL v2": 1,
-      "GPL-3.0": 256,
-      "Elastic License 2.0": 8,
-      "LGPL-3": 170,
-      "BSD (3-clause)": 10,
-      "MPL": 5,
-      "Apache v2.0": 8,
-      "Apache-2": 16,
-      "CC BY-NC-SA 4.0": 16,
-      "AGPL-3": 1290,
       "GPL-3": 184,
-      "GPL": 129,
-      "BSD-3-clause": 4,
-      "LGPLv3": 69,
-      "EUPL 1.1+": 2,
-      "BSD-3-Clause": 865,
-      "Apache 2.0": 730,
-      "Apache License 2.0": 813,
-      "GPL-2.0-or-later": 147,
-      "MIT License": 700,
-      "Apache 2.0 license": 1,
+      "Apache 2": 37,
+      "GPL3": 33,
+      "MIT license": 82,
+      "AGPLv3": 28,
       "AGPL-3.0-only": 107,
       "EUPL-1.2-or-later": 2,
-      "AFL-3.0": 3,
+      "BSD (3-clause)": 10,
+      "FreeBSD": 3,
       "LGPL-3.0-or-later": 95,
-      "Artistic-2.0": 2,
-      "GPLv2+": 31,
-      "MIT": 18925,
-      "gpl": 10,
-      "AGPLv3": 28,
-      "Elastic-2.0": 41,
-      "GPL-2.0": 17,
-      "MPL-2.0": 178,
-      "Apache-2.0": 4431,
+      "MIT License": 700,
+      "GPL-2.0-or-later": 147,
+      "GPL-2+": 2,
       "GPL version 2": 93,
-      "GPL-3.0-only": 168,
-      "BSD": 238,
-      "GNU GPL v3.0": 4,
-      "Apache-2.0 license": 23,
-      "Apache License": 20,
-      "ELv2": 14,
-      "Apache": 107,
       "AGPL-3.0-or-later": 167,
-      "EUPL-1.2": 43,
-      "AGPL-3.0": 162,
-      "Apache 2.0 License": 20,
+      "GPL": 129,
       "BSD-Clause-2": 2,
-      "GPLv3+": 65,
-      "BSD License": 66,
-      "GPL 3.0": 6,
-      "LGPL-2.1-or-later": 23,
+      "BSD-3-Clause": 865,
+      "Apache-2.0 license": 23,
+      "Apache-2": 16,
+      "GPL-3.0-only": 168,
       "MIT OR Apache-2.0": 113,
-      "GPL3": 33
+      "LGPL 3.0": 3,
+      "ASL": 3,
+      "AGPL-3.0": 162,
+      "Apache": 107,
+      "BSD License": 66,
+      "EUPL 1.1+": 2,
+      "Mulan PSL v2": 1,
+      "Elastic License 2.0": 8,
+      "GNU": 15,
+      "GPL-2.0": 17,
+      "AFL-3.0": 3,
+      "BSD 2-CLAUSE": 2,
+      "MIT": 18929,
+      "BSD 3-Clause": 67,
+      "AGPL": 35,
+      "ELv2": 14,
+      "Artistic-2.0": 2,
+      "GPL License": 22,
+      "AGPL-3": 1290,
+      "Apache 2.0 license": 1,
+      "ISC": 56,
+      "BSD": 238,
+      "GPL-3.0-or-later": 655,
+      "MPL": 5,
+      "BSD-3-Clause-Clear": 13,
+      "GPL-3.0": 256,
+      "GPLv3+": 65,
+      "Proprietary": 384,
+      "GNU GPL v3.0": 4,
+      "GPL-2.0-only": 42,
+      "BSD-2-Clause": 99,
+      "gpl": 10,
+      "AGPL 3.0": 16,
+      "GPLv3": 261,
+      "Apache-2.0": 4433,
+      "EUPL-1.2": 43,
+      "Apache License": 20,
+      "Apache v2.0": 8,
+      "MPL-2.0": 178,
+      "LGPL-3.0-only": 31,
+      "CC BY-NC-SA 4.0": 16,
+      "BSD-3": 38,
+      "GPLv2+": 31,
+      "LGPL-3": 170,
+      "BSD-3-clause": 4,
+      "Apache License 2.0": 813,
+      "GPL 3.0": 6,
+      "Apache 2.0": 730,
+      "Elastic-2.0": 41,
+      "LGPL-2.1-or-later": 24,
+      "Apache 2.0 License": 20,
+      "LGPLv3": 69
     },
-    "no_license_count": 32759,
+    "no_license_count": 32757,
     "no_license": [
       {
         "name": "robustlabs",
@@ -691,6 +691,12 @@
         "pub_date": 1768750082
       },
       {
+        "name": "acp-gh",
+        "version": "1.1.0",
+        "summary": "Automatic Commit Pusher (acp) - CLI tool to create GitHub PRs from staged changes in a single command",
+        "pub_date": 1768747459
+      },
+      {
         "name": "spforge",
         "version": "0.8.0",
         "summary": "A flexible framework for generating features, ratings, and building machine learning or other models for training and inference on sports data.",
@@ -907,12 +913,6 @@
         "pub_date": 1768658309
       },
       {
-        "name": "acp-gh",
-        "version": "1.0.0",
-        "summary": "Automatic Commit Pusher (acp) - CLI tool to create GitHub PRs from staged changes in a single command",
-        "pub_date": 1768654161
-      },
-      {
         "name": "mkdocs-carbon",
         "version": "2.1.0",
         "summary": "Carbon theme for MkDocs",
@@ -985,7 +985,7 @@
         "pub_date": 1768609731
       }
     ],
-    "long_license_count": 8109,
+    "long_license_count": 8110,
     "long_license": [
       {
         "name": "biblemateweb",
@@ -1126,6 +1126,24 @@
         "pub_date": 1768748179
       },
       {
+        "name": "meson",
+        "version": "1.10.1",
+        "summary": "A high performance build system",
+        "pub_date": 1768747502
+      },
+      {
+        "name": "convtools",
+        "version": "1.15.0",
+        "summary": "dynamic, declarative data transformations with automatic code generation",
+        "pub_date": 1768747410
+      },
+      {
+        "name": "signalflow-trading",
+        "version": "0.2.3",
+        "summary": "SignalFlow: modular framework for trading signal generation, validation and execution",
+        "pub_date": 1768747289
+      },
+      {
         "name": "gitlint-rai",
         "version": "0.1.6",
         "summary": "Gitlint plugin for RAI footer validation",
@@ -1148,12 +1166,6 @@
         "version": "0.0.25",
         "summary": "Contrastive RL",
         "pub_date": 1768744996
-      },
-      {
-        "name": "signalflow-trading",
-        "version": "0.2.2",
-        "summary": "SignalFlow: modular framework for trading signal generation, validation and execution",
-        "pub_date": 1768744839
       },
       {
         "name": "gitbrag",
@@ -1274,28 +1286,16 @@
         "version": "1.1.0",
         "summary": "A Python package implementing the direct MaxFlux method and flat-bottom elastic network model for reaction path/transition state optimization.",
         "pub_date": 1768734464
-      },
-      {
-        "name": "jarvis-ai-assistant",
-        "version": "1.2.0",
-        "summary": "Jarvis: An AI assistant that uses tools to interact with the system",
-        "pub_date": 1768734343
-      },
-      {
-        "name": "dublib",
-        "version": "0.24.3",
-        "summary": "Коллекция полезных модулей от DUB1401.",
-        "pub_date": 1768734016
       }
     ]
   },
   "vcs": {
     "hosts": {
-      "gitlab": 354,
+      "github": 22741,
       "other": 113,
-      "github": 22735
+      "gitlab": 354
     },
-    "no_vcs_count": 47856,
+    "no_vcs_count": 47855,
     "no_vcs": [
       {
         "name": "robustlabs",
@@ -1598,7 +1598,7 @@
         "pub_date": 1768750720
       }
     ],
-    "bad_vcs_count": 4282,
+    "bad_vcs_count": 4283,
     "bad_vcs": [
       {
         "name": "magpie-ai",
@@ -1719,6 +1719,18 @@
         "version": "0.1.3",
         "summary": "A Django app to conduct web-based polls.",
         "pub_date": 1768748077
+      },
+      {
+        "name": "py7zr",
+        "version": "1.1.2",
+        "summary": "Pure python 7-zip library",
+        "pub_date": 1768747869
+      },
+      {
+        "name": "meson",
+        "version": "1.10.1",
+        "summary": "A high performance build system",
+        "pub_date": 1768747502
       },
       {
         "name": "bongram",
@@ -1887,21 +1899,9 @@
         "version": "0.1.0",
         "summary": "Plutoniium AI SDK - Python API Client",
         "pub_date": 1768727785
-      },
-      {
-        "name": "lazysdk",
-        "version": "0.2.1",
-        "summary": "基于Python的懒人包",
-        "pub_date": 1768727489
-      },
-      {
-        "name": "toolm",
-        "version": "0.1.1",
-        "summary": "A lightweight framework for building AI Agents using Google Gemini API.",
-        "pub_date": 1768726264
       }
     ],
-    "github_count": 22735,
+    "github_count": 22741,
     "github_projects": [
       {
         "name": "checkpaste",
@@ -2507,7 +2507,7 @@
         "pub_date": 1768464194
       }
     ],
-    "no_github_actions_count": 2762,
+    "no_github_actions_count": 2764,
     "no_github_actions": [
       {
         "name": "checkpaste",
@@ -2810,7 +2810,7 @@
         "pub_date": 1768748256
       }
     ],
-    "has_github_actions_count": 4558,
+    "has_github_actions_count": 4563,
     "has_github_actions": [
       {
         "name": "lsp-types",
@@ -3113,7 +3113,7 @@
         "pub_date": 1768750294
       }
     ],
-    "no_dependabot_count": 2458,
+    "no_dependabot_count": 2466,
     "no_dependabot": [
       {
         "name": "checkpaste",
@@ -3416,7 +3416,7 @@
         "pub_date": 1768751349
       }
     ],
-    "has_dependabot_count": 293,
+    "has_dependabot_count": 295,
     "has_dependabot": [
       {
         "name": "diffpdf",
@@ -3495,6 +3495,30 @@
         "version": "1.1.29",
         "summary": "A high-performance survival analysis library written in Rust with Python bindings",
         "pub_date": 1768748489
+      },
+      {
+        "name": "hyper2kvm",
+        "version": "0.1.0",
+        "summary": "Production-Grade Hypervisor to KVM/QEMU Migration Toolkit",
+        "pub_date": 1768747956
+      },
+      {
+        "name": "django-smart-ratelimit",
+        "version": "1.0.3",
+        "summary": "A flexible and efficient rate limiting library for Django applications",
+        "pub_date": 1768747584
+      },
+      {
+        "name": "acp-gh",
+        "version": "1.1.0",
+        "summary": "Automatic Commit Pusher (acp) - CLI tool to create GitHub PRs from staged changes in a single command",
+        "pub_date": 1768747459
+      },
+      {
+        "name": "tenro",
+        "version": "0.2.0",
+        "summary": "A modern multi-agent AI testing framework",
+        "pub_date": 1768747183
       },
       {
         "name": "starlette-authlib",
@@ -3693,30 +3717,6 @@
         "version": "4.7.0",
         "summary": "A package to control Roborock vacuums.",
         "pub_date": 1768714792
-      },
-      {
-        "name": "bzfs",
-        "version": "1.17.0",
-        "summary": "bzfs is a reliable near real-time, parallel replication and backup command-line tool for ZFS. It replicates snapshots from many local or remote source ZFS datasets (and their descendants) to local or remote destination datasets, using zfs send/receive and ssh, and can operate at sub-second intervals across large fleets of hosts.",
-        "pub_date": 1768712563
-      },
-      {
-        "name": "black",
-        "version": "26.1.0",
-        "summary": "The uncompromising code formatter.",
-        "pub_date": 1768711809
-      },
-      {
-        "name": "bolt-expressions",
-        "version": "0.19.2",
-        "summary": "Provides pandas-like expressions capabilities to the bolt extension of mecha",
-        "pub_date": 1768711796
-      },
-      {
-        "name": "monarchmoneycommunity",
-        "version": "1.1.0",
-        "summary": "Monarch Money API for Python",
-        "pub_date": 1768711794
       }
     ],
     "has_gitlab_pipeline_count": 36,

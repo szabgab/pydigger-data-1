@@ -1,13 +1,13 @@
 {
   "name": "hyper2kvm",
-  "version": "0.0.3",
+  "version": "0.1.0",
   "summary": "Production-Grade Hypervisor to KVM/QEMU Migration Toolkit",
   "license": "LGPL-3.0-or-later",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768646017,
+  "pub_date": 1768747956,
   "project_urls": {
     "homepage": "https://github.com/ssahani/hyper2kvm",
     "repository": "https://github.com/ssahani/hyper2kvm",

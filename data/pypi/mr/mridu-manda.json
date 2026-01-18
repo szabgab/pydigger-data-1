@@ -1,17 +1,19 @@
 {
   "name": "mridu-manda",
-  "version": "0.6.0",
+  "version": "0.7.0",
   "summary": null,
   "license": null,
+  "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": "Shvetank Dattatreya",
-  "author_email": "hello.shvetank@gmail.com",
-  "pub_date": 1767633606,
+  "pub_date": 1768747953,
   "project_urls": {
     "homepage": null,
     "repository": null,
     "github": null
-  }
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
 }
