@@ -1,13 +1,13 @@
 {
   "name": "devlaunch",
-  "version": "0.0.4",
+  "version": "0.0.5",
   "summary": "DevLaunch - A streamlined CLI for devpod workspaces",
   "license": null,
   "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768751977,
+  "pub_date": 1768756190,
   "project_urls": {
     "homepage": null,
     "repository": null,

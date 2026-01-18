@@ -1,18 +1,19 @@
 {
   "name": "storey",
-  "version": "1.11.6",
+  "version": "1.11.7",
   "summary": "Async flows",
   "license": "Apache",
   "license_expression": null,
   "home_page": "https://github.com/mlrun/storey",
   "maintainer": null,
-  "maintainer_email": null,
   "author": "Iguazio",
-  "author_email": "yaronh@iguazio.com",
-  "pub_date": 1768211444,
+  "pub_date": 1768756743,
   "project_urls": {
     "homepage": "https://github.com/mlrun/storey",
     "repository": null,
     "github": null
-  }
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

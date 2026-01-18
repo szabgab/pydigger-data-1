@@ -1,18 +1,19 @@
 {
   "name": "browser-service",
-  "version": "1.0.14",
+  "version": "1.0.15",
   "summary": "Browser automation service with AI-powered element identification and locator generation",
   "license": "Apache 2.0",
   "license_expression": null,
   "home_page": "https://github.com/monkscode/browser-service",
   "maintainer": null,
-  "maintainer_email": "browser-service <1dhruvilvyas@gmail.com>, browser-service <patel.devasy.23@gmail.com>",
   "author": "monkscode",
-  "author_email": "browser-service <1dhruvilvyas@gmail.com>",
-  "pub_date": 1768142988,
+  "pub_date": 1768757806,
   "project_urls": {
     "homepage": "https://github.com/monkscode/browser-service",
     "repository": "https://github.com/monkscode/browser-service",
     "github": null
-  }
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

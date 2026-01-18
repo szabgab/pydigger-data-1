@@ -1,12 +1,19 @@
 {
   "name": "picteus-extension-sdk",
-  "version": "0.7.1",
+  "version": "0.8.0",
   "summary": "The Picteus extension Python SDK.",
   "license": null,
+  "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": "picteus-extension-sdk",
-  "author_email": null,
-  "pub_date": 1766131627
+  "pub_date": 1768757035,
+  "project_urls": {
+    "homepage": "https://github.com/picteus/Picteus",
+    "repository": "https://github.com/picteus/Picteus",
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

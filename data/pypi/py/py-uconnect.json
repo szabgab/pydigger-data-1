@@ -1,12 +1,19 @@
 {
   "name": "py-uconnect",
-  "version": "0.3.10",
+  "version": "0.3.11",
   "summary": "Python API Client for FCA/Stellantis cars",
   "license": "Apache license",
+  "license_expression": null,
   "home_page": "https://github.com/hass-uconnect/py-uconnect",
   "maintainer": null,
-  "maintainer_email": null,
   "author": "Olga Novgorodova",
-  "author_email": "olga@novg.net",
-  "pub_date": 1765200604
+  "pub_date": 1768756168,
+  "project_urls": {
+    "homepage": "https://github.com/hass-uconnect/py-uconnect",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

@@ -1,13 +1,13 @@
 {
   "name": "code2logic",
-  "version": "1.0.25",
+  "version": "1.0.26",
   "summary": "Convert source code to logical representation for LLM analysis",
   "license": "Apache-2.0",
   "license_expression": null,
   "home_page": null,
   "maintainer": "Softreck",
   "author": "Softreck",
-  "pub_date": 1768754669,
+  "pub_date": 1768757236,
   "project_urls": {
     "homepage": "https://github.com/wronai/code2logic",
     "repository": "https://github.com/wronai/code2logic.git",

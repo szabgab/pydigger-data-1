@@ -1,0 +1,19 @@
+{
+  "name": "shieldmind-client-sdk",
+  "version": "0.1.0",
+  "summary": "Легковесный Python SDK для валидации LLM запросов через Shieldmind API",
+  "license": "MIT",
+  "license_expression": null,
+  "home_page": "https://github.com/shieldmind/shieldmind-pro",
+  "maintainer": null,
+  "author": "Shieldmind",
+  "pub_date": 1768757201,
+  "project_urls": {
+    "homepage": "https://github.com/shieldmind/shieldmind-pro",
+    "repository": "https://github.com/shieldmind/shieldmind-pro",
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

@@ -1,0 +1,19 @@
+{
+  "name": "urlpath-filereader",
+  "version": "1.0.0",
+  "summary": null,
+  "license": null,
+  "license_expression": null,
+  "home_page": "https://github.com/MagIlyasDOMA/urlpath-filereader",
+  "maintainer": null,
+  "author": "Маг Ильяс DOMA (MagIlyasDOMA)",
+  "pub_date": 1768756902,
+  "project_urls": {
+    "homepage": "https://github.com/MagIlyasDOMA/urlpath-filereader",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

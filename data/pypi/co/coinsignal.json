@@ -1,13 +1,13 @@
 {
   "name": "coinsignal",
-  "version": "1.5.3",
+  "version": "1.5.4",
   "summary": "coin data analysis and return predicting framework",
   "license": null,
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": "Zehao Yang",
-  "pub_date": 1768670203,
+  "pub_date": 1768757646,
   "project_urls": {
     "homepage": null,
     "repository": null,

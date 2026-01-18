@@ -1,0 +1,19 @@
+{
+  "name": "bitwiseai",
+  "version": "0.1.1",
+  "summary": "BitwiseAI - 硬件调试和日志分析的 AI 工具",
+  "license": null,
+  "license_expression": null,
+  "home_page": "https://github.com/SyJarvis/BitwiseAI",
+  "maintainer": null,
+  "author": null,
+  "pub_date": 1768756064,
+  "project_urls": {
+    "homepage": "https://github.com/SyJarvis/BitwiseAI",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

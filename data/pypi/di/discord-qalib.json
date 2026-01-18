@@ -1,0 +1,19 @@
+{
+  "name": "discord-qalib",
+  "version": "2.5.14",
+  "summary": "Discord library built on discord.py to simplify source code by rendering templates of embeds and menus",
+  "license": "MIT",
+  "license_expression": null,
+  "home_page": "https://github.com/YousefEZ/discord-qalib",
+  "maintainer": null,
+  "author": "Yousef Zaher",
+  "pub_date": 1768757693,
+  "project_urls": {
+    "homepage": "https://github.com/YousefEZ/discord-qalib",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

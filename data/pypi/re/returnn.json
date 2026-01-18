@@ -1,13 +1,13 @@
 {
   "name": "returnn",
-  "version": "1.20260117.154902",
+  "version": "1.20260118.181213",
   "summary": "The RWTH extensible training framework for universal recurrent neural networks",
   "license": "RETURNN license",
   "license_expression": null,
   "home_page": "https://github.com/rwth-i6/returnn/",
   "maintainer": null,
   "author": "Albert Zeyer",
-  "pub_date": 1768662792,
+  "pub_date": 1768757842,
   "project_urls": {
     "homepage": "https://github.com/rwth-i6/returnn/",
     "repository": null,

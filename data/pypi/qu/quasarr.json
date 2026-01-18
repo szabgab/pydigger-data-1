@@ -1,13 +1,13 @@
 {
   "name": "quasarr",
-  "version": "2.1.3",
+  "version": "2.1.4",
   "summary": "Quasarr connects JDownloader with Radarr, Sonarr and LazyLibrarian. It also decrypts links protected by CAPTCHAs.",
   "license": null,
   "license_expression": null,
   "home_page": "https://github.com/rix1337/Quasarr",
   "maintainer": null,
   "author": "rix1337",
-  "pub_date": 1768736300,
+  "pub_date": 1768756518,
   "project_urls": {
     "homepage": "https://github.com/rix1337/Quasarr",
     "repository": null,

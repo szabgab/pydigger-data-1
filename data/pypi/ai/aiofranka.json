@@ -1,12 +1,19 @@
 {
   "name": "aiofranka",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "summary": "A Python package for Franka robot control using asyncio.",
   "license": "MIT",
+  "license_expression": null,
   "home_page": "https://github.com/Improbable-AI/bifranka",
   "maintainer": null,
-  "maintainer_email": null,
   "author": "MIT Improbable AI Lab",
-  "author_email": null,
-  "pub_date": 1763402656
+  "pub_date": 1768756322,
+  "project_urls": {
+    "homepage": "https://github.com/Improbable-AI/aiofranka",
+    "repository": "https://github.com/Improbable-AI/aiofranka",
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

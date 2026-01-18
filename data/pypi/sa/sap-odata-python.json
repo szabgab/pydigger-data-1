@@ -1,13 +1,13 @@
 {
   "name": "sap-odata-python",
-  "version": "1.0.0",
-  "summary": "Simple Python client for OData V2 and V4 services (SAP and generic)",
+  "version": "1.0.1",
+  "summary": "AI/LLM-friendly Python client for SAP OData V2 and V4 APIs - single generic function for all operations",
   "license": null,
   "license_expression": "Apache-2.0",
   "home_page": null,
-  "maintainer": null,
+  "maintainer": "Vaibhav Goel",
   "author": "Vaibhav Goel",
-  "pub_date": 1768720224,
+  "pub_date": 1768757110,
   "project_urls": {
     "homepage": "https://github.com/vaibhavgoel-github-1986/sap-odata-python",
     "repository": "https://github.com/vaibhavgoel-github-1986/sap-odata-python",

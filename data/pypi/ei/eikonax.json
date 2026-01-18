@@ -1,0 +1,19 @@
+{
+  "name": "eikonax",
+  "version": "0.4.2",
+  "summary": "Differentiable Solver for the Anisotropic Eikonal Equation on Triangulated Meshes",
+  "license": "MIT",
+  "license_expression": null,
+  "home_page": null,
+  "maintainer": null,
+  "author": null,
+  "pub_date": 1768757293,
+  "project_urls": {
+    "homepage": null,
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
+}

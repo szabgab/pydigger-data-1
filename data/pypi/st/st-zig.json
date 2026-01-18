@@ -1,0 +1,19 @@
+{
+  "name": "st-zig",
+  "version": "0.1.1",
+  "summary": "A setuptools extension for compiling native extensions with Zig.",
+  "license": null,
+  "license_expression": "MIT",
+  "home_page": null,
+  "maintainer": null,
+  "author": null,
+  "pub_date": 1768757583,
+  "project_urls": {
+    "homepage": "https://github.com/K0lb3/st_zig",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}
