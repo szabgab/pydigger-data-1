@@ -1,13 +1,13 @@
 {
   "name": "pytinel",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "summary": "Python Terminal in Natural Executable Language - AI-powered Python REPL terminal",
   "license": "MIT License",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768739381,
+  "pub_date": 1768744304,
   "project_urls": {
     "homepage": "https://github.com/miller-owo/pytinel",
     "repository": "https://github.com/miller-owo/pytinel.git",

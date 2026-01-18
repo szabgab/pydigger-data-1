@@ -1,5 +1,5 @@
 {
-  "total": 75278,
+  "total": 75280,
   "projects": [
     {
       "name": "cc-python",
@@ -304,80 +304,80 @@
   ],
   "license": {
     "licenses": {
-      "GPL3": 33,
-      "AGPLv3": 28,
-      "BSD-3-clause": 4,
-      "GPLv3": 261,
-      "Apache-2": 16,
-      "Elastic-2.0": 41,
-      "EUPL 1.1+": 2,
-      "GPL-2+": 2,
-      "CC BY-NC-SA 4.0": 16,
-      "BSD": 238,
-      "GPLv3+": 65,
-      "GPL-3.0-only": 168,
-      "EUPL-1.2-or-later": 2,
-      "MIT License": 700,
       "Apache 2.0 license": 1,
-      "Apache-2.0": 4425,
-      "Apache-2.0 license": 23,
-      "AGPL-3.0-only": 107,
-      "Proprietary": 384,
-      "BSD License": 66,
-      "MIT license": 82,
-      "GPL": 129,
-      "AGPL-3.0": 162,
-      "AGPL": 35,
-      "AGPL-3": 1290,
-      "BSD-3": 38,
+      "Apache-2": 16,
+      "ASL": 3,
       "BSD 2-CLAUSE": 2,
-      "GNU": 15,
       "GPL-3": 184,
       "Apache 2": 37,
-      "MIT": 18892,
-      "Apache License 2.0": 813,
-      "Mulan PSL v2": 1,
-      "gpl": 10,
-      "GPL version 2": 93,
-      "GPL-2.0": 17,
-      "EUPL-1.2": 43,
-      "AFL-3.0": 3,
-      "Apache 2.0 License": 20,
-      "LGPLv3": 69,
-      "GPL 3.0": 6,
-      "Apache License": 20,
-      "LGPL-3": 170,
-      "FreeBSD": 3,
-      "GPLv2+": 31,
-      "GNU GPL v3.0": 4,
-      "LGPL-3.0-only": 31,
-      "Apache 2.0": 729,
-      "BSD 3-Clause": 67,
-      "BSD-3-Clause": 865,
-      "ISC": 56,
-      "BSD-3-Clause-Clear": 13,
-      "GPL-3.0-or-later": 652,
-      "MIT OR Apache-2.0": 113,
-      "ASL": 3,
+      "Proprietary": 384,
       "LGPL 3.0": 3,
-      "AGPL-3.0-or-later": 167,
-      "Artistic-2.0": 2,
-      "BSD-Clause-2": 2,
-      "LGPL-2.1-or-later": 23,
+      "Apache License": 20,
+      "Elastic-2.0": 41,
       "Apache": 107,
-      "GPL-2.0-or-later": 146,
-      "BSD (3-clause)": 10,
-      "Elastic License 2.0": 8,
-      "AGPL 3.0": 16,
-      "ELv2": 14,
-      "MPL-2.0": 178,
-      "GPL-3.0": 257,
-      "GPL License": 22,
+      "Apache 2.0 License": 20,
+      "Apache-2.0 license": 23,
+      "BSD 3-Clause": 67,
+      "GPL-2.0": 17,
       "Apache v2.0": 8,
-      "LGPL-3.0-or-later": 95,
-      "GPL-2.0-only": 42,
+      "CC BY-NC-SA 4.0": 16,
+      "BSD-3-clause": 4,
       "MPL": 5,
-      "BSD-2-Clause": 99
+      "BSD-2-Clause": 99,
+      "Mulan PSL v2": 1,
+      "LGPL-2.1-or-later": 23,
+      "LGPL-3.0-only": 31,
+      "Elastic License 2.0": 8,
+      "AGPL-3.0": 162,
+      "BSD": 238,
+      "AGPL 3.0": 16,
+      "AGPLv3": 28,
+      "BSD-3-Clause-Clear": 13,
+      "LGPL-3.0-or-later": 95,
+      "AGPL": 35,
+      "BSD-3": 38,
+      "GPL-2+": 2,
+      "GPL-2.0-only": 42,
+      "FreeBSD": 3,
+      "GPL 3.0": 6,
+      "GPL-3.0": 257,
+      "ISC": 56,
+      "Apache 2.0": 729,
+      "AGPL-3.0-or-later": 167,
+      "GNU": 15,
+      "ELv2": 14,
+      "Apache License 2.0": 813,
+      "BSD (3-clause)": 10,
+      "GPL3": 33,
+      "GPL-3.0-only": 168,
+      "BSD License": 66,
+      "EUPL-1.2": 43,
+      "GPL version 2": 93,
+      "AGPL-3": 1290,
+      "GPL": 129,
+      "EUPL-1.2-or-later": 2,
+      "MIT License": 700,
+      "GPLv2+": 31,
+      "gpl": 10,
+      "Artistic-2.0": 2,
+      "BSD-3-Clause": 865,
+      "AGPL-3.0-only": 107,
+      "GPL-2.0-or-later": 146,
+      "AFL-3.0": 3,
+      "LGPL-3": 170,
+      "GNU GPL v3.0": 4,
+      "GPLv3": 261,
+      "MIT license": 82,
+      "EUPL 1.1+": 2,
+      "Apache-2.0": 4426,
+      "GPLv3+": 65,
+      "GPL License": 22,
+      "MIT OR Apache-2.0": 113,
+      "BSD-Clause-2": 2,
+      "GPL-3.0-or-later": 652,
+      "MIT": 18893,
+      "MPL-2.0": 178,
+      "LGPLv3": 69
     },
     "no_license_count": 32742,
     "no_license": [
@@ -610,6 +610,18 @@
         "pub_date": 1768744677
       },
       {
+        "name": "mi-mtts",
+        "version": "1.0.3.post1",
+        "summary": "MAICA MTTS (Backend)",
+        "pub_date": 1768744514
+      },
+      {
+        "name": "meta-package-manager",
+        "version": "6.1.0",
+        "summary": "🎁 wraps all package managers with a unifying CLI",
+        "pub_date": 1768744426
+      },
+      {
         "name": "dayanara",
         "version": "0.1.3",
         "summary": "A lightweight peer-to-peer networking protocol implementation in Python with bootstrap server support for peer discovery and room-based connections.",
@@ -668,18 +680,6 @@
         "version": "1.20260118.2",
         "summary": "A collection of Python utilities for catalysis and reaction engineering.",
         "pub_date": 1768743424
-      },
-      {
-        "name": "logflowclient",
-        "version": "0.2.0",
-        "summary": "Schema-less logging SDK for LogFlow platform",
-        "pub_date": 1768743258
-      },
-      {
-        "name": "bluetti-bt-lib",
-        "version": "0.1.6",
-        "summary": "Bluetti BT",
-        "pub_date": 1768743216
       }
     ],
     "bad_license_count": 1945,
@@ -1036,6 +1036,12 @@
         "pub_date": 1768744839
       },
       {
+        "name": "gitbrag",
+        "version": "1.1.2",
+        "summary": "Create a brag list of open source contributions",
+        "pub_date": 1768744459
+      },
+      {
         "name": "ataskman",
         "version": "0.16.0",
         "summary": "Simple project and task manager with CLI and UI.",
@@ -1280,22 +1286,16 @@
         "version": "0.31.0",
         "summary": "AI agent memory SDK built on Convex - ACID storage, vector search, and conversation management",
         "pub_date": 1768724637
-      },
-      {
-        "name": "plotaris",
-        "version": "0.1.0",
-        "summary": null,
-        "pub_date": 1768723990
       }
     ]
   },
   "vcs": {
     "hosts": {
-      "github": 22697,
-      "other": 113,
-      "gitlab": 353
+      "gitlab": 353,
+      "github": 22699,
+      "other": 113
     },
-    "no_vcs_count": 47840,
+    "no_vcs_count": 47839,
     "no_vcs": [
       {
         "name": "cc-python",
@@ -1490,6 +1490,30 @@
         "pub_date": 1768744724
       },
       {
+        "name": "imessage-max",
+        "version": "0.1.6",
+        "summary": "Intent-aligned MCP server for iMessage",
+        "pub_date": 1768744511
+      },
+      {
+        "name": "gitbrag",
+        "version": "1.1.2",
+        "summary": "Create a brag list of open source contributions",
+        "pub_date": 1768744459
+      },
+      {
+        "name": "tensordict-nightly",
+        "version": "2026.1.18",
+        "summary": "TensorDict is a pytorch dedicated tensor container.",
+        "pub_date": 1768744420
+      },
+      {
+        "name": "omniback",
+        "version": "0.1.19",
+        "summary": null,
+        "pub_date": 1768744346
+      },
+      {
         "name": "meetliveinfo",
         "version": "1.0.3",
         "summary": "Python client for Splash Meet Manager Live Info Server (HTTP/UDP)",
@@ -1506,12 +1530,6 @@
         "version": "0.0.1",
         "summary": "A Python package for interacting with the GitHub API, offering a simple interface to access repositories, users, organizations, issues, and more for automation and data management.",
         "pub_date": 1768744087
-      },
-      {
-        "name": "imessage-max",
-        "version": "0.1.5",
-        "summary": "Intent-aligned MCP server for iMessage",
-        "pub_date": 1768743962
       },
       {
         "name": "ataskman",
@@ -1578,27 +1596,9 @@
         "version": "1.2.17",
         "summary": "Calcuate costs for LLM Usage based on token count",
         "pub_date": 1768742679
-      },
-      {
-        "name": "mmgpy",
-        "version": "0.4.0",
-        "summary": "Python bindings for the MMG software",
-        "pub_date": 1768742548
-      },
-      {
-        "name": "noise-injection",
-        "version": "0.1.0",
-        "summary": "Memory-efficient weight noise injection for LLMs",
-        "pub_date": 1768742544
-      },
-      {
-        "name": "hydra-tui",
-        "version": "0.1.1",
-        "summary": "Hydra TUI for inspecting and overriding Hydra configurations",
-        "pub_date": 1768742520
       }
     ],
-    "bad_vcs_count": 4275,
+    "bad_vcs_count": 4276,
     "bad_vcs": [
       {
         "name": "wesamoyo",
@@ -1659,6 +1659,12 @@
         "version": "4.0.1",
         "summary": "A Python API wrapper for the Flowery API",
         "pub_date": 1768744738
+      },
+      {
+        "name": "py-debugs",
+        "version": "1.0.2",
+        "summary": "This is the simplest module for logging functions.",
+        "pub_date": 1768744602
       },
       {
         "name": "eaheog",
@@ -1893,15 +1899,9 @@
         "version": "14.0.1.8.0",
         "summary": "Fixed Asset Report",
         "pub_date": 1768716263
-      },
-      {
-        "name": "odoo14-addon-ssi-fixed-asset-salvage-value-estimation-change",
-        "version": "14.0.1.2.0",
-        "summary": "Fixed Asset Salvage Value Estimation Change",
-        "pub_date": 1768716257
       }
     ],
-    "github_count": 22697,
+    "github_count": 22699,
     "github_projects": [
       {
         "name": "SwapLayer",
@@ -2507,7 +2507,7 @@
         "pub_date": 1768463187
       }
     ],
-    "no_github_actions_count": 2736,
+    "no_github_actions_count": 2738,
     "no_github_actions": [
       {
         "name": "SwapLayer",
@@ -2610,6 +2610,30 @@
         "version": "3.1a4",
         "summary": "prototype of a sytaxparser",
         "pub_date": 1768744815
+      },
+      {
+        "name": "abcddb2vcard",
+        "version": "1.2.2",
+        "summary": "Convert AddressBook database (.abcddb) to Contacts VCards file (.vcf)",
+        "pub_date": 1768744662
+      },
+      {
+        "name": "mi-mtts",
+        "version": "1.0.3.post1",
+        "summary": "MAICA MTTS (Backend)",
+        "pub_date": 1768744514
+      },
+      {
+        "name": "bullet-trade",
+        "version": "0.6.1",
+        "summary": "BulletTrade - 专业的量化交易系统，兼容聚宽策略，支持多数据源和实盘交易",
+        "pub_date": 1768744386
+      },
+      {
+        "name": "pytinel",
+        "version": "0.1.2",
+        "summary": "Python Terminal in Natural Executable Language - AI-powered Python REPL terminal",
+        "pub_date": 1768744304
       },
       {
         "name": "exec-sandbox",
@@ -2784,33 +2808,9 @@
         "version": "0.1.0",
         "summary": "Official Python SDK for ActorHub.ai - Verify AI-generated content against protected identities",
         "pub_date": 1768740954
-      },
-      {
-        "name": "nonebot-plugin-qqmusic-reco",
-        "version": "0.1.4",
-        "summary": "基于QQ音乐歌单，支持多群配置、持久化管理、自定义话术的音乐推荐插件",
-        "pub_date": 1768740947
-      },
-      {
-        "name": "fastmvc-middleware",
-        "version": "0.6.0",
-        "summary": "Production-ready middleware collection with 90+ components for FastAPI/Starlette applications",
-        "pub_date": 1768740694
-      },
-      {
-        "name": "tracekit-apm",
-        "version": "1.1.3",
-        "summary": "TraceKit APM for Python - Zero-config distributed tracing and code monitoring for Flask, FastAPI, and Django",
-        "pub_date": 1768740653
-      },
-      {
-        "name": "chaosmath",
-        "version": "0.2.2",
-        "summary": "Math functions that almost work",
-        "pub_date": 1768740488
       }
     ],
-    "has_github_actions_count": 4527,
+    "has_github_actions_count": 4530,
     "has_github_actions": [
       {
         "name": "scadm",
@@ -3083,6 +3083,24 @@
         "pub_date": 1768744677
       },
       {
+        "name": "protoprimer",
+        "version": "0.5.1",
+        "summary": "Easy-to-use [single-touch, zero-args, self-contained, no-deps, cross-platform] bootstrap app & lib that escapes from pre-venv shell scripts to testable pure Python early-init logic, where an extensible DAG provisions a fully configured, isolated, per-repository environment",
+        "pub_date": 1768744491
+      },
+      {
+        "name": "qwed-finance",
+        "version": "0.1.0",
+        "summary": "Deterministic verification middleware for banking and financial AI",
+        "pub_date": 1768744442
+      },
+      {
+        "name": "meta-package-manager",
+        "version": "6.1.0",
+        "summary": "🎁 wraps all package managers with a unifying CLI",
+        "pub_date": 1768744426
+      },
+      {
         "name": "poetry",
         "version": "2.3.0",
         "summary": "Python dependency management and packaging made easy.",
@@ -3093,27 +3111,9 @@
         "version": "1.9.15",
         "summary": "GraphQL for the LLM era. Simple. Powerful. Rust-fast. Production-ready GraphQL API framework for PostgreSQL with CQRS, JSONB optimization, and type-safe mutations",
         "pub_date": 1768743959
-      },
-      {
-        "name": "familiar-cli",
-        "version": "0.0.3",
-        "summary": "compose and invoke ai agent prompts from reusable templates",
-        "pub_date": 1768743878
-      },
-      {
-        "name": "anam-mcp",
-        "version": "0.1.7",
-        "summary": "Official Anam AI MCP server for managing AI personas",
-        "pub_date": 1768743798
-      },
-      {
-        "name": "remarshal",
-        "version": "1.3.0",
-        "summary": "Convert between CBOR, JSON, MessagePack, TOML, and YAML",
-        "pub_date": 1768743731
       }
     ],
-    "no_dependabot_count": 2389,
+    "no_dependabot_count": 2395,
     "no_dependabot": [
       {
         "name": "SwapLayer",

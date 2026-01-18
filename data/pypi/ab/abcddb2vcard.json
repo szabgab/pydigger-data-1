@@ -1,12 +1,19 @@
 {
   "name": "abcddb2vcard",
-  "version": "1.2.1",
+  "version": "1.2.2",
   "summary": "Convert AddressBook database (.abcddb) to Contacts VCards file (.vcf)",
   "license": "MIT",
+  "license_expression": null,
   "home_page": "https://github.com/relikd/abcddb2vcard",
   "maintainer": null,
-  "maintainer_email": null,
   "author": "relikd",
-  "author_email": null,
-  "pub_date": 1764726549
+  "pub_date": 1768744662,
+  "project_urls": {
+    "homepage": "https://github.com/relikd/abcddb2vcard",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

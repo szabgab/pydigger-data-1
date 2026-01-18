@@ -1,18 +1,19 @@
 {
   "name": "meta-package-manager",
-  "version": "6.0.2",
+  "version": "6.1.0",
   "summary": "🎁 wraps all package managers with a unifying CLI",
   "license": null,
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": "Kevin Deldycke",
-  "author_email": "Kevin Deldycke <kevin@deldycke.com>",
-  "pub_date": 1767977814,
+  "pub_date": 1768744426,
   "project_urls": {
     "homepage": "https://github.com/kdeldycke/meta-package-manager",
     "repository": "https://github.com/kdeldycke/meta-package-manager",
     "github": null
-  }
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }
