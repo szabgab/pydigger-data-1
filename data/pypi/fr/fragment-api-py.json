@@ -1,12 +1,19 @@
 {
   "name": "fragment-api-py",
-  "version": "3.0.3",
+  "version": "3.1.0",
   "summary": "Python client for the Fragment API",
   "license": null,
+  "license_expression": null,
   "home_page": "https://github.com/S1qwy/fragment-api-py",
   "maintainer": null,
-  "maintainer_email": null,
   "author": "S1qwy",
-  "author_email": "amirhansuper75@example.com",
-  "pub_date": 1767298985
+  "pub_date": 1768758158,
+  "project_urls": {
+    "homepage": "https://github.com/S1qwy/fragment-api-py",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

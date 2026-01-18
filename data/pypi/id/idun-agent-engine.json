@@ -1,12 +1,19 @@
 {
   "name": "idun-agent-engine",
-  "version": "0.3.9",
+  "version": "0.4.0",
   "summary": "Python SDK and runtime to serve AI agents with FastAPI, LangGraph, and observability.",
   "license": null,
+  "license_expression": "GPL-3.0-only",
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": "Geoffrey HARRAZI <geoffreyharrazi@gmail.com>",
-  "pub_date": 1765126958
+  "pub_date": 1768758140,
+  "project_urls": {
+    "homepage": "https://github.com/geoffreyharrazi/idun-agent-platform",
+    "repository": "https://github.com/geoffreyharrazi/idun-agent-platform",
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

@@ -1,13 +1,13 @@
 {
   "name": "amati",
-  "version": "0.3.25",
+  "version": "0.3.26",
   "summary": "Validates that a .yaml or .json file conforms to the OpenAPI Specifications 3.x.",
   "license": null,
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768736164,
+  "pub_date": 1768758577,
   "project_urls": {
     "homepage": "https://github.com/gwyli/amati",
     "repository": null,

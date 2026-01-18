@@ -1,17 +1,19 @@
 {
   "name": "ksef-client",
-  "version": "0.2.0",
+  "version": "0.3.1",
   "summary": "Client SDK for KSeF API v2",
   "license": null,
+  "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": "\"Mateusz Smektała (smekcio)\" <mateusz@smkc.dev>",
-  "pub_date": 1767716540,
+  "pub_date": 1768758534,
   "project_urls": {
     "homepage": null,
     "repository": "https://github.com/smekcio/ksef-client-python",
     "github": null
-  }
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

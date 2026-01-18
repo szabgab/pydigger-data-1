@@ -1,13 +1,13 @@
 {
   "name": "sphinxnotes-data",
-  "version": "1.0a16",
+  "version": "1.0a17",
   "summary": "Use reStructuredText/markdown to define, constrain, render, and analyze data in Sphinx documentations",
   "license": null,
   "license_expression": "BSD-3-Clause",
   "home_page": null,
   "maintainer": "Shengyu Zhang",
   "author": "Shengyu Zhang",
-  "pub_date": 1768755484,
+  "pub_date": 1768758238,
   "project_urls": {
     "homepage": null,
     "repository": null,

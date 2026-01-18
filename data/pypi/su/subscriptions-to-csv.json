@@ -1,0 +1,19 @@
+{
+  "name": "subscriptions-to-csv",
+  "version": "1.0.1",
+  "summary": "Convert subscription lists to CSV with EUR conversion",
+  "license": null,
+  "license_expression": "MIT",
+  "home_page": null,
+  "maintainer": null,
+  "author": "Subscription Converter Team",
+  "pub_date": 1768758499,
+  "project_urls": {
+    "homepage": "https://github.com/MBanucu/subscriptions-to-csv",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

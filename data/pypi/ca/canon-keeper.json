@@ -1,19 +1,19 @@
 {
   "name": "canon-keeper",
-  "version": "0.2.1",
+  "version": "0.3.0",
   "summary": "Copilot memory persistence - just an installer, no dependencies",
   "license": "MIT",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768753622,
+  "pub_date": 1768758025,
   "project_urls": {
     "homepage": "https://github.com/phantom-man/canon_keeper",
     "repository": "https://github.com/phantom-man/canon_keeper",
     "github": null
   },
-  "has_github_actions": false,
+  "has_github_actions": true,
   "has_gitlab_pipeline": null,
   "has_dependabot": false
 }

@@ -1,13 +1,13 @@
 {
   "name": "lolm",
-  "version": "0.1.9",
+  "version": "0.1.10",
   "summary": "Lightweight Orchestrated LLM Manager - Multi-provider LLM configuration and management",
   "license": "Apache-2.0",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768757213,
+  "pub_date": 1768758218,
   "project_urls": {
     "homepage": "https://github.com/wronai/code2logic",
     "repository": "https://github.com/wronai/code2logic/tree/main/lolm",

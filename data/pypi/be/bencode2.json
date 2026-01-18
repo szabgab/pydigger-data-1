@@ -1,12 +1,19 @@
 {
   "name": "bencode2",
-  "version": "0.3.28",
+  "version": "0.3.29",
   "summary": "A fast and correct bencode serialize/deserialize library",
   "license": "MIT",
+  "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": "trim21 <trim21me@gmail.com>",
-  "pub_date": 1765639522
+  "pub_date": 1768757979,
+  "project_urls": {
+    "homepage": "https://github.com/trim21/bencode-py",
+    "repository": "https://github.com/trim21/bencode-py",
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

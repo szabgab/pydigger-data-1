@@ -1,12 +1,19 @@
 {
   "name": "markdown-to-confluence",
-  "version": "0.5.1",
+  "version": "0.5.4",
   "summary": "Publish Markdown files to Confluence wiki",
   "license": null,
+  "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": "Levente Hunyadi <hunyadi@gmail.com>",
   "author": null,
-  "author_email": "Levente Hunyadi <hunyadi@gmail.com>",
-  "pub_date": 1764537813
+  "pub_date": 1768758543,
+  "project_urls": {
+    "homepage": "https://github.com/hunyadi/md2conf",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

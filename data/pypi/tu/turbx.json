@@ -1,18 +1,19 @@
 {
   "name": "turbx",
-  "version": "1.0.5",
+  "version": "1.0.6",
   "summary": "Extensible toolkit for analyzing turbulent flow datasets",
   "license": "MIT",
   "license_expression": null,
   "home_page": null,
   "maintainer": "Jason A",
-  "maintainer_email": null,
   "author": "Jason A",
-  "author_email": null,
-  "pub_date": 1767960052,
+  "pub_date": 1768758159,
   "project_urls": {
     "homepage": null,
     "repository": null,
     "github": null
-  }
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
 }
