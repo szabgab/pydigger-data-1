@@ -1,0 +1,19 @@
+{
+  "name": "ipy-compare",
+  "version": "0.4.1",
+  "summary": null,
+  "license": "MIT",
+  "license_expression": null,
+  "home_page": null,
+  "maintainer": null,
+  "author": "patrick o'leary",
+  "pub_date": 1768719012,
+  "project_urls": {
+    "homepage": "https://github.com/thevgergroup/ipy-compare",
+    "repository": "https://github.com/thevgergroup/ipy-compare",
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

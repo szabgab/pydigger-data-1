@@ -1,7 +1,19 @@
 {
   "name": "ssky",
-  "version": "0.2.7",
+  "version": "0.2.9",
   "summary": "Simple bluesky client",
   "license": "LICENSE",
-  "pub_date": 1762307758
+  "license_expression": null,
+  "home_page": "https://github.com/simpleskyclient/ssky",
+  "maintainer": null,
+  "author": "SimpleSkyClient Project",
+  "pub_date": 1768719205,
+  "project_urls": {
+    "homepage": "https://github.com/simpleskyclient/ssky",
+    "repository": "https://github.com/simpleskyclient/ssky",
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

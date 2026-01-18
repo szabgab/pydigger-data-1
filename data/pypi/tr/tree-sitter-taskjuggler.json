@@ -1,13 +1,13 @@
 {
   "name": "tree-sitter-taskjuggler",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "summary": "Treesitter grammar for Taskjuggler Tasks",
   "license": "MIT",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768656684,
+  "pub_date": 1768718470,
   "project_urls": {
     "homepage": "https://github.com/jahagirdar/taskjuggler-treesitter.git",
     "repository": null,
