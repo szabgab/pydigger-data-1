@@ -1,0 +1,19 @@
+{
+  "name": "crawl4ai-cloud-sdk",
+  "version": "0.2.0",
+  "summary": "Lightweight cloud SDK for Crawl4AI - mirrors the OSS API",
+  "license": null,
+  "license_expression": "Apache-2.0",
+  "home_page": null,
+  "maintainer": null,
+  "author": null,
+  "pub_date": 1768705220,
+  "project_urls": {
+    "homepage": "https://api.crawl4ai.com",
+    "repository": "https://github.com/unclecode/crawl4ai-cloud-sdk",
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

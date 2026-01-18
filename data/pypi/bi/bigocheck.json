@@ -1,0 +1,19 @@
+{
+  "name": "bigocheck",
+  "version": "0.2.0",
+  "summary": "Zero-dependency empirical Big-O complexity checker for Python with CLI, assertions, and pytest integration",
+  "license": "MIT",
+  "license_expression": null,
+  "home_page": null,
+  "maintainer": null,
+  "author": "gadwant",
+  "pub_date": 1768704860,
+  "project_urls": {
+    "homepage": "https://github.com/adwantg/bigocheck",
+    "repository": "https://github.com/adwantg/bigocheck",
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

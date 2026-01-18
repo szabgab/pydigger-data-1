@@ -1,0 +1,19 @@
+{
+  "name": "langchain-notepad-middleware",
+  "version": "0.1.0",
+  "summary": "A LangChain agent middleware that provides a plain-text scratchpad/notepad.",
+  "license": null,
+  "license_expression": "MIT",
+  "home_page": null,
+  "maintainer": null,
+  "author": null,
+  "pub_date": 1768703426,
+  "project_urls": {
+    "homepage": null,
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
+}

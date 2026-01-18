@@ -1,13 +1,13 @@
 {
   "name": "persidict",
-  "version": "0.110.6",
+  "version": "0.111.0",
   "summary": "Simple persistent key-value store for Python. Values are stored as files on a disk or as S3 objects on AWS cloud.",
   "license": "MIT",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768696753,
+  "pub_date": 1768704335,
   "project_urls": {
     "homepage": null,
     "repository": null,

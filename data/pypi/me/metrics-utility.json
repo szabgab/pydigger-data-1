@@ -1,18 +1,19 @@
 {
   "name": "metrics-utility",
-  "version": "0.7.20260111",
+  "version": "0.7.20260118",
   "summary": "A metrics utility for Ansible",
   "license": null,
   "license_expression": "Apache-2.0",
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": "Red Hat",
-  "author_email": "Red Hat <info@ansible.com>",
-  "pub_date": 1768099613,
+  "pub_date": 1768704368,
   "project_urls": {
     "homepage": null,
     "repository": "https://github.com/ansible/metrics-utility.git",
     "github": null
-  }
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

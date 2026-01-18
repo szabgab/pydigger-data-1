@@ -1,12 +1,19 @@
 {
   "name": "electroblocks",
-  "version": "0.1.23",
+  "version": "0.1.24",
   "summary": "Python client library to interact with ElectroBlocks Arduino firmware",
   "license": "GNU v3.0",
+  "license_expression": null,
   "home_page": "https://github.com/yourusername/electroblocks",
   "maintainer": null,
-  "maintainer_email": null,
   "author": "Your Name",
-  "author_email": "Noah Glaser <glaserpower@gmail.com>",
-  "pub_date": 1767467679
+  "pub_date": 1768705456,
+  "project_urls": {
+    "homepage": "https://github.com/ElectroBlocks/python",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

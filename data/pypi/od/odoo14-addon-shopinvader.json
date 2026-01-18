@@ -1,0 +1,19 @@
+{
+  "name": "odoo14-addon-shopinvader",
+  "version": "14.0.5.25.1.dev699",
+  "summary": "Shopinvader",
+  "license": "AGPL-3",
+  "license_expression": null,
+  "home_page": "https://github.com/shopinvader/odoo-shopinvader",
+  "maintainer": null,
+  "author": "Akretion",
+  "pub_date": 1768703558,
+  "project_urls": {
+    "homepage": "https://github.com/shopinvader/odoo-shopinvader",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

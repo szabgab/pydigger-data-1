@@ -1,12 +1,19 @@
 {
   "name": "confluence-assistant-skills-lib",
-  "version": "0.1.1",
+  "version": "0.3.0",
   "summary": "Python library for Confluence Cloud REST API - shared utilities for Confluence automation",
   "license": null,
+  "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": "grandcamel <noreply@github.com>",
-  "pub_date": 1767552713
+  "pub_date": 1768704591,
+  "project_urls": {
+    "homepage": "https://github.com/grandcamel/confluence-assistant-skills-lib",
+    "repository": "https://github.com/grandcamel/confluence-assistant-skills-lib",
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

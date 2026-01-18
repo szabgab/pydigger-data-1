@@ -1,13 +1,13 @@
 {
   "name": "lzytools-archive",
-  "version": "0.0.2",
+  "version": "0.0.3",
   "summary": "Python自用包-压缩文件相关方法",
   "license": null,
   "license_expression": null,
   "home_page": "https://github.com/PPJUST/lzytools",
   "maintainer": null,
   "author": "PPJUST",
-  "pub_date": 1768701937,
+  "pub_date": 1768702590,
   "project_urls": {
     "homepage": "https://github.com/PPJUST/lzytools",
     "repository": null,

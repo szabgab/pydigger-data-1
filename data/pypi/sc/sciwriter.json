@@ -1,0 +1,19 @@
+{
+  "name": "sciwriter",
+  "version": "0.1.4",
+  "summary": "LaTeX manuscript compilation system for scientific documents",
+  "license": null,
+  "license_expression": "AGPL-3.0",
+  "home_page": null,
+  "maintainer": null,
+  "author": null,
+  "pub_date": 1768705059,
+  "project_urls": {
+    "homepage": "https://github.com/ywatanabe1989/sciwriter",
+    "repository": "https://github.com/ywatanabe1989/sciwriter.git",
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

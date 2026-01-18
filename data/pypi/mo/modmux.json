@@ -1,17 +1,19 @@
 {
   "name": "modmux",
-  "version": "0.1.3",
+  "version": "0.2.0",
   "summary": "Single interface for several game mod portals",
   "license": "MIT",
+  "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": "APasz",
-  "author_email": null,
-  "pub_date": 1767621455,
+  "pub_date": 1768704691,
   "project_urls": {
     "homepage": null,
     "repository": null,
     "github": null
-  }
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
 }

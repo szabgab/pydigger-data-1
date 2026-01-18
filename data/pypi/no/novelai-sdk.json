@@ -1,12 +1,19 @@
 {
   "name": "novelai-sdk",
-  "version": "0.4.2",
+  "version": "0.4.3",
   "summary": "A Python SDK library for the NovelAI API with validation powered by Pydantic",
   "license": "MIT",
+  "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": "caru-ini <caru17122@gmail.com>",
-  "pub_date": 1766709953
+  "pub_date": 1768703252,
+  "project_urls": {
+    "homepage": "https://github.com/caru-ini/novelai-sdk",
+    "repository": "https://github.com/caru-ini/novelai-sdk",
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

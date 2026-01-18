@@ -1,13 +1,13 @@
 {
   "name": "notebooklm-mcp-server",
-  "version": "0.1.13",
+  "version": "0.1.14",
   "summary": "MCP server for NotebookLM (notebooklm.google.com)",
   "license": null,
   "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
   "author": "Jacob Ben-David",
-  "pub_date": 1768657349,
+  "pub_date": 1768703340,
   "project_urls": {
     "homepage": null,
     "repository": null,

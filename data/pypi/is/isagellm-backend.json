@@ -1,13 +1,13 @@
 {
   "name": "isagellm-backend",
-  "version": "0.1.1.3",
+  "version": "0.1.1.4",
   "summary": "sageLLM backend provider abstraction and mock implementation",
   "license": "Proprietary - IntelliStream",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": "IntelliStream Team",
-  "pub_date": 1768650875,
+  "pub_date": 1768705619,
   "project_urls": {
     "homepage": null,
     "repository": null,

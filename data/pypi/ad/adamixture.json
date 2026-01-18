@@ -1,0 +1,19 @@
+{
+  "name": "adamixture",
+  "version": "1.0.0",
+  "summary": "ADAMIXTURE: Adaptive First-Order Optimization for Biobank-Scale Ancestry Inference",
+  "license": "CC BY-NC 4.0",
+  "license_expression": null,
+  "home_page": "https://github.com/AI-sandbox/adamixture",
+  "maintainer": null,
+  "author": "Joan Saurina Ricós",
+  "pub_date": 1768703569,
+  "project_urls": {
+    "homepage": "https://github.com/AI-sandbox/adamixture",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

@@ -1,13 +1,13 @@
 {
   "name": "isagellm-core",
-  "version": "0.1.0.2",
+  "version": "0.1.0.3",
   "summary": "sageLLM core runtime (config/observability/registries), plugin-ready",
   "license": "Proprietary - IntelliStream",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": "IntelliStream Team",
-  "pub_date": 1768653072,
+  "pub_date": 1768705628,
   "project_urls": {
     "homepage": null,
     "repository": null,

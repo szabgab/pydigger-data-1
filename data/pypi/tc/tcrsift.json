@@ -1,0 +1,19 @@
+{
+  "name": "tcrsift",
+  "version": "0.2.0",
+  "summary": "T-cell receptor selection for TCR-T studies from antigen specific culture and scRNA/VDJ sequencing",
+  "license": null,
+  "license_expression": null,
+  "home_page": null,
+  "maintainer": null,
+  "author": null,
+  "pub_date": 1768703323,
+  "project_urls": {
+    "homepage": "https://github.com/pirl-unc/tcrsift",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

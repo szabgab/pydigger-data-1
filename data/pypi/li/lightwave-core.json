@@ -1,18 +1,19 @@
 {
   "name": "lightwave-core",
-  "version": "0.3.1",
+  "version": "0.3.2",
   "summary": "Shared Django utilities for LightWave Media projects",
   "license": null,
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": null,
-  "pub_date": 1768157928,
+  "pub_date": 1768704139,
   "project_urls": {
     "homepage": null,
     "repository": null,
     "github": null
-  }
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
 }

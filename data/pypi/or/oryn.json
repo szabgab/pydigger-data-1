@@ -1,12 +1,19 @@
 {
   "name": "oryn",
-  "version": "2.0",
+  "version": "2.1",
   "summary": "PEP 517-compliant build backend",
   "license": null,
+  "license_expression": "EUPL-1.2",
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": null,
-  "pub_date": 1764433695
+  "pub_date": 1768703150,
+  "project_urls": {
+    "homepage": null,
+    "repository": "https://github.com/slietar/oryn",
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

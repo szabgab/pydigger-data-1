@@ -1,12 +1,19 @@
 {
   "name": "soorma-core",
-  "version": "0.5.1",
+  "version": "0.6.0",
   "summary": "The Open Source Foundation for AI Agents. Powered by the DisCo (Distributed Cognition) architecture.",
   "license": "MIT",
+  "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": "Soorma AI",
-  "author_email": "founders@soorma.ai",
-  "pub_date": 1766568329
+  "pub_date": 1768702834,
+  "project_urls": {
+    "homepage": "https://soorma.ai",
+    "repository": "https://github.com/soorma-ai/soorma-core",
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

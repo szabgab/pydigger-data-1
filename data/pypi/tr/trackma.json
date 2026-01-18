@@ -1,13 +1,13 @@
 {
   "name": "trackma",
-  "version": "0.10",
+  "version": "0.10.1",
   "summary": "Open multi-site list manager",
   "license": "GPL-3.0-or-later",
   "license_expression": null,
   "home_page": "https://z411.github.io/trackma/",
   "maintainer": null,
   "author": "z411",
-  "pub_date": 1768695845,
+  "pub_date": 1768705101,
   "project_urls": {
     "homepage": "https://z411.github.io/trackma/",
     "repository": "https://github.com/z411/trackma",

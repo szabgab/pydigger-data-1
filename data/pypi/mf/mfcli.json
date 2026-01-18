@@ -1,13 +1,13 @@
 {
   "name": "mfcli",
-  "version": "0.2.1",
+  "version": "0.2.3",
   "summary": "AI-powered CLI for analyzing hardware engineering documents",
   "license": "MIT",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": "Multifactor AI",
-  "pub_date": 1768690670,
+  "pub_date": 1768703968,
   "project_urls": {
     "homepage": "https://github.com/MultifactorAI/multifactor-adk-backend",
     "repository": "https://github.com/MultifactorAI/multifactor-adk-backend",
