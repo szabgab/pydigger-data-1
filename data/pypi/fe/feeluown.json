@@ -1,12 +1,19 @@
 {
   "name": "feeluown",
-  "version": "5.0a0",
+  "version": "5.0a1",
   "summary": "*nix music player",
-  "license": "GPL-3.0",
-  "home_page": "https://github.com/feeluown/FeelUOwn",
+  "license": null,
+  "license_expression": "GPL-3.0-or-later",
+  "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
-  "author": "feeluown",
-  "author_email": "yinshaowen241@gmail.com",
-  "pub_date": 1764347859
+  "author": null,
+  "pub_date": 1768754064,
+  "project_urls": {
+    "homepage": null,
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
 }

@@ -1,13 +1,13 @@
 {
   "name": "biblemateweb",
-  "version": "0.3.35",
+  "version": "0.3.36",
   "summary": "BibleMate AI - Automate Your Bible Study",
   "license": "GNU General Public License (GPL)",
   "license_expression": null,
   "home_page": "https://biblemate.ai",
   "maintainer": null,
   "author": "Eliran Wong",
-  "pub_date": 1768688093,
+  "pub_date": 1768754097,
   "project_urls": {
     "homepage": "https://biblemate.ai",
     "repository": null,

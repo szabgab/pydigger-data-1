@@ -1,0 +1,19 @@
+{
+  "name": "hgboost",
+  "version": "1.1.7",
+  "summary": "hgboost is a python package for hyperparameter optimization for xgboost, catboost and lightboost for both classification and regression tasks.",
+  "license": null,
+  "license_expression": "MIT",
+  "home_page": null,
+  "maintainer": null,
+  "author": null,
+  "pub_date": 1768753651,
+  "project_urls": {
+    "homepage": "https://erdogant.github.io/hgboost",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
+}

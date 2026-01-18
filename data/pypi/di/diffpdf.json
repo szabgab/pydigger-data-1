@@ -1,12 +1,19 @@
 {
   "name": "diffpdf",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "summary": "A tool for comparing PDF files",
   "license": null,
+  "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": "Justus Rijke <justusrijke@gmail.com>",
-  "pub_date": 1767556873
+  "pub_date": 1768754208,
+  "project_urls": {
+    "homepage": "https://github.com/JustusRijke/DiffPDF",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": true
 }

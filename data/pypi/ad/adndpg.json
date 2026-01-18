@@ -1,13 +1,13 @@
 {
   "name": "adndpg",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "summary": "Bibliothèque graphique extrêmement simplifliée en français à des fins éducative, basée sur pyray",
   "license": null,
   "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768674853,
+  "pub_date": 1768753989,
   "project_urls": {
     "homepage": "https://github.com/l-ADN-des-petits-genies/adndpg-python",
     "repository": null,
