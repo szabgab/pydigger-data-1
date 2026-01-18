@@ -1,12 +1,19 @@
 {
   "name": "mlserve-sdk",
-  "version": "0.3.9",
+  "version": "0.4.0",
   "summary": "Python SDK for access to MLServe.com services",
   "license": "Apache-2.0",
+  "license_expression": null,
   "home_page": "https://github.com/nikosga/mlserve-sdk/tree/main",
   "maintainer": null,
-  "maintainer_email": null,
   "author": "Nick Gavriil",
-  "author_email": null,
-  "pub_date": 1766617634
+  "pub_date": 1768686068,
+  "project_urls": {
+    "homepage": "https://github.com/nikosga/mlserve-sdk/tree/main",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

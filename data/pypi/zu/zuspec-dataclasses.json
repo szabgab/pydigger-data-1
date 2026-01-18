@@ -1,18 +1,19 @@
 {
   "name": "zuspec-dataclasses",
-  "version": "0.0.1.20862911789rc0",
+  "version": "0.0.1.21101275973rc0",
   "summary": null,
   "license": null,
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": null,
-  "pub_date": 1767986398,
+  "pub_date": 1768686044,
   "project_urls": {
     "homepage": null,
     "repository": null,
     "github": null
-  }
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
 }

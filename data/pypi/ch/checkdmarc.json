@@ -1,12 +1,19 @@
 {
   "name": "checkdmarc",
-  "version": "5.13.1",
+  "version": "5.13.3",
   "summary": "A Python module and command line parser for SPF and DMARC records",
   "license": null,
+  "license_expression": "Apache-2.0",
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": "Sean Whalen <whalenster@gmail.com>",
-  "pub_date": 1767029911
+  "pub_date": 1768685918,
+  "project_urls": {
+    "homepage": "https://github.com/domainaware/checkdmarc",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }
