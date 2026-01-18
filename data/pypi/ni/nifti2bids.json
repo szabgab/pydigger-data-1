@@ -1,13 +1,13 @@
 {
   "name": "nifti2bids",
-  "version": "0.13.2",
+  "version": "0.13.4",
   "summary": "Post-hoc BIDS conversion for NIfTI datasets and neurobehavioral logs.",
   "license": null,
   "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768691185,
+  "pub_date": 1768702063,
   "project_urls": {
     "homepage": "https://nifti2bids.readthedocs.io",
     "repository": null,

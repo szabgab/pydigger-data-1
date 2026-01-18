@@ -1,12 +1,19 @@
 {
   "name": "midisim",
-  "version": "25.12.55",
+  "version": "26.1.17",
   "summary": "Calculate, search, and analyze MIDI-to-MIDI similarity at scale",
   "license": null,
+  "license_expression": "Apache-2.0",
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": "Alex Lev <alexlev61@proton.me>",
   "author": null,
-  "author_email": "Alex Lev <alexlev61@proton.me>",
-  "pub_date": 1767175983
+  "pub_date": 1768702042,
+  "project_urls": {
+    "homepage": "https://github.com/asigalov61/midisim",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

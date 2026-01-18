@@ -1,13 +1,13 @@
 {
   "name": "dbt-core-mcp",
-  "version": "1.4.1",
+  "version": "1.5.0",
   "summary": "DBT Core MCP Server: Interact with DBT projects via Model Context Protocol",
   "license": "MIT",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768587908,
+  "pub_date": 1768700804,
   "project_urls": {
     "homepage": "https://github.com/NiclasOlofsson/dbt-core-mcp",
     "repository": "https://github.com/NiclasOlofsson/dbt-core-mcp",

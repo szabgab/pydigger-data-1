@@ -1,12 +1,19 @@
 {
   "name": "connectorx",
-  "version": "0.4.5a2",
+  "version": "0.4.5",
   "summary": null,
   "license": "MIT",
+  "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": null,
-  "pub_date": 1765649833
+  "pub_date": 1768699845,
+  "project_urls": {
+    "homepage": "https://github.com/sfu-db/connector-x",
+    "repository": "https://github.com/sfu-db/connector-x",
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": true
 }

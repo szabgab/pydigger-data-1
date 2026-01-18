@@ -1,20 +1,19 @@
 {
   "name": "blackfish-ai",
-  "version": "0.4.1",
+  "version": "0.5.0",
   "summary": "An open-source AI-as-a-Service platform.",
   "license": null,
   "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": "Colin Swaney <colinswaney@princeton.edu>",
-  "pub_date": 1768498092,
+  "pub_date": 1768699256,
   "project_urls": {
     "homepage": null,
     "repository": null,
     "github": null
   },
   "has_github_actions": null,
-  "has_gitlab_pipeline": null
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
 }

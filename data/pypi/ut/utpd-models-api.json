@@ -1,13 +1,13 @@
 {
   "name": "utpd-models-api",
-  "version": "0.2.7",
+  "version": "0.3.0",
   "summary": "Untappd API returned structures",
   "license": null,
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768602125,
+  "pub_date": 1768700688,
   "project_urls": {
     "homepage": null,
     "repository": null,

@@ -1,18 +1,19 @@
 {
   "name": "docsig",
-  "version": "0.74.2",
+  "version": "0.75.0",
   "summary": "Check signature params for proper documentation",
   "license": "MIT",
   "license_expression": null,
   "home_page": "https://docsig.io",
   "maintainer": "jshwi",
-  "maintainer_email": "stephen@jshwisolutions.com",
   "author": "jshwi",
-  "author_email": "stephen@jshwisolutions.com",
-  "pub_date": 1768034019,
+  "pub_date": 1768700126,
   "project_urls": {
     "homepage": "https://docsig.io",
     "repository": "https://github.com/jshwi/docsig",
     "github": null
-  }
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": true
 }

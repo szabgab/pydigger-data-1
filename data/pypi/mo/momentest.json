@@ -1,0 +1,19 @@
+{
+  "name": "momentest",
+  "version": "0.1.0",
+  "summary": "Simulated Method of Moments (SMM) and Generalized Method of Moments (GMM) estimation in Python",
+  "license": null,
+  "license_expression": "MIT",
+  "home_page": "https://github.com/haytug/momentest",
+  "maintainer": null,
+  "author": "Harry Aytug",
+  "pub_date": 1768700882,
+  "project_urls": {
+    "homepage": "https://github.com/haytug/momentest",
+    "repository": "https://github.com/haytug/momentest",
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

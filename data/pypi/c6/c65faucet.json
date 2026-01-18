@@ -1,20 +1,19 @@
 {
   "name": "c65faucet",
-  "version": "1.0.97",
+  "version": "1.0.98",
   "summary": "Faucet is an OpenFlow controller that implements a layer 2 and layer 3 switch.",
   "license": "Apache-2",
   "license_expression": null,
   "home_page": "https://faucet.nz",
   "maintainer": null,
-  "maintainer_email": null,
   "author": "Faucet development team",
-  "author_email": "faucetsdn@googlegroups.com",
-  "pub_date": 1768371398,
+  "pub_date": 1768702185,
   "project_urls": {
     "homepage": "https://faucet.nz",
     "repository": null,
     "github": null
   },
   "has_github_actions": null,
-  "has_gitlab_pipeline": null
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
 }

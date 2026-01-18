@@ -1,13 +1,13 @@
 {
   "name": "ontomem",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "summary": "A self-consolidating memory layer for AI agents with schema-first design, intelligent merging, and hybrid search capabilities",
-  "license": "MIT",
+  "license": "Apache-2.0",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768663307,
+  "pub_date": 1768702166,
   "project_urls": {
     "homepage": null,
     "repository": null,

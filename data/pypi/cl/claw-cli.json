@@ -1,0 +1,19 @@
+{
+  "name": "claw-cli",
+  "version": "1.0.0",
+  "summary": "CLaude AnyWhere - Remote control for Claude Code from your phone",
+  "license": null,
+  "license_expression": "MIT",
+  "home_page": null,
+  "maintainer": null,
+  "author": "raullenchai",
+  "pub_date": 1768700761,
+  "project_urls": {
+    "homepage": "https://github.com/raullenchai/claw",
+    "repository": "https://github.com/raullenchai/claw",
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

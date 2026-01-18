@@ -1,12 +1,19 @@
 {
   "name": "aegis-core",
-  "version": "1.9.3",
+  "version": "1.11.0",
   "summary": "A library to manipulate Mecha for language server usage",
-  "license": "MIT",
+  "license": null,
+  "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": "TheNuclearNexus",
-  "author_email": "39636175+TheNuclearNexus@users.noreply.github.com",
-  "pub_date": 1766444268
+  "pub_date": 1768701336,
+  "project_urls": {
+    "homepage": null,
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
 }

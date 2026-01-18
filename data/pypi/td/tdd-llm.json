@@ -1,13 +1,13 @@
 {
   "name": "tdd-llm",
-  "version": "0.7.0",
+  "version": "0.7.1",
   "summary": "Deploy TDD workflow templates for Claude and Gemini AI assistants",
   "license": null,
   "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768698248,
+  "pub_date": 1768700025,
   "project_urls": {
     "homepage": "https://github.com/mxdumas/tdd-llm-workflow",
     "repository": "https://github.com/mxdumas/tdd-llm-workflow",

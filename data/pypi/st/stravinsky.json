@@ -1,13 +1,13 @@
 {
   "name": "stravinsky",
-  "version": "0.4.63",
+  "version": "0.4.65",
   "summary": "A sophisticated MCP bridge for Claude Code orchestration",
   "license": "MIT",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": "Stravinsky Team",
-  "pub_date": 1768688580,
+  "pub_date": 1768701530,
   "project_urls": {
     "homepage": null,
     "repository": "https://github.com/GratefulDave/stravinsky",

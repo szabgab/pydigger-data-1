@@ -1,13 +1,13 @@
 {
   "name": "notesctl",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "summary": "Export Apple iCloud Notes to Markdown files safely",
   "license": null,
   "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768697794,
+  "pub_date": 1768699085,
   "project_urls": {
     "homepage": "https://github.com/jwmoss/notesctl",
     "repository": "https://github.com/jwmoss/notesctl",

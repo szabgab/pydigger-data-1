@@ -1,13 +1,13 @@
 {
   "name": "csim",
-  "version": "1.3.0",
+  "version": "1.3.1",
   "summary": "Code Similarity (csim) is a method designed to detect similarity between source codes",
   "license": "MIT",
   "license_expression": null,
   "home_page": "https://github.com/EdsonEddy/csim",
   "maintainer": null,
   "author": "Eddy Lecoña",
-  "pub_date": 1768632461,
+  "pub_date": 1768702022,
   "project_urls": {
     "homepage": "https://github.com/EdsonEddy/csim",
     "repository": null,

@@ -1,13 +1,13 @@
 {
   "name": "openground",
-  "version": "0.10.1",
+  "version": "0.10.2",
   "summary": "Ingest official documentation into a local vector database and expose it via MCP for AI coding agents",
   "license": null,
   "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768692158,
+  "pub_date": 1768699214,
   "project_urls": {
     "homepage": "https://github.com/poweroutlet2/openground",
     "repository": "https://github.com/poweroutlet2/openground",

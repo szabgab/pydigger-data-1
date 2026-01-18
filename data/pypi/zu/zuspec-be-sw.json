@@ -1,19 +1,19 @@
 {
   "name": "zuspec-be-sw",
-  "version": "0.0.1.20941125465rc0",
+  "version": "0.0.1.21104083019rc0",
   "summary": "Zuspec C/C++ software backend",
   "license": "Apache-2.0",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": "Matthew Ballance <matt.ballance@gmail.com>",
-  "pub_date": 1768267527,
+  "pub_date": 1768700664,
   "project_urls": {
     "homepage": "https://github.com/zuspec/zuspec-be-sw-simplify",
     "repository": "https://github.com/zuspec/zuspec-be-sw-simplify",
     "github": null
   },
-  "has_github_actions": false
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

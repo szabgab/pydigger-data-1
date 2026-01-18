@@ -1,12 +1,19 @@
 {
   "name": "defectdojo-importer",
-  "version": "0.0.3",
+  "version": "0.0.4",
   "summary": "DefectDojo Importer Tool",
   "license": "Apache-2.0",
+  "license_expression": null,
   "home_page": null,
   "maintainer": "Azunna Ikonne",
-  "maintainer_email": "ikonnea@gmail.com",
   "author": "Azunna Ikonne",
-  "author_email": "ikonnea@gmail.com",
-  "pub_date": 1762815971
+  "pub_date": 1768701851,
+  "project_urls": {
+    "homepage": null,
+    "repository": "https://github.com/1azunna/defectdojo-importer",
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

@@ -1,18 +1,19 @@
 {
   "name": "tesswcs",
-  "version": "1.8.1",
+  "version": "1.8.2",
   "summary": null,
   "license": null,
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": "Christina Hedges",
-  "author_email": "christina.l.hedges@nasa.gov",
-  "pub_date": 1768096352,
+  "pub_date": 1768701471,
   "project_urls": {
     "homepage": null,
     "repository": null,
     "github": null
-  }
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
 }

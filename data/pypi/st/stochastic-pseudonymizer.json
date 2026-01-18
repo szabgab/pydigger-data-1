@@ -1,0 +1,19 @@
+{
+  "name": "stochastic-pseudonymizer",
+  "version": "1.0.0",
+  "summary": "Generate pseudonymous tokens with built-in plausible deniability",
+  "license": null,
+  "license_expression": "MIT",
+  "home_page": null,
+  "maintainer": null,
+  "author": null,
+  "pub_date": 1768699213,
+  "project_urls": {
+    "homepage": "https://github.com/chimpy-me/stochastic-pseudonymizer",
+    "repository": "https://github.com/chimpy-me/stochastic-pseudonymizer",
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

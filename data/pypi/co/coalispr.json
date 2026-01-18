@@ -1,13 +1,13 @@
 {
   "name": "coalispr",
-  "version": "0.9.2",
+  "version": "0.9.3",
   "summary": "Small RNA-Seq count analysis starting from bedgraph traces",
   "license": null,
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768696243,
+  "pub_date": 1768701215,
   "project_urls": {
     "homepage": "https://codeberg.org/coalispr/coalispr",
     "repository": null,

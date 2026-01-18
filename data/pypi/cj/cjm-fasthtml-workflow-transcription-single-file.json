@@ -1,12 +1,19 @@
 {
   "name": "cjm-fasthtml-workflow-transcription-single-file",
-  "version": "0.0.20",
+  "version": "0.0.21",
   "summary": "A self-contained single-file transcription workflow for FastHTML applications.",
   "license": "Apache Software License 2.0",
+  "license_expression": null,
   "home_page": "https://github.com/cj-mills/cjm-fasthtml-workflow-transcription-single-file",
   "maintainer": null,
-  "maintainer_email": null,
   "author": "Christian J. Mills",
-  "author_email": "9126128+cj-mills@users.noreply.github.com",
-  "pub_date": 1767350535
+  "pub_date": 1768700584,
+  "project_urls": {
+    "homepage": "https://github.com/cj-mills/cjm-fasthtml-workflow-transcription-single-file",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }
