@@ -1,13 +1,13 @@
 {
   "name": "ralph-py-cli",
-  "version": "0.1.0",
-  "summary": "A TUI application for running Claude Code iteratively on design documents",
+  "version": "0.2.0",
+  "summary": "A CLI application for running Claude Code iteratively on design documents",
   "license": null,
   "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
   "author": "Ryan Wiley",
-  "pub_date": 1768706322,
+  "pub_date": 1768753357,
   "project_urls": {
     "homepage": "https://github.com/rdubwiley09/ralph-py-cli",
     "repository": "https://github.com/rdubwiley09/ralph-py-cli",

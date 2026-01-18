@@ -1,13 +1,13 @@
 {
   "name": "dbdragoness",
-  "version": "0.1.9",
+  "version": "0.1.10",
   "summary": "A lightweight DB GUI module for SQL/NoSQL, like phpMyAdmin but Pythonic!",
   "license": null,
   "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
   "author": "Tulika Thampi (Dragoness)",
-  "pub_date": 1768752168,
+  "pub_date": 1768753156,
   "project_urls": {
     "homepage": "https://github.com/tech-dragoness/dbdragoness",
     "repository": null,

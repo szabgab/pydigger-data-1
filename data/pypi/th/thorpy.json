@@ -1,0 +1,19 @@
+{
+  "name": "thorpy",
+  "version": "2.1.13",
+  "summary": "GUI library for pygame",
+  "license": "MIT",
+  "license_expression": null,
+  "home_page": "http://www.thorpy.org/",
+  "maintainer": null,
+  "author": "Yann Thorimbert",
+  "pub_date": 1768753520,
+  "project_urls": {
+    "homepage": "http://www.thorpy.org/",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
+}

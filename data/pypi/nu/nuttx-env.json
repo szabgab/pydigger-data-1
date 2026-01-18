@@ -1,13 +1,13 @@
 {
   "name": "nuttx-env",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "summary": "A Python library for creating and managing project environments for RTOS NuttX",
   "license": "MIT",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768751377,
+  "pub_date": 1768753123,
   "project_urls": {
     "homepage": "https://github.com/shizacat/nuttx-env",
     "repository": "https://github.com/shizacat/nuttx-env",

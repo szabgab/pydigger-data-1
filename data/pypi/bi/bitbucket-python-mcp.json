@@ -1,13 +1,13 @@
 {
   "name": "bitbucket-python-mcp",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "summary": "A Model Context Protocol (MCP) server for BitBucket Cloud operations",
   "license": "MIT",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768752510,
+  "pub_date": 1768753345,
   "project_urls": {
     "homepage": "https://github.com/clikader/bitbucket-python-mcp",
     "repository": "https://github.com/clikader/bitbucket-python-mcp",

@@ -1,0 +1,19 @@
+{
+  "name": "lukhed-sports",
+  "version": "0.10.2",
+  "summary": "A collection of sports analysis utility functions and API wrappers",
+  "license": null,
+  "license_expression": null,
+  "home_page": "https://github.com/lukhed/lukhed_sports",
+  "maintainer": null,
+  "author": "lukhed",
+  "pub_date": 1768753546,
+  "project_urls": {
+    "homepage": "https://github.com/lukhed/lukhed_sports",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

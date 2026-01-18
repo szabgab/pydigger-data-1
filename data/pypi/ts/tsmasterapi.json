@@ -1,13 +1,13 @@
 {
   "name": "tsmasterapi",
-  "version": "2026.1.17.1821",
+  "version": "2026.1.18.1823",
   "summary": "Use TSMaster hardware",
   "license": "Apache License",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": "seven",
-  "pub_date": 1768655662,
+  "pub_date": 1768753079,
   "project_urls": {
     "homepage": null,
     "repository": null,

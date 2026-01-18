@@ -1,13 +1,13 @@
 {
   "name": "fastmvc-middleware",
-  "version": "0.6.2",
+  "version": "0.6.3",
   "summary": "Production-ready middleware collection with 90+ components for FastAPI/Starlette applications",
   "license": null,
   "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768751962,
+  "pub_date": 1768752731,
   "project_urls": {
     "homepage": "https://github.com/shregar1/fastmvc-middleware",
     "repository": "https://github.com/shregar1/fastmvc-middleware",

@@ -1,13 +1,13 @@
 {
   "name": "bw-essentials-core",
-  "version": "0.1.39",
+  "version": "0.1.40",
   "summary": "Reusable utilities for S3, email, Data Loch, Microsoft Teams Notifications and more.",
   "license": null,
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": "InvestorAI",
-  "pub_date": 1768741675,
+  "pub_date": 1768753321,
   "project_urls": {
     "homepage": null,
     "repository": null,

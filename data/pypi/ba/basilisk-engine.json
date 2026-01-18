@@ -1,13 +1,13 @@
 {
   "name": "basilisk-engine",
-  "version": "0.2.8",
+  "version": "0.2.9",
   "summary": "Python bindings for the Basilisk C++ library",
   "license": "MIT",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768707067,
+  "pub_date": 1768752667,
   "project_urls": {
     "homepage": "https://github.com/BasiliskGroup/BasiliskEngine",
     "repository": "https://github.com/BasiliskGroup/BasiliskEngine",

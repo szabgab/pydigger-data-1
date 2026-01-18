@@ -1,13 +1,13 @@
 {
   "name": "magpie-ai",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "summary": "Enterprise-grade LLM middleware for monitoring and metadata tracking",
   "license": "MIT",
   "license_expression": null,
   "home_page": "https://github.com/triton/sdk",
   "maintainer": null,
   "author": "Triton Team",
-  "pub_date": 1768752272,
+  "pub_date": 1768753529,
   "project_urls": {
     "homepage": "https://github.com/triton",
     "repository": "https://github.com/triton",

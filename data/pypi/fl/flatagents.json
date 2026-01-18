@@ -1,13 +1,13 @@
 {
   "name": "flatagents",
-  "version": "0.5.1",
+  "version": "0.7.1",
   "summary": "A lightweight framework for building LLM-powered agents and composable state machines with pluggable backends.",
   "license": null,
   "license_expression": "Apache-2.0",
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768706821,
+  "pub_date": 1768753333,
   "project_urls": {
     "homepage": "https://github.com/memgrafter/flatagents",
     "repository": "https://github.com/memgrafter/flatagents",

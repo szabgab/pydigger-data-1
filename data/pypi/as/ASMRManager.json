@@ -1,19 +1,19 @@
 {
   "name": "ASMRManager",
-  "version": "2.8.1",
+  "version": "2.9.0",
   "summary": "download, manage and play the voices on asmr.one",
   "license": "MIT",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": "SLQY <sqiyel@gmail.com>",
-  "pub_date": 1768234716,
+  "pub_date": 1768753333,
   "project_urls": {
     "homepage": null,
     "repository": null,
     "github": null
   },
-  "has_github_actions": null
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
 }

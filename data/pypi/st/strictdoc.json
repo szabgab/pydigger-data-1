@@ -1,18 +1,19 @@
 {
   "name": "strictdoc",
-  "version": "0.16.2",
+  "version": "0.16.3",
   "summary": "StrictDoc is open-source software for technical documentation and requirements management.",
   "license": null,
   "license_expression": "Apache-2.0",
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": "Stanislav Pankevich <s.pankevich@gmail.com>, Maryna Balioura <mettta@gmail.com>",
-  "pub_date": 1768170421,
+  "pub_date": 1768753573,
   "project_urls": {
     "homepage": "https://strictdoc.readthedocs.io/en/stable/",
     "repository": null,
     "github": null
-  }
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
 }

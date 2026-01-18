@@ -1,0 +1,19 @@
+{
+  "name": "howzat",
+  "version": "0.2.0",
+  "summary": "High-performance polytope backends via Rust FFI bindings to howzat",
+  "license": null,
+  "license_expression": null,
+  "home_page": null,
+  "maintainer": null,
+  "author": null,
+  "pub_date": 1768753549,
+  "project_urls": {
+    "homepage": null,
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
+}

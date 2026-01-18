@@ -1,12 +1,19 @@
 {
   "name": "soupsieve",
-  "version": "2.8.1",
+  "version": "2.8.2",
   "summary": "A modern CSS selector implementation for Beautiful Soup.",
   "license": null,
+  "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": "Isaac Muse <Isaac.Muse@gmail.com>",
-  "pub_date": 1766065833
+  "pub_date": 1768753289,
+  "project_urls": {
+    "homepage": "https://github.com/facelessuser/soupsieve",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

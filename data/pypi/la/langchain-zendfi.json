@@ -1,13 +1,13 @@
 {
   "name": "langchain-zendfi",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "summary": "LangChain tools for autonomous cryptocurrency payments on Solana via ZendFi",
   "license": "MIT",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768571940,
+  "pub_date": 1768753203,
   "project_urls": {
     "homepage": "https://zendfi.tech",
     "repository": "https://github.com/zendfi/langchain-zendfi",

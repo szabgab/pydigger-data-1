@@ -1,13 +1,13 @@
 {
   "name": "canon-keeper-mcp",
-  "version": "0.1.5",
-  "summary": "MCP server for extracting and persisting learnings from Copilot conversations",
+  "version": "0.1.6",
+  "summary": "MCP server for persisting learnings from Copilot conversations - no API key required",
   "license": "MIT",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768751836,
+  "pub_date": 1768753152,
   "project_urls": {
     "homepage": "https://github.com/phantom-man",
     "repository": "https://github.com/phantom-man/canon_keeper_mcp",

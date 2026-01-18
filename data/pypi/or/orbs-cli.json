@@ -1,13 +1,13 @@
 {
   "name": "orbs-cli",
-  "version": "0.1.5",
+  "version": "0.1.6",
   "summary": "Orbs - an automation framework for Web, Mobile (Appium), and API testing designed to grow with your team",
   "license": "Apache-2.0",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768748462,
+  "pub_date": 1768752596,
   "project_urls": {
     "homepage": "https://github.com/badrusalam11/orbs-cli",
     "repository": "https://github.com/badrusalam11/orbs-cli",

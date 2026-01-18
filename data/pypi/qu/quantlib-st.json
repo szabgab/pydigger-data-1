@@ -1,20 +1,19 @@
 {
   "name": "quantlib-st",
-  "version": "1.6.0",
+  "version": "1.7.0",
   "summary": "A quantitative finance library and cli for systematic trading",
   "license": null,
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": "Rodion Lim <rodion.lim@gmail.com>",
-  "pub_date": 1768548874,
+  "pub_date": 1768752862,
   "project_urls": {
     "homepage": "https://github.com/rodionlim/quantlib-st",
     "repository": null,
     "github": null
   },
   "has_github_actions": true,
-  "has_gitlab_pipeline": null
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }
