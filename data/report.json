@@ -1,5 +1,5 @@
 {
-  "total": 75786,
+  "total": 75789,
   "projects": [
     {
       "name": "mcp-stata",
@@ -304,82 +304,82 @@
   ],
   "license": {
     "licenses": {
-      "ASL": 3,
-      "MPL": 5,
-      "GPL version 2": 93,
-      "GPL 3.0": 6,
-      "EUPL 1.1+": 2,
-      "ISC": 56,
-      "GPLv3+": 65,
-      "AGPL-3.0-only": 107,
-      "BSD-3-clause": 4,
-      "Elastic-2.0": 41,
-      "FreeBSD": 3,
-      "Apache 2": 37,
-      "GPL": 129,
-      "GPL3": 33,
-      "BSD": 240,
-      "GPL License": 23,
-      "BSD-Clause-2": 2,
-      "GPL-2.0-or-later": 147,
-      "Apache v2.0": 8,
-      "GPL-3.0-or-later": 667,
-      "BSD-3-Clause-Clear": 13,
-      "Apache 2.0": 733,
-      "GPL-2.0": 17,
-      "GNU": 15,
-      "BSD-3": 38,
-      "Apache": 107,
-      "Apache License": 20,
-      "BSD License": 67,
-      "GPL-3.0": 259,
-      "Apache License 2.0": 815,
-      "BSD (3-clause)": 10,
-      "CC BY-NC-SA 4.0": 16,
-      "Apache 2.0 License": 21,
-      "MIT license": 82,
-      "Proprietary": 389,
-      "AGPL": 36,
-      "MPL-2.0": 181,
-      "Apache-2.0 license": 23,
       "EUPL-1.2-or-later": 2,
-      "GNU GPL v3.0": 4,
-      "AGPL-3": 1293,
-      "AGPL-3.0-or-later": 168,
-      "BSD 2-CLAUSE": 2,
-      "ELv2": 14,
-      "BSD 3-Clause": 68,
-      "LGPLv3": 69,
       "LGPL-2.1-or-later": 24,
       "LGPL 3.0": 3,
-      "BSD-3-Clause": 878,
-      "GPLv2+": 32,
-      "GPL-2.0-only": 43,
-      "GPL-3": 184,
-      "MIT License": 701,
-      "Apache-2.0": 4489,
-      "Apache 2.0 license": 1,
-      "LGPL-3": 172,
-      "EUPL-1.2": 45,
+      "Apache 2.0 License": 21,
+      "MIT": 19128,
+      "AFL-3.0": 3,
       "MIT OR Apache-2.0": 114,
+      "BSD-2-Clause": 102,
+      "AGPL-3.0": 164,
+      "Apache 2.0 license": 1,
+      "FreeBSD": 3,
+      "GPL version 2": 93,
+      "gpl": 10,
+      "LGPL-3": 172,
+      "Apache 2.0": 733,
+      "BSD (3-clause)": 10,
+      "EUPL-1.2": 45,
+      "EUPL 1.1+": 2,
+      "BSD-3-Clause-Clear": 13,
+      "BSD 2-CLAUSE": 2,
+      "Apache-2": 16,
+      "GPLv3": 265,
+      "AGPLv3": 28,
+      "ISC": 56,
+      "ELv2": 14,
+      "Apache 2": 37,
+      "Apache-2.0 license": 23,
+      "LGPLv3": 69,
+      "BSD-3": 38,
+      "GPL": 129,
+      "GPLv3+": 65,
+      "Apache v2.0": 8,
+      "Apache-2.0": 4489,
+      "AGPL-3.0-or-later": 168,
+      "MIT license": 82,
+      "BSD-3-clause": 4,
+      "BSD License": 67,
+      "GPL-2+": 2,
+      "MPL": 5,
+      "Proprietary": 389,
+      "Elastic-2.0": 41,
+      "GPL-3.0-only": 174,
+      "BSD": 240,
+      "GPL-3.0-or-later": 667,
+      "BSD-Clause-2": 2,
+      "MIT License": 701,
+      "GNU GPL v3.0": 4,
+      "GPL License": 23,
+      "Apache License 2.0": 815,
+      "GPLv2+": 32,
+      "CC BY-NC-SA 4.0": 16,
+      "Mulan PSL v2": 1,
+      "BSD 3-Clause": 68,
+      "AGPL-3": 1293,
+      "Apache License": 20,
+      "LGPL-3.0-only": 31,
+      "AGPL 3.0": 16,
+      "GPL-3": 184,
+      "AGPL-3.0-only": 107,
+      "Artistic-2.0": 2,
+      "GPL-3.0": 259,
+      "GPL3": 33,
+      "GPL 3.0": 6,
+      "ASL": 3,
+      "AGPL": 36,
+      "Apache": 107,
+      "GNU": 15,
+      "MPL-2.0": 181,
+      "GPL-2.0-or-later": 147,
+      "BSD-3-Clause": 878,
+      "GPL-2.0-only": 43,
       "LGPL-3.0-or-later": 95,
       "Elastic License 2.0": 8,
-      "AGPL-3.0": 164,
-      "AGPLv3": 28,
-      "LGPL-3.0-only": 31,
-      "gpl": 10,
-      "GPL-2+": 2,
-      "MIT": 19126,
-      "Apache-2": 16,
-      "AFL-3.0": 3,
-      "Artistic-2.0": 2,
-      "BSD-2-Clause": 102,
-      "GPLv3": 265,
-      "GPL-3.0-only": 174,
-      "AGPL 3.0": 16,
-      "Mulan PSL v2": 1
+      "GPL-2.0": 17
     },
-    "no_license_count": 32816,
+    "no_license_count": 32817,
     "no_license": [
       {
         "name": "a2a-llm-tracker",
@@ -640,6 +640,18 @@
         "pub_date": 1768807075
       },
       {
+        "name": "yta-math-easings",
+        "version": "0.0.7",
+        "summary": "Youtube Autonomous Math Easings Module.",
+        "pub_date": 1768805385
+      },
+      {
+        "name": "flights-mcp-fastmcp",
+        "version": "0.1.1",
+        "summary": "Add your description here",
+        "pub_date": 1768805327
+      },
+      {
         "name": "pyephem-sunpath",
         "version": "0.2.3",
         "summary": "Add your description here",
@@ -668,18 +680,6 @@
         "version": "1.0.144",
         "summary": "lybase库，包括lybase和util两个包，适用于Django项目的基础功能与工具集。",
         "pub_date": 1768804726
-      },
-      {
-        "name": "tp-shared",
-        "version": "0.2.438",
-        "summary": null,
-        "pub_date": 1768804669
-      },
-      {
-        "name": "plotfig",
-        "version": "1.14.3",
-        "summary": "Scientific plotting package for Cognitive neuroscience",
-        "pub_date": 1768804594
       }
     ],
     "bad_license_count": 1953,
@@ -1291,11 +1291,11 @@
   },
   "vcs": {
     "hosts": {
-      "github": 23106,
+      "other": 113,
       "gitlab": 360,
-      "other": 113
+      "github": 23108
     },
-    "no_vcs_count": 47891,
+    "no_vcs_count": 47892,
     "no_vcs": [
       {
         "name": "poshcar",
@@ -1901,7 +1901,7 @@
         "pub_date": 1768774894
       }
     ],
-    "github_count": 23106,
+    "github_count": 23108,
     "github_projects": [
       {
         "name": "mcp-stata",
@@ -2507,7 +2507,7 @@
         "pub_date": 1768507424
       }
     ],
-    "no_github_actions_count": 3006,
+    "no_github_actions_count": 3008,
     "no_github_actions": [
       {
         "name": "jupyterlab-kernel-terminal-workspace-culler-extension",
@@ -2792,22 +2792,22 @@
         "pub_date": 1768807230
       },
       {
+        "name": "pdf2md-mcp-fastmcp",
+        "version": "0.1.2",
+        "summary": "MCP server for converting PDF files to Markdown using AI sampling",
+        "pub_date": 1768805336
+      },
+      {
+        "name": "flights-mcp-fastmcp",
+        "version": "0.1.1",
+        "summary": "Add your description here",
+        "pub_date": 1768805327
+      },
+      {
         "name": "multiprocess",
         "version": "0.70.19",
         "summary": "better multiprocessing and multithreading in Python",
         "pub_date": 1768805240
-      },
-      {
-        "name": "omni-cortex",
-        "version": "1.17.1",
-        "summary": "Give Claude Code a perfect memory - auto-logs everything, searches smartly, and gets smarter over time",
-        "pub_date": 1768805189
-      },
-      {
-        "name": "antchain-marketingagent",
-        "version": "1.0.4",
-        "summary": "Ant Chain MARKETINGAGENT SDK Library for Python",
-        "pub_date": 1768805139
       }
     ],
     "has_github_actions_count": 4836,
@@ -3113,7 +3113,7 @@
         "pub_date": 1768805044
       }
     ],
-    "no_dependabot_count": 3066,
+    "no_dependabot_count": 3068,
     "no_dependabot": [
       {
         "name": "mcp-stata",
