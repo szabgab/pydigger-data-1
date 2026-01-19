@@ -1,12 +1,19 @@
 {
   "name": "greptimedb-mcp-server",
-  "version": "0.4.2",
+  "version": "0.4.4",
   "summary": "MCP server for GreptimeDB with SQL/TQL/PromQL support, sensitive data masking, and prompt templates for observability data analysis.",
   "license": "MIT",
+  "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": "dennis zhuang <killme2008@gmail.com>",
-  "pub_date": 1766538585
+  "pub_date": 1768812803,
+  "project_urls": {
+    "homepage": null,
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
 }

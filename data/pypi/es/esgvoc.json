@@ -1,19 +1,19 @@
 {
   "name": "esgvoc",
-  "version": "2.0.2",
+  "version": "2.1.0",
   "summary": "python library and CLI to interact with WCRP CVs",
   "license": "CECILL-2.1",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": "Sébastien Gardoll <sebastien@gardoll.fr>, Guillaume Levavasseur <guillaume.levavasseur@ipsl.fr>, Laurent Troussellier <laurent.troussellier@ipsl.fr>",
-  "pub_date": 1768240078,
+  "pub_date": 1768814190,
   "project_urls": {
     "homepage": null,
     "repository": "https://github.com/ESGF/esgf-vocab",
     "github": null
   },
-  "has_github_actions": true
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

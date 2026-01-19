@@ -1,13 +1,13 @@
 {
   "name": "project-llm-trainer",
-  "version": "0.13.3",
+  "version": "0.13.4",
   "summary": "LLM and VLM trainer",
   "license": null,
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": "qibin",
-  "pub_date": 1768733982,
+  "pub_date": 1768813103,
   "project_urls": {
     "homepage": null,
     "repository": null,

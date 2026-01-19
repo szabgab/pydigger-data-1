@@ -1,13 +1,13 @@
 {
   "name": "networkdoctor",
-  "version": "2.1.3",
+  "version": "3.0.0",
   "summary": "Ultimate AI-Powered Network Diagnostic Tool",
   "license": "MIT",
   "license_expression": null,
   "home_page": "https://github.com/frankvena25/NetworkDoctor",
   "maintainer": "frankvena25",
   "author": "frankvena25",
-  "pub_date": 1768630706,
+  "pub_date": 1768813838,
   "project_urls": {
     "homepage": "https://github.com/frankvena25/NetworkDoctor",
     "repository": "https://github.com/frankvena25/NetworkDoctor",

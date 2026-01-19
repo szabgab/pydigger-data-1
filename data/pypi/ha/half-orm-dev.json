@@ -1,20 +1,19 @@
 {
   "name": "half-orm-dev",
-  "version": "0.17.3a3",
+  "version": "0.17.3a4",
   "summary": "half_orm development Framework.",
   "license": null,
   "license_expression": "GPL-3.0-or-later",
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": "Joël Maïzi <joel.maizi@collorg.org>",
-  "pub_date": 1768392363,
+  "pub_date": 1768814093,
   "project_urls": {
     "homepage": "https://github.com/collorg/halfORM_dev",
     "repository": null,
     "github": null
   },
   "has_github_actions": true,
-  "has_gitlab_pipeline": null
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

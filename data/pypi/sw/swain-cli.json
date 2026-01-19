@@ -1,12 +1,19 @@
 {
   "name": "swain-cli",
-  "version": "0.3.10",
+  "version": "0.3.11",
   "summary": "Zero-setup SDK generator wrapping OpenAPI Generator",
-  "license": "Apache-2.0",
+  "license": null,
+  "license_expression": "Apache-2.0",
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": "Swain Labs",
-  "author_email": null,
-  "pub_date": 1764093311
+  "pub_date": 1768813972,
+  "project_urls": {
+    "homepage": "https://github.com/takifouhal/swain_cli",
+    "repository": "https://github.com/takifouhal/swain_cli",
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

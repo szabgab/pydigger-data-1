@@ -1,0 +1,19 @@
+{
+  "name": "flask-openapi-rapipdf",
+  "version": "2.2.1",
+  "summary": "Provide RapiPDF UI for flask-openapi.",
+  "license": "MIT",
+  "license_expression": null,
+  "home_page": null,
+  "maintainer": null,
+  "author": null,
+  "pub_date": 1768812905,
+  "project_urls": {
+    "homepage": "https://github.com/luolingchun/flask-openapi-plugins/tree/master/flask-openapi-rapipdf",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

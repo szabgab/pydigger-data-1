@@ -1,12 +1,19 @@
 {
   "name": "pytest-simplified",
-  "version": "1.0.0rc2",
+  "version": "1.0.0rc3",
   "summary": "A PyTest plugin to simplify testing classes.",
   "license": null,
+  "license_expression": "AGPL-3.0-only",
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": "No Fuss Computing <helpdesk@nofusscomputing.com>",
   "author": null,
-  "author_email": "No Fuss Computing <helpdesk@nofusscomputing.com>",
-  "pub_date": 1766329120
+  "pub_date": 1768814142,
+  "project_urls": {
+    "homepage": "https://nofusscomputing.com/git/pytest/simplified",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
 }

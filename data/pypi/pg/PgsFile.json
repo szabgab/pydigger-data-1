@@ -1,12 +1,19 @@
 {
   "name": "PgsFile",
-  "version": "0.6.5",
-  "summary": "This module streamlines Python package management, script execution, file handling, web scraping, and multimedia downloads. It supports LLM-based NLP tasks like OCR, tokenization, lemmatization, POS tagging, NER, ATE, dependency parsing, MDD, WSD, LIWC, MIP analysis, text classification, and Chinese-English sentence alignment. Additionally, it generates word lists and data visualizations, making it a practical tool for data scraping and analysis—ideal for literary students and researchers.",
+  "version": "0.6.6",
+  "summary": "This module streamlines Python package management, script execution, file handling, web scraping, and multimedia downloads. It supports LLM-based NLP tasks like OCR, tokenization, lemmatization, idiom extraction, POS tagging, NER, ATE, dependency parsing, MDD, WSD, LIWC, MIP analysis, text classification, and Chinese-English sentence alignment. Additionally, it generates word lists and data visualizations, making it a practical tool for data scraping and analysis—ideal for literary students and researchers.",
   "license": "Educational free",
+  "license_expression": null,
   "home_page": "https://github.com/Petercusin/PgsFile",
   "maintainer": null,
-  "maintainer_email": null,
-  "author": "Dr. Guisheng Pan is an instructor at the School of Foreign Studies, Shanghai University of Finance and Economics (SUFE).",
-  "author_email": "panguisheng@sufe.edu.cn",
-  "pub_date": 1766827537
+  "author": "Dr. Guisheng Pan is an instructor at Shanghai University of Finance and Economics (SUFE).",
+  "pub_date": 1768813704,
+  "project_urls": {
+    "homepage": "https://github.com/Petercusin/PgsFile",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

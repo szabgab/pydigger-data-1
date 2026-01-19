@@ -1,13 +1,13 @@
 {
   "name": "khater",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "summary": "RAG based hate speech detector",
   "license": null,
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": "YourName",
-  "pub_date": 1768654835,
+  "pub_date": 1768814161,
   "project_urls": {
     "homepage": null,
     "repository": null,

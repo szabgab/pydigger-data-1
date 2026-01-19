@@ -1,12 +1,19 @@
 {
   "name": "syneto_api",
-  "version": "0.3.48",
+  "version": "0.3.49",
   "summary": "Syneto Client API library",
   "license": "Proprietary",
+  "license_expression": null,
   "home_page": "https://github.com/SynetoNet/syneto-api",
   "maintainer": null,
-  "maintainer_email": null,
   "author": "Syneto",
-  "author_email": "developers@syneto.eu",
-  "pub_date": 1766489219
+  "pub_date": 1768813493,
+  "project_urls": {
+    "homepage": "https://github.com/SynetoNet/syneto-api",
+    "repository": "https://github.com/SynetoNet/syneto-api",
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

@@ -1,12 +1,19 @@
 {
   "name": "owl-contracts",
-  "version": "0.1.2",
+  "version": "0.1.5",
   "summary": "A Python library to retrieve smart contract function metadata and data from EVM-compatible blockchains",
   "license": "MIT",
+  "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": "Saurabh Kumar",
-  "author_email": null,
-  "pub_date": 1766945993
+  "pub_date": 1768813773,
+  "project_urls": {
+    "homepage": "https://github.com/yourusername/owl",
+    "repository": "https://github.com/yourusername/owl",
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

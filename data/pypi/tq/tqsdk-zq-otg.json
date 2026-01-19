@@ -1,12 +1,19 @@
 {
   "name": "tqsdk-zq-otg",
-  "version": "3.8.9",
+  "version": "3.9.0",
   "summary": "TianQin SDK - zq_otg lib",
   "license": null,
+  "license_expression": null,
   "home_page": "https://www.shinnytech.com/tqsdk",
   "maintainer": null,
-  "maintainer_email": null,
   "author": "TianQin",
-  "author_email": "tianqincn@gmail.com",
-  "pub_date": 1766587730
+  "pub_date": 1768814132,
+  "project_urls": {
+    "homepage": "https://www.shinnytech.com/tqsdk",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
 }

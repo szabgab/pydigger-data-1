@@ -1,12 +1,19 @@
 {
   "name": "rapo",
-  "version": "0.6.12",
+  "version": "0.6.13",
   "summary": "Python Revenue Assurance Process Optimizer.",
   "license": "MIT",
+  "license_expression": null,
   "home_page": "https://github.com/t3eHawk/rapo",
   "maintainer": null,
-  "maintainer_email": null,
   "author": "Timur Faradzhov",
-  "author_email": "timurfaradzhov@gmail.com",
-  "pub_date": 1767198162
+  "pub_date": 1768813405,
+  "project_urls": {
+    "homepage": "https://github.com/t3eHawk/rapo",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

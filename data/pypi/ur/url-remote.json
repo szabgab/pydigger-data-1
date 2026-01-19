@@ -1,17 +1,19 @@
 {
   "name": "url-remote",
-  "version": "0.0.153",
+  "version": "0.0.154",
   "summary": null,
   "license": null,
+  "license_expression": null,
   "home_page": "https://github.com/circles-zone/url-remote-python-package",
   "maintainer": null,
-  "maintainer_email": null,
   "author": "Circles",
-  "author_email": "info@circlez.ai",
-  "pub_date": 1767638664,
+  "pub_date": 1768812902,
   "project_urls": {
     "homepage": "https://github.com/circles-zone/url-remote-python-package",
     "repository": null,
     "github": null
-  }
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

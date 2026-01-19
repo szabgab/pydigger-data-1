@@ -1,20 +1,19 @@
 {
   "name": "pyxetabase",
-  "version": "4.0.0.dev89",
+  "version": "4.0.0.dev90",
   "summary": "A REST client for OpenCGA enterprise REST web services",
   "license": "Apache Software License",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": "Daniel Perez-Gil",
-  "author_email": "daniel.perez@zettagenomics.com",
-  "pub_date": 1768503565,
+  "pub_date": 1768813433,
   "project_urls": {
     "homepage": null,
     "repository": null,
     "github": null
   },
   "has_github_actions": null,
-  "has_gitlab_pipeline": null
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
 }

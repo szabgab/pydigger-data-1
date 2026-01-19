@@ -1,13 +1,13 @@
 {
   "name": "realtimex-sdk",
-  "version": "1.0.8",
+  "version": "1.0.9",
   "summary": "Python SDK for building Local Apps that integrate with RealtimeX",
   "license": null,
   "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768623850,
+  "pub_date": 1768813298,
   "project_urls": {
     "homepage": "https://github.com/realtimex/rtx-local-app-sdk",
     "repository": "https://github.com/realtimex/rtx-local-app-sdk",

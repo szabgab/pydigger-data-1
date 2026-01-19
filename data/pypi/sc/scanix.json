@@ -1,0 +1,19 @@
+{
+  "name": "scanix",
+  "version": "2.0.0",
+  "summary": "⚡ Fast and powerful static code security scanner - Détecte 25+ vulnérabilités OWASP",
+  "license": "MIT",
+  "license_expression": null,
+  "home_page": "https://github.com/Ore2025/scanix",
+  "maintainer": null,
+  "author": "Riyad ODJOUADE",
+  "pub_date": 1768813068,
+  "project_urls": {
+    "homepage": "https://github.com/Ore2025/scanix",
+    "repository": "https://github.com/Ore2025/scanix",
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}
