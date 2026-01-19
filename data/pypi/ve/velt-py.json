@@ -7,11 +7,12 @@
   "home_page": "https://github.com/snippyly/velt-py-sdk",
   "maintainer": null,
   "author": "Velt",
+  "repository": "https://github.com/snippyly/velt-py-sdk",
+  "repository_source": "project_urls.repository",
   "pub_date": 1768809049,
   "project_urls": {
-    "homepage": "https://github.com/snippyly/velt-py-sdk",
-    "repository": "https://github.com/snippyly/velt-py-sdk",
-    "github": null
+    "Homepage": "https://github.com/snippyly/velt-py-sdk",
+    "Repository": "https://github.com/snippyly/velt-py-sdk"
   },
   "has_github_actions": false,
   "has_gitlab_pipeline": null,

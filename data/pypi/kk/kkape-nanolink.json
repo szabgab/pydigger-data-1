@@ -4,14 +4,17 @@
   "summary": "Python SDK for NanoLink monitoring system",
   "license": "Apache-2.0",
   "license_expression": null,
-  "home_page": null,
+  "home_page": "https://github.com/chenqi92/NanoLink",
   "maintainer": null,
   "author": null,
+  "repository": "https://github.com/chenqi92/NanoLink",
+  "repository_source": "project_urls.repository",
   "pub_date": 1768807678,
   "project_urls": {
-    "homepage": "https://github.com/chenqi92/NanoLink",
-    "repository": "https://github.com/chenqi92/NanoLink",
-    "github": null
+    "Documentation": "https://github.com/chenqi92/NanoLink#readme",
+    "Homepage": "https://github.com/chenqi92/NanoLink",
+    "Issues": "https://github.com/chenqi92/NanoLink/issues",
+    "Repository": "https://github.com/chenqi92/NanoLink"
   },
   "has_github_actions": true,
   "has_gitlab_pipeline": null,

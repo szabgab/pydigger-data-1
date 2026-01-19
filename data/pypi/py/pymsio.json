@@ -7,11 +7,12 @@
   "home_page": null,
   "maintainer": null,
   "author": null,
+  "repository": "https://github.com/bertis-informatics/pymsio",
+  "repository_source": "project_urls.repository",
   "pub_date": 1768809269,
   "project_urls": {
-    "homepage": null,
-    "repository": "https://github.com/bertis-informatics/pymsio",
-    "github": null
+    "Issues": "https://github.com/bertis-informatics/pymsio/issues",
+    "Repository": "https://github.com/bertis-informatics/pymsio"
   },
   "has_github_actions": false,
   "has_gitlab_pipeline": null,

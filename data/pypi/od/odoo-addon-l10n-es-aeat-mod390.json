@@ -7,11 +7,11 @@
   "home_page": "https://github.com/OCA/l10n-spain",
   "maintainer": null,
   "author": "Tecnativa, Odoo Community Association (OCA)",
+  "repository": "https://github.com/OCA/l10n-spain",
+  "repository_source": "project_urls.homepage",
   "pub_date": 1768808536,
   "project_urls": {
-    "homepage": "https://github.com/OCA/l10n-spain",
-    "repository": null,
-    "github": null
+    "Homepage": "https://github.com/OCA/l10n-spain"
   },
   "has_github_actions": true,
   "has_gitlab_pipeline": null,

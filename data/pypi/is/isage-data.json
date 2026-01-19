@@ -4,14 +4,17 @@
   "summary": "SAGE Data - Unified data loaders for memory benchmark datasets (LongMemEval, Locomo, MemAgentBench, etc.)",
   "license": "MIT",
   "license_expression": null,
-  "home_page": null,
+  "home_page": "https://github.com/intellistream/sageData",
   "maintainer": null,
   "author": null,
+  "repository": "https://github.com/intellistream/sageData",
+  "repository_source": "project_urls.repository",
   "pub_date": 1768809233,
   "project_urls": {
-    "homepage": "https://github.com/intellistream/sageData",
-    "repository": "https://github.com/intellistream/sageData",
-    "github": null
+    "Documentation": "https://github.com/intellistream/sageData/blob/main/README.md",
+    "Repository": "https://github.com/intellistream/sageData",
+    "Issues": "https://github.com/intellistream/sageData/issues",
+    "Homepage": "https://github.com/intellistream/sageData"
   },
   "has_github_actions": false,
   "has_gitlab_pipeline": null,

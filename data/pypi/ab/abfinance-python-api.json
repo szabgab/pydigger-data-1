@@ -7,11 +7,11 @@
   "home_page": "https://github.com/ABfinance-exchange/abfinance-python-api",
   "maintainer": null,
   "author": "Johnny",
+  "repository": "https://github.com/ABfinance-exchange/abfinance-python-api",
+  "repository_source": "project_urls.homepage",
   "pub_date": 1768808052,
   "project_urls": {
-    "homepage": "https://github.com/ABfinance-exchange/abfinance-python-api",
-    "repository": null,
-    "github": null
+    "Homepage": "https://github.com/ABfinance-exchange/abfinance-python-api"
   },
   "has_github_actions": true,
   "has_gitlab_pipeline": null,

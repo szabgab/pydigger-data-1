@@ -4,14 +4,15 @@
   "summary": null,
   "license": null,
   "license_expression": null,
-  "home_page": null,
+  "home_page": "https://gitlab.com/XyncNet/client",
   "maintainer": null,
   "author": null,
+  "repository": "https://gitlab.com/XyncNet/client",
+  "repository_source": "project_urls.repository",
   "pub_date": 1768808530,
   "project_urls": {
-    "homepage": "https://gitlab.com/XyncNet/client",
-    "repository": "https://gitlab.com/XyncNet/client",
-    "github": null
+    "Repository": "https://gitlab.com/XyncNet/client",
+    "Homepage": "https://gitlab.com/XyncNet/client"
   },
   "has_github_actions": null,
   "has_gitlab_pipeline": false,

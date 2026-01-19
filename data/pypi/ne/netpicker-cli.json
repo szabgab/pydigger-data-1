@@ -1,17 +1,21 @@
 {
   "name": "netpicker-cli",
-  "version": "0.1.10",
+  "version": "0.1.9",
   "summary": "Netpicker CLI for devices and backups",
   "license": null,
   "license_expression": "MIT",
-  "home_page": null,
+  "home_page": "https://netpicker.io",
   "maintainer": null,
   "author": null,
-  "pub_date": 1768809391,
+  "repository": "https://github.com/netpicker/netpicker-cli",
+  "repository_source": "project_urls.repository",
+  "pub_date": 1768808770,
   "project_urls": {
-    "homepage": "https://netpicker.io",
-    "repository": "https://github.com/netpicker/netpicker-cli",
-    "github": null
+    "Documentation": "https://github.com/netpicker/netpicker-cli#readme",
+    "Changelog": "https://github.com/netpicker/netpicker-cli/blob/main/CHANGELOG.md",
+    "Homepage": "https://netpicker.io",
+    "Repository": "https://github.com/netpicker/netpicker-cli",
+    "Issues": "https://github.com/netpicker/netpicker-cli/issues"
   },
   "has_github_actions": false,
   "has_gitlab_pipeline": null,

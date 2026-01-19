@@ -1,17 +1,18 @@
 {
   "name": "GreekRomanUtils",
-  "version": "1.0.5",
+  "version": "1.0.6",
   "summary": "The module converts Arabic numerals to Greek and Roman numbers",
   "license": "Apache-2.0",
   "license_expression": null,
-  "home_page": null,
+  "home_page": "https://github.com/PavelKotDRM/GreekRomanNumerical",
   "maintainer": null,
   "author": null,
-  "pub_date": 1768807337,
+  "repository": "https://github.com/PavelKotDRM/GreekRomanNumerical",
+  "repository_source": "project_urls.homepage",
+  "pub_date": 1768809186,
   "project_urls": {
-    "homepage": "https://github.com/PavelKotDRM/GreekRomanNumerical",
-    "repository": null,
-    "github": null
+    "Documentation": "https://github.com/PavelKotDRM/GreekRomanNumerical",
+    "Homepage": "https://github.com/PavelKotDRM/GreekRomanNumerical"
   },
   "has_github_actions": true,
   "has_gitlab_pipeline": null,

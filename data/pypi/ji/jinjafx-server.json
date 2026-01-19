@@ -7,11 +7,13 @@
   "home_page": null,
   "maintainer": null,
   "author": null,
+  "repository": "https://github.com/cmason3/jinjafx_server.git",
+  "repository_source": "project_urls.repository",
   "pub_date": 1768807883,
   "project_urls": {
-    "homepage": null,
-    "repository": "https://github.com/cmason3/jinjafx_server.git",
-    "github": null
+    "Issues": "https://github.com/cmason3/jinjafx_server/issues",
+    "Changelog": "https://github.com/cmason3/jinjafx_server/blob/main/CHANGELOG.md",
+    "Repository": "https://github.com/cmason3/jinjafx_server.git"
   },
   "has_github_actions": false,
   "has_gitlab_pipeline": null,

@@ -4,14 +4,16 @@
   "summary": "This is the orchestrator workflow engine.",
   "license": null,
   "license_expression": "Apache-2.0",
-  "home_page": null,
+  "home_page": "https://workfloworchestrator.org/orchestrator-core",
   "maintainer": null,
   "author": null,
+  "repository": "https://workfloworchestrator.org/orchestrator-core",
+  "repository_source": "project_urls.homepage",
   "pub_date": 1768808335,
   "project_urls": {
-    "homepage": "https://workfloworchestrator.org/orchestrator-core",
-    "repository": null,
-    "github": null
+    "Source": "https://github.com/workfloworchestrator/orchestrator-core",
+    "Documentation": "https://workfloworchestrator.org/orchestrator-core",
+    "Homepage": "https://workfloworchestrator.org/orchestrator-core"
   },
   "has_github_actions": null,
   "has_gitlab_pipeline": null,

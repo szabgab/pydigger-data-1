@@ -7,11 +7,13 @@
   "home_page": null,
   "maintainer": null,
   "author": null,
+  "repository": null,
+  "repository_source": null,
   "pub_date": 1768807889,
   "project_urls": {
-    "homepage": null,
-    "repository": null,
-    "github": null
+    "documentation": "https://github.com/CogitatorTech/vq",
+    "repository": "https://github.com/CogitatorTech/vq",
+    "homepage": "https://github.com/CogitatorTech/vq"
   },
   "has_github_actions": null,
   "has_gitlab_pipeline": null,

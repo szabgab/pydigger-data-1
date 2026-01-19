@@ -1,17 +1,21 @@
 {
   "name": "contextifier",
-  "version": "0.1.1",
+  "version": "0.1.0",
   "summary": "Convert raw documents into AI-understandable context with intelligent text extraction, table detection, and semantic chunking",
   "license": "Apache-2.0",
   "license_expression": null,
-  "home_page": null,
+  "home_page": "https://github.com/CocoRoF/Contextifier",
   "maintainer": null,
   "author": null,
-  "pub_date": 1768809975,
+  "repository": "https://github.com/CocoRoF/Contextifier.git",
+  "repository_source": "project_urls.repository",
+  "pub_date": 1768809288,
   "project_urls": {
-    "homepage": "https://github.com/CocoRoF/Contextifier",
-    "repository": "https://github.com/CocoRoF/Contextifier.git",
-    "github": null
+    "Issues": "https://github.com/CocoRoF/Contextifier/issues",
+    "Homepage": "https://github.com/CocoRoF/Contextifier",
+    "Changelog": "https://github.com/CocoRoF/Contextifier/releases",
+    "Repository": "https://github.com/CocoRoF/Contextifier.git",
+    "Documentation": "https://github.com/CocoRoF/Contextifier#readme"
   },
   "has_github_actions": false,
   "has_gitlab_pipeline": null,

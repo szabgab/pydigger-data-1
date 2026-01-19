@@ -7,11 +7,11 @@
   "home_page": "https://github.com/AresJef/SQLCyCli",
   "maintainer": null,
   "author": "Jiefu Chen",
+  "repository": "https://github.com/AresJef/SQLCyCli",
+  "repository_source": "project_urls.homepage",
   "pub_date": 1768809054,
   "project_urls": {
-    "homepage": "https://github.com/AresJef/SQLCyCli",
-    "repository": null,
-    "github": null
+    "Homepage": "https://github.com/AresJef/SQLCyCli"
   },
   "has_github_actions": true,
   "has_gitlab_pipeline": null,

@@ -7,11 +7,11 @@
   "home_page": null,
   "maintainer": null,
   "author": null,
+  "repository": null,
+  "repository_source": null,
   "pub_date": 1768809104,
   "project_urls": {
-    "homepage": null,
-    "repository": null,
-    "github": null
+    "homepage": "https://quarkstudio.readthedocs.io/en/latest"
   },
   "has_github_actions": null,
   "has_gitlab_pipeline": null,

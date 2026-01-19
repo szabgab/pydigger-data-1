@@ -1,17 +1,17 @@
 {
   "name": "SURE-tools",
-  "version": "3.5.4",
+  "version": "3.5.0",
   "summary": "Succinct Representation of Single Cells",
   "license": null,
   "license_expression": null,
   "home_page": "https://github.com/ZengFLab/SURE",
   "maintainer": null,
   "author": "Feng Zeng",
-  "pub_date": 1768813059,
+  "repository": "https://github.com/ZengFLab/SURE",
+  "repository_source": "project_urls.homepage",
+  "pub_date": 1768807845,
   "project_urls": {
-    "homepage": "https://github.com/ZengFLab/SURE",
-    "repository": null,
-    "github": null
+    "Homepage": "https://github.com/ZengFLab/SURE"
   },
   "has_github_actions": false,
   "has_gitlab_pipeline": null,

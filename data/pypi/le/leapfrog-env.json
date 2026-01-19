@@ -7,11 +7,14 @@
   "home_page": "https://github.com/creepymarshmallow117/leapfrog",
   "maintainer": null,
   "author": "Yammers",
+  "repository": "https://github.com/creepymarshmallow117/leapfrog",
+  "repository_source": "project_urls.homepage",
   "pub_date": 1768808893,
   "project_urls": {
-    "homepage": "https://github.com/creepymarshmallow117/leapfrog",
-    "repository": null,
-    "github": null
+    "Documentation": "https://github.com/creepymarshmallow117/leapfrog#readme",
+    "Homepage": "https://github.com/creepymarshmallow117/leapfrog",
+    "Bug Reports": "https://github.com/creepymarshmallow117/leapfrog/issues",
+    "Source": "https://github.com/creepymarshmallow117/leapfrog"
   },
   "has_github_actions": false,
   "has_gitlab_pipeline": null,

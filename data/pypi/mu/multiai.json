@@ -1,12 +1,21 @@
 {
   "name": "multiai",
-  "version": "1.4.2",
+  "version": "1.5.0",
   "summary": "A Python library for text-based AI interactions with multi-provider support",
   "license": "MIT",
-  "home_page": null,
+  "license_expression": null,
+  "home_page": "https://sekika.github.io/multiai/",
   "maintainer": null,
-  "maintainer_email": null,
   "author": "Katsutoshi Seki",
-  "author_email": null,
-  "pub_date": 1766572645
+  "repository": "https://sekika.github.io/multiai/",
+  "repository_source": "project_urls.homepage",
+  "pub_date": 1768808674,
+  "project_urls": {
+    "Homepage": "https://sekika.github.io/multiai/",
+    "Source": "https://github.com/sekika/multiai",
+    "Documentation": "https://sekika.github.io/multiai/"
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
 }

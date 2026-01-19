@@ -7,11 +7,14 @@
   "home_page": "https://github.com/zenoaihq/tson",
   "maintainer": null,
   "author": "Zeno AI",
+  "repository": "https://github.com/zenoaihq/tson",
+  "repository_source": "project_urls.homepage",
   "pub_date": 1768807585,
   "project_urls": {
-    "homepage": "https://github.com/zenoaihq/tson",
-    "repository": null,
-    "github": null
+    "Documentation": "https://github.com/zenoaihq/tson/blob/main/SPEC.md",
+    "Bug Reports": "https://github.com/zenoaihq/tson/issues",
+    "Source": "https://github.com/zenoaihq/tson",
+    "Homepage": "https://github.com/zenoaihq/tson"
   },
   "has_github_actions": false,
   "has_gitlab_pipeline": null,

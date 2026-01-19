@@ -1,17 +1,20 @@
 {
   "name": "wolfhece",
-  "version": "2.2.56",
+  "version": "2.2.57",
   "summary": null,
   "license": null,
-  "home_page": null,
+  "license_expression": null,
+  "home_page": "https://uee.uliege.be/hece",
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": "Pierre Archambeau <pierre.archambeau@uliege.be>",
-  "pub_date": 1767719987,
+  "repository": "https://uee.uliege.be/hece",
+  "repository_source": "project_urls.homepage",
+  "pub_date": 1768808604,
   "project_urls": {
-    "homepage": "https://uee.uliege.be/hece",
-    "repository": null,
-    "github": null
-  }
+    "Homepage": "https://uee.uliege.be/hece",
+    "Issues": "https://uee.uliege.be/hece"
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
 }

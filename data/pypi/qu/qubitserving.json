@@ -7,11 +7,11 @@
   "home_page": "https://github.com/yaqiangsun/QubitServing.git",
   "maintainer": null,
   "author": "Yaqiang Sun",
+  "repository": "https://github.com/yaqiangsun/QubitServing.git",
+  "repository_source": "project_urls.homepage",
   "pub_date": 1768808020,
   "project_urls": {
-    "homepage": "https://github.com/yaqiangsun/QubitServing.git",
-    "repository": null,
-    "github": null
+    "Homepage": "https://github.com/yaqiangsun/QubitServing.git"
   },
   "has_github_actions": false,
   "has_gitlab_pipeline": null,

@@ -7,11 +7,11 @@
   "home_page": "https://github.com/OpenVoiceOS/ovos-skill-weather",
   "maintainer": null,
   "author": "JarbasAi",
+  "repository": "https://github.com/OpenVoiceOS/ovos-skill-weather",
+  "repository_source": "project_urls.homepage",
   "pub_date": 1768808942,
   "project_urls": {
-    "homepage": "https://github.com/OpenVoiceOS/ovos-skill-weather",
-    "repository": null,
-    "github": null
+    "Homepage": "https://github.com/OpenVoiceOS/ovos-skill-weather"
   },
   "has_github_actions": true,
   "has_gitlab_pipeline": null,

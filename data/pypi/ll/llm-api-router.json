@@ -4,14 +4,14 @@
   "summary": "A unified API routing library for Large Language Models",
   "license": "MIT",
   "license_expression": null,
-  "home_page": null,
+  "home_page": "https://github.com/Mikko-ww/llm-api-router",
   "maintainer": null,
   "author": null,
+  "repository": "https://github.com/Mikko-ww/llm-api-router",
+  "repository_source": "project_urls.homepage",
   "pub_date": 1768807845,
   "project_urls": {
-    "homepage": "https://github.com/Mikko-ww/llm-api-router",
-    "repository": null,
-    "github": null
+    "Homepage": "https://github.com/Mikko-ww/llm-api-router"
   },
   "has_github_actions": true,
   "has_gitlab_pipeline": null,

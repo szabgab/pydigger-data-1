@@ -1,18 +1,16 @@
 {
   "name": "Javis-agent",
-  "version": "1.1.6",
+  "version": "1.1.4",
   "summary": "AI agent for coding assistant",
   "license": "MIT",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": "Tran Anh Tai",
-  "pub_date": 1768812838,
-  "project_urls": {
-    "homepage": null,
-    "repository": null,
-    "github": null
-  },
+  "repository": null,
+  "repository_source": "home_page",
+  "pub_date": 1768807628,
+  "project_urls": {},
   "has_github_actions": null,
   "has_gitlab_pipeline": null,
   "has_dependabot": null

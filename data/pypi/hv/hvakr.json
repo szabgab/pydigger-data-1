@@ -1,0 +1,22 @@
+{
+  "name": "hvakr",
+  "version": "0.1.0",
+  "summary": "Official Python SDK for the HVAKR API - HVAC load calculation and building analysis",
+  "license": null,
+  "license_expression": "MIT",
+  "home_page": "https://hvakr.com",
+  "maintainer": null,
+  "author": "FLOW CIRCUITS INC",
+  "repository": "https://github.com/flowcircuits/hvakr-python",
+  "repository_source": "project_urls.repository",
+  "pub_date": 1768808731,
+  "project_urls": {
+    "Repository": "https://github.com/flowcircuits/hvakr-python",
+    "Documentation": "https://github.com/flowcircuits/hvakr-python",
+    "Issues": "https://github.com/flowcircuits/hvakr-python/issues",
+    "Homepage": "https://hvakr.com"
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

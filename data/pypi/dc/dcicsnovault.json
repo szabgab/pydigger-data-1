@@ -7,11 +7,13 @@
   "home_page": "https://github.com/4dn-dcic/snovault",
   "maintainer": null,
   "author": "4DN-DCIC Team",
+  "repository": "https://github.com/4dn-dcic/snovault",
+  "repository_source": "project_urls.repository",
   "pub_date": 1768809088,
   "project_urls": {
-    "homepage": "https://github.com/4dn-dcic/snovault",
-    "repository": "https://github.com/4dn-dcic/snovault",
-    "github": null
+    "Homepage": "https://github.com/4dn-dcic/snovault",
+    "Repository": "https://github.com/4dn-dcic/snovault",
+    "Documentation": "https://github.com/4dn-dcic/snovault"
   },
   "has_github_actions": true,
   "has_gitlab_pipeline": null,

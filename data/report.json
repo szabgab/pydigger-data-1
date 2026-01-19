@@ -1,5 +1,5 @@
 {
-  "total": 93,
+  "total": 175,
   "projects": [
     {
       "name": "AOT-biomaps",
@@ -304,82 +304,82 @@
   ],
   "license": {
     "licenses": {
-      "AGPL-3.0-or-later": 1,
-      "EUPL 1.1+": 0,
+      "AFL-3.0": 0,
+      "AGPL 3.0": 0,
+      "GPL version 2": 0,
+      "Apache-2.0": 20,
+      "FreeBSD": 0,
+      "MIT license": 1,
+      "BSD-3-Clause": 2,
+      "BSD-Clause-2": 0,
+      "Apache License": 0,
+      "EUPL-1.2": 0,
+      "LGPL 3.0": 0,
+      "gpl": 0,
+      "AGPL-3.0-only": 1,
+      "GPL-3": 0,
+      "Artistic-2.0": 0,
       "LGPL-3": 0,
-      "GNU GPL v3.0": 0,
-      "GPL": 0,
+      "ELv2": 0,
+      "GPLv2+": 1,
+      "GPL-3.0-or-later": 4,
+      "AGPL-3": 7,
+      "Apache v2.0": 0,
+      "EUPL-1.2-or-later": 0,
+      "BSD-3": 0,
       "GNU": 0,
-      "AGPL-3": 6,
+      "GPL-2.0-or-later": 0,
+      "ISC": 1,
+      "BSD": 0,
       "LGPL-2.1-or-later": 0,
       "Elastic-2.0": 0,
-      "GPL3": 0,
-      "GPL 3.0": 0,
-      "GPLv2+": 0,
-      "ISC": 1,
-      "BSD (3-clause)": 0,
-      "GPL-2+": 0,
-      "AGPL-3.0-only": 0,
-      "Apache 2": 0,
-      "BSD": 0,
-      "AFL-3.0": 0,
-      "GPL-3.0-or-later": 2,
-      "GPLv3": 0,
-      "BSD License": 0,
-      "MIT OR Apache-2.0": 0,
-      "EUPL-1.2": 0,
       "LGPLv3": 1,
-      "GPL-2.0": 0,
-      "Elastic License 2.0": 0,
-      "Proprietary": 1,
-      "BSD-3-Clause-Clear": 0,
-      "Apache License 2.0": 1,
-      "GPL-3": 0,
-      "BSD-3": 0,
-      "MPL": 0,
-      "GPL License": 0,
-      "Apache 2.0 License": 0,
-      "BSD-3-Clause": 1,
-      "Mulan PSL v2": 0,
-      "Apache v2.0": 0,
-      "LGPL-3.0-only": 0,
-      "MIT": 22,
-      "MIT License": 1,
-      "Apache 2.0": 1,
-      "BSD-2-Clause": 0,
-      "BSD-Clause-2": 0,
-      "GPL-2.0-only": 0,
-      "GPL-2.0-or-later": 0,
-      "BSD 2-CLAUSE": 0,
-      "LGPL-3.0-or-later": 0,
-      "gpl": 0,
-      "ELv2": 0,
-      "EUPL-1.2-or-later": 0,
-      "Apache": 0,
-      "Apache 2.0 license": 0,
-      "AGPL": 0,
-      "Apache License": 0,
-      "FreeBSD": 0,
-      "GPL version 2": 0,
-      "LGPL 3.0": 0,
-      "Apache-2": 0,
-      "BSD-3-clause": 0,
-      "BSD 3-Clause": 0,
-      "MPL-2.0": 0,
-      "MIT license": 0,
-      "AGPLv3": 0,
-      "Apache-2.0 license": 0,
-      "CC BY-NC-SA 4.0": 0,
-      "GPL-3.0-only": 0,
-      "GPL-3.0": 0,
-      "ASL": 0,
-      "AGPL 3.0": 0,
-      "Artistic-2.0": 0,
-      "GPLv3+": 0,
       "AGPL-3.0": 1,
-      "Apache-2.0": 11
+      "GPL3": 0,
+      "Apache": 0,
+      "Proprietary": 9,
+      "MIT License": 2,
+      "Apache-2": 0,
+      "AGPL": 0,
+      "Elastic License 2.0": 0,
+      "GPLv3+": 0,
+      "Apache 2.0 license": 0,
+      "MPL-2.0": 0,
+      "BSD-2-Clause": 0,
+      "BSD (3-clause)": 0,
+      "Mulan PSL v2": 0,
+      "CC BY-NC-SA 4.0": 0,
+      "MPL": 0,
+      "ASL": 0,
+      "GPL-2.0-only": 0,
+      "MIT": 49,
+      "GPL License": 0,
+      "Apache 2.0": 2,
+      "Apache-2.0 license": 0,
+      "Apache License 2.0": 1,
+      "GPL-2+": 0,
+      "BSD-3-clause": 0,
+      "EUPL 1.1+": 0,
+      "AGPLv3": 0,
+      "Apache 2.0 License": 0,
+      "GPL 3.0": 0,
+      "GPL-3.0": 0,
+      "BSD 2-CLAUSE": 0,
+      "BSD License": 0,
+      "LGPL-3.0-only": 0,
+      "GNU GPL v3.0": 0,
+      "LGPL-3.0-or-later": 0,
+      "BSD-3-Clause-Clear": 0,
+      "GPL-2.0": 0,
+      "BSD 3-Clause": 0,
+      "AGPL-3.0-or-later": 1,
+      "MIT OR Apache-2.0": 0,
+      "GPL-3.0-only": 0,
+      "GPLv3": 0,
+      "GPL": 0,
+      "Apache 2": 0
     },
-    "no_license_count": 25,
+    "no_license_count": 49,
     "no_license": [
       {
         "name": "AOT-biomaps",
@@ -530,6 +530,150 @@
         "version": "1.2.2",
         "summary": "A lightweight machine learning framework and toolset for development.",
         "pub_date": 1768810148
+      },
+      {
+        "name": "iflow-mcp_jordyzomer_codeql-mcp",
+        "version": "1.0.0",
+        "summary": "A Model Context Protocol (MCP) server that wraps the CodeQL query server",
+        "pub_date": 1768808919
+      },
+      {
+        "name": "leapfrog-env",
+        "version": "1.0.0",
+        "summary": "🐸 Leap between development environments with ease",
+        "pub_date": 1768808893
+      },
+      {
+        "name": "tqsdk",
+        "version": "3.9.0",
+        "summary": "TianQin SDK",
+        "pub_date": 1768808875
+      },
+      {
+        "name": "liteai-sdk",
+        "version": "0.5.9",
+        "summary": "A wrapper of LiteLLM",
+        "pub_date": 1768808855
+      },
+      {
+        "name": "azure-mgmt-communication",
+        "version": "2.2.0",
+        "summary": "Microsoft Azure Communication Management Client Library for Python",
+        "pub_date": 1768808763
+      },
+      {
+        "name": "croudtech-python-gcp-otel",
+        "version": "1.0.1",
+        "summary": "OpenTelemetry configuration utilities for GCP Cloud Trace and Cloud Logging",
+        "pub_date": 1768808702
+      },
+      {
+        "name": "wolfhece",
+        "version": "2.2.57",
+        "summary": null,
+        "pub_date": 1768808604
+      },
+      {
+        "name": "xync-client",
+        "version": "0.0.186",
+        "summary": null,
+        "pub_date": 1768808530
+      },
+      {
+        "name": "keble-email",
+        "version": "2.0.0",
+        "summary": null,
+        "pub_date": 1768808515
+      },
+      {
+        "name": "loongdata",
+        "version": "0.1.7",
+        "summary": null,
+        "pub_date": 1768808425
+      },
+      {
+        "name": "harbor",
+        "version": "0.1.41",
+        "summary": "A framework for evaluating and optimizing agents and models using sandboxed environments.",
+        "pub_date": 1768808307
+      },
+      {
+        "name": "lm-deluge",
+        "version": "0.0.101",
+        "summary": "Python utility for using LLM API models.",
+        "pub_date": 1768808148
+      },
+      {
+        "name": "wlkata-mirobot-Virtual2",
+        "version": "1.0.0",
+        "summary": null,
+        "pub_date": 1768808054
+      },
+      {
+        "name": "qubitserving",
+        "version": "0.2.3",
+        "summary": "Add your description here",
+        "pub_date": 1768808020
+      },
+      {
+        "name": "airbyte",
+        "version": "0.0.0a1",
+        "summary": "PyAirbyte",
+        "pub_date": 1768807993
+      },
+      {
+        "name": "ward-mcp",
+        "version": "0.1.0",
+        "summary": "MCP server for AI-powered code quality analysis",
+        "pub_date": 1768807971
+      },
+      {
+        "name": "pantoqa-bridge",
+        "version": "0.4.24",
+        "summary": "Panto QA Bridge",
+        "pub_date": 1768807951
+      },
+      {
+        "name": "lunalib",
+        "version": "2.0.1",
+        "summary": "Cryptocurrency Ecosystem library (LunaLib)",
+        "pub_date": 1768807898
+      },
+      {
+        "name": "SURE-tools",
+        "version": "3.5.0",
+        "summary": "Succinct Representation of Single Cells",
+        "pub_date": 1768807845
+      },
+      {
+        "name": "mlflow-tclake-plugin",
+        "version": "3.0.8",
+        "summary": "Tclake plugin for MLflow",
+        "pub_date": 1768807832
+      },
+      {
+        "name": "ezKit",
+        "version": "2.0.24",
+        "summary": "Easy Kit",
+        "pub_date": 1768807717
+      },
+      {
+        "name": "mrx-runway",
+        "version": "1.13.3rc1",
+        "summary": "makina-runway",
+        "pub_date": 1768807649
+      },
+      {
+        "name": "tson",
+        "version": "1.1.0",
+        "summary": "Token-efficient Structured Object Notation for LLMs",
+        "pub_date": 1768807585
+      },
+      {
+        "name": "vkcal",
+        "version": "0.1.0",
+        "summary": "A simple calculator package",
+        "pub_date": 1768807577
       }
     ],
     "bad_license_count": 5,
@@ -565,7 +709,7 @@
         "pub_date": 1768810577
       }
     ],
-    "long_license_count": 13,
+    "long_license_count": 18,
     "long_license": [
       {
         "name": "adaptivegears",
@@ -640,6 +784,36 @@
         "pub_date": 1768810272
       },
       {
+        "name": "opensandbox",
+        "version": "0.1.2",
+        "summary": "OpenSandbox Python SDK - Secure, isolated execution environments",
+        "pub_date": 1768808935
+      },
+      {
+        "name": "pathling",
+        "version": "9.2.0.dev1",
+        "summary": "Python API for Pathling",
+        "pub_date": 1768808578
+      },
+      {
+        "name": "the37lab-database-tools",
+        "version": "0.1.1768808557",
+        "summary": "PostgreSQL database tools including DDL migration management and connection pooling",
+        "pub_date": 1768808568
+      },
+      {
+        "name": "aptapy",
+        "version": "0.19.0",
+        "summary": "Statistical tools for online monitoring and analysis",
+        "pub_date": 1768808567
+      },
+      {
+        "name": "wy-qcos-client",
+        "version": "1.0.0",
+        "summary": "QCOS CLI",
+        "pub_date": 1768808211
+      },
+      {
         "name": "apt-mirror",
         "version": "15",
         "summary": "apt-mirror Python reimplementation",
@@ -649,9 +823,10 @@
   },
   "vcs": {
     "hosts": {
-      "github": 58
+      "github": 102,
+      "gitlab": 2
     },
-    "no_vcs_count": 33,
+    "no_vcs_count": 63,
     "no_vcs": [
       {
         "name": "theforecastingcompany",
@@ -846,13 +1021,115 @@
         "pub_date": 1768810148
       },
       {
-        "name": "apt-mirror",
-        "version": "15",
-        "summary": "apt-mirror Python reimplementation",
-        "pub_date": 1767691186
+        "name": "barie-media-watcher-mcp",
+        "version": "0.1.2",
+        "summary": "Media Watcher MCP Server for performing sentiment analysis and media monitoring via the Model Context Protocol",
+        "pub_date": 1768809280
+      },
+      {
+        "name": "vios",
+        "version": "3.8.1",
+        "summary": "QuarkStudio Runtime",
+        "pub_date": 1768809104
+      },
+      {
+        "name": "iflow-mcp_jordyzomer_codeql-mcp",
+        "version": "1.0.0",
+        "summary": "A Model Context Protocol (MCP) server that wraps the CodeQL query server",
+        "pub_date": 1768808919
+      },
+      {
+        "name": "pegaflow-llm",
+        "version": "0.0.7",
+        "summary": "High-performance key-value storage engine with Python bindings",
+        "pub_date": 1768808901
+      },
+      {
+        "name": "liteai-sdk",
+        "version": "0.5.9",
+        "summary": "A wrapper of LiteLLM",
+        "pub_date": 1768808855
+      },
+      {
+        "name": "plato-sdk-v2",
+        "version": "2.2.1",
+        "summary": "Python SDK for the Plato API",
+        "pub_date": 1768808798
+      },
+      {
+        "name": "azure-mgmt-communication",
+        "version": "2.2.0",
+        "summary": "Microsoft Azure Communication Management Client Library for Python",
+        "pub_date": 1768808763
+      },
+      {
+        "name": "croudtech-python-gcp-otel",
+        "version": "1.0.1",
+        "summary": "OpenTelemetry configuration utilities for GCP Cloud Trace and Cloud Logging",
+        "pub_date": 1768808702
+      },
+      {
+        "name": "the37lab-database-tools",
+        "version": "0.1.1768808557",
+        "summary": "PostgreSQL database tools including DDL migration management and connection pooling",
+        "pub_date": 1768808568
+      },
+      {
+        "name": "keble-email",
+        "version": "2.0.0",
+        "summary": null,
+        "pub_date": 1768808515
+      },
+      {
+        "name": "loongdata",
+        "version": "0.1.7",
+        "summary": null,
+        "pub_date": 1768808425
+      },
+      {
+        "name": "harbor",
+        "version": "0.1.41",
+        "summary": "A framework for evaluating and optimizing agents and models using sandboxed environments.",
+        "pub_date": 1768808307
+      },
+      {
+        "name": "discord-shared-db",
+        "version": "1.2.2",
+        "summary": "Shared SQLAlchemy models and DB utilities for Discord bots",
+        "pub_date": 1768808151
+      },
+      {
+        "name": "lm-deluge",
+        "version": "0.0.101",
+        "summary": "Python utility for using LLM API models.",
+        "pub_date": 1768808148
+      },
+      {
+        "name": "wlkata-mirobot-Virtual2",
+        "version": "1.0.0",
+        "summary": null,
+        "pub_date": 1768808054
+      },
+      {
+        "name": "airbyte",
+        "version": "0.0.0a1",
+        "summary": "PyAirbyte",
+        "pub_date": 1768807993
+      },
+      {
+        "name": "ward-mcp",
+        "version": "0.1.0",
+        "summary": "MCP server for AI-powered code quality analysis",
+        "pub_date": 1768807971
+      },
+      {
+        "name": "cloudbase-agent-coze",
+        "version": "0.1.15",
+        "summary": "Cloudbase Agent Python SDK - Coze framework integration",
+        "pub_date": 1768807965
       }
     ],
-    "bad_vcs_count": 2,
+    "bad_vcs_count": 8,
     "bad_vcs": [
       {
         "name": "devflux-aider-code",
@@ -865,9 +1142,45 @@
         "version": "4.3a1.dev202601190531",
         "summary": "Georgia Tech Smoothing And Mapping library",
         "pub_date": 1768810353
+      },
+      {
+        "name": "tqsdk",
+        "version": "3.9.0",
+        "summary": "TianQin SDK",
+        "pub_date": 1768808875
+      },
+      {
+        "name": "multiai",
+        "version": "1.5.0",
+        "summary": "A Python library for text-based AI interactions with multi-provider support",
+        "pub_date": 1768808674
+      },
+      {
+        "name": "wolfhece",
+        "version": "2.2.57",
+        "summary": null,
+        "pub_date": 1768808604
+      },
+      {
+        "name": "orchestrator-core",
+        "version": "4.7.1",
+        "summary": "This is the orchestrator workflow engine.",
+        "pub_date": 1768808335
+      },
+      {
+        "name": "wy-qcos-client",
+        "version": "1.0.0",
+        "summary": "QCOS CLI",
+        "pub_date": 1768808211
+      },
+      {
+        "name": "createrepo-c",
+        "version": "1.2.2",
+        "summary": "C implementation of createrepo",
+        "pub_date": 1768807876
       }
     ],
-    "github_count": 58,
+    "github_count": 102,
     "github_projects": [
       {
         "name": "AOT-biomaps",
@@ -1170,9 +1483,22 @@
         "pub_date": 1768810539
       }
     ],
-    "gitlab_count": 0,
-    "gitlab_projects": [],
-    "no_github_actions_count": 18,
+    "gitlab_count": 2,
+    "gitlab_projects": [
+      {
+        "name": "xync-client",
+        "version": "0.0.186",
+        "summary": null,
+        "pub_date": 1768808530
+      },
+      {
+        "name": "xync-bot",
+        "version": "0.3.41",
+        "summary": "Telegram bot with web app for xync net",
+        "pub_date": 1768808327
+      }
+    ],
+    "no_github_actions_count": 45,
     "no_github_actions": [
       {
         "name": "AOT-biomaps",
@@ -1281,9 +1607,171 @@
         "version": "0.0.10",
         "summary": "Structured agent specs, shortcuts, and doc workflows",
         "pub_date": 1768810156
+      },
+      {
+        "name": "contextifier",
+        "version": "0.1.0",
+        "summary": "Convert raw documents into AI-understandable context with intelligent text extraction, table detection, and semantic chunking",
+        "pub_date": 1768809288
+      },
+      {
+        "name": "pymsio",
+        "version": "0.1.6",
+        "summary": "MS I/O readers with optional vendor bindings",
+        "pub_date": 1768809269
+      },
+      {
+        "name": "isage-data",
+        "version": "0.2.1.8",
+        "summary": "SAGE Data - Unified data loaders for memory benchmark datasets (LongMemEval, Locomo, MemAgentBench, etc.)",
+        "pub_date": 1768809233
+      },
+      {
+        "name": "velt-py",
+        "version": "0.1.4",
+        "summary": "Python SDK for integrating Velt comments, reactions, attachments, and user management into Django applications",
+        "pub_date": 1768809049
+      },
+      {
+        "name": "httpgo-cli",
+        "version": "0.1.2",
+        "summary": "A powerful HTTP CLI that supports .http files, variables, and multiple authentication methods",
+        "pub_date": 1768808918
+      },
+      {
+        "name": "net-queue",
+        "version": "1.1.2",
+        "summary": "Easy & fast network communications using queues",
+        "pub_date": 1768808898
+      },
+      {
+        "name": "leapfrog-env",
+        "version": "1.0.0",
+        "summary": "🐸 Leap between development environments with ease",
+        "pub_date": 1768808893
+      },
+      {
+        "name": "builders-hut",
+        "version": "0.3.7",
+        "summary": "FastAPI Scaffolding Tool",
+        "pub_date": 1768808868
+      },
+      {
+        "name": "netpicker-cli",
+        "version": "0.1.9",
+        "summary": "Netpicker CLI for devices and backups",
+        "pub_date": 1768808770
+      },
+      {
+        "name": "hvakr",
+        "version": "0.1.0",
+        "summary": "Official Python SDK for the HVAKR API - HVAC load calculation and building analysis",
+        "pub_date": 1768808731
+      },
+      {
+        "name": "virtuals-tweepy-mcp",
+        "version": "0.1.2",
+        "summary": "MCP server for X (Twitter) via Virtuals GAME SDK - 37 tools for tweets, search, users, and engagement",
+        "pub_date": 1768808410
+      },
+      {
+        "name": "bitbucket-python-mcp",
+        "version": "0.2.0",
+        "summary": "A Model Context Protocol (MCP) server for BitBucket Cloud operations",
+        "pub_date": 1768808323
+      },
+      {
+        "name": "evileye",
+        "version": "0.0.9",
+        "summary": "Intelligence video surveillance system",
+        "pub_date": 1768808281
+      },
+      {
+        "name": "whatsapp-toolkit",
+        "version": "1.8.4",
+        "summary": "Una biblioteca para interactuar con la API de WhatsApp desde Python usando Evolution API",
+        "pub_date": 1768808219
+      },
+      {
+        "name": "qubitserving",
+        "version": "0.2.3",
+        "summary": "Add your description here",
+        "pub_date": 1768808020
+      },
+      {
+        "name": "jinjafx-server",
+        "version": "26.2.3",
+        "summary": "JinjaFx Server - Jinja2 Templating Tool",
+        "pub_date": 1768807883
+      },
+      {
+        "name": "ralph-py-cli",
+        "version": "0.4.1",
+        "summary": "A CLI application for running Claude Code iteratively on design documents",
+        "pub_date": 1768807857
+      },
+      {
+        "name": "SURE-tools",
+        "version": "3.5.0",
+        "summary": "Succinct Representation of Single Cells",
+        "pub_date": 1768807845
+      },
+      {
+        "name": "vrt-lss-universal",
+        "version": "7.29.3120",
+        "summary": "VRt.Universal [UV]",
+        "pub_date": 1768807723
+      },
+      {
+        "name": "vrt-lss-studio",
+        "version": "7.29.3120",
+        "summary": "VRt.Studio [ST]",
+        "pub_date": 1768807721
+      },
+      {
+        "name": "vrt-lss-routing",
+        "version": "7.29.3120",
+        "summary": "VRt.Routing [RT]",
+        "pub_date": 1768807720
+      },
+      {
+        "name": "vrt-lss-registry",
+        "version": "7.29.3120",
+        "summary": "VRt.Registry [RG]",
+        "pub_date": 1768807718
+      },
+      {
+        "name": "vrt-lss-packer",
+        "version": "7.29.3120",
+        "summary": "VRt.Packer [PC]",
+        "pub_date": 1768807717
+      },
+      {
+        "name": "vrt-lss-monitor",
+        "version": "7.29.3120",
+        "summary": "VRt.Monitor [MT]",
+        "pub_date": 1768807715
+      },
+      {
+        "name": "vrt-lss-agro",
+        "version": "7.29.3120",
+        "summary": "VRt.Agro [AG]",
+        "pub_date": 1768807713
+      },
+      {
+        "name": "vrt-lss-account",
+        "version": "7.29.3120",
+        "summary": "VRt.Account [AC]",
+        "pub_date": 1768807711
+      },
+      {
+        "name": "tson",
+        "version": "1.1.0",
+        "summary": "Token-efficient Structured Object Notation for LLMs",
+        "pub_date": 1768807585
       }
     ],
-    "has_github_actions_count": 40,
+    "has_github_actions_count": 57,
     "has_github_actions": [
       {
         "name": "mcp-stata",
@@ -1524,9 +2012,69 @@
         "version": "0.3.1",
         "summary": "A lightweight Python library for managing system requirements, verifications, and design.",
         "pub_date": 1768810153
+      },
+      {
+        "name": "sagecoffee",
+        "version": "0.1.0",
+        "summary": "Python library and CLI for controlling Breville/Sage coffee machines",
+        "pub_date": 1768809280
+      },
+      {
+        "name": "GreekRomanUtils",
+        "version": "1.0.6",
+        "summary": "The module converts Arabic numerals to Greek and Roman numbers",
+        "pub_date": 1768809186
+      },
+      {
+        "name": "dcicsnovault",
+        "version": "11.27.0.0b2",
+        "summary": "Storage support for 4DN Data Portals.",
+        "pub_date": 1768809088
+      },
+      {
+        "name": "sqlcycli",
+        "version": "2.0.3",
+        "summary": "Fast MySQL driver build in Cython (Sync and Async).",
+        "pub_date": 1768809054
+      },
+      {
+        "name": "ovos-skill-weather",
+        "version": "1.0.8a7",
+        "summary": "ovos skill plugin",
+        "pub_date": 1768808942
+      },
+      {
+        "name": "opensandbox",
+        "version": "0.1.2",
+        "summary": "OpenSandbox Python SDK - Secure, isolated execution environments",
+        "pub_date": 1768808935
+      },
+      {
+        "name": "pathling",
+        "version": "9.2.0.dev1",
+        "summary": "Python API for Pathling",
+        "pub_date": 1768808578
+      },
+      {
+        "name": "aptapy",
+        "version": "0.19.0",
+        "summary": "Statistical tools for online monitoring and analysis",
+        "pub_date": 1768808567
+      },
+      {
+        "name": "odoo-addon-l10n-es-aeat-mod390",
+        "version": "16.0.2.12.2",
+        "summary": "AEAT modelo 390",
+        "pub_date": 1768808536
+      },
+      {
+        "name": "iflow-mcp_egebese_seo-mcp",
+        "version": "0.2.4",
+        "summary": "A free SEO tool MCP (Model Control Protocol) service based on Ahrefs data. Includes features such as backlinks, keyword ideas, and more.",
+        "pub_date": 1768808370
       }
     ],
-    "no_dependabot_count": 55,
+    "no_dependabot_count": 97,
     "no_dependabot": [
       {
         "name": "AOT-biomaps",
@@ -1829,7 +2377,7 @@
         "pub_date": 1768810445
       }
     ],
-    "has_dependabot_count": 3,
+    "has_dependabot_count": 5,
     "has_dependabot": [
       {
         "name": "empathy-framework",
@@ -1848,11 +2396,36 @@
         "version": "4.6.2",
         "summary": "A complete Python library for interacting with the XRP ledger",
         "pub_date": 1768810433
+      },
+      {
+        "name": "affinity-sdk",
+        "version": "0.9.13",
+        "summary": "A modern, strongly-typed Python SDK for the Affinity CRM API",
+        "pub_date": 1768808232
+      },
+      {
+        "name": "nonebot-plugin-noadpls",
+        "version": "0.4.0",
+        "summary": "检测群聊中广告的插件，撤回并禁言，转发管理员",
+        "pub_date": 1768807626
       }
     ],
     "has_gitlab_pipeline_count": 0,
     "has_gitlab_pipeline": [],
-    "no_gitlab_pipeline_count": 0,
-    "no_gitlab_pipeline": []
+    "no_gitlab_pipeline_count": 2,
+    "no_gitlab_pipeline": [
+      {
+        "name": "xync-client",
+        "version": "0.0.186",
+        "summary": null,
+        "pub_date": 1768808530
+      },
+      {
+        "name": "xync-bot",
+        "version": "0.3.41",
+        "summary": "Telegram bot with web app for xync net",
+        "pub_date": 1768808327
+      }
+    ]
   }
 }

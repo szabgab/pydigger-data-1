@@ -7,11 +7,11 @@
   "home_page": "https://www.shinnytech.com/tqsdk",
   "maintainer": null,
   "author": "TianQin",
+  "repository": "https://www.shinnytech.com/tqsdk",
+  "repository_source": "project_urls.homepage",
   "pub_date": 1768808875,
   "project_urls": {
-    "homepage": "https://www.shinnytech.com/tqsdk",
-    "repository": null,
-    "github": null
+    "Homepage": "https://www.shinnytech.com/tqsdk"
   },
   "has_github_actions": null,
   "has_gitlab_pipeline": null,

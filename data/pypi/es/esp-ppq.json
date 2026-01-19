@@ -4,14 +4,16 @@
   "summary": "esp-ppq is an offline quantization tools",
   "license": null,
   "license_expression": "Apache-2.0",
-  "home_page": null,
+  "home_page": "https://github.com/espressif/esp-ppq",
   "maintainer": null,
   "author": null,
+  "repository": "https://github.com/espressif/esp-ppq",
+  "repository_source": "project_urls.repository",
   "pub_date": 1768807594,
   "project_urls": {
-    "homepage": "https://github.com/espressif/esp-ppq",
-    "repository": "https://github.com/espressif/esp-ppq",
-    "github": null
+    "Issues": "https://github.com/espressif/esp-dl/issues",
+    "Repository": "https://github.com/espressif/esp-ppq",
+    "Homepage": "https://github.com/espressif/esp-ppq"
   },
   "has_github_actions": true,
   "has_gitlab_pipeline": null,

@@ -4,14 +4,15 @@
   "summary": "Python library and CLI for controlling Breville/Sage coffee machines",
   "license": null,
   "license_expression": "MIT",
-  "home_page": null,
+  "home_page": "https://github.com/simonjgreen/sagecoffee",
   "maintainer": null,
   "author": null,
+  "repository": "https://github.com/simonjgreen/sagecoffee",
+  "repository_source": "project_urls.repository",
   "pub_date": 1768809280,
   "project_urls": {
-    "homepage": "https://github.com/simonjgreen/sagecoffee",
-    "repository": "https://github.com/simonjgreen/sagecoffee",
-    "github": null
+    "Homepage": "https://github.com/simonjgreen/sagecoffee",
+    "Repository": "https://github.com/simonjgreen/sagecoffee"
   },
   "has_github_actions": true,
   "has_gitlab_pipeline": null,

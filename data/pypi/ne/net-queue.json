@@ -4,14 +4,15 @@
   "summary": "Easy & fast network communications using queues",
   "license": null,
   "license_expression": "GPL-3.0-or-later",
-  "home_page": null,
+  "home_page": "https://github.com/hpca-uji/net-queue",
   "maintainer": null,
   "author": null,
+  "repository": "https://github.com/hpca-uji/net-queue.git",
+  "repository_source": "project_urls.repository",
   "pub_date": 1768808898,
   "project_urls": {
-    "homepage": "https://github.com/hpca-uji/net-queue",
-    "repository": "https://github.com/hpca-uji/net-queue.git",
-    "github": null
+    "Homepage": "https://github.com/hpca-uji/net-queue",
+    "Repository": "https://github.com/hpca-uji/net-queue.git"
   },
   "has_github_actions": false,
   "has_gitlab_pipeline": null,

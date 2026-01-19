@@ -4,14 +4,15 @@
   "summary": "检测群聊中广告的插件，撤回并禁言，转发管理员",
   "license": null,
   "license_expression": "MIT",
-  "home_page": null,
+  "home_page": "https://github.com/LuoChu-NB2Dev/nonebot-plugin-noadpls",
   "maintainer": null,
   "author": null,
+  "repository": "https://github.com/LuoChu-NB2Dev/nonebot-plugin-noadpls",
+  "repository_source": "project_urls.repository",
   "pub_date": 1768807626,
   "project_urls": {
-    "homepage": "https://github.com/LuoChu-NB2Dev/nonebot-plugin-noadpls",
-    "repository": "https://github.com/LuoChu-NB2Dev/nonebot-plugin-noadpls",
-    "github": null
+    "Repository": "https://github.com/LuoChu-NB2Dev/nonebot-plugin-noadpls",
+    "Homepage": "https://github.com/LuoChu-NB2Dev/nonebot-plugin-noadpls"
   },
   "has_github_actions": true,
   "has_gitlab_pipeline": null,

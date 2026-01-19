@@ -1,17 +1,21 @@
 {
   "name": "builders-hut",
-  "version": "0.3.8",
+  "version": "0.3.7",
   "summary": "FastAPI Scaffolding Tool",
   "license": null,
   "license_expression": "BSD-3-Clause",
-  "home_page": null,
+  "home_page": "https://github.com/Agsdovah95/builders-hut",
   "maintainer": null,
   "author": null,
-  "pub_date": 1768809318,
+  "repository": "https://github.com/Agsdovah95/builders-hut",
+  "repository_source": "project_urls.repository",
+  "pub_date": 1768808868,
   "project_urls": {
-    "homepage": "https://github.com/Agsdovah95/builders-hut",
-    "repository": "https://github.com/Agsdovah95/builders-hut",
-    "github": null
+    "Changelog": "https://github.com/Agsdovah95/builders-hut/blob/main/CHANGELOG.md",
+    "Repository": "https://github.com/Agsdovah95/builders-hut",
+    "Issues": "https://github.com/Agsdovah95/builders-hut/issues",
+    "Documentation": "https://github.com/Agsdovah95/builders-hut/blob/main/README.md",
+    "Homepage": "https://github.com/Agsdovah95/builders-hut"
   },
   "has_github_actions": false,
   "has_gitlab_pipeline": null,
