@@ -1,12 +1,19 @@
 {
   "name": "kerbad",
-  "version": "0.5.8",
+  "version": "0.5.9",
   "summary": "Kerberos manipulation library in pure Python",
   "license": null,
+  "license_expression": null,
   "home_page": "https://github.com/CravateRouge/kerbad",
   "maintainer": "Baptiste Crépin",
-  "maintainer_email": "baptiste@cravaterouge.com",
   "author": "Tamas Jos",
-  "author_email": "info@skelsec.com",
-  "pub_date": 1766932183
+  "pub_date": 1768799011,
+  "project_urls": {
+    "homepage": "https://github.com/CravateRouge/kerbad",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

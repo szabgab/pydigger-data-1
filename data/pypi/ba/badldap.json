@@ -1,12 +1,19 @@
 {
   "name": "badldap",
-  "version": "0.7.3",
+  "version": "0.7.4",
   "summary": "Python library to play with MS LDAP",
   "license": null,
+  "license_expression": null,
   "home_page": "https://github.com/CravateRouge/badldap",
   "maintainer": "Baptiste Crépin",
-  "maintainer_email": "baptiste@cravaterouge.com",
   "author": "Tamas Jos",
-  "author_email": "info@skelsecprojects.com",
-  "pub_date": 1766932401
+  "pub_date": 1768799132,
+  "project_urls": {
+    "homepage": "https://github.com/CravateRouge/badldap",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

@@ -1,12 +1,19 @@
 {
   "name": "efts-io",
-  "version": "0.6.1",
+  "version": "0.6.3",
   "summary": "Ensemble forecast time series",
   "license": "BSD-3-Clause-Clear",
+  "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": "J-M <jean-michel.perraud@csiro.au>",
-  "pub_date": 1763445361
+  "pub_date": 1768798774,
+  "project_urls": {
+    "homepage": "https://csiro-hydroinformatics.github.io/efts-io",
+    "repository": "https://github.com/csiro-hydroinformatics/efts-io",
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

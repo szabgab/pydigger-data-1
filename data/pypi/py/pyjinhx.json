@@ -1,13 +1,13 @@
 {
   "name": "pyjinhx",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "summary": "UI components for Python using Pydantic and Jinja2 templates",
   "license": "MIT",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768779984,
+  "pub_date": 1768798892,
   "project_urls": {
     "homepage": "https://github.com/paulomtts/pyjinhx",
     "repository": null,

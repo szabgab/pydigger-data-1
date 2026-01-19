@@ -1,12 +1,19 @@
 {
   "name": "bloodyAD",
-  "version": "2.5.2",
+  "version": "2.5.3",
   "summary": "AD Privesc Swiss Army Knife",
   "license": null,
+  "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": "CravateRouge <baptiste@cravaterouge.com>",
-  "pub_date": 1766932716
+  "pub_date": 1768799282,
+  "project_urls": {
+    "homepage": "https://github.com/CravateRouge/bloodyAD",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

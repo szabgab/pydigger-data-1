@@ -1,15 +1,15 @@
 {
   "name": "pythermocalcdb-nasa",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "summary": "A NASA-polynomial thermochemistry engine for reaction and equilibrium calculations.",
   "license": null,
   "license_expression": "Apache-2.0",
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768796180,
+  "pub_date": 1768798730,
   "project_urls": {
-    "homepage": "https://github.com/sinagilassi/pythermocalcdb-nasa",
+    "homepage": "https://github.com/sinagilassi/PyThermoCalcDB-NASA",
     "repository": null,
     "github": null
   },

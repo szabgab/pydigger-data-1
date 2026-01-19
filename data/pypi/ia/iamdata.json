@@ -1,13 +1,13 @@
 {
   "name": "iamdata",
-  "version": "0.1.202601181",
+  "version": "0.1.202601191",
   "summary": "IAM data for AWS actions, resources, and conditions based on IAM policy documents. Checked for updates daily.",
   "license": null,
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768712493,
+  "pub_date": 1768799367,
   "project_urls": {
     "homepage": "https://github.com/cloud-copilot/iam-data-python",
     "repository": null,

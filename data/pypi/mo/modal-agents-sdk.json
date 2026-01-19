@@ -1,13 +1,13 @@
 {
   "name": "modal-agents-sdk",
-  "version": "0.1.2",
+  "version": "0.1.4",
   "summary": "Run Claude Agent SDK agents in Modal sandboxes",
   "license": null,
   "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768781797,
+  "pub_date": 1768798854,
   "project_urls": {
     "homepage": "https://github.com/sshh12/modal-claude-agent-sdk-python",
     "repository": "https://github.com/sshh12/modal-claude-agent-sdk-python",

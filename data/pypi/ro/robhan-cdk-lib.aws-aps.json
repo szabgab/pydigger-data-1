@@ -1,13 +1,13 @@
 {
   "name": "robhan-cdk-lib.aws-aps",
-  "version": "0.0.161",
+  "version": "0.0.162",
   "summary": "AWS CDK Construct Library for Amazon Managed Service for Prometheus",
   "license": "MIT",
   "license_expression": null,
   "home_page": "https://github.com/robert-hanuschke/cdk-aws_aps",
   "maintainer": null,
   "author": "Robert Hanuschke<robhan-cdk-lib@hanuschke.eu>",
-  "pub_date": 1768751328,
+  "pub_date": 1768799262,
   "project_urls": {
     "homepage": "https://github.com/robert-hanuschke/cdk-aws_aps",
     "repository": null,

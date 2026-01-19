@@ -1,13 +1,13 @@
 {
   "name": "torch-extensions",
-  "version": "0.0.2",
+  "version": "0.0.3",
   "summary": "pytorch通用模型导出",
   "license": null,
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": "zhumingwu",
-  "pub_date": 1768796683,
+  "pub_date": 1768799095,
   "project_urls": {
     "homepage": null,
     "repository": null,

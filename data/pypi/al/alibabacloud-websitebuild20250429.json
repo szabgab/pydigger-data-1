@@ -1,13 +1,13 @@
 {
   "name": "alibabacloud-websitebuild20250429",
-  "version": "2.8.2",
+  "version": "2.8.3",
   "summary": "Alibaba Cloud WebsiteBuild (20250429) SDK Library for Python",
   "license": "Apache License 2.0",
   "license_expression": null,
   "home_page": "https://github.com/aliyun/alibabacloud-python-sdk",
   "maintainer": null,
   "author": "Alibaba Cloud SDK",
-  "pub_date": 1768669887,
+  "pub_date": 1768798746,
   "project_urls": {
     "homepage": "https://github.com/aliyun/alibabacloud-python-sdk",
     "repository": null,

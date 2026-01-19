@@ -1,13 +1,13 @@
 {
   "name": "viperx",
-  "version": "0.9.19",
+  "version": "0.9.21",
   "summary": "Professional Python Project Initializer with uv, ml/dl support, and embedded config.",
   "license": "MIT",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": "Ivann KAMDEM",
-  "pub_date": 1768798446,
+  "pub_date": 1768798639,
   "project_urls": {
     "homepage": null,
     "repository": null,
