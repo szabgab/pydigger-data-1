@@ -1,17 +1,20 @@
 {
   "name": "rpcclient",
-  "version": "6.8.0",
+  "version": "6.9.0",
   "summary": "rpcclient for connecting with the rpcserver",
   "license": "GNU GENERAL PUBLIC LICENSE Version 3, 29 June 2007",
-  "home_page": null,
+  "license_expression": null,
+  "home_page": "https://github.com/doronz88/rpc-project",
   "maintainer": null,
-  "maintainer_email": "doronz88 <doron88@gmail.com>, matan <matan1008@gmail.com>, netanelc305 <netanelc305@pm.me>",
   "author": null,
-  "author_email": "doronz88 <doron88@gmail.com>, matan <matan1008@gmail.com>, netanelc305 <netanelc305@pm.me>",
-  "pub_date": 1767704447,
+  "repository": "https://github.com/doronz88/rpc-project",
+  "repository_source": "project_urls.homepage",
+  "pub_date": 1768817872,
   "project_urls": {
-    "homepage": "https://github.com/doronz88/rpc-project",
-    "repository": null,
-    "github": null
-  }
+    "Bug Reports": "https://github.com/doronz88/rpc-project/issues",
+    "Homepage": "https://github.com/doronz88/rpc-project"
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

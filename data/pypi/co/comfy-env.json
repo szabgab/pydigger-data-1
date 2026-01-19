@@ -1,17 +1,19 @@
 {
   "name": "comfy-env",
-  "version": "0.0.33",
+  "version": "0.0.34",
   "summary": "Environment management for ComfyUI custom nodes - CUDA wheel resolution and process isolation",
   "license": "MIT",
   "license_expression": null,
-  "home_page": null,
+  "home_page": "https://github.com/PozzettiAndrea/comfy-env",
   "maintainer": null,
   "author": "Andrea Pozzetti",
-  "pub_date": 1768792972,
+  "repository": "https://github.com/PozzettiAndrea/comfy-env",
+  "repository_source": "project_urls.repository",
+  "pub_date": 1768818163,
   "project_urls": {
-    "homepage": "https://github.com/PozzettiAndrea/comfy-env",
-    "repository": "https://github.com/PozzettiAndrea/comfy-env",
-    "github": null
+    "Homepage": "https://github.com/PozzettiAndrea/comfy-env",
+    "Issues": "https://github.com/PozzettiAndrea/comfy-env/issues",
+    "Repository": "https://github.com/PozzettiAndrea/comfy-env"
   },
   "has_github_actions": true,
   "has_gitlab_pipeline": null,

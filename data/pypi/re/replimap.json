@@ -1,17 +1,21 @@
 {
   "name": "replimap",
-  "version": "0.3.19",
+  "version": "0.3.22",
   "summary": "AWS Infrastructure Intelligence Engine — Scan, Understand, Transform",
   "license": "Proprietary",
   "license_expression": null,
-  "home_page": null,
+  "home_page": "https://replimap.com",
   "maintainer": null,
   "author": null,
-  "pub_date": 1768707127,
+  "repository": "https://github.com/RepliMap/replimap",
+  "repository_source": "project_urls.repository",
+  "pub_date": 1768818621,
   "project_urls": {
-    "homepage": "https://replimap.com",
-    "repository": "https://github.com/RepliMap/replimap",
-    "github": null
+    "Changelog": "https://github.com/RepliMap/replimap/blob/main/CHANGELOG.md",
+    "Documentation": "https://replimap.com/docs",
+    "Issues": "https://github.com/RepliMap/replimap/issues",
+    "Homepage": "https://replimap.com",
+    "Repository": "https://github.com/RepliMap/replimap"
   },
   "has_github_actions": false,
   "has_gitlab_pipeline": null,

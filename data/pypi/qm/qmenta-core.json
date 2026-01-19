@@ -1,17 +1,18 @@
 {
   "name": "qmenta-core",
-  "version": "4.1.1.dev716",
+  "version": "4.1.1.dev717",
   "summary": "QMENTA core library to communicate with the QMENTA platform.",
   "license": "Proprietary",
   "license_expression": null,
   "home_page": "https://www.qmenta.com/",
   "maintainer": null,
   "author": "QMENTA",
-  "pub_date": 1768557763,
+  "repository": "https://www.qmenta.com/",
+  "repository_source": "project_urls.homepage",
+  "pub_date": 1768817859,
   "project_urls": {
-    "homepage": "https://www.qmenta.com/",
-    "repository": null,
-    "github": null
+    "Homepage": "https://www.qmenta.com/",
+    "Documentation": "https://docs.qmenta.com/core/"
   },
   "has_github_actions": null,
   "has_gitlab_pipeline": null,

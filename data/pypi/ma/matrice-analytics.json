@@ -1,18 +1,16 @@
 {
   "name": "matrice-analytics",
-  "version": "0.1.120",
+  "version": "0.1.124",
   "summary": "Common server utilities for Matrice.ai services",
   "license": null,
   "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768572412,
-  "project_urls": {
-    "homepage": null,
-    "repository": null,
-    "github": null
-  },
+  "repository": null,
+  "repository_source": "home_page",
+  "pub_date": 1768818419,
+  "project_urls": {},
   "has_github_actions": null,
   "has_gitlab_pipeline": null,
   "has_dependabot": null

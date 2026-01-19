@@ -1,17 +1,18 @@
 {
   "name": "nvidia-nat-autogen",
-  "version": "1.4.0a20260118",
+  "version": "1.5.0a20260119",
   "summary": "Subpackage for AutoGen integration in NeMo Agent toolkit",
   "license": null,
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768738990,
+  "repository": null,
+  "repository_source": null,
+  "pub_date": 1768818213,
   "project_urls": {
-    "homepage": null,
-    "repository": null,
-    "github": null
+    "documentation": "https://docs.nvidia.com/nemo/agent-toolkit/latest/",
+    "source": "https://github.com/NVIDIA/NeMo-Agent-Toolkit"
   },
   "has_github_actions": null,
   "has_gitlab_pipeline": null,

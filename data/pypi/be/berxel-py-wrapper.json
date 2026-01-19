@@ -1,19 +1,23 @@
 {
   "name": "berxel-py-wrapper",
-  "version": "2.0.186a1",
+  "version": "2.0.189b1",
   "summary": "Python wrapper for Berxel camera SDK - provides easy access to Berxel depth cameras",
   "license": null,
   "license_expression": "Apache-2.0",
-  "home_page": null,
+  "home_page": "https://www.hessian-matrix.com/",
   "maintainer": null,
-  "maintainer_email": "jecjune <zejun.chen@hexfellow.com>, Dong Zhaorui <joray.dong@hexfellow.com>",
   "author": null,
-  "author_email": "Dong Zhaorui <joray.dong@hexfellow.com>",
-  "pub_date": 1768275194,
+  "repository": "https://github.com/hexfellow/berxel_py_wrapper",
+  "repository_source": "project_urls.repository",
+  "pub_date": 1768818033,
   "project_urls": {
-    "homepage": "https://www.hessian-matrix.com/",
-    "repository": "https://github.com/hexfellow/berxel_py_wrapper",
-    "github": null
+    "Homepage": "https://www.hessian-matrix.com/",
+    "Repository": "https://github.com/hexfellow/berxel_py_wrapper",
+    "Download": "https://www.hessian-matrix.com/wp-content/uploads/2025/11/Python-2.0.182.zip",
+    "Bug Tracker": "https://github.com/hexfellow/berxel_py_wrapper/issues",
+    "Documentation": "https://www.hessian-matrix.com/%e4%b8%8b%e8%bd%bd%e4%b8%ad%e5%bf%83/"
   },
-  "has_github_actions": false
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

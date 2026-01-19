@@ -1,19 +1,19 @@
 {
   "name": "orbitkit",
-  "version": "0.8.53",
+  "version": "0.8.55",
   "summary": "This project is only for Orbit Tech internal use.",
   "license": "MIT License",
   "license_expression": null,
   "home_page": "https://github.com/clown-0726/orbitkit",
   "maintainer": "Lilu Cao",
-  "maintainer_email": "lilu.cao@qq.com",
   "author": "Lilu Cao",
-  "author_email": "lilu.cao@qq.com",
-  "pub_date": 1768297453,
+  "repository": "https://github.com/clown-0726/orbitkit",
+  "repository_source": "project_urls.homepage",
+  "pub_date": 1768818125,
   "project_urls": {
-    "homepage": "https://github.com/clown-0726/orbitkit",
-    "repository": null,
-    "github": null
+    "Homepage": "https://github.com/clown-0726/orbitkit"
   },
-  "has_github_actions": false
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

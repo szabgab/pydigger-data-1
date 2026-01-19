@@ -1,17 +1,21 @@
 {
   "name": "reminix-openai",
-  "version": "0.0.6",
+  "version": "0.0.7",
   "summary": "Reminix adapter for OpenAI - serve agents as REST APIs",
   "license": null,
   "license_expression": "Apache-2.0",
-  "home_page": null,
+  "home_page": "https://reminix.com",
   "maintainer": null,
   "author": null,
-  "pub_date": 1768807322,
+  "repository": "https://github.com/reminix-ai/runtime-python",
+  "repository_source": "project_urls.repository",
+  "pub_date": 1768818085,
   "project_urls": {
-    "homepage": "https://reminix.com",
-    "repository": "https://github.com/reminix-ai/runtime-python",
-    "github": null
+    "Changelog": "https://github.com/reminix-ai/runtime-python/blob/main/CHANGELOG.md",
+    "Bug Tracker": "https://github.com/reminix-ai/runtime-python/issues",
+    "Documentation": "https://reminix.com/docs",
+    "Repository": "https://github.com/reminix-ai/runtime-python",
+    "Homepage": "https://reminix.com"
   },
   "has_github_actions": false,
   "has_gitlab_pipeline": null,

@@ -1,18 +1,16 @@
 {
   "name": "pac0-cli",
-  "version": "0.6.0",
+  "version": "0.8.0",
   "summary": "Outil en ligne de commande (CLI) du projet PAC",
   "license": null,
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": "Philippe ENTZMANN",
-  "pub_date": 1768602675,
-  "project_urls": {
-    "homepage": null,
-    "repository": null,
-    "github": null
-  },
+  "repository": null,
+  "repository_source": "home_page",
+  "pub_date": 1768818554,
+  "project_urls": {},
   "has_github_actions": null,
   "has_gitlab_pipeline": null,
   "has_dependabot": null

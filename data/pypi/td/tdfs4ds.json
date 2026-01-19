@@ -1,12 +1,17 @@
 {
   "name": "tdfs4ds",
-  "version": "0.2.4.47",
+  "version": "0.2.5.0",
   "summary": "A python package to simplify the usage of feature store using Teradata Vantage ...",
   "license": null,
+  "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": "Denis Molin",
-  "author_email": null,
-  "pub_date": 1765908455
+  "repository": null,
+  "repository_source": "home_page",
+  "pub_date": 1768818482,
+  "project_urls": {},
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
 }

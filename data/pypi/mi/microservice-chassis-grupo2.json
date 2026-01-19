@@ -1,17 +1,17 @@
 {
   "name": "microservice-chassis-grupo2",
-  "version": "2.0.0",
+  "version": "0.0.0",
   "summary": "A reusable library for microservices",
   "license": null,
   "license_expression": null,
   "home_page": "https://github.com/Grupo-MACC/Chassis",
   "maintainer": null,
   "author": "Grupo 2",
-  "pub_date": 1768763334,
+  "repository": "https://github.com/Grupo-MACC/Chassis",
+  "repository_source": "project_urls.homepage",
+  "pub_date": 1768818231,
   "project_urls": {
-    "homepage": "https://github.com/Grupo-MACC/Chassis",
-    "repository": null,
-    "github": null
+    "Homepage": "https://github.com/Grupo-MACC/Chassis"
   },
   "has_github_actions": true,
   "has_gitlab_pipeline": null,

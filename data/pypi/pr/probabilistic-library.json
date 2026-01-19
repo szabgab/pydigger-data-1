@@ -1,20 +1,22 @@
 {
   "name": "probabilistic-library",
-  "version": "26.1.1rc4",
+  "version": "26.1.1rc6",
   "summary": "Package which provides probabilistic methods",
   "license": "LGPL-3.0",
   "license_expression": null,
-  "home_page": null,
+  "home_page": "https://deltares.github.io/ProbabilisticLibrary/",
   "maintainer": null,
-  "maintainer_email": null,
   "author": "Deltares",
-  "author_email": "Deltares <d-prob-community@deltares.nl>",
-  "pub_date": 1768551281,
+  "repository": "https://github.com/Deltares/ProbabilisticLibrary",
+  "repository_source": "project_urls.repository",
+  "pub_date": 1768818449,
   "project_urls": {
-    "homepage": "https://deltares.github.io/ProbabilisticLibrary/",
-    "repository": "https://github.com/Deltares/ProbabilisticLibrary",
-    "github": null
+    "Repository": "https://github.com/Deltares/ProbabilisticLibrary",
+    "Documentation": "https://github.com/Deltares/ProbabilisticLibrary/tree/master/docs",
+    "issues": "https://github.com/Deltares/ProbabilisticLibrary/issues",
+    "Homepage": "https://deltares.github.io/ProbabilisticLibrary/"
   },
-  "has_github_actions": false,
-  "has_gitlab_pipeline": null
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

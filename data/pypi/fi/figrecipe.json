@@ -1,18 +1,22 @@
 {
   "name": "figrecipe",
-  "version": "0.13.0",
+  "version": "0.15.0",
   "summary": "Reproducible matplotlib wrapper with mm-precision layouts",
   "license": null,
   "license_expression": "AGPL-3.0",
-  "home_page": null,
+  "home_page": "https://github.com/ywatanabe1989/figrecipe",
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": "Yusuke Watanabe <ywatanabe@scitex.ai>",
-  "pub_date": 1768141568,
+  "repository": "https://github.com/ywatanabe1989/figrecipe.git",
+  "repository_source": "project_urls.repository",
+  "pub_date": 1768818001,
   "project_urls": {
-    "homepage": "https://github.com/ywatanabe1989/figrecipe",
-    "repository": "https://github.com/ywatanabe1989/figrecipe.git",
-    "github": null
-  }
+    "Homepage": "https://github.com/ywatanabe1989/figrecipe",
+    "Issues": "https://github.com/ywatanabe1989/figrecipe/issues",
+    "Documentation": "https://github.com/ywatanabe1989/figrecipe#readme",
+    "Repository": "https://github.com/ywatanabe1989/figrecipe.git"
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

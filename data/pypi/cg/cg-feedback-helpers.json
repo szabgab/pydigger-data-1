@@ -1,12 +1,19 @@
 {
   "name": "cg-feedback-helpers",
-  "version": "1!1.0.3",
+  "version": "1!1.0.4",
   "summary": null,
   "license": null,
+  "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": "CodeGrade <info@codegrade.com>",
-  "pub_date": 1766143728
+  "repository": null,
+  "repository_source": null,
+  "pub_date": 1768818090,
+  "project_urls": {
+    "Documentation": "https://feedback-helpers.atv2.codegrade.com"
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
 }
