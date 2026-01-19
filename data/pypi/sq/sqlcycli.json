@@ -1,12 +1,19 @@
 {
   "name": "sqlcycli",
-  "version": "2.0.1",
+  "version": "2.0.3",
   "summary": "Fast MySQL driver build in Cython (Sync and Async).",
   "license": "MIT license",
+  "license_expression": null,
   "home_page": "https://github.com/AresJef/SQLCyCli",
   "maintainer": null,
-  "maintainer_email": null,
   "author": "Jiefu Chen",
-  "author_email": "keppa1991@163.com",
-  "pub_date": 1764747835
+  "pub_date": 1768809054,
+  "project_urls": {
+    "homepage": "https://github.com/AresJef/SQLCyCli",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

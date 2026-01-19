@@ -1,0 +1,19 @@
+{
+  "name": "pycorrfit",
+  "version": "1.3.1",
+  "summary": "Scientific tool for fitting correlation curves on a logarithmic plot.",
+  "license": null,
+  "license_expression": "GPL-2.0-only",
+  "home_page": null,
+  "maintainer": null,
+  "author": "Thomas Bischof",
+  "pub_date": 1768809962,
+  "project_urls": {
+    "homepage": null,
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
+}

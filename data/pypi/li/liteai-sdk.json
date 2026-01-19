@@ -1,13 +1,13 @@
 {
   "name": "liteai-sdk",
-  "version": "0.5.8",
+  "version": "0.5.10",
   "summary": "A wrapper of LiteLLM",
   "license": null,
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768713588,
+  "pub_date": 1768809596,
   "project_urls": {
     "homepage": null,
     "repository": null,

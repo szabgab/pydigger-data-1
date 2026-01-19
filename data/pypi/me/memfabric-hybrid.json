@@ -1,13 +1,13 @@
 {
   "name": "memfabric-hybrid",
-  "version": "1.0.4",
+  "version": "1.0.5",
   "summary": "python api for memfabric hybrid",
   "license": "Mulan PSL v2",
   "license_expression": null,
   "home_page": "https://gitcode.com/Ascend/memfabric_hybrid",
   "maintainer": null,
   "author": null,
-  "pub_date": 1768640602,
+  "pub_date": 1768809508,
   "project_urls": {
     "homepage": "https://gitcode.com/Ascend/memfabric_hybrid",
     "repository": null,

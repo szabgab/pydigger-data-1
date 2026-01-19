@@ -1,0 +1,19 @@
+{
+  "name": "hwp2yaml",
+  "version": "0.6.1",
+  "summary": "HWP 5.x / HWPX / HWP 3.x to YAML converter with structure preservation",
+  "license": null,
+  "license_expression": "MIT",
+  "home_page": null,
+  "maintainer": null,
+  "author": "Dyarchy Project",
+  "pub_date": 1768809366,
+  "project_urls": {
+    "homepage": "https://github.com/seunghyuoffice-design/hwp2yaml",
+    "repository": "https://github.com/seunghyuoffice-design/hwp2yaml.git",
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

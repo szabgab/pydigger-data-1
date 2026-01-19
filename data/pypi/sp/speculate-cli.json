@@ -1,12 +1,19 @@
 {
   "name": "speculate-cli",
-  "version": "0.0.8",
+  "version": "0.0.10",
   "summary": "Structured agent specs, shortcuts, and doc workflows",
   "license": null,
+  "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": "Joshua Levy <joshua@cal.berkeley.edu>",
-  "pub_date": 1765412907
+  "pub_date": 1768810156,
+  "project_urls": {
+    "homepage": null,
+    "repository": "https://github.com/jlevy/speculate-cli",
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

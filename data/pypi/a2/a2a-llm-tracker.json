@@ -1,13 +1,13 @@
 {
   "name": "a2a-llm-tracker",
-  "version": "0.0.20",
+  "version": "0.0.21",
   "summary": "This package helps you track your llm costs",
   "license": null,
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768579304,
+  "pub_date": 1768810407,
   "project_urls": {
     "homepage": null,
     "repository": null,

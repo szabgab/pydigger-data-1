@@ -1,13 +1,13 @@
 {
   "name": "pegaflow-llm",
-  "version": "0.0.6",
+  "version": "0.0.7",
   "summary": "High-performance key-value storage engine with Python bindings",
   "license": "MIT",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": "PegaFlow Contributors",
-  "pub_date": 1768567317,
+  "pub_date": 1768808901,
   "project_urls": {
     "homepage": null,
     "repository": null,

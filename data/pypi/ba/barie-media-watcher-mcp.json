@@ -1,13 +1,13 @@
 {
   "name": "barie-media-watcher-mcp",
-  "version": "0.1.0",
+  "version": "0.1.2",
   "summary": "Media Watcher MCP Server for performing sentiment analysis and media monitoring via the Model Context Protocol",
   "license": "MIT",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768805051,
+  "pub_date": 1768809280,
   "project_urls": {
     "homepage": null,
     "repository": null,

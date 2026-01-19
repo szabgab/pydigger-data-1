@@ -1,0 +1,19 @@
+{
+  "name": "llm-crawler",
+  "version": "1.0.1",
+  "summary": "A web crawler CLI tool for preparing content for LLM ingestion and vector databases",
+  "license": null,
+  "license_expression": "MIT",
+  "home_page": null,
+  "maintainer": null,
+  "author": "Arun Sunderraj",
+  "pub_date": 1768810037,
+  "project_urls": {
+    "homepage": "https://github.com/Legolasan/llm-crawler",
+    "repository": "https://github.com/Legolasan/llm-crawler",
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

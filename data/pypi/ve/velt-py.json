@@ -1,20 +1,19 @@
 {
   "name": "velt-py",
-  "version": "0.1.3",
+  "version": "0.1.4",
   "summary": "Python SDK for integrating Velt comments, reactions, attachments, and user management into Django applications",
   "license": "MIT",
   "license_expression": null,
   "home_page": "https://github.com/snippyly/velt-py-sdk",
   "maintainer": null,
-  "maintainer_email": null,
   "author": "Velt",
-  "author_email": "Velt <support@velt.dev>",
-  "pub_date": 1768548441,
+  "pub_date": 1768809049,
   "project_urls": {
     "homepage": "https://github.com/snippyly/velt-py-sdk",
     "repository": "https://github.com/snippyly/velt-py-sdk",
     "github": null
   },
   "has_github_actions": false,
-  "has_gitlab_pipeline": null
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

@@ -1,12 +1,19 @@
 {
   "name": "xrpl-py-cheng",
-  "version": "4.3.62b1",
+  "version": "4.6.2",
   "summary": "A complete Python library for interacting with the XRP ledger",
   "license": "ISC",
+  "license_expression": null,
   "home_page": null,
   "maintainer": "Ashray Chowdhry",
-  "maintainer_email": "achowdhry@ripple.com",
   "author": "Mayukha Vadari",
-  "author_email": "mvadari@ripple.com",
-  "pub_date": 1764046554
+  "pub_date": 1768810433,
+  "project_urls": {
+    "homepage": null,
+    "repository": "https://github.com/shichengripple001/xrpl-py",
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": true
 }

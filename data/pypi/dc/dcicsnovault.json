@@ -1,0 +1,19 @@
+{
+  "name": "dcicsnovault",
+  "version": "11.27.0.0b2",
+  "summary": "Storage support for 4DN Data Portals.",
+  "license": "MIT",
+  "license_expression": null,
+  "home_page": "https://github.com/4dn-dcic/snovault",
+  "maintainer": null,
+  "author": "4DN-DCIC Team",
+  "pub_date": 1768809088,
+  "project_urls": {
+    "homepage": "https://github.com/4dn-dcic/snovault",
+    "repository": "https://github.com/4dn-dcic/snovault",
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

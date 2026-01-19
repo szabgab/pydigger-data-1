@@ -1,12 +1,19 @@
 {
   "name": "gllm-memory-binary",
-  "version": "0.1.7",
+  "version": "0.1.8",
   "summary": "A flexible memory system for Gen AI applications",
   "license": null,
+  "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": "Budi Kurniawan <budi.kurniawan1@gdplabs.id>",
-  "pub_date": 1766570205
+  "pub_date": 1768809717,
+  "project_urls": {
+    "homepage": null,
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
 }

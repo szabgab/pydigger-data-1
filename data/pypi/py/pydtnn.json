@@ -1,12 +1,19 @@
 {
   "name": "pydtnn",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "summary": "Python Distributed Training of Neural Networks",
   "license": null,
+  "license_expression": "GPL-3.0-or-later",
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": "Manuel Francisco Dolz Zaragozá <dolzm@uji.es>",
   "author": null,
-  "author_email": "Adrián Castelló Gimeno <adcastel@uji.es>, Andrés Enrique Tomás Domínguez <antodo@upv.es>, Enrique Salvador Quintana Ortí <quintana@uji.es>, Jose Ignacio Mestre Miravet <jmiravet@uji.es>, Manuel Francisco Dolz Zaragozá <dolzm@uji.es>, Mar Catalán Carbó <catalama@uji.es>, Miguel Pardo Navarro <mipardo@uji.es>, Miguel Ángel Prosper Quirós <mprosper@uji.es>, Paul Ximo Pluijter Izquierdo <pluijter@uji.es>, Sergio Barrachina Mir <barrachi@uji.es>",
-  "pub_date": 1767604521
+  "pub_date": 1768809460,
+  "project_urls": {
+    "homepage": "https://github.com/hpca-uji/PyDTNN",
+    "repository": "https://github.com/hpca-uji/PyDTNN.git",
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

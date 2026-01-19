@@ -1,0 +1,19 @@
+{
+  "name": "django-nested-values",
+  "version": "0.4.0",
+  "summary": "Add .values_nested() to Django querysets for nested prefetch dictionaries",
+  "license": "MIT",
+  "license_expression": null,
+  "home_page": null,
+  "maintainer": null,
+  "author": null,
+  "pub_date": 1768809962,
+  "project_urls": {
+    "homepage": "https://github.com/oliverhaas/django-nested-values",
+    "repository": "https://github.com/oliverhaas/django-nested-values.git",
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

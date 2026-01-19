@@ -1,12 +1,19 @@
 {
   "name": "the37lab-authlib",
-  "version": "0.1.1767608958",
+  "version": "0.1.1768809979",
   "summary": "Python SDK for the Authlib",
   "license": null,
+  "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": "the37lab <info@the37lab.com>",
-  "pub_date": 1767608962
+  "pub_date": 1768810008,
+  "project_urls": {
+    "homepage": null,
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
 }

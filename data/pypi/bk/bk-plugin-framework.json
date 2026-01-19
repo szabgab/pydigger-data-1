@@ -1,18 +1,19 @@
 {
   "name": "bk-plugin-framework",
-  "version": "2.3.4rc0",
+  "version": "2.3.4rc2",
   "summary": "bk plugin python framework",
   "license": "MIT",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": "Your Name",
-  "author_email": "you@example.com",
-  "pub_date": 1767949165,
+  "pub_date": 1768810095,
   "project_urls": {
     "homepage": null,
     "repository": null,
     "github": null
-  }
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
 }

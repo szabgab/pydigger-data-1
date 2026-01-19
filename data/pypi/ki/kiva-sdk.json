@@ -1,18 +1,19 @@
 {
   "name": "kiva-sdk",
-  "version": "0.3.0",
+  "version": "0.4.0",
   "summary": "A multi-agent orchestration SDK for building intelligent workflows",
   "license": "MIT",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": "Xingsandesu <admin@jintongshu.com>",
   "author": null,
-  "author_email": "Xingsandesu <admin@jintongshu.com>",
-  "pub_date": 1768205244,
+  "pub_date": 1768809696,
   "project_urls": {
     "homepage": "https://github.com/Kiva-AI/Kiva-SDK",
     "repository": "https://github.com/Kiva-AI/Kiva-SDK",
     "github": null
-  }
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

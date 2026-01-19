@@ -1,13 +1,13 @@
 {
   "name": "huace-aigc-auth-client",
-  "version": "1.1.7",
+  "version": "1.1.8",
   "summary": "华策AIGC Auth Client - 提供 Token 验证、用户信息获取、权限检查、旧系统接入等功能",
   "license": "MIT",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768805119,
+  "pub_date": 1768809415,
   "project_urls": {
     "homepage": "https://github.com/huace/huace-aigc-auth-client",
     "repository": "https://github.com/huace/huace-aigc-auth-client",
