@@ -1,0 +1,19 @@
+{
+  "name": "claude-code-tracer",
+  "version": "0.1.1",
+  "summary": "Analytics dashboard for Claude Code sessions",
+  "license": null,
+  "license_expression": "MIT",
+  "home_page": null,
+  "maintainer": null,
+  "author": "Thein Oo",
+  "pub_date": 1768787682,
+  "project_urls": {
+    "homepage": "https://github.com/thoo/claude-code-tracer",
+    "repository": "https://github.com/thoo/claude-code-tracer",
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

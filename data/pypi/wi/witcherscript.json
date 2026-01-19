@@ -1,19 +1,19 @@
 {
   "name": "witcherscript",
-  "version": "1.1.0",
+  "version": "1.3.0",
   "summary": "A programming language inspired by The Witcher 3: Wild Hunt",
   "license": null,
   "license_expression": null,
-  "home_page": "https://github.com/yourusername/WitcherScript",
+  "home_page": "https://github.com/rwnicholas/WitcherScript",
   "maintainer": null,
   "author": "WitcherScript Contributors",
-  "pub_date": 1768784785,
+  "pub_date": 1768787604,
   "project_urls": {
-    "homepage": "https://github.com/yourusername/WitcherScript",
+    "homepage": "https://github.com/rwnicholas/WitcherScript",
     "repository": null,
     "github": null
   },
-  "has_github_actions": false,
+  "has_github_actions": true,
   "has_gitlab_pipeline": null,
   "has_dependabot": false
 }

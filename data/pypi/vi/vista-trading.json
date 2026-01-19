@@ -1,0 +1,19 @@
+{
+  "name": "vista-trading",
+  "version": "0.1.1",
+  "summary": "AI-powered crypto trading terminal for Hyperliquid",
+  "license": "MIT",
+  "license_expression": null,
+  "home_page": null,
+  "maintainer": null,
+  "author": null,
+  "pub_date": 1768788466,
+  "project_urls": {
+    "homepage": "https://github.com/dotkoms/trading-bot",
+    "repository": "https://github.com/dotkoms/trading-bot",
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

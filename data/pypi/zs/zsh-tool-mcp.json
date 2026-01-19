@@ -1,13 +1,13 @@
 {
   "name": "zsh-tool-mcp",
-  "version": "0.4.6",
+  "version": "0.4.71",
   "summary": "Zsh for Claude Code. PTY mode lets Claude type passwords. NEVERHANG + A.L.A.N.",
   "license": "MIT",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768747918,
+  "pub_date": 1768789079,
   "project_urls": {
     "homepage": "https://github.com/ArkTechNWA/zsh-tool",
     "repository": "https://github.com/ArkTechNWA/zsh-tool.git",

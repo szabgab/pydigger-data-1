@@ -1,13 +1,13 @@
 {
   "name": "ruby-miner",
-  "version": "1.0.2",
+  "version": "1.0.4",
   "summary": "Mine and extract complete package lists from RubyGems registry",
   "license": "MIT",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768764676,
+  "pub_date": 1768787870,
   "project_urls": {
     "homepage": "https://github.com/oraoraoraaa/Package-List-Miner",
     "repository": "https://github.com/oraoraoraaa/Package-List-Miner",

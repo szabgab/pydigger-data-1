@@ -1,12 +1,19 @@
 {
   "name": "openspeleo-lib",
-  "version": "0.0.13",
+  "version": "0.0.14",
   "summary": "\"A library to read/write and convert OpenSpeleo files\"",
   "license": null,
+  "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": "Jonathan Dekhtiar <jonathan@dekhtiar.com>",
   "author": null,
-  "author_email": "Jonathan Dekhtiar <jonathan@dekhtiar.com>",
-  "pub_date": 1767571713
+  "pub_date": 1768788731,
+  "project_urls": {
+    "homepage": "https://pypi.org/project/openspeleo-lib/",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
 }

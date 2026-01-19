@@ -1,13 +1,13 @@
 {
   "name": "uni-tool",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "summary": "UniTools SDK - A unified tool registration and execution framework for LLM agents",
   "license": null,
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768564752,
+  "pub_date": 1768788597,
   "project_urls": {
     "homepage": null,
     "repository": null,

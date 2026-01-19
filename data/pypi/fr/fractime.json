@@ -1,12 +1,19 @@
 {
   "name": "fractime",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "summary": "Python library for advanced time series forecasting using fractal geometry and chaos theory",
   "license": "MIT",
+  "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": "RC Galbo <rcgalbo@gmail.com>",
-  "pub_date": 1765575613
+  "pub_date": 1768787542,
+  "project_urls": {
+    "homepage": "https://github.com/Wayy-Research/fracTime",
+    "repository": "https://github.com/Wayy-Research/fracTime",
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

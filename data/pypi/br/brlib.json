@@ -1,12 +1,19 @@
 {
   "name": "brlib",
-  "version": "0.0.2",
+  "version": "0.1.0",
   "summary": "A library for collecting baseball statistics from Baseball Reference",
   "license": null,
+  "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": "John Bieren <jbieren64@gmail.com>",
-  "pub_date": 1767583631
+  "pub_date": 1768788084,
+  "project_urls": {
+    "homepage": "https://github.com/john-bieren/brlib",
+    "repository": "https://github.com/john-bieren/brlib.git",
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

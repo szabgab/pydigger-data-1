@@ -1,0 +1,19 @@
+{
+  "name": "pox",
+  "version": "0.3.7",
+  "summary": "utilities for filesystem exploration and automated builds",
+  "license": "BSD-3-Clause",
+  "license_expression": null,
+  "home_page": "https://github.com/uqfoundation/pox",
+  "maintainer": "Mike McKerns",
+  "author": "Mike McKerns",
+  "pub_date": 1768788551,
+  "project_urls": {
+    "homepage": "https://github.com/uqfoundation/pox",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

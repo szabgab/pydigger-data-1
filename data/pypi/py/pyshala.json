@@ -1,0 +1,19 @@
+{
+  "name": "pyshala",
+  "version": "0.1.0",
+  "summary": "A self-hosted interactive Python training platform",
+  "license": "MIT",
+  "license_expression": null,
+  "home_page": null,
+  "maintainer": null,
+  "author": null,
+  "pub_date": 1768787232,
+  "project_urls": {
+    "homepage": "https://github.com/dkedar7/pyshala",
+    "repository": "https://github.com/dkedar7/pyshala",
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

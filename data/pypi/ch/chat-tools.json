@@ -1,20 +1,19 @@
 {
   "name": "chat-tools",
-  "version": "3.0",
+  "version": "3.1",
   "summary": "Tools for human-machine interaction based on large language models.",
   "license": null,
   "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": "William Song <30965609+Freakwill@users.noreply.github.com>",
-  "pub_date": 1768546242,
+  "pub_date": 1768788351,
   "project_urls": {
     "homepage": "https://github.com/Freakwill/chat-tools",
     "repository": "https://github.com/Freakwill/chat-tools",
     "github": null
   },
   "has_github_actions": true,
-  "has_gitlab_pipeline": null
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

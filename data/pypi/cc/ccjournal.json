@@ -1,13 +1,13 @@
 {
   "name": "ccjournal",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "summary": "Sync Claude Code conversation logs to Git repository",
   "license": null,
   "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
   "author": "TAKEDA-Takashi",
-  "pub_date": 1768758909,
+  "pub_date": 1768788677,
   "project_urls": {
     "homepage": "https://github.com/TAKEDA-Takashi/ccjournal",
     "repository": "https://github.com/TAKEDA-Takashi/ccjournal",

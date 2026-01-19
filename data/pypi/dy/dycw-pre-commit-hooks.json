@@ -1,13 +1,13 @@
 {
   "name": "dycw-pre-commit-hooks",
-  "version": "0.14.12",
+  "version": "0.14.16",
   "summary": "Pre-commit hooks",
   "license": null,
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": "Derek Wan",
-  "pub_date": 1768785253,
+  "pub_date": 1768788255,
   "project_urls": {
     "homepage": null,
     "repository": null,

@@ -1,17 +1,19 @@
 {
   "name": "shady-island",
-  "version": "0.1.75",
+  "version": "0.1.76",
   "summary": "Utilities and constructs for the AWS CDK",
   "license": "Apache-2.0",
+  "license_expression": null,
   "home_page": "https://libreworks.github.io/shady-island/",
   "maintainer": null,
-  "maintainer_email": null,
   "author": "LibreWorks Contributors",
-  "author_email": null,
-  "pub_date": 1767818798,
+  "pub_date": 1768788954,
   "project_urls": {
     "homepage": "https://libreworks.github.io/shady-island/",
     "repository": null,
     "github": null
-  }
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
 }

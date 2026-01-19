@@ -1,13 +1,13 @@
 {
   "name": "mu-inference",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "summary": "Mu-Guided High-Performance LLM Inference Engine",
   "license": "Apache-2.0",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768774101,
+  "pub_date": 1768787422,
   "project_urls": {
     "homepage": "https://github.com/Complexity-ML/mu-inference",
     "repository": "https://github.com/Complexity-ML/mu-inference",

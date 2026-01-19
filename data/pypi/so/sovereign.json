@@ -1,20 +1,19 @@
 {
   "name": "sovereign",
-  "version": "1.0.0b153",
+  "version": "1.0.0a2",
   "summary": "Envoy Proxy control-plane written in Python",
   "license": null,
   "license_expression": "Apache-2.0",
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": "Vasili Syrakis <vsyrakis@atlassian.com>",
-  "pub_date": 1768528757,
+  "pub_date": 1768787868,
   "project_urls": {
     "homepage": "https://pypi.org/project/sovereign/",
     "repository": "https://bitbucket.org/atlassian/sovereign/src/master/",
     "github": null
   },
   "has_github_actions": null,
-  "has_gitlab_pipeline": null
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
 }

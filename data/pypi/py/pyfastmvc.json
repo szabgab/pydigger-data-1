@@ -1,13 +1,13 @@
 {
   "name": "pyfastmvc",
-  "version": "1.2.0",
+  "version": "1.4.0",
   "summary": "Production-grade MVC Framework for FastAPI - Generate projects, entities, and migrations with a single command",
   "license": "MIT",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768748567,
+  "pub_date": 1768788642,
   "project_urls": {
     "homepage": "https://github.com/shregar1/fastMVC",
     "repository": "https://github.com/shregar1/fastMVC",

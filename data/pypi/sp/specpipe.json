@@ -1,17 +1,19 @@
 {
   "name": "specpipe",
-  "version": "0.3.2",
+  "version": "0.3.3",
   "summary": "A Python framework for automated batch implementation and method testing of universal hyperspectral modeling pipelines.",
   "license": null,
+  "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": "Siwei Luo <siwei1102@outlook.de>",
-  "pub_date": 1767886662,
+  "pub_date": 1768787172,
   "project_urls": {
     "homepage": "https://github.com/siwei66/specpipe",
     "repository": "https://github.com/siwei66/specpipe",
     "github": null
-  }
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

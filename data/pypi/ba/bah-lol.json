@@ -1,0 +1,19 @@
+{
+  "name": "bah-lol",
+  "version": "1.0.0",
+  "summary": "Framework API Python yang ringan, tegas, dan langsung GAS",
+  "license": "MIT",
+  "license_expression": null,
+  "home_page": "https://github.com/bah-lol/bah-lol",
+  "maintainer": null,
+  "author": "Bah Lol Team",
+  "pub_date": 1768788611,
+  "project_urls": {
+    "homepage": "https://github.com/bah-lol/bah-lol",
+    "repository": "https://github.com/bah-lol/bah-lol",
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}
