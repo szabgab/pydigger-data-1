@@ -1,18 +1,19 @@
 {
   "name": "aquiles-image",
-  "version": "0.3.7",
+  "version": "0.4.0",
   "summary": "A high-performance, memory-efficient inference server for diffusion models, compatible with the OpenAI client",
   "license": "Apache License 2.0",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": "Aquiles-ai / Fredy <aquilesaicontact@gmail.com>",
-  "pub_date": 1768190333,
+  "pub_date": 1768794112,
   "project_urls": {
     "homepage": "https://github.com/Aquiles-ai/Aquiles-Image",
     "repository": null,
     "github": null
-  }
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

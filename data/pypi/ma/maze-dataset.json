@@ -1,0 +1,19 @@
+{
+  "name": "maze-dataset",
+  "version": "1.4.2",
+  "summary": "generating and working with datasets of mazes",
+  "license": null,
+  "license_expression": null,
+  "home_page": null,
+  "maintainer": null,
+  "author": null,
+  "pub_date": 1768794671,
+  "project_urls": {
+    "homepage": "https://github.com/understanding-search/maze-dataset",
+    "repository": "https://github.com/understanding-search/maze-dataset",
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

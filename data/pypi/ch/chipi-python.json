@@ -1,0 +1,19 @@
+{
+  "name": "chipi-python",
+  "version": "1.0.0",
+  "summary": "Python SDK for Starknet Gasless Transactions via Chipi",
+  "license": "MIT",
+  "license_expression": null,
+  "home_page": null,
+  "maintainer": null,
+  "author": null,
+  "pub_date": 1768794522,
+  "project_urls": {
+    "homepage": "https://github.com/chipi-pay/chipi-sdk",
+    "repository": "https://github.com/chipi-pay/chipi-sdk",
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

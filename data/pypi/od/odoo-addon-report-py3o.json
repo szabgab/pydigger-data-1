@@ -1,12 +1,19 @@
 {
   "name": "odoo-addon-report-py3o",
-  "version": "18.0.1.0.1.6",
+  "version": "18.0.1.0.1.7",
   "summary": "Reporting engine based on Libreoffice (ODT -> ODT, ODT -> PDF, ODT -> DOC, ODT -> DOCX, ODS -> ODS, etc.)",
   "license": "AGPL-3",
+  "license_expression": null,
   "home_page": "https://github.com/OCA/reporting-engine",
   "maintainer": null,
-  "maintainer_email": null,
   "author": "XCG Consulting, ACSONE SA/NV, Odoo Community Association (OCA)",
-  "author_email": "support@odoo-community.org",
-  "pub_date": 1766030345
+  "pub_date": 1768794839,
+  "project_urls": {
+    "homepage": "https://github.com/OCA/reporting-engine",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

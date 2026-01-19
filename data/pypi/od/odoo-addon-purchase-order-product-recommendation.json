@@ -1,0 +1,19 @@
+{
+  "name": "odoo-addon-purchase-order-product-recommendation",
+  "version": "18.0.1.0.0.4",
+  "summary": "Recommend products to buy to supplier based on history",
+  "license": "AGPL-3",
+  "license_expression": null,
+  "home_page": "https://github.com/OCA/purchase-workflow",
+  "maintainer": null,
+  "author": "Tecnativa, Odoo Community Association (OCA)",
+  "pub_date": 1768794694,
+  "project_urls": {
+    "homepage": "https://github.com/OCA/purchase-workflow",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

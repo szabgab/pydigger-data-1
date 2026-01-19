@@ -1,18 +1,19 @@
 {
   "name": "mqttxx",
-  "version": "3.2.2",
+  "version": "3.2.3",
   "summary": "基于 aiomqtt 的高级 MQTT 客户端和 RPC 框架",
   "license": "MIT",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": "MQTTX Team",
-  "author_email": null,
-  "pub_date": 1767949804,
+  "pub_date": 1768793958,
   "project_urls": {
     "homepage": null,
     "repository": null,
     "github": null
-  }
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
 }

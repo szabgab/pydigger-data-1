@@ -1,13 +1,13 @@
 {
   "name": "toy-gpt-train-200-bigram",
-  "version": "0.9.3",
+  "version": "0.9.5",
   "summary": "Toy GPT next-token prediction using a bigram model.",
   "license": null,
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768768577,
+  "pub_date": 1768795082,
   "project_urls": {
     "homepage": null,
     "repository": "https://github.com/toy-gpt/train-200-bigram",

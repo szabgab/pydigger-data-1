@@ -1,12 +1,19 @@
 {
   "name": "py-msu-scripter-app",
-  "version": "0.1.10",
+  "version": "0.1.11",
   "summary": null,
   "license": null,
+  "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": "MattEqualsCoder",
-  "author_email": "mattequalscoder@gmail.com",
-  "pub_date": 1766206885
+  "pub_date": 1768793010,
+  "project_urls": {
+    "homepage": null,
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
 }

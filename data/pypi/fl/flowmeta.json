@@ -1,12 +1,19 @@
 {
   "name": "flowmeta",
-  "version": "0.1.5",
+  "version": "0.1.6",
   "summary": "Integrated metagenomic workflow orchestration",
   "license": "Proprietary",
+  "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": "Dongqiang Zeng <interlaken@smu.edu.cn>",
-  "pub_date": 1767247422
+  "pub_date": 1768793041,
+  "project_urls": {
+    "homepage": null,
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
 }

@@ -1,13 +1,13 @@
 {
   "name": "mlbi-svif",
-  "version": "0.0.2",
+  "version": "0.0.3",
   "summary": "MLBI Lab SVIF",
   "license": null,
   "license_expression": null,
   "home_page": "https://github.com/combio-dku",
   "maintainer": null,
   "author": "Seokhyun Yoon",
-  "pub_date": 1768654674,
+  "pub_date": 1768794544,
   "project_urls": {
     "homepage": "https://github.com/combio-dku",
     "repository": null,

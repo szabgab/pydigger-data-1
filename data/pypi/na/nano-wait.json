@@ -1,13 +1,13 @@
 {
   "name": "nano-wait",
-  "version": "4.0.5",
+  "version": "4.0.7",
   "summary": "Adaptive waiting and execution engine — replaces time.sleep() with system-aware, deterministic waiting.",
   "license": "MIT",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": "Luiz Filipe Seabra de Marco",
-  "pub_date": 1768589027,
+  "pub_date": 1768794974,
   "project_urls": {
     "homepage": null,
     "repository": null,

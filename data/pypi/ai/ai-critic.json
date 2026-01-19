@@ -1,13 +1,13 @@
 {
   "name": "ai-critic",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "summary": "Fast AI evaluator for scikit-learn models",
   "license": null,
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768765156,
+  "pub_date": 1768793272,
   "project_urls": {
     "homepage": null,
     "repository": null,

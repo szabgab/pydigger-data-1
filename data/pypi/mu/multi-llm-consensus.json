@@ -1,13 +1,13 @@
 {
   "name": "multi-llm-consensus",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "summary": "Achieve consensus across multiple LLMs through an AI judge coordinator",
   "license": "MIT",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768595505,
+  "pub_date": 1768793699,
   "project_urls": {
     "homepage": "https://github.com/zzzrbx/llm-ensemble",
     "repository": "https://github.com/zzzrbx/llm-ensemble",

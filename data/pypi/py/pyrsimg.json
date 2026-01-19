@@ -1,0 +1,19 @@
+{
+  "name": "pyrsimg",
+  "version": "1.1.4",
+  "summary": "Python toolkit for easy processing of satellite image",
+  "license": "GPL License",
+  "license_expression": null,
+  "home_page": null,
+  "maintainer": "Xin Luo",
+  "author": "The pyrsimg developers",
+  "pub_date": 1768794322,
+  "project_urls": {
+    "homepage": null,
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
+}

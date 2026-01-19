@@ -1,12 +1,19 @@
 {
   "name": "odoo-addons-oca-purchase-workflow",
-  "version": "17.0.20251223.0",
+  "version": "18.0.20260118.0",
   "summary": null,
   "license": null,
+  "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": null,
-  "pub_date": 1766548201
+  "pub_date": 1768794701,
+  "project_urls": {
+    "homepage": null,
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
 }

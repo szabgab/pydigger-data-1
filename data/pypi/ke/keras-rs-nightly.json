@@ -1,13 +1,13 @@
 {
   "name": "keras-rs-nightly",
-  "version": "0.4.1.dev202601180346",
+  "version": "0.4.1.dev202601190349",
   "summary": "Multi-backend recommender systems with Keras 3.",
   "license": "Apache License 2.0",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768707977,
+  "pub_date": 1768794595,
   "project_urls": {
     "homepage": null,
     "repository": "https://github.com/keras-team/keras-rs",
