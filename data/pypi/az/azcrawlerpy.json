@@ -1,13 +1,13 @@
 {
   "name": "azcrawlerpy",
-  "version": "0.3.0",
+  "version": "0.3.3",
   "summary": "Agentic Crawler Discovery Framework.",
   "license": null,
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768731351,
+  "pub_date": 1768738306,
   "project_urls": {
     "homepage": null,
     "repository": null,

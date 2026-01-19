@@ -1,13 +1,13 @@
 {
   "name": "streamlink",
-  "version": "8.1.1",
+  "version": "8.1.2",
   "summary": "Streamlink is a command-line utility that extracts streams from various services and pipes them into a video player of choice.",
   "license": null,
   "license_expression": "BSD-2-Clause",
   "home_page": null,
   "maintainer": null,
   "author": "Streamlink",
-  "pub_date": 1768686307,
+  "pub_date": 1768738907,
   "project_urls": {
     "homepage": "https://github.com/streamlink/streamlink",
     "repository": null,

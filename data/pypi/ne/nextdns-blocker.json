@@ -1,18 +1,19 @@
 {
   "name": "nextdns-blocker",
-  "version": "7.0.0",
+  "version": "7.1.1",
   "summary": "Automated domain blocking controller for NextDNS with per-domain scheduling",
   "license": null,
   "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": "Aristeo Ibarra <aristeo.dev@gmail.com>",
-  "pub_date": 1768038817,
+  "pub_date": 1768738458,
   "project_urls": {
     "homepage": "https://github.com/aristeoibarra/nextdns-blocker",
     "repository": "https://github.com/aristeoibarra/nextdns-blocker",
     "github": null
-  }
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": true
 }

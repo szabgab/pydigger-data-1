@@ -1,12 +1,19 @@
 {
   "name": "bodhi-server",
-  "version": "25.11.2",
+  "version": "25.11.3",
   "summary": "Bodhi server",
   "license": "GPL-2.0-or-later",
+  "license_expression": null,
   "home_page": null,
   "maintainer": "Fedora Infrastructure Team",
-  "maintainer_email": "infrastructure@lists.fedoraproject.org",
   "author": "Fedora Infrastructure Team",
-  "author_email": null,
-  "pub_date": 1763972669
+  "pub_date": 1768738576,
+  "project_urls": {
+    "homepage": "https://bodhi.fedoraproject.rog",
+    "repository": "https://github.com/fedora-infra/bodhi",
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

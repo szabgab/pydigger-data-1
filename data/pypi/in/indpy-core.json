@@ -1,17 +1,19 @@
 {
   "name": "indpy-core",
-  "version": "0.1.3",
+  "version": "0.1.4",
   "summary": "A comprehensive library for Indian Identity and Financial data validation.",
   "license": "MIT",
+  "license_expression": null,
   "home_page": "https://github.com/harshgupta2125/Indpy",
   "maintainer": null,
-  "maintainer_email": null,
   "author": "Harsh Gupta",
-  "author_email": "Harsh Gupta <harsh2125gupta@gmail.com>",
-  "pub_date": 1767621564,
+  "pub_date": 1768738908,
   "project_urls": {
     "homepage": "https://github.com/harshgupta2125/Indpy",
     "repository": null,
     "github": null
-  }
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

@@ -1,0 +1,19 @@
+{
+  "name": "gfeatpy",
+  "version": "0.1.0",
+  "summary": "A Python wrapper for a C++ gravity field error analysis toolkit. ",
+  "license": null,
+  "license_expression": null,
+  "home_page": null,
+  "maintainer": null,
+  "author": null,
+  "pub_date": 1768738624,
+  "project_urls": {
+    "homepage": null,
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
+}

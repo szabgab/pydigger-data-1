@@ -1,12 +1,19 @@
 {
   "name": "private-assistant-comms-satellite",
-  "version": "1.5.0",
+  "version": "1.6.0",
   "summary": "The satellite is an open source library to work with the private assistant oecosystem built to run on edge devices. It allows the other components to interact speech based with the user and listen for user keywords to activate.",
   "license": null,
+  "license_expression": "GPL-3.0-only",
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": "stkr22",
-  "author_email": "stkr22 <stkr22@github.com>",
-  "pub_date": 1763223881
+  "pub_date": 1768739074,
+  "project_urls": {
+    "homepage": "https://github.com/stkr22/private-assistant-comms-satellite-py",
+    "repository": "https://github.com/stkr22/private-assistant-comms-satellite-py",
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

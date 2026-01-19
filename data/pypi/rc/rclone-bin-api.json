@@ -1,20 +1,19 @@
 {
   "name": "rclone-bin-api",
-  "version": "1.0.0",
+  "version": "1.0.2",
   "summary": "Rclone API for Python including the Rclone binaries.",
   "license": null,
   "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": "Michael G <me@mgineer85.de>",
   "author": null,
-  "author_email": "Michael G <me@mgineer85.de>",
-  "pub_date": 1768478461,
+  "pub_date": 1768738610,
   "project_urls": {
     "homepage": null,
     "repository": "https://github.com/mgineer85/rclone-bin-api",
     "github": null
   },
   "has_github_actions": true,
-  "has_gitlab_pipeline": null
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

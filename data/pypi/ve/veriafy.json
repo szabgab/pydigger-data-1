@@ -1,0 +1,19 @@
+{
+  "name": "veriafy",
+  "version": "1.0.0",
+  "summary": "VERIAFY - AI Content Moderation CLI",
+  "license": "Proprietary",
+  "license_expression": null,
+  "home_page": "https://veriafy.ai",
+  "maintainer": null,
+  "author": "Joss Bittner",
+  "pub_date": 1768739173,
+  "project_urls": {
+    "homepage": "https://veriafy.ai",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
+}

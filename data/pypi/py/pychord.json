@@ -1,13 +1,13 @@
 {
   "name": "pychord",
-  "version": "1.3.0",
+  "version": "1.3.1",
   "summary": "Package to handle musical chords",
   "license": null,
   "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768727760,
+  "pub_date": 1768738139,
   "project_urls": {
     "homepage": "https://github.com/yuma-m/pychord",
     "repository": null,
