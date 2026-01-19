@@ -1,13 +1,13 @@
 {
   "name": "pyvq",
-  "version": "0.1.0a3",
+  "version": "0.1.0",
   "summary": "Python bindings for the Vq library",
   "license": "MIT",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768758004,
+  "pub_date": 1768807889,
   "project_urls": {
     "homepage": null,
     "repository": null,

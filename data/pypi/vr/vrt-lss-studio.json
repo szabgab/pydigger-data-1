@@ -1,12 +1,19 @@
 {
   "name": "vrt-lss-studio",
-  "version": "7.28.3096",
+  "version": "7.29.3120",
   "summary": "VRt.Studio [ST]",
   "license": "Proprietary",
+  "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": "Veeroute Support Team",
-  "author_email": "Veeroute Support Team <servicedesk@veeroute.com>",
-  "pub_date": 1766841946
+  "pub_date": 1768807721,
+  "project_urls": {
+    "homepage": null,
+    "repository": "https://github.com/GIT_USER_ID/GIT_REPO_ID",
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

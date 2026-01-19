@@ -1,12 +1,19 @@
 {
   "name": "qubitserving",
-  "version": "0.2.2",
+  "version": "0.2.3",
   "summary": "Add your description here",
   "license": null,
+  "license_expression": null,
   "home_page": "https://github.com/yaqiangsun/QubitServing.git",
   "maintainer": null,
-  "maintainer_email": null,
   "author": "Yaqiang Sun",
-  "author_email": null,
-  "pub_date": 1766657420
+  "pub_date": 1768808020,
+  "project_urls": {
+    "homepage": "https://github.com/yaqiangsun/QubitServing.git",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

@@ -1,12 +1,19 @@
 {
   "name": "orchestrator-core",
-  "version": "4.7.0",
+  "version": "4.7.1",
   "summary": "This is the orchestrator workflow engine.",
   "license": null,
+  "license_expression": "Apache-2.0",
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": "SURF <automation-beheer@surf.nl>",
-  "pub_date": 1766059167
+  "pub_date": 1768808335,
+  "project_urls": {
+    "homepage": "https://workfloworchestrator.org/orchestrator-core",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
 }

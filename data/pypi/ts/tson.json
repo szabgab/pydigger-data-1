@@ -1,12 +1,19 @@
 {
   "name": "tson",
-  "version": "1.0.2",
+  "version": "1.1.0",
   "summary": "Token-efficient Structured Object Notation for LLMs",
   "license": null,
+  "license_expression": null,
   "home_page": "https://github.com/zenoaihq/tson",
   "maintainer": null,
-  "maintainer_email": null,
   "author": "Zeno AI",
-  "author_email": "shubham@zenoai.tech",
-  "pub_date": 1766823801
+  "pub_date": 1768807585,
+  "project_urls": {
+    "homepage": "https://github.com/zenoaihq/tson",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

@@ -1,13 +1,13 @@
 {
   "name": "xync-bot",
-  "version": "0.3.39",
+  "version": "0.3.41",
   "summary": "Telegram bot with web app for xync net",
   "license": null,
   "license_expression": "GPL-3.0-or-later",
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768731415,
+  "pub_date": 1768808327,
   "project_urls": {
     "homepage": "https://gitlab.com/xync/back/tg-bot",
     "repository": "https://gitlab.com/xync/back/tg-bot",

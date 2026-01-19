@@ -1,13 +1,13 @@
 {
   "name": "the37lab-database-tools",
-  "version": "0.1.1768749223",
+  "version": "0.1.1768808557",
   "summary": "PostgreSQL database tools including DDL migration management and connection pooling",
   "license": null,
   "license_expression": "LicenseRef-the37lab-Proprietary",
   "home_page": null,
   "maintainer": null,
   "author": "the37Lab",
-  "pub_date": 1768749238,
+  "pub_date": 1768808568,
   "project_urls": {
     "homepage": null,
     "repository": null,

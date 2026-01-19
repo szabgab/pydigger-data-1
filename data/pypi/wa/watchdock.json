@@ -1,13 +1,13 @@
 {
   "name": "watchdock",
-  "version": "0.1.3",
+  "version": "0.1.5",
   "summary": "A local, self-hosted file monitoring and organization tool using AI",
   "license": null,
   "license_expression": "MIT",
   "home_page": "https://github.com/Z-MarkUs/watchdock",
   "maintainer": null,
   "author": "WatchDock Team",
-  "pub_date": 1768804929,
+  "pub_date": 1768807156,
   "project_urls": {
     "homepage": "https://github.com/Z-MarkUs/watchdock",
     "repository": "https://github.com/Z-MarkUs/watchdock",

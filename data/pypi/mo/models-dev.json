@@ -1,13 +1,13 @@
 {
   "name": "models-dev",
-  "version": "1.0.18",
+  "version": "1.0.19",
   "summary": "Typed Python interface to models.dev API data",
   "license": null,
   "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
   "author": "vklmn",
-  "pub_date": 1768720435,
+  "pub_date": 1768807384,
   "project_urls": {
     "homepage": "https://github.com/vklimontovich/models-dev",
     "repository": null,

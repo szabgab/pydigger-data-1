@@ -1,17 +1,19 @@
 {
   "name": "osim-mcp-server",
-  "version": "1.0.6",
+  "version": "1.0.7",
   "summary": "OSIM MCP Server based on FastMCP",
   "license": "Apache-2.0",
+  "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": "Delin <zdl0929@gmail.com>",
-  "pub_date": 1767854131,
+  "pub_date": 1768807194,
   "project_urls": {
     "homepage": null,
     "repository": null,
     "github": null
-  }
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
 }

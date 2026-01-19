@@ -1,0 +1,19 @@
+{
+  "name": "createrepo-c",
+  "version": "1.2.2",
+  "summary": "C implementation of createrepo",
+  "license": "GPLv2+",
+  "license_expression": null,
+  "home_page": "https://github.com/rpm-software-management",
+  "maintainer": null,
+  "author": "RPM Software Management",
+  "pub_date": 1768807876,
+  "project_urls": {
+    "homepage": "https://github.com/rpm-software-management",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
+}

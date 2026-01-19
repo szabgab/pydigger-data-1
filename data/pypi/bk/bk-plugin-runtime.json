@@ -1,18 +1,19 @@
 {
   "name": "bk-plugin-runtime",
-  "version": "2.1.3rc0",
+  "version": "2.1.3rc1",
   "summary": "bk plugin python django runtime",
   "license": "MIT",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": "Your Name",
-  "author_email": "you@example.com",
-  "pub_date": 1767948484,
+  "pub_date": 1768807786,
   "project_urls": {
     "homepage": null,
     "repository": null,
     "github": null
-  }
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
 }

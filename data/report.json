@@ -1,5 +1,5 @@
 {
-  "total": 75768,
+  "total": 75786,
   "projects": [
     {
       "name": "mcp-stata",
@@ -304,82 +304,82 @@
   ],
   "license": {
     "licenses": {
-      "MIT License": 700,
-      "BSD (3-clause)": 10,
-      "LGPL-2.1-or-later": 24,
-      "CC BY-NC-SA 4.0": 16,
-      "GPL-3.0-or-later": 667,
-      "gpl": 10,
-      "Elastic-2.0": 41,
-      "GPL-2.0-only": 43,
-      "MPL-2.0": 181,
-      "GPLv3": 265,
-      "Proprietary": 388,
-      "AGPL-3": 1293,
-      "GPL": 129,
-      "EUPL-1.2-or-later": 2,
-      "GPL-2.0-or-later": 147,
-      "Apache 2.0 License": 21,
-      "BSD-3-Clause": 878,
-      "Apache License": 20,
-      "BSD-2-Clause": 102,
-      "MIT": 19122,
-      "MIT OR Apache-2.0": 114,
-      "AGPL-3.0-or-later": 168,
-      "BSD-3-clause": 4,
-      "GNU": 15,
-      "BSD 2-CLAUSE": 2,
-      "Apache 2.0": 732,
       "ASL": 3,
-      "GPL version 2": 93,
-      "Apache 2.0 license": 1,
-      "GPL 3.0": 6,
-      "AGPLv3": 28,
-      "Apache": 107,
-      "GPL-3.0": 259,
-      "GPL-3.0-only": 173,
-      "Mulan PSL v2": 1,
-      "Apache 2": 37,
-      "MIT license": 82,
-      "ELv2": 14,
-      "LGPL-3.0-only": 31,
-      "GPL-2.0": 17,
-      "LGPLv3": 69,
-      "GNU GPL v3.0": 4,
-      "GPL-3": 184,
-      "BSD 3-Clause": 68,
-      "EUPL-1.2": 45,
-      "AFL-3.0": 3,
-      "BSD": 240,
-      "BSD-3-Clause-Clear": 13,
-      "Apache-2.0": 4486,
-      "EUPL 1.1+": 2,
       "MPL": 5,
-      "GPL-2+": 2,
-      "GPLv3+": 65,
-      "BSD-3": 38,
+      "GPL version 2": 93,
+      "GPL 3.0": 6,
+      "EUPL 1.1+": 2,
       "ISC": 56,
-      "AGPL-3.0": 164,
-      "Apache License 2.0": 815,
-      "AGPL": 36,
-      "Apache-2.0 license": 23,
-      "BSD License": 67,
-      "FreeBSD": 3,
-      "LGPL-3.0-or-later": 95,
-      "Apache v2.0": 8,
-      "GPL3": 33,
+      "GPLv3+": 65,
       "AGPL-3.0-only": 107,
-      "Artistic-2.0": 2,
-      "AGPL 3.0": 16,
-      "Apache-2": 16,
-      "Elastic License 2.0": 8,
-      "BSD-Clause-2": 2,
-      "LGPL-3": 172,
-      "LGPL 3.0": 3,
+      "BSD-3-clause": 4,
+      "Elastic-2.0": 41,
+      "FreeBSD": 3,
+      "Apache 2": 37,
+      "GPL": 129,
+      "GPL3": 33,
+      "BSD": 240,
       "GPL License": 23,
-      "GPLv2+": 31
+      "BSD-Clause-2": 2,
+      "GPL-2.0-or-later": 147,
+      "Apache v2.0": 8,
+      "GPL-3.0-or-later": 667,
+      "BSD-3-Clause-Clear": 13,
+      "Apache 2.0": 733,
+      "GPL-2.0": 17,
+      "GNU": 15,
+      "BSD-3": 38,
+      "Apache": 107,
+      "Apache License": 20,
+      "BSD License": 67,
+      "GPL-3.0": 259,
+      "Apache License 2.0": 815,
+      "BSD (3-clause)": 10,
+      "CC BY-NC-SA 4.0": 16,
+      "Apache 2.0 License": 21,
+      "MIT license": 82,
+      "Proprietary": 389,
+      "AGPL": 36,
+      "MPL-2.0": 181,
+      "Apache-2.0 license": 23,
+      "EUPL-1.2-or-later": 2,
+      "GNU GPL v3.0": 4,
+      "AGPL-3": 1293,
+      "AGPL-3.0-or-later": 168,
+      "BSD 2-CLAUSE": 2,
+      "ELv2": 14,
+      "BSD 3-Clause": 68,
+      "LGPLv3": 69,
+      "LGPL-2.1-or-later": 24,
+      "LGPL 3.0": 3,
+      "BSD-3-Clause": 878,
+      "GPLv2+": 32,
+      "GPL-2.0-only": 43,
+      "GPL-3": 184,
+      "MIT License": 701,
+      "Apache-2.0": 4489,
+      "Apache 2.0 license": 1,
+      "LGPL-3": 172,
+      "EUPL-1.2": 45,
+      "MIT OR Apache-2.0": 114,
+      "LGPL-3.0-or-later": 95,
+      "Elastic License 2.0": 8,
+      "AGPL-3.0": 164,
+      "AGPLv3": 28,
+      "LGPL-3.0-only": 31,
+      "gpl": 10,
+      "GPL-2+": 2,
+      "MIT": 19126,
+      "Apache-2": 16,
+      "AFL-3.0": 3,
+      "Artistic-2.0": 2,
+      "BSD-2-Clause": 102,
+      "GPLv3": 265,
+      "GPL-3.0-only": 174,
+      "AGPL 3.0": 16,
+      "Mulan PSL v2": 1
     },
-    "no_license_count": 32812,
+    "no_license_count": 32816,
     "no_license": [
       {
         "name": "a2a-llm-tracker",
@@ -466,12 +466,6 @@
         "pub_date": 1768809518
       },
       {
-        "name": "ezKit",
-        "version": "2.0.25",
-        "summary": "Easy Kit",
-        "pub_date": 1768809403
-      },
-      {
         "name": "avatarkit",
         "version": "0.1.0",
         "summary": "Python SDK for avatar WebSocket services with audio streaming and animation frame reception",
@@ -508,10 +502,142 @@
         "pub_date": 1768808763
       },
       {
+        "name": "xync-client",
+        "version": "0.0.186",
+        "summary": null,
+        "pub_date": 1768808530
+      },
+      {
+        "name": "keble-email",
+        "version": "2.0.0",
+        "summary": null,
+        "pub_date": 1768808515
+      },
+      {
+        "name": "loongdata",
+        "version": "0.1.7",
+        "summary": null,
+        "pub_date": 1768808425
+      },
+      {
+        "name": "harbor",
+        "version": "0.1.41",
+        "summary": "A framework for evaluating and optimizing agents and models using sandboxed environments.",
+        "pub_date": 1768808307
+      },
+      {
+        "name": "lm-deluge",
+        "version": "0.0.101",
+        "summary": "Python utility for using LLM API models.",
+        "pub_date": 1768808148
+      },
+      {
+        "name": "wlkata-mirobot-Virtual2",
+        "version": "1.0.0",
+        "summary": null,
+        "pub_date": 1768808054
+      },
+      {
+        "name": "qubitserving",
+        "version": "0.2.3",
+        "summary": "Add your description here",
+        "pub_date": 1768808020
+      },
+      {
+        "name": "airbyte",
+        "version": "0.0.0a1",
+        "summary": "PyAirbyte",
+        "pub_date": 1768807993
+      },
+      {
+        "name": "ward-mcp",
+        "version": "0.1.0",
+        "summary": "MCP server for AI-powered code quality analysis",
+        "pub_date": 1768807971
+      },
+      {
+        "name": "pantoqa-bridge",
+        "version": "0.4.24",
+        "summary": "Panto QA Bridge",
+        "pub_date": 1768807951
+      },
+      {
+        "name": "lunalib",
+        "version": "2.0.1",
+        "summary": "Cryptocurrency Ecosystem library (LunaLib)",
+        "pub_date": 1768807898
+      },
+      {
+        "name": "mlflow-tclake-plugin",
+        "version": "3.0.8",
+        "summary": "Tclake plugin for MLflow",
+        "pub_date": 1768807832
+      },
+      {
+        "name": "ezKit",
+        "version": "2.0.24",
+        "summary": "Easy Kit",
+        "pub_date": 1768807717
+      },
+      {
+        "name": "mrx-runway",
+        "version": "1.13.3rc1",
+        "summary": "makina-runway",
+        "pub_date": 1768807649
+      },
+      {
+        "name": "tson",
+        "version": "1.1.0",
+        "summary": "Token-efficient Structured Object Notation for LLMs",
+        "pub_date": 1768807585
+      },
+      {
+        "name": "vkcal",
+        "version": "0.1.0",
+        "summary": "A simple calculator package",
+        "pub_date": 1768807577
+      },
+      {
+        "name": "topsis-lovepreet",
+        "version": "0.1.0",
+        "summary": "TOPSIS implementation for multi-criteria decision making",
+        "pub_date": 1768807450
+      },
+      {
+        "name": "SURE-tools",
+        "version": "3.4.29",
+        "summary": "Succinct Representation of Single Cells",
+        "pub_date": 1768807389
+      },
+      {
+        "name": "axonserver",
+        "version": "1.0.1",
+        "summary": "axonserver desktop launcher",
+        "pub_date": 1768807161
+      },
+      {
+        "name": "gitmatex",
+        "version": "0.1.0",
+        "summary": "A simple GitHub helper CLI tool",
+        "pub_date": 1768807138
+      },
+      {
         "name": "dycw-pre-commit-hooks",
-        "version": "0.14.34",
+        "version": "0.14.36",
         "summary": "Pre-commit hooks",
-        "pub_date": 1768805245
+        "pub_date": 1768807096
+      },
+      {
+        "name": "keble-helpers",
+        "version": "1.1.0",
+        "summary": null,
+        "pub_date": 1768807081
+      },
+      {
+        "name": "rappel",
+        "version": "0.10.0",
+        "summary": "Distributed & durable background events in Python",
+        "pub_date": 1768807075
       },
       {
         "name": "pyephem-sunpath",
@@ -554,132 +680,6 @@
         "version": "1.14.3",
         "summary": "Scientific plotting package for Cognitive neuroscience",
         "pub_date": 1768804594
-      },
-      {
-        "name": "fine-python-aksem",
-        "version": "0.3.0a2",
-        "summary": null,
-        "pub_date": 1768804572
-      },
-      {
-        "name": "math-tools-v3-0",
-        "version": "0.4.0",
-        "summary": "Add your description here",
-        "pub_date": 1768804504
-      },
-      {
-        "name": "lcp-pdf-mcp",
-        "version": "0.1.1",
-        "summary": "一個 MCP 伺服器，提供PDF分割與合併工具",
-        "pub_date": 1768804337
-      },
-      {
-        "name": "wittiot",
-        "version": "1.0.33",
-        "summary": "WSView Plus support",
-        "pub_date": 1768804164
-      },
-      {
-        "name": "iflow-mcp_jensenloke_mssql-mcp-server",
-        "version": "1.0.0",
-        "summary": "A Model Context Protocol server for Microsoft SQL Server databases",
-        "pub_date": 1768804077
-      },
-      {
-        "name": "fake-bpy-module",
-        "version": "20260119",
-        "summary": "Collection of the fake Blender Python API module for the code completion.",
-        "pub_date": 1768804003
-      },
-      {
-        "name": "fake-bpy-module-latest",
-        "version": "20260119",
-        "summary": "Collection of the fake Blender Python API module for the code completion.",
-        "pub_date": 1768803997
-      },
-      {
-        "name": "alluxiofs",
-        "version": "1.1.18rc10",
-        "summary": "Alluxio Fsspec provides Alluxio filesystem spec implementation.",
-        "pub_date": 1768803979
-      },
-      {
-        "name": "wlkata-mirobot-Virtual",
-        "version": "1.0.0",
-        "summary": null,
-        "pub_date": 1768803978
-      },
-      {
-        "name": "arxivscraper",
-        "version": "0.0.6",
-        "summary": null,
-        "pub_date": 1768803894
-      },
-      {
-        "name": "cifer",
-        "version": "1.0.28",
-        "summary": "Federated Learning and Fully Homomorphic Encryption",
-        "pub_date": 1768803764
-      },
-      {
-        "name": "assignment-codeval",
-        "version": "0.0.10",
-        "summary": "CodEval for evaluating programming assignments",
-        "pub_date": 1768803502
-      },
-      {
-        "name": "ipa-python-kit",
-        "version": "0.0.8",
-        "summary": "kit for python",
-        "pub_date": 1768803426
-      },
-      {
-        "name": "iamt",
-        "version": "1.1.29",
-        "summary": "Add your description here",
-        "pub_date": 1768803311
-      },
-      {
-        "name": "artificialbrains-sdk",
-        "version": "0.1.1",
-        "summary": "ArtificialBrains Python SDK",
-        "pub_date": 1768803178
-      },
-      {
-        "name": "math3d-py",
-        "version": "1.3.6",
-        "summary": "Python bindings for 3dmath",
-        "pub_date": 1768802882
-      },
-      {
-        "name": "mtopencv",
-        "version": "1.11.12",
-        "summary": "Minh-Tri Pham's extra modules using OpenCV",
-        "pub_date": 1768802870
-      },
-      {
-        "name": "rbx.cp",
-        "version": "0.23.4",
-        "summary": null,
-        "pub_date": 1768802755
-      },
-      {
-        "name": "aoc-sdk",
-        "version": "1.0.0",
-        "summary": "AOC APIs",
-        "pub_date": 1768802734
-      },
-      {
-        "name": "codebuddy-agent-sdk",
-        "version": "0.2.1",
-        "summary": "CodeBuddy Code SDK for Python",
-        "pub_date": 1768802606
-      },
-      {
-        "name": "maque",
-        "version": "0.2.7",
-        "summary": "Python toolkit for ML, CV, NLP and multimodal AI development",
-        "pub_date": 1768802216
       }
     ],
     "bad_license_count": 1953,
@@ -985,7 +985,7 @@
         "pub_date": 1768691740
       }
     ],
-    "long_license_count": 8153,
+    "long_license_count": 8155,
     "long_license": [
       {
         "name": "jupyterlab-kernel-terminal-workspace-culler-extension",
@@ -1054,6 +1054,48 @@
         "pub_date": 1768808935
       },
       {
+        "name": "pathling",
+        "version": "9.2.0.dev1",
+        "summary": "Python API for Pathling",
+        "pub_date": 1768808578
+      },
+      {
+        "name": "the37lab-database-tools",
+        "version": "0.1.1768808557",
+        "summary": "PostgreSQL database tools including DDL migration management and connection pooling",
+        "pub_date": 1768808568
+      },
+      {
+        "name": "aptapy",
+        "version": "0.19.0",
+        "summary": "Statistical tools for online monitoring and analysis",
+        "pub_date": 1768808567
+      },
+      {
+        "name": "wy-qcos-client",
+        "version": "1.0.0",
+        "summary": "QCOS CLI",
+        "pub_date": 1768808211
+      },
+      {
+        "name": "ap-ds",
+        "version": "2.2.0",
+        "summary": "DVS Audio Library - Advanced audio processing and playback",
+        "pub_date": 1768807351
+      },
+      {
+        "name": "monitorat",
+        "version": "0.11",
+        "summary": "A federate, offline-friendly modular dashboard and documentation system for homelabs and Linux computers",
+        "pub_date": 1768807110
+      },
+      {
+        "name": "obra",
+        "version": "2.13.0",
+        "summary": "Obra - Cloud-native AI orchestration platform for autonomous software development",
+        "pub_date": 1768807035
+      },
+      {
         "name": "python-qlv-helper",
         "version": "0.9.0",
         "summary": "qlv helper python package",
@@ -1076,12 +1118,6 @@
         "version": "0.6.0",
         "summary": "Infuse-IoT Platform python package",
         "pub_date": 1768804341
-      },
-      {
-        "name": "obra",
-        "version": "2.12.12",
-        "summary": "Obra - Cloud-native AI orchestration platform for autonomous software development",
-        "pub_date": 1768803831
       },
       {
         "name": "fmu-pem",
@@ -1250,52 +1286,16 @@
         "version": "0.7.4",
         "summary": "A framework for building and managing enterprise Lakeflow Spark Declaritive Pipelines",
         "pub_date": 1768793389
-      },
-      {
-        "name": "pltsci",
-        "version": "0.2.2",
-        "summary": "A utility library for matplotlib plotting configuration",
-        "pub_date": 1768793052
-      },
-      {
-        "name": "pyAgrum-nightly",
-        "version": "2.3.1.9.dev202601191765915415",
-        "summary": "Bayesian networks and other Probabilistic Graphical Models.",
-        "pub_date": 1768792968
-      },
-      {
-        "name": "tendenci",
-        "version": "15.3.12",
-        "summary": "Tendenci - The Open Source Association Management System (AMS)",
-        "pub_date": 1768792938
-      },
-      {
-        "name": "cloud-billing-automation",
-        "version": "0.1.0",
-        "summary": "DevOps-centric cloud cost governance and automation tool",
-        "pub_date": 1768792930
-      },
-      {
-        "name": "agent-dev-cli",
-        "version": "0.0.1b260119",
-        "summary": "AI Toolkit - CLI and SDK for agent debugging and workflow visualization",
-        "pub_date": 1768792883
-      },
-      {
-        "name": "nbdev",
-        "version": "2.4.13",
-        "summary": "Create delightful software with Jupyter Notebooks",
-        "pub_date": 1768792343
       }
     ]
   },
   "vcs": {
     "hosts": {
+      "github": 23106,
       "gitlab": 360,
-      "github": 23088,
       "other": 113
     },
-    "no_vcs_count": 47894,
+    "no_vcs_count": 47891,
     "no_vcs": [
       {
         "name": "poshcar",
@@ -1430,18 +1430,6 @@
         "pub_date": 1768809518
       },
       {
-        "name": "ezKit",
-        "version": "2.0.25",
-        "summary": "Easy Kit",
-        "pub_date": 1768809403
-      },
-      {
-        "name": "Javis-agent",
-        "version": "1.1.5",
-        "summary": "AI agent for coding assistant",
-        "pub_date": 1768809371
-      },
-      {
         "name": "avatarkit",
         "version": "0.1.0",
         "summary": "Python SDK for avatar WebSocket services with audio streaming and animation frame reception",
@@ -1484,121 +1472,133 @@
         "pub_date": 1768808763
       },
       {
-        "name": "dycw-pre-commit-hooks",
-        "version": "0.14.34",
-        "summary": "Pre-commit hooks",
-        "pub_date": 1768805245
+        "name": "the37lab-database-tools",
+        "version": "0.1.1768808557",
+        "summary": "PostgreSQL database tools including DDL migration management and connection pooling",
+        "pub_date": 1768808568
       },
       {
-        "name": "pyephem-sunpath",
-        "version": "0.2.3",
-        "summary": "Add your description here",
-        "pub_date": 1768805197
+        "name": "keble-email",
+        "version": "2.0.0",
+        "summary": null,
+        "pub_date": 1768808515
       },
       {
-        "name": "railway-framework",
-        "version": "0.8.1",
-        "summary": "Railway Oriented Programming framework for Python",
-        "pub_date": 1768805057
+        "name": "loongdata",
+        "version": "0.1.7",
+        "summary": null,
+        "pub_date": 1768808425
       },
       {
-        "name": "croudtech-python-gcp-otel",
-        "version": "0.3.0",
-        "summary": "OpenTelemetry configuration utilities for GCP Cloud Trace and Cloud Logging",
-        "pub_date": 1768805017
+        "name": "harbor",
+        "version": "0.1.41",
+        "summary": "A framework for evaluating and optimizing agents and models using sandboxed environments.",
+        "pub_date": 1768808307
       },
       {
-        "name": "outerbounds",
-        "version": "0.11.7",
-        "summary": "More Data Science, Less Administration",
-        "pub_date": 1768804981
+        "name": "discord-shared-db",
+        "version": "1.2.2",
+        "summary": "Shared SQLAlchemy models and DB utilities for Discord bots",
+        "pub_date": 1768808151
       },
       {
-        "name": "Topsis-Priyal-102303563",
-        "version": "0.0.1",
-        "summary": "TOPSIS implementation for multi-criteria decision making",
-        "pub_date": 1768804980
+        "name": "lm-deluge",
+        "version": "0.0.101",
+        "summary": "Python utility for using LLM API models.",
+        "pub_date": 1768808148
       },
       {
-        "name": "ob-metaflow-stubs",
-        "version": "6.0.11.7",
-        "summary": "Metaflow Stubs: Stubs for the metaflow package",
-        "pub_date": 1768804945
-      },
-      {
-        "name": "yrb",
-        "version": "1.3.0",
-        "summary": "Python第三方库国内下载加速工具",
-        "pub_date": 1768804943
-      },
-      {
-        "name": "varicon-observability",
+        "name": "wlkata-mirobot-Virtual2",
         "version": "1.0.0",
-        "summary": "Unified observability package for Varicon services - logs, traces, and metrics",
-        "pub_date": 1768804942
-      },
-      {
-        "name": "ob-metaflow-extensions",
-        "version": "1.5.5",
-        "summary": "Outerbounds Platform Extensions for Metaflow",
-        "pub_date": 1768804789
-      },
-      {
-        "name": "afterpaths",
-        "version": "0.1.1",
-        "summary": "Smarter with every session, automatically",
-        "pub_date": 1768804760
-      },
-      {
-        "name": "lybase",
-        "version": "1.0.144",
-        "summary": "lybase库，包括lybase和util两个包，适用于Django项目的基础功能与工具集。",
-        "pub_date": 1768804726
-      },
-      {
-        "name": "groundx",
-        "version": "3.2.6",
         "summary": null,
-        "pub_date": 1768804701
+        "pub_date": 1768808054
       },
       {
-        "name": "tp-shared",
-        "version": "0.2.438",
+        "name": "airbyte",
+        "version": "0.0.0a1",
+        "summary": "PyAirbyte",
+        "pub_date": 1768807993
+      },
+      {
+        "name": "ward-mcp",
+        "version": "0.1.0",
+        "summary": "MCP server for AI-powered code quality analysis",
+        "pub_date": 1768807971
+      },
+      {
+        "name": "pantoqa-bridge",
+        "version": "0.4.24",
+        "summary": "Panto QA Bridge",
+        "pub_date": 1768807951
+      },
+      {
+        "name": "summary-tool",
+        "version": "1.1.1",
+        "summary": "Compare testdetails tables from HTML reports and generate diff/summary HTML reports.",
+        "pub_date": 1768807899
+      },
+      {
+        "name": "lunalib",
+        "version": "2.0.1",
+        "summary": "Cryptocurrency Ecosystem library (LunaLib)",
+        "pub_date": 1768807898
+      },
+      {
+        "name": "pyvq",
+        "version": "0.1.0",
+        "summary": "Python bindings for the Vq library",
+        "pub_date": 1768807889
+      },
+      {
+        "name": "mlflow-tclake-plugin",
+        "version": "3.0.8",
+        "summary": "Tclake plugin for MLflow",
+        "pub_date": 1768807832
+      },
+      {
+        "name": "zero-3rdparty",
+        "version": "0.101.3",
         "summary": null,
-        "pub_date": 1768804669
+        "pub_date": 1768807812
       },
       {
-        "name": "dotman-cli",
-        "version": "0.2.6",
-        "summary": "One more dot file manager but an interesting and easy to use one.",
-        "pub_date": 1768804643
+        "name": "bk-plugin-runtime",
+        "version": "2.1.3rc1",
+        "summary": "bk plugin python django runtime",
+        "pub_date": 1768807786
       },
       {
-        "name": "porkbun-ddns",
-        "version": "1.1.21",
-        "summary": "A unofficial DDNS-Client for Porkbun domains",
-        "pub_date": 1768804616
+        "name": "ezKit",
+        "version": "2.0.24",
+        "summary": "Easy Kit",
+        "pub_date": 1768807717
       },
       {
-        "name": "GEMDAT",
-        "version": "1.6.3",
-        "summary": "Generalized Molecular Dynamics Analysis Tool",
-        "pub_date": 1768804603
-      },
-      {
-        "name": "plotfig",
-        "version": "1.14.3",
-        "summary": "Scientific plotting package for Cognitive neuroscience",
-        "pub_date": 1768804594
-      },
-      {
-        "name": "fine-python-aksem",
-        "version": "0.3.0a2",
+        "name": "bpu-infer-lib-x3",
+        "version": "1.0.3",
         "summary": null,
-        "pub_date": 1768804572
+        "pub_date": 1768807709
+      },
+      {
+        "name": "mrx-runway",
+        "version": "1.13.3rc1",
+        "summary": "makina-runway",
+        "pub_date": 1768807649
+      },
+      {
+        "name": "Javis-agent",
+        "version": "1.1.4",
+        "summary": "AI agent for coding assistant",
+        "pub_date": 1768807628
+      },
+      {
+        "name": "vkcal",
+        "version": "0.1.0",
+        "summary": "A simple calculator package",
+        "pub_date": 1768807577
       }
     ],
-    "bad_vcs_count": 4313,
+    "bad_vcs_count": 4316,
     "bad_vcs": [
       {
         "name": "gtsam-develop",
@@ -1631,6 +1631,36 @@
         "pub_date": 1768808875
       },
       {
+        "name": "orchestrator-core",
+        "version": "4.7.1",
+        "summary": "This is the orchestrator workflow engine.",
+        "pub_date": 1768808335
+      },
+      {
+        "name": "wy-qcos-client",
+        "version": "1.0.0",
+        "summary": "QCOS CLI",
+        "pub_date": 1768808211
+      },
+      {
+        "name": "createrepo-c",
+        "version": "1.2.2",
+        "summary": "C implementation of createrepo",
+        "pub_date": 1768807876
+      },
+      {
+        "name": "ap-ds",
+        "version": "2.2.0",
+        "summary": "DVS Audio Library - Advanced audio processing and playback",
+        "pub_date": 1768807351
+      },
+      {
+        "name": "obra",
+        "version": "2.13.0",
+        "summary": "Obra - Cloud-native AI orchestration platform for autonomous software development",
+        "pub_date": 1768807035
+      },
+      {
         "name": "line-solver",
         "version": "3.0.3.3",
         "summary": "Open source queueing theory solvers",
@@ -1641,12 +1671,6 @@
         "version": "0.2.0",
         "summary": "An open-source Python analysis library for the Spectrometer Telescope for Imaging X-rays (STIX) instrument on Solar Obriter.",
         "pub_date": 1768803892
-      },
-      {
-        "name": "obra",
-        "version": "2.12.12",
-        "summary": "Obra - Cloud-native AI orchestration platform for autonomous software development",
-        "pub_date": 1768803831
       },
       {
         "name": "python3-server",
@@ -1875,33 +1899,9 @@
         "version": "0.1.6.1.1.20.1.1.2",
         "summary": "Some extra patterns I think would be neat",
         "pub_date": 1768774894
-      },
-      {
-        "name": "colorist",
-        "version": "1.8.11",
-        "summary": "Lightweight package that makes it easy and fast to print colored text in the terminal",
-        "pub_date": 1768774700
-      },
-      {
-        "name": "regula-documentreader-webclient",
-        "version": "9.2.669.dev0",
-        "summary": "Regula's Document Reader python client",
-        "pub_date": 1768774258
-      },
-      {
-        "name": "hgitaly",
-        "version": "18.7.2",
-        "summary": "Server-side implementation of Gitaly protocol for Mercurial",
-        "pub_date": 1768773878
-      },
-      {
-        "name": "async-kernel",
-        "version": "0.11.2",
-        "summary": "A concurrent python kernel for Jupyter supporting AnyIO, AsyncIO and Trio.",
-        "pub_date": 1768772681
       }
     ],
-    "github_count": 23088,
+    "github_count": 23106,
     "github_projects": [
       {
         "name": "mcp-stata",
@@ -2150,12 +2150,6 @@
         "pub_date": 1768809233
       },
       {
-        "name": "GreekRomanUtils",
-        "version": "1.0.6",
-        "summary": "The module converts Arabic numerals to Greek and Roman numbers",
-        "pub_date": 1768809186
-      },
-      {
         "name": "acex",
         "version": "3.5.2",
         "summary": "ACE-X Backend - Core automation engine and API",
@@ -2202,10 +2196,28 @@
         "version": "1.1.2",
         "summary": "Easy & fast network communications using queues",
         "pub_date": 1768808898
+      },
+      {
+        "name": "leapfrog-env",
+        "version": "1.0.0",
+        "summary": "🐸 Leap between development environments with ease",
+        "pub_date": 1768808893
       }
     ],
     "gitlab_count": 360,
     "gitlab_projects": [
+      {
+        "name": "xync-client",
+        "version": "0.0.186",
+        "summary": null,
+        "pub_date": 1768808530
+      },
+      {
+        "name": "xync-bot",
+        "version": "0.3.41",
+        "summary": "Telegram bot with web app for xync net",
+        "pub_date": 1768808327
+      },
       {
         "name": "ix-notifiers",
         "version": "1.0.9",
@@ -2297,12 +2309,6 @@
         "pub_date": 1768737073
       },
       {
-        "name": "xync-bot",
-        "version": "0.3.39",
-        "summary": "Telegram bot with web app for xync net",
-        "pub_date": 1768731415
-      },
-      {
         "name": "sphinx-orange-book-theme",
         "version": "0.18.0",
         "summary": "An orange version of sphinx-book-theme.",
@@ -2319,12 +2325,6 @@
         "version": "1.5.0",
         "summary": "Python bindings for GQLite, a Graph Query library",
         "pub_date": 1768726585
-      },
-      {
-        "name": "xync-client",
-        "version": "0.0.185",
-        "summary": null,
-        "pub_date": 1768724550
       },
       {
         "name": "anshin",
@@ -2507,7 +2507,7 @@
         "pub_date": 1768507424
       }
     ],
-    "no_github_actions_count": 2994,
+    "no_github_actions_count": 3006,
     "no_github_actions": [
       {
         "name": "jupyterlab-kernel-terminal-workspace-culler-extension",
@@ -2636,6 +2636,162 @@
         "pub_date": 1768808893
       },
       {
+        "name": "virtuals-tweepy-mcp",
+        "version": "0.1.2",
+        "summary": "MCP server for X (Twitter) via Virtuals GAME SDK - 37 tools for tweets, search, users, and engagement",
+        "pub_date": 1768808410
+      },
+      {
+        "name": "bitbucket-python-mcp",
+        "version": "0.2.0",
+        "summary": "A Model Context Protocol (MCP) server for BitBucket Cloud operations",
+        "pub_date": 1768808323
+      },
+      {
+        "name": "evileye",
+        "version": "0.0.9",
+        "summary": "Intelligence video surveillance system",
+        "pub_date": 1768808281
+      },
+      {
+        "name": "whatsapp-toolkit",
+        "version": "1.8.4",
+        "summary": "Una biblioteca para interactuar con la API de WhatsApp desde Python usando Evolution API",
+        "pub_date": 1768808219
+      },
+      {
+        "name": "qubitserving",
+        "version": "0.2.3",
+        "summary": "Add your description here",
+        "pub_date": 1768808020
+      },
+      {
+        "name": "jinjafx-server",
+        "version": "26.2.3",
+        "summary": "JinjaFx Server - Jinja2 Templating Tool",
+        "pub_date": 1768807883
+      },
+      {
+        "name": "ralph-py-cli",
+        "version": "0.4.1",
+        "summary": "A CLI application for running Claude Code iteratively on design documents",
+        "pub_date": 1768807857
+      },
+      {
+        "name": "vrt-lss-universal",
+        "version": "7.29.3120",
+        "summary": "VRt.Universal [UV]",
+        "pub_date": 1768807723
+      },
+      {
+        "name": "vrt-lss-studio",
+        "version": "7.29.3120",
+        "summary": "VRt.Studio [ST]",
+        "pub_date": 1768807721
+      },
+      {
+        "name": "vrt-lss-routing",
+        "version": "7.29.3120",
+        "summary": "VRt.Routing [RT]",
+        "pub_date": 1768807720
+      },
+      {
+        "name": "vrt-lss-registry",
+        "version": "7.29.3120",
+        "summary": "VRt.Registry [RG]",
+        "pub_date": 1768807718
+      },
+      {
+        "name": "vrt-lss-packer",
+        "version": "7.29.3120",
+        "summary": "VRt.Packer [PC]",
+        "pub_date": 1768807717
+      },
+      {
+        "name": "vrt-lss-monitor",
+        "version": "7.29.3120",
+        "summary": "VRt.Monitor [MT]",
+        "pub_date": 1768807715
+      },
+      {
+        "name": "vrt-lss-agro",
+        "version": "7.29.3120",
+        "summary": "VRt.Agro [AG]",
+        "pub_date": 1768807713
+      },
+      {
+        "name": "vrt-lss-account",
+        "version": "7.29.3120",
+        "summary": "VRt.Account [AC]",
+        "pub_date": 1768807711
+      },
+      {
+        "name": "tson",
+        "version": "1.1.0",
+        "summary": "Token-efficient Structured Object Notation for LLMs",
+        "pub_date": 1768807585
+      },
+      {
+        "name": "SURE-tools",
+        "version": "3.4.29",
+        "summary": "Succinct Representation of Single Cells",
+        "pub_date": 1768807389
+      },
+      {
+        "name": "supermicro-redfish-client",
+        "version": "1.1.0",
+        "summary": "Async Python client for Supermicro Redfish BMC API",
+        "pub_date": 1768807373
+      },
+      {
+        "name": "reminix-runtime",
+        "version": "0.0.6",
+        "summary": "Reminix Runtime - Serve AI agents as REST APIs with streaming support",
+        "pub_date": 1768807324
+      },
+      {
+        "name": "reminix-openai",
+        "version": "0.0.6",
+        "summary": "Reminix adapter for OpenAI - serve agents as REST APIs",
+        "pub_date": 1768807322
+      },
+      {
+        "name": "reminix-llamaindex",
+        "version": "0.0.6",
+        "summary": "Reminix adapter for LlamaIndex - serve agents as REST APIs",
+        "pub_date": 1768807319
+      },
+      {
+        "name": "reminix-langgraph",
+        "version": "0.0.6",
+        "summary": "Reminix adapter for LangGraph - serve agents as REST APIs",
+        "pub_date": 1768807317
+      },
+      {
+        "name": "reminix-langchain",
+        "version": "0.0.6",
+        "summary": "Reminix adapter for LangChain - serve agents as REST APIs",
+        "pub_date": 1768807314
+      },
+      {
+        "name": "reminix-anthropic",
+        "version": "0.0.6",
+        "summary": "Reminix adapter for Anthropic - serve agents as REST APIs",
+        "pub_date": 1768807312
+      },
+      {
+        "name": "pytest-claude-agent-sdk",
+        "version": "0.1.1",
+        "summary": "Use Claude Code in your pytests, or pytest your own Claude Code agents — or both",
+        "pub_date": 1768807296
+      },
+      {
+        "name": "owl-browser",
+        "version": "2.0.0",
+        "summary": "Python SDK for Owl Browser automation - async-first with dynamic OpenAPI method generation",
+        "pub_date": 1768807230
+      },
+      {
         "name": "multiprocess",
         "version": "0.70.19",
         "summary": "better multiprocessing and multithreading in Python",
@@ -2652,165 +2808,9 @@
         "version": "1.0.4",
         "summary": "Ant Chain MARKETINGAGENT SDK Library for Python",
         "pub_date": 1768805139
-      },
-      {
-        "name": "python-qlv-helper",
-        "version": "0.9.0",
-        "summary": "qlv helper python package",
-        "pub_date": 1768804893
-      },
-      {
-        "name": "SpaMV",
-        "version": "1.0.28",
-        "summary": "The Python package for a spatial multi-omics integration algorithm called SpaMV.",
-        "pub_date": 1768804803
-      },
-      {
-        "name": "cmdop",
-        "version": "0.1.22",
-        "summary": "Python SDK for CMDOP agent interaction",
-        "pub_date": 1768804784
-      },
-      {
-        "name": "spci-sonic-pulse",
-        "version": "2.1.2",
-        "summary": "A CLI music player with YouTube streaming and offline support",
-        "pub_date": 1768804770
-      },
-      {
-        "name": "MeTIOT",
-        "version": "0.1.1",
-        "summary": "Communication handling for all MeT IOT devices",
-        "pub_date": 1768804751
-      },
-      {
-        "name": "speterlin-stocks",
-        "version": "1.1.8",
-        "summary": "A Python package for a suite of quant-trading opportunities in stocks with API integration: Alpaca brokerage for storing USD assets and margin trading (2x) on exchanges NYSE & NASDAQ, Financial Modeling Prep (FMP) & Google Trends & Yahoo Finance & Google Finance & ExchangeRate & Slickcharts & CrunchBase for data collection, OpenAI & Google Gemini-Pro for AI analysis.",
-        "pub_date": 1768804697
-      },
-      {
-        "name": "LogVictoriaLogs",
-        "version": "0.1.6",
-        "summary": "Python client for VictoriaLogs integration",
-        "pub_date": 1768804695
-      },
-      {
-        "name": "git-sanity",
-        "version": "3.0.1",
-        "summary": "Manage multiple git repos with sanity",
-        "pub_date": 1768804534
-      },
-      {
-        "name": "hikari-wave",
-        "version": "0.5.0a1",
-        "summary": "A lightweight, native voice implementation for hikari-based Discord bots",
-        "pub_date": 1768804516
-      },
-      {
-        "name": "whatsapp-toolkit",
-        "version": "1.8.2",
-        "summary": "Una biblioteca para interactuar con la API de WhatsApp desde Python usando Evolution API",
-        "pub_date": 1768804308
-      },
-      {
-        "name": "wittiot",
-        "version": "1.0.33",
-        "summary": "WSView Plus support",
-        "pub_date": 1768804164
-      },
-      {
-        "name": "vibium",
-        "version": "0.1.4",
-        "summary": "Browser automation for AI agents and humans",
-        "pub_date": 1768804159
-      },
-      {
-        "name": "vibium-win32-x64",
-        "version": "0.1.4",
-        "summary": "Vibium clicker binary for Windows x64",
-        "pub_date": 1768804100
-      },
-      {
-        "name": "vibium-linux-x64",
-        "version": "0.1.4",
-        "summary": "Vibium clicker binary for Linux x64",
-        "pub_date": 1768804098
-      },
-      {
-        "name": "vibium-linux-arm64",
-        "version": "0.1.4",
-        "summary": "Vibium clicker binary for Linux ARM64",
-        "pub_date": 1768804096
-      },
-      {
-        "name": "vibium-darwin-x64",
-        "version": "0.1.4",
-        "summary": "Vibium clicker binary for macOS x64",
-        "pub_date": 1768804094
-      },
-      {
-        "name": "vibium-darwin-arm64",
-        "version": "0.1.4",
-        "summary": "Vibium clicker binary for macOS ARM64",
-        "pub_date": 1768804091
-      },
-      {
-        "name": "iflow-mcp_jensenloke_mssql-mcp-server",
-        "version": "1.0.0",
-        "summary": "A Model Context Protocol server for Microsoft SQL Server databases",
-        "pub_date": 1768804077
-      },
-      {
-        "name": "cifer",
-        "version": "1.0.28",
-        "summary": "Federated Learning and Fully Homomorphic Encryption",
-        "pub_date": 1768803764
-      },
-      {
-        "name": "ocicoeaidpml",
-        "version": "0.1.5",
-        "summary": "Spark schema analysis & ML use-case suggestion tool using OCI LLM",
-        "pub_date": 1768803690
-      },
-      {
-        "name": "omnicloudmask",
-        "version": "1.7.0",
-        "summary": "Python library for cloud and cloud shadow segmentation in high to moderate resolution satellite imagery",
-        "pub_date": 1768803657
-      },
-      {
-        "name": "token2wav-cosyvoice-stepaudio2",
-        "version": "0.1.3",
-        "summary": "StepAudio2: Audio tokenizer and TTS model",
-        "pub_date": 1768803621
-      },
-      {
-        "name": "deepx-dock",
-        "version": "0.9.6.post2",
-        "summary": "DeepH-dock seamlessly integrates deep learning with first-principles calculations. It serves as a modular and extensible bridge, functioning both as the dedicated interface for the DeepH-pack suite and as a standalone tool for coupling deep learning models with computational materials science workflows.",
-        "pub_date": 1768803406
-      },
-      {
-        "name": "fastapi-launcher",
-        "version": "0.2.1",
-        "summary": "A universal CLI launcher for FastAPI applications with daemon mode, logging, and rich UI",
-        "pub_date": 1768803387
-      },
-      {
-        "name": "kusa2mcap",
-        "version": "0.4.0",
-        "summary": "Convert Kusa record files to MCAP format",
-        "pub_date": 1768803301
-      },
-      {
-        "name": "ebm",
-        "version": "1.0.5",
-        "summary": "EBM is a bottom-up model that forecast estimates how area, energy need, heating systems and yearly energy use in the Norwegian building stock towards 2050",
-        "pub_date": 1768803220
       }
     ],
-    "has_github_actions_count": 4827,
+    "has_github_actions_count": 4836,
     "has_github_actions": [
       {
         "name": "mcp-stata",
@@ -2963,12 +2963,6 @@
         "pub_date": 1768809280
       },
       {
-        "name": "GreekRomanUtils",
-        "version": "1.0.6",
-        "summary": "The module converts Arabic numerals to Greek and Roman numbers",
-        "pub_date": 1768809186
-      },
-      {
         "name": "dcicsnovault",
         "version": "11.27.0.0b2",
         "summary": "Storage support for 4DN Data Portals.",
@@ -2993,6 +2987,120 @@
         "pub_date": 1768808935
       },
       {
+        "name": "pathling",
+        "version": "9.2.0.dev1",
+        "summary": "Python API for Pathling",
+        "pub_date": 1768808578
+      },
+      {
+        "name": "copilot-money-cli",
+        "version": "0.1.0",
+        "summary": "CLI for Copilot Money personal finance",
+        "pub_date": 1768808574
+      },
+      {
+        "name": "aptapy",
+        "version": "0.19.0",
+        "summary": "Statistical tools for online monitoring and analysis",
+        "pub_date": 1768808567
+      },
+      {
+        "name": "odoo-addon-l10n-es-aeat-mod390",
+        "version": "16.0.2.12.2",
+        "summary": "AEAT modelo 390",
+        "pub_date": 1768808536
+      },
+      {
+        "name": "iflow-mcp_egebese_seo-mcp",
+        "version": "0.2.4",
+        "summary": "A free SEO tool MCP (Model Control Protocol) service based on Ahrefs data. Includes features such as backlinks, keyword ideas, and more.",
+        "pub_date": 1768808370
+      },
+      {
+        "name": "affinity-sdk",
+        "version": "0.9.13",
+        "summary": "A modern, strongly-typed Python SDK for the Affinity CRM API",
+        "pub_date": 1768808232
+      },
+      {
+        "name": "abfinance-python-api",
+        "version": "1.0.2",
+        "summary": "Python3 HTTP/WebSocket API Connector",
+        "pub_date": 1768808052
+      },
+      {
+        "name": "llm-api-router",
+        "version": "0.1.1",
+        "summary": "A unified API routing library for Large Language Models",
+        "pub_date": 1768807845
+      },
+      {
+        "name": "kkape-nanolink",
+        "version": "0.4.2",
+        "summary": "Python SDK for NanoLink monitoring system",
+        "pub_date": 1768807678
+      },
+      {
+        "name": "nonebot-plugin-noadpls",
+        "version": "0.4.0",
+        "summary": "检测群聊中广告的插件，撤回并禁言，转发管理员",
+        "pub_date": 1768807626
+      },
+      {
+        "name": "tusk-drift-python-sdk",
+        "version": "0.1.12",
+        "summary": "Python SDK for Tusk Drift instrumentation and replay",
+        "pub_date": 1768807607
+      },
+      {
+        "name": "esp-ppq",
+        "version": "1.2.4",
+        "summary": "esp-ppq is an offline quantization tools",
+        "pub_date": 1768807594
+      },
+      {
+        "name": "models-dev",
+        "version": "1.0.19",
+        "summary": "Typed Python interface to models.dev API data",
+        "pub_date": 1768807384
+      },
+      {
+        "name": "GreekRomanUtils",
+        "version": "1.0.5",
+        "summary": "The module converts Arabic numerals to Greek and Roman numbers",
+        "pub_date": 1768807337
+      },
+      {
+        "name": "epub2speech",
+        "version": "0.0.5",
+        "summary": "Convert EPUB e-books into high-quality audiobooks using multiple Text-to-Speech providers (Azure, Doubao)",
+        "pub_date": 1768807305
+      },
+      {
+        "name": "nton",
+        "version": "3.0.0",
+        "summary": "Nintendo Switch NRO to NSP Forwarder.",
+        "pub_date": 1768807270
+      },
+      {
+        "name": "watchdock",
+        "version": "0.1.5",
+        "summary": "A local, self-hosted file monitoring and organization tool using AI",
+        "pub_date": 1768807156
+      },
+      {
+        "name": "monitorat",
+        "version": "0.11",
+        "summary": "A federate, offline-friendly modular dashboard and documentation system for homelabs and Linux computers",
+        "pub_date": 1768807110
+      },
+      {
+        "name": "arifos",
+        "version": "49.0.1",
+        "summary": "Constitutional AI governance with 13 immutable floors (F1-F13). Trinity architecture (AGI·ASI·APEX) with 25 MCP servers mapped to constitutional enforcement. Thermodynamic physics (Delta_S->0, Peace_squared>=1, Omega_0 in [0.03,0.05]), tri-witness consensus (>=0.95), zkPC cryptographic sealing. Production-hardened 000-999 metabolic loop. Works with ChatGPT, Claude, Gemini, and any LLM.",
+        "pub_date": 1768807028
+      },
+      {
         "name": "sap-odata-python",
         "version": "1.2.0",
         "summary": "AI/LLM-friendly Python client for SAP OData V2 and V4 APIs - single generic function for all operations",
@@ -3003,117 +3111,9 @@
         "version": "0.2.2",
         "summary": "A drop-in replacement for Celery's shared_task with Upstash QStash.",
         "pub_date": 1768805044
-      },
-      {
-        "name": "lumibot",
-        "version": "4.4.34",
-        "summary": "Backtesting and Trading Library, Made by Lumiwealth",
-        "pub_date": 1768805028
-      },
-      {
-        "name": "pystatsv1",
-        "version": "0.22.2",
-        "summary": "PyStatsV1: applied statistics labs in Python.",
-        "pub_date": 1768804998
-      },
-      {
-        "name": "watchdock",
-        "version": "0.1.3",
-        "summary": "A local, self-hosted file monitoring and organization tool using AI",
-        "pub_date": 1768804929
-      },
-      {
-        "name": "aiecs",
-        "version": "1.8.4",
-        "summary": "AI Execute Services - A middleware framework for AI-powered task execution and tool orchestration",
-        "pub_date": 1768804808
-      },
-      {
-        "name": "akshare",
-        "version": "1.18.14",
-        "summary": "AKShare is an elegant and simple financial data interface library for Python, built for human beings!",
-        "pub_date": 1768804706
-      },
-      {
-        "name": "django-cfg",
-        "version": "1.5.186",
-        "summary": "Modern Django framework with type-safe Pydantic v2 configuration, Next.js admin integration, real-time WebSockets, and 8 enterprise apps. Replace settings.py with validated models,  90% less code. Production-ready with AI agents, auto-generated TypeScript clients,  and zero-config features.",
-        "pub_date": 1768804492
-      },
-      {
-        "name": "infuse-iot",
-        "version": "0.6.0",
-        "summary": "Infuse-IoT Platform python package",
-        "pub_date": 1768804341
-      },
-      {
-        "name": "claude-jacked",
-        "version": "0.2.1",
-        "summary": "Cross-machine semantic search for Claude Code sessions",
-        "pub_date": 1768804203
-      },
-      {
-        "name": "HyperCoast",
-        "version": "0.19.0",
-        "summary": "A Python package for processing hyperspectral data in coastal regions",
-        "pub_date": 1768804112
-      },
-      {
-        "name": "fake-bpy-module",
-        "version": "20260119",
-        "summary": "Collection of the fake Blender Python API module for the code completion.",
-        "pub_date": 1768804003
-      },
-      {
-        "name": "fake-bpy-module-latest",
-        "version": "20260119",
-        "summary": "Collection of the fake Blender Python API module for the code completion.",
-        "pub_date": 1768803997
-      },
-      {
-        "name": "alluxiofs",
-        "version": "1.1.18rc10",
-        "summary": "Alluxio Fsspec provides Alluxio filesystem spec implementation.",
-        "pub_date": 1768803979
-      },
-      {
-        "name": "fast-mcp-telegram",
-        "version": "0.10.2",
-        "summary": "MCP server with Telegram search and messaging capabilities",
-        "pub_date": 1768803971
-      },
-      {
-        "name": "ralphy",
-        "version": "4.0.1",
-        "summary": "Autonomous AI Coding Loop",
-        "pub_date": 1768803826
-      },
-      {
-        "name": "esp-secure-cert-tool",
-        "version": "2.5.0",
-        "summary": "A python utility which helps to configure and provisionthe ESP platform with PKI credentials into the esp_secure_cert partition",
-        "pub_date": 1768803753
-      },
-      {
-        "name": "fmu-pem",
-        "version": "0.0.3",
-        "summary": "pem",
-        "pub_date": 1768803546
-      },
-      {
-        "name": "revidx",
-        "version": "1.3.3",
-        "summary": "reVidx: Re-encode video to AVC/MP3 for legacy compatibility.",
-        "pub_date": 1768803212
-      },
-      {
-        "name": "modal-agents-sdk",
-        "version": "0.1.5",
-        "summary": "Run Claude Agent SDK agents in Modal sandboxes",
-        "pub_date": 1768803130
       }
     ],
-    "no_dependabot_count": 3041,
+    "no_dependabot_count": 3066,
     "no_dependabot": [
       {
         "name": "mcp-stata",
@@ -3356,12 +3356,6 @@
         "pub_date": 1768809233
       },
       {
-        "name": "GreekRomanUtils",
-        "version": "1.0.6",
-        "summary": "The module converts Arabic numerals to Greek and Roman numbers",
-        "pub_date": 1768809186
-      },
-      {
         "name": "acex",
         "version": "3.5.2",
         "summary": "ACE-X Backend - Core automation engine and API",
@@ -3414,15 +3408,39 @@
         "version": "1.0.0",
         "summary": "🐸 Leap between development environments with ease",
         "pub_date": 1768808893
+      },
+      {
+        "name": "pathling",
+        "version": "9.2.0.dev1",
+        "summary": "Python API for Pathling",
+        "pub_date": 1768808578
       }
     ],
-    "has_dependabot_count": 362,
+    "has_dependabot_count": 363,
     "has_dependabot": [
       {
         "name": "xrpl-py-cheng",
         "version": "4.6.2",
         "summary": "A complete Python library for interacting with the XRP ledger",
         "pub_date": 1768810433
+      },
+      {
+        "name": "affinity-sdk",
+        "version": "0.9.13",
+        "summary": "A modern, strongly-typed Python SDK for the Affinity CRM API",
+        "pub_date": 1768808232
+      },
+      {
+        "name": "nonebot-plugin-noadpls",
+        "version": "0.4.0",
+        "summary": "检测群聊中广告的插件，撤回并禁言，转发管理员",
+        "pub_date": 1768807626
+      },
+      {
+        "name": "arifos",
+        "version": "49.0.1",
+        "summary": "Constitutional AI governance with 13 immutable floors (F1-F13). Trinity architecture (AGI·ASI·APEX) with 25 MCP servers mapped to constitutional enforcement. Thermodynamic physics (Delta_S->0, Peace_squared>=1, Omega_0 in [0.03,0.05]), tri-witness consensus (>=0.95), zkPC cryptographic sealing. Production-hardened 000-999 metabolic loop. Works with ChatGPT, Claude, Gemini, and any LLM.",
+        "pub_date": 1768807028
       },
       {
         "name": "HyperCoast",
@@ -3531,12 +3549,6 @@
         "version": "0.5.0",
         "summary": "A fast YAML parser and linter for Python, powered by Rust",
         "pub_date": 1768795547
-      },
-      {
-        "name": "arifos",
-        "version": "49.0.0",
-        "summary": "Constitutional AI governance with 13 immutable floors (F1-F13). Trinity architecture (AGI·ASI·APEX) with 25 MCP servers mapped to constitutional enforcement. Thermodynamic physics (Delta_S->0, Peace_squared>=1, Omega_0 in [0.03,0.05]), tri-witness consensus (>=0.95), zkPC cryptographic sealing. Production-hardened 000-999 metabolic loop. Works with ChatGPT, Claude, Gemini, and any LLM.",
-        "pub_date": 1768795182
       },
       {
         "name": "toy-gpt-train-200-bigram",
@@ -3705,18 +3717,6 @@
         "version": "1.6.0",
         "summary": "A minimalist Python library with basic utility functions",
         "pub_date": 1768782420
-      },
-      {
-        "name": "german-phoneme-validator",
-        "version": "1.1.0",
-        "summary": "A production-ready Python module for acoustic validation of German phoneme pronunciation",
-        "pub_date": 1768782344
-      },
-      {
-        "name": "pytorch-ignite",
-        "version": "0.6.0.dev20260119",
-        "summary": "A lightweight library to help with training neural networks in PyTorch.",
-        "pub_date": 1768782171
       }
     ],
     "has_gitlab_pipeline_count": 42,
@@ -3977,6 +3977,18 @@
     "no_gitlab_pipeline_count": 35,
     "no_gitlab_pipeline": [
       {
+        "name": "xync-client",
+        "version": "0.0.186",
+        "summary": null,
+        "pub_date": 1768808530
+      },
+      {
+        "name": "xync-bot",
+        "version": "0.3.41",
+        "summary": "Telegram bot with web app for xync net",
+        "pub_date": 1768808327
+      },
+      {
         "name": "app-config",
         "version": "2.1.1.dev2",
         "summary": "Read a config file and create a config module from the config variables which can be passed throughout an application. Reading and writing of the config file are based on configparser.",
@@ -4007,12 +4019,6 @@
         "pub_date": 1768744770
       },
       {
-        "name": "xync-bot",
-        "version": "0.3.39",
-        "summary": "Telegram bot with web app for xync net",
-        "pub_date": 1768731415
-      },
-      {
         "name": "sphinx-orange-book-theme",
         "version": "0.18.0",
         "summary": "An orange version of sphinx-book-theme.",
@@ -4023,12 +4029,6 @@
         "version": "1.113.0",
         "summary": "SatNOGS Decoders",
         "pub_date": 1768728346
-      },
-      {
-        "name": "xync-client",
-        "version": "0.0.185",
-        "summary": null,
-        "pub_date": 1768724550
       },
       {
         "name": "anshin",

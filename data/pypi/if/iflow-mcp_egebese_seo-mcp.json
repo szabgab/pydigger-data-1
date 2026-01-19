@@ -1,0 +1,19 @@
+{
+  "name": "iflow-mcp_egebese_seo-mcp",
+  "version": "0.2.4",
+  "summary": "A free SEO tool MCP (Model Control Protocol) service based on Ahrefs data. Includes features such as backlinks, keyword ideas, and more.",
+  "license": "MIT",
+  "license_expression": null,
+  "home_page": null,
+  "maintainer": null,
+  "author": null,
+  "pub_date": 1768808370,
+  "project_urls": {
+    "homepage": "https://github.com/iflow-mcp/egebese-seo-research-mcp",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

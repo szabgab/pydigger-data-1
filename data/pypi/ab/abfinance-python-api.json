@@ -1,0 +1,19 @@
+{
+  "name": "abfinance-python-api",
+  "version": "1.0.2",
+  "summary": "Python3 HTTP/WebSocket API Connector",
+  "license": "MIT License",
+  "license_expression": null,
+  "home_page": "https://github.com/ABfinance-exchange/abfinance-python-api",
+  "maintainer": null,
+  "author": "Johnny",
+  "pub_date": 1768808052,
+  "project_urls": {
+    "homepage": "https://github.com/ABfinance-exchange/abfinance-python-api",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

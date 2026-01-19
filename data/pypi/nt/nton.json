@@ -1,0 +1,19 @@
+{
+  "name": "nton",
+  "version": "3.0.0",
+  "summary": "Nintendo Switch NRO to NSP Forwarder.",
+  "license": null,
+  "license_expression": "GPL-3.0-only",
+  "home_page": null,
+  "maintainer": null,
+  "author": null,
+  "pub_date": 1768807270,
+  "project_urls": {
+    "homepage": null,
+    "repository": "https://github.com/rlaphoenix/nton",
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

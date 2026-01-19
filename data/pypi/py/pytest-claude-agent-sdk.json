@@ -1,13 +1,13 @@
 {
   "name": "pytest-claude-agent-sdk",
-  "version": "0.1.0",
-  "summary": "Pytest plugin for testing with Claude Agent SDK",
+  "version": "0.1.1",
+  "summary": "Use Claude Code in your pytests, or pytest your own Claude Code agents — or both",
   "license": null,
   "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768802999,
+  "pub_date": 1768807296,
   "project_urls": {
     "homepage": "https://github.com/amyodov/pytest-claude-agent-sdk",
     "repository": "https://github.com/amyodov/pytest-claude-agent-sdk",

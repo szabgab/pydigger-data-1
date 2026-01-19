@@ -1,0 +1,19 @@
+{
+  "name": "virtuals-tweepy-mcp",
+  "version": "0.1.2",
+  "summary": "MCP server for X (Twitter) via Virtuals GAME SDK - 37 tools for tweets, search, users, and engagement",
+  "license": null,
+  "license_expression": "MIT",
+  "home_page": null,
+  "maintainer": null,
+  "author": null,
+  "pub_date": 1768808410,
+  "project_urls": {
+    "homepage": "https://github.com/kyoungrok0517/virtuals-tweepy-mcp",
+    "repository": "https://github.com/kyoungrok0517/virtuals-tweepy-mcp",
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

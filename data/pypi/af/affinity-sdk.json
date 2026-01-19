@@ -1,13 +1,13 @@
 {
   "name": "affinity-sdk",
-  "version": "0.9.12",
+  "version": "0.9.13",
   "summary": "A modern, strongly-typed Python SDK for the Affinity CRM API",
   "license": null,
   "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
   "author": "Yaniv Golan",
-  "pub_date": 1768684341,
+  "pub_date": 1768808232,
   "project_urls": {
     "homepage": "https://github.com/yaniv-golan/affinity-sdk",
     "repository": "https://github.com/yaniv-golan/affinity-sdk",

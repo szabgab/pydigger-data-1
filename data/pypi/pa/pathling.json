@@ -1,12 +1,19 @@
 {
   "name": "pathling",
-  "version": "9.1.0",
+  "version": "9.2.0.dev1",
   "summary": "Python API for Pathling",
   "license": "Apache License, version 2.0",
+  "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": "\"Australian e-Health Research Centre, CSIRO\" <pathling@csiro.au>",
-  "pub_date": 1764014559
+  "pub_date": 1768808578,
+  "project_urls": {
+    "homepage": "https://github.com/aehrc/pathling",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

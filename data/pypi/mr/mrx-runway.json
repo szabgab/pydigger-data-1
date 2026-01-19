@@ -1,12 +1,19 @@
 {
   "name": "mrx-runway",
-  "version": "1.9.1b2",
+  "version": "1.13.3rc1",
   "summary": "makina-runway",
   "license": null,
+  "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": "\"MRX.dev\" <mrx-devops@makinarocks.ai>",
-  "pub_date": 1766550538
+  "pub_date": 1768807649,
+  "project_urls": {
+    "homepage": null,
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
 }

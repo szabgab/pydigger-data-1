@@ -1,13 +1,13 @@
 {
   "name": "arifos",
-  "version": "49.0.0",
+  "version": "49.0.1",
   "summary": "Constitutional AI governance with 13 immutable floors (F1-F13). Trinity architecture (AGI·ASI·APEX) with 25 MCP servers mapped to constitutional enforcement. Thermodynamic physics (Delta_S->0, Peace_squared>=1, Omega_0 in [0.03,0.05]), tri-witness consensus (>=0.95), zkPC cryptographic sealing. Production-hardened 000-999 metabolic loop. Works with ChatGPT, Claude, Gemini, and any LLM.",
   "license": null,
   "license_expression": "AGPL-3.0-only",
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768795182,
+  "pub_date": 1768807028,
   "project_urls": {
     "homepage": "https://github.com/ariffazil/arifOS",
     "repository": "https://github.com/ariffazil/arifOS",

@@ -1,18 +1,19 @@
 {
   "name": "owl-browser",
-  "version": "1.2.6",
-  "summary": "AI-first browser automation SDK with on-device vision model and natural language selectors",
-  "license": "MIT",
-  "license_expression": null,
+  "version": "2.0.0",
+  "summary": "Python SDK for Owl Browser automation - async-first with dynamic OpenAPI method generation",
+  "license": null,
+  "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": "Olib AI <hello@olib.ai>",
-  "pub_date": 1767995132,
+  "pub_date": 1768807230,
   "project_urls": {
     "homepage": "https://www.owlbrowser.net",
-    "repository": "https://github.com/Olib-AI/owl-browser",
+    "repository": "https://github.com/Olib-AI/olib-browser",
     "github": null
-  }
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

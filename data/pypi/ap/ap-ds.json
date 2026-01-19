@@ -1,12 +1,19 @@
 {
   "name": "ap-ds",
-  "version": "1.4.0",
+  "version": "2.2.0",
   "summary": "DVS Audio Library - Advanced audio processing and playback",
-  "license": null,
+  "license": "DVS Audio Library © （ap_ds ©） - All rights reserved",
+  "license_expression": null,
   "home_page": "https://www.dvsyun.top/ap_ds",
   "maintainer": null,
-  "maintainer_email": null,
   "author": "DVS",
-  "author_email": "me@dvsyun.top",
-  "pub_date": 1763283597
+  "pub_date": 1768807351,
+  "project_urls": {
+    "homepage": "https://www.dvsyun.top/ap_ds",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
 }
