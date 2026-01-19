@@ -1,17 +1,19 @@
 {
   "name": "dshellInterpreter",
-  "version": "1.0.0.8",
+  "version": "1.0.0.10",
   "summary": "A Discord bot interpreter for creating custom commands and automations.",
   "license": "MIT",
+  "license_expression": null,
   "home_page": "https://github.com/BOXERRMD/Dshell_Interpreter",
   "maintainer": null,
-  "maintainer_email": null,
   "author": "Chronos",
-  "author_email": "vagabonwalybi@gmail.com",
-  "pub_date": 1767914442,
+  "pub_date": 1768780085,
   "project_urls": {
     "homepage": "https://github.com/BOXERRMD/Dshell_Interpreter",
     "repository": null,
     "github": null
-  }
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

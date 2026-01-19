@@ -1,13 +1,13 @@
 {
   "name": "familiar-cli",
-  "version": "0.0.3",
+  "version": "0.0.4",
   "summary": "compose and invoke ai agent prompts from reusable templates",
   "license": null,
   "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768743878,
+  "pub_date": 1768779414,
   "project_urls": {
     "homepage": "https://github.com/cyberwitchery/familiar",
     "repository": "https://github.com/cyberwitchery/familiar",

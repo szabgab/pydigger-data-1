@@ -1,0 +1,19 @@
+{
+  "name": "pytest-llm-report",
+  "version": "0.2.0",
+  "summary": "Human-friendly pytest test reports with optional LLM annotations",
+  "license": null,
+  "license_expression": "MIT",
+  "home_page": null,
+  "maintainer": null,
+  "author": "pytest-llm-report contributors",
+  "pub_date": 1768779556,
+  "project_urls": {
+    "homepage": "https://github.com/palakpsheth/pytest-llm-report",
+    "repository": "https://github.com/palakpsheth/pytest-llm-report",
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": true
+}

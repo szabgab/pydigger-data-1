@@ -1,0 +1,19 @@
+{
+  "name": "keradb",
+  "version": "0.1.0",
+  "summary": "MongoDB-compatible Python client for KeraDB - a lightweight embedded NoSQL database with vector search",
+  "license": "MIT",
+  "license_expression": null,
+  "home_page": null,
+  "maintainer": null,
+  "author": "KeraDB Team",
+  "pub_date": 1768779184,
+  "project_urls": {
+    "homepage": "https://github.com/keradb/keradb",
+    "repository": "https://github.com/keradb/keradb",
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

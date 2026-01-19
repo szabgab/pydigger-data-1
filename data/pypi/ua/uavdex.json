@@ -1,13 +1,13 @@
 {
   "name": "uavdex",
-  "version": "0.1.0",
+  "version": "0.1.2",
   "summary": "Unmanned Aerial Vehicle Design EXploration.",
   "license": null,
   "license_expression": "MIT",
   "home_page": "https://github.com/sammy183/UAVDEX",
   "maintainer": null,
   "author": "Samuel Nassau",
-  "pub_date": 1768771183,
+  "pub_date": 1768779667,
   "project_urls": {
     "homepage": "https://github.com/sammy183/UAVDEX",
     "repository": null,

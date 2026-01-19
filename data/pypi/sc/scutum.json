@@ -1,13 +1,13 @@
 {
   "name": "scutum",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "summary": "Framework-agnostic authorization gates inspired by Laravel",
   "license": "MIT",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768750963,
+  "pub_date": 1768778757,
   "project_urls": {
     "homepage": "https://github.com/jigordev/scutum",
     "repository": "https://github.com/jigordev/scutum",

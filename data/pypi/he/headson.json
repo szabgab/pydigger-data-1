@@ -1,20 +1,19 @@
 {
   "name": "headson",
-  "version": "0.14.0",
+  "version": "0.15.0",
   "summary": "Budget‑constrained JSON preview renderer (Python bindings)",
   "license": null,
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": null,
-  "pub_date": 1768465124,
+  "pub_date": 1768779377,
   "project_urls": {
     "homepage": null,
     "repository": null,
     "github": null
   },
   "has_github_actions": null,
-  "has_gitlab_pipeline": null
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
 }

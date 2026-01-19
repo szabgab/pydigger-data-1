@@ -1,13 +1,13 @@
 {
   "name": "degiro-portfolio",
-  "version": "0.3.5",
+  "version": "0.3.7",
   "summary": "DEGIRO portfolio tracking and visualization application",
   "license": null,
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768759374,
+  "pub_date": 1768779822,
   "project_urls": {
     "homepage": null,
     "repository": null,

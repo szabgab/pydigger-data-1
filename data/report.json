@@ -1,5 +1,5 @@
 {
-  "total": 75622,
+  "total": 75633,
   "projects": [
     {
       "name": "cocoindex",
@@ -304,82 +304,82 @@
   ],
   "license": {
     "licenses": {
-      "Apache-2.0": 4460,
-      "Elastic License 2.0": 8,
-      "gpl": 10,
-      "GPL License": 22,
-      "GPL-3": 184,
-      "FreeBSD": 3,
-      "AGPL": 36,
-      "GPL-2.0-or-later": 147,
-      "Apache": 107,
-      "Apache-2.0 license": 23,
-      "GPL": 129,
-      "GPL-3.0-or-later": 666,
-      "Mulan PSL v2": 1,
-      "Apache 2": 37,
-      "BSD 3-Clause": 68,
-      "MPL-2.0": 180,
-      "MIT license": 82,
-      "LGPL-3": 171,
-      "Apache 2.0 license": 1,
-      "AGPLv3": 28,
-      "Elastic-2.0": 41,
-      "GPLv3+": 65,
-      "GNU GPL v3.0": 4,
-      "BSD-3": 38,
-      "Artistic-2.0": 2,
-      "GPL version 2": 93,
-      "GPL3": 33,
-      "GPL-3.0": 259,
-      "ELv2": 14,
-      "CC BY-NC-SA 4.0": 16,
-      "LGPL-3.0-only": 31,
-      "BSD": 240,
-      "GPL-2+": 2,
-      "Apache 2.0": 730,
-      "BSD-2-Clause": 101,
-      "AGPL-3.0-only": 107,
-      "GNU": 15,
-      "Apache License": 20,
-      "BSD License": 66,
-      "AFL-3.0": 3,
-      "LGPL-3.0-or-later": 95,
-      "BSD (3-clause)": 10,
-      "GPL-2.0-only": 42,
-      "BSD-3-Clause": 872,
-      "BSD-3-Clause-Clear": 13,
-      "MPL": 5,
-      "GPL-2.0": 17,
-      "MIT": 19069,
-      "GPLv2+": 31,
-      "Apache v2.0": 8,
-      "Proprietary": 386,
-      "GPL 3.0": 6,
-      "BSD-3-clause": 4,
-      "MIT License": 700,
-      "AGPL-3.0-or-later": 168,
-      "LGPL 3.0": 3,
       "BSD-Clause-2": 2,
-      "ASL": 3,
-      "EUPL-1.2": 45,
-      "MIT OR Apache-2.0": 113,
-      "EUPL 1.1+": 2,
-      "AGPL 3.0": 16,
-      "Apache License 2.0": 815,
-      "EUPL-1.2-or-later": 2,
-      "Apache 2.0 License": 20,
       "Apache-2": 16,
       "LGPLv3": 69,
-      "BSD 2-CLAUSE": 2,
-      "AGPL-3": 1292,
-      "AGPL-3.0": 164,
-      "GPL-3.0-only": 172,
-      "ISC": 56,
+      "gpl": 10,
+      "LGPL 3.0": 3,
       "GPLv3": 263,
-      "LGPL-2.1-or-later": 24
+      "GPL 3.0": 6,
+      "Apache License": 20,
+      "AGPL-3": 1292,
+      "BSD License": 66,
+      "BSD 2-CLAUSE": 2,
+      "AGPL 3.0": 16,
+      "Apache 2": 37,
+      "EUPL-1.2-or-later": 2,
+      "CC BY-NC-SA 4.0": 16,
+      "GPL": 129,
+      "AGPLv3": 28,
+      "BSD-3-Clause": 872,
+      "GNU GPL v3.0": 4,
+      "GPL version 2": 93,
+      "MIT": 19075,
+      "AFL-3.0": 3,
+      "Apache": 107,
+      "EUPL 1.1+": 2,
+      "GPL-2+": 2,
+      "MIT OR Apache-2.0": 113,
+      "FreeBSD": 3,
+      "LGPL-2.1-or-later": 24,
+      "MIT license": 82,
+      "BSD-3-Clause-Clear": 13,
+      "EUPL-1.2": 45,
+      "BSD-3-clause": 4,
+      "LGPL-3.0-only": 31,
+      "GNU": 15,
+      "GPL-2.0-or-later": 147,
+      "GPL-3.0-only": 172,
+      "BSD": 240,
+      "BSD-2-Clause": 102,
+      "GPL-2.0-only": 42,
+      "BSD (3-clause)": 10,
+      "GPL License": 22,
+      "Apache v2.0": 8,
+      "Apache 2.0": 730,
+      "GPL-3.0": 259,
+      "Artistic-2.0": 2,
+      "Apache 2.0 license": 1,
+      "Apache 2.0 License": 20,
+      "MIT License": 700,
+      "GPLv2+": 31,
+      "BSD-3": 38,
+      "ELv2": 14,
+      "ISC": 56,
+      "LGPL-3.0-or-later": 95,
+      "AGPL-3.0-or-later": 168,
+      "Mulan PSL v2": 1,
+      "ASL": 3,
+      "GPL3": 33,
+      "AGPL-3.0-only": 107,
+      "GPL-3": 184,
+      "Apache-2.0": 4460,
+      "GPL-3.0-or-later": 665,
+      "BSD 3-Clause": 68,
+      "Apache License 2.0": 815,
+      "MPL": 5,
+      "Elastic-2.0": 41,
+      "GPLv3+": 65,
+      "MPL-2.0": 181,
+      "Proprietary": 386,
+      "AGPL": 36,
+      "Elastic License 2.0": 8,
+      "LGPL-3": 171,
+      "AGPL-3.0": 164,
+      "GPL-2.0": 17,
+      "Apache-2.0 license": 23
     },
-    "no_license_count": 32787,
+    "no_license_count": 32789,
     "no_license": [
       {
         "name": "cocoindex",
@@ -628,58 +628,58 @@
         "pub_date": 1768781356
       },
       {
-        "name": "topsis-yash-102303796",
-        "version": "1.0.4",
-        "summary": "A Python package for TOPSIS (Technique for Order Preference by Similarity to Ideal Solution)",
-        "pub_date": 1768778731
+        "name": "datamule",
+        "version": "3.2.5",
+        "summary": "Work with SEC submissions at scale.",
+        "pub_date": 1768779964
       },
       {
-        "name": "safeexecute",
-        "version": "0.0.22",
-        "summary": "Safe way to execute Python code with containerization.",
-        "pub_date": 1768778635
+        "name": "doc2dict",
+        "version": "0.6.3",
+        "summary": null,
+        "pub_date": 1768779917
       },
       {
-        "name": "mcp-jira-forme",
+        "name": "degiro-portfolio",
+        "version": "0.3.7",
+        "summary": "DEGIRO portfolio tracking and visualization application",
+        "pub_date": 1768779822
+      },
+      {
+        "name": "docklift",
         "version": "0.1.0",
-        "summary": "Jira MCP Server",
-        "pub_date": 1768778368
+        "summary": "Deploy web applications to VPS using Docker Compose with automatic SSL",
+        "pub_date": 1768779712
       },
       {
-        "name": "phold",
-        "version": "1.2.1",
-        "summary": "Phage Annotations using Protein Structures",
-        "pub_date": 1768778228
+        "name": "download-sort",
+        "version": "0.1.0",
+        "summary": "Add your description here",
+        "pub_date": 1768779698
       },
       {
-        "name": "nauta",
-        "version": "0.1.4",
-        "summary": "Línea de comandos para el nauta hogar Cuba",
-        "pub_date": 1768778061
+        "name": "spnl",
+        "version": "0.12.6",
+        "summary": null,
+        "pub_date": 1768779592
       },
       {
-        "name": "dycw-actions",
-        "version": "0.15.8",
-        "summary": "Library of actions",
-        "pub_date": 1768777977
+        "name": "headson",
+        "version": "0.15.0",
+        "summary": "Budget‑constrained JSON preview renderer (Python bindings)",
+        "pub_date": 1768779377
       },
       {
-        "name": "esbmc_ai",
-        "version": "0.5.2.dev12",
-        "summary": "LLM driven development and automatic repair kit.",
-        "pub_date": 1768777912
+        "name": "pycatlink",
+        "version": "1.0.0a5",
+        "summary": "CatLink API Library",
+        "pub_date": 1768779221
       },
       {
-        "name": "nanasqlite-server",
-        "version": "1.0.1.dev1",
-        "summary": "A secure QUIC-based RPC server for NanaSQLite",
-        "pub_date": 1768777891
-      },
-      {
-        "name": "genetics-viz",
-        "version": "0.1.1",
-        "summary": "A web-based visualization tool for genetics cohort data",
-        "pub_date": 1768777839
+        "name": "viessmann-optolink2mqtt",
+        "version": "1.0.0",
+        "summary": "Open source interface between a Viessmann device (heat pump, gas heater, etc) and MQTT",
+        "pub_date": 1768779042
       }
     ],
     "bad_license_count": 1950,
@@ -713,6 +713,12 @@
         "version": "0.8.4",
         "summary": "Utilities for working with osu! files and data",
         "pub_date": 1768781049
+      },
+      {
+        "name": "hunterMakesPy",
+        "version": "0.3.4",
+        "summary": "Easy Python functions making making functional Python functions easier.",
+        "pub_date": 1768779930
       },
       {
         "name": "squawk-cli",
@@ -977,15 +983,9 @@
         "version": "1.1.3",
         "summary": "Self-configuring, encrypted and resilient mesh networking stack for LoRa, packet radio, WiFi and everything in between",
         "pub_date": 1768682132
-      },
-      {
-        "name": "rns",
-        "version": "1.1.3",
-        "summary": "Self-configuring, encrypted and resilient mesh networking stack for LoRa, packet radio, WiFi and everything in between",
-        "pub_date": 1768682093
       }
     ],
-    "long_license_count": 8137,
+    "long_license_count": 8139,
     "long_license": [
       {
         "name": "funccomp",
@@ -1120,6 +1120,72 @@
         "pub_date": 1768781137
       },
       {
+        "name": "dialoghelper",
+        "version": "0.1.13",
+        "summary": "Helper functions for solveit dialogs",
+        "pub_date": 1768780195
+      },
+      {
+        "name": "pydantic-mini",
+        "version": "1.2.0",
+        "summary": "Dataclass with validation",
+        "pub_date": 1768780152
+      },
+      {
+        "name": "jupyterlab-kernel-terminal-workspace-culler-extension",
+        "version": "1.0.17",
+        "summary": "Jupyterlab extension to kill unused kernels, terminals and workspaces. User can configure the idle time (minutes) after which the resource will be released automatically. This helps with the locked memory, insane number of terminals opened etc.",
+        "pub_date": 1768779674
+      },
+      {
+        "name": "scruby",
+        "version": "0.33.3",
+        "summary": "Asynchronous library for building and managing a hybrid database, by scheme of key-value.",
+        "pub_date": 1768779529
+      },
+      {
+        "name": "discord.py-self",
+        "version": "2.1.0",
+        "summary": "A Python wrapper for the Discord user API",
+        "pub_date": 1768779424
+      },
+      {
+        "name": "nv-ingest",
+        "version": "2026.1.18.dev20260118",
+        "summary": "Python module for multimodal document ingestion",
+        "pub_date": 1768779382
+      },
+      {
+        "name": "nv-ingest-client",
+        "version": "2026.1.18.dev20260118",
+        "summary": "Python client for the nv-ingest service",
+        "pub_date": 1768779379
+      },
+      {
+        "name": "nv-ingest-api",
+        "version": "2026.1.18.dev20260118",
+        "summary": "Python module with core document ingestion functions.",
+        "pub_date": 1768779375
+      },
+      {
+        "name": "DVR-Scan",
+        "version": "1.8.2",
+        "summary": "Tool for finding and extracting motion events in video files (e.g. security camera footage).",
+        "pub_date": 1768779126
+      },
+      {
+        "name": "DVR-Scan-Headless",
+        "version": "1.8.2",
+        "summary": "Tool for finding and extracting motion events in video files (e.g. security camera footage).",
+        "pub_date": 1768779124
+      },
+      {
+        "name": "trmd",
+        "version": "0.1.30",
+        "summary": "Translate Markdown using OpenAI",
+        "pub_date": 1768778760
+      },
+      {
         "name": "tapostreamer",
         "version": "0.3.9",
         "summary": "TapoStreamer is an Python application that shows the video streaming from the cameras made by TP-Link.",
@@ -1136,12 +1202,6 @@
         "version": "0.2.0",
         "summary": "Meaningful Django utils with returns",
         "pub_date": 1768778247
-      },
-      {
-        "name": "dialoghelper",
-        "version": "0.1.12",
-        "summary": "Helper functions for solveit dialogs",
-        "pub_date": 1768778058
       },
       {
         "name": "diffhalos",
@@ -1226,76 +1286,16 @@
         "version": "0.1.11",
         "summary": "macocr is a python script for OCR on macOS",
         "pub_date": 1768774479
-      },
-      {
-        "name": "ggai",
-        "version": "0.4.25",
-        "summary": "Helper for GeoGuessr training using OpenAI",
-        "pub_date": 1768774320
-      },
-      {
-        "name": "celestsp",
-        "version": "0.2.38",
-        "summary": "Celestial TSP is a Python script that calculates the optimal order of celestial bodies for observation based on their coordinates.",
-        "pub_date": 1768774206
-      },
-      {
-        "name": "age-mcp-server",
-        "version": "0.2.39",
-        "summary": "Apache AGE MCP Server",
-        "pub_date": 1768774056
-      },
-      {
-        "name": "my-react-agent",
-        "version": "0.1.0",
-        "summary": "ReAct plan-execute agent with memory",
-        "pub_date": 1768773972
-      },
-      {
-        "name": "ailoos",
-        "version": "2.4.0",
-        "summary": "Unified SDK experience for computer nodes only",
-        "pub_date": 1768773881
-      },
-      {
-        "name": "mgrs",
-        "version": "1.5.3",
-        "summary": "MGRS coordinate conversion for Python",
-        "pub_date": 1768773834
-      },
-      {
-        "name": "agefreighter",
-        "version": "1.0.28",
-        "summary": "a Python package that helps you to create a graph database using Azure Database for PostgreSQL.",
-        "pub_date": 1768773785
-      },
-      {
-        "name": "mcp-vector-search",
-        "version": "1.1.26",
-        "summary": "CLI-first semantic code search with MCP integration and interactive D3.js visualization for exploring code relationships",
-        "pub_date": 1768773700
-      },
-      {
-        "name": "cssinj",
-        "version": "0.2.0",
-        "summary": "A python tools to exploits CSS injection vulnerabilities to exfiltrate sensitive information from web applications.",
-        "pub_date": 1768773632
-      },
-      {
-        "name": "pydantic-ai-todo",
-        "version": "0.1.3",
-        "summary": "Todo/task planning toolset for pydantic-ai agents",
-        "pub_date": 1768773446
       }
     ]
   },
   "vcs": {
     "hosts": {
-      "github": 22968,
       "other": 113,
-      "gitlab": 359
+      "gitlab": 359,
+      "github": 22981
     },
-    "no_vcs_count": 47877,
+    "no_vcs_count": 47876,
     "no_vcs": [
       {
         "name": "docutranslate",
@@ -1598,7 +1598,7 @@
         "pub_date": 1768782040
       }
     ],
-    "bad_vcs_count": 4305,
+    "bad_vcs_count": 4304,
     "bad_vcs": [
       {
         "name": "cocoindex",
@@ -1901,7 +1901,7 @@
         "pub_date": 1768763745
       }
     ],
-    "github_count": 22968,
+    "github_count": 22981,
     "github_projects": [
       {
         "name": "zsh-tool-mcp",
@@ -2507,7 +2507,7 @@
         "pub_date": 1768488502
       }
     ],
-    "no_github_actions_count": 2915,
+    "no_github_actions_count": 2922,
     "no_github_actions": [
       {
         "name": "zsh-tool-mcp",
@@ -2810,7 +2810,7 @@
         "pub_date": 1768781594
       }
     ],
-    "has_github_actions_count": 4720,
+    "has_github_actions_count": 4730,
     "has_github_actions": [
       {
         "name": "aiinbx",
@@ -3113,7 +3113,7 @@
         "pub_date": 1768784582
       }
     ],
-    "no_dependabot_count": 2831,
+    "no_dependabot_count": 2851,
     "no_dependabot": [
       {
         "name": "zsh-tool-mcp",
@@ -3416,7 +3416,7 @@
         "pub_date": 1768787422
       }
     ],
-    "has_dependabot_count": 333,
+    "has_dependabot_count": 334,
     "has_dependabot": [
       {
         "name": "updates2mqtt",
@@ -3497,6 +3497,18 @@
         "pub_date": 1768781174
       },
       {
+        "name": "django-fsm-rx",
+        "version": "5.1.8",
+        "summary": "Django friendly finite state machine support. RX = Remanufactured.",
+        "pub_date": 1768779980
+      },
+      {
+        "name": "pytest-llm-report",
+        "version": "0.2.0",
+        "summary": "Human-friendly pytest test reports with optional LLM annotations",
+        "pub_date": 1768779556
+      },
+      {
         "name": "aieng-bot",
         "version": "0.7.0",
         "summary": "Vector Institute AI Engineering Bot for Maintenance Tasks",
@@ -3561,12 +3573,6 @@
         "version": "0.1.1",
         "summary": "A lazily awaited container for async operations - Schrödinger's box for futures",
         "pub_date": 1768774790
-      },
-      {
-        "name": "django-fsm-rx",
-        "version": "5.1.7",
-        "summary": "Django friendly finite state machine support. RX = Remanufactured.",
-        "pub_date": 1768773526
       },
       {
         "name": "ods-exd-api-box",
@@ -3711,12 +3717,6 @@
         "version": "1.4.10",
         "summary": "Dynamic UniFi -> network maps in mermaid or svg",
         "pub_date": 1768761877
-      },
-      {
-        "name": "astro-rubix",
-        "version": "0.0.4",
-        "summary": "A toolkit for simulating and analyzing integral field spectroscopic data cubes of astronomical sources.",
-        "pub_date": 1768761773
       }
     ],
     "has_gitlab_pipeline_count": 40,

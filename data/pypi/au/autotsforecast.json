@@ -1,13 +1,13 @@
 {
   "name": "autotsforecast",
-  "version": "0.3.8",
+  "version": "0.3.9",
   "summary": "Automated time series forecasting with Chronos-2 foundation model (zero-shot, no training required), per-series model selection, and interpretability.",
   "license": null,
   "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768777678,
+  "pub_date": 1768778869,
   "project_urls": {
     "homepage": "https://github.com/weibinxu86/autotsforecast",
     "repository": "https://github.com/weibinxu86/autotsforecast",

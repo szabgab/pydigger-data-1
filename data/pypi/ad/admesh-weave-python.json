@@ -1,0 +1,19 @@
+{
+  "name": "admesh-weave-python",
+  "version": "0.3.0",
+  "summary": "Python SDK for integrating AdMesh Weave Ad Format into AI-powered applications",
+  "license": "MIT",
+  "license_expression": null,
+  "home_page": null,
+  "maintainer": null,
+  "author": null,
+  "pub_date": 1768779845,
+  "project_urls": {
+    "homepage": "https://github.com/GouniManikumar12/admesh-weave-python",
+    "repository": "https://github.com/GouniManikumar12/admesh-weave-python",
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

@@ -1,0 +1,19 @@
+{
+  "name": "quantum-cryptocurrency-miner",
+  "version": "1.0.0",
+  "summary": "Next-generation quantum cryptocurrency mining system with distributed architecture",
+  "license": null,
+  "license_expression": null,
+  "home_page": "https://github.com/quantum-miner/quantum-cryptocurrency-miner",
+  "maintainer": null,
+  "author": "Quantum Miner Team",
+  "pub_date": 1768779013,
+  "project_urls": {
+    "homepage": "https://github.com/quantum-miner/quantum-cryptocurrency-miner",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

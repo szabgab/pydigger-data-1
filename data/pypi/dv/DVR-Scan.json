@@ -1,0 +1,19 @@
+{
+  "name": "DVR-Scan",
+  "version": "1.8.2",
+  "summary": "Tool for finding and extracting motion events in video files (e.g. security camera footage).",
+  "license": "BSD 2-Clause License",
+  "license_expression": null,
+  "home_page": "https://www.dvr-scan.com/",
+  "maintainer": null,
+  "author": "Brandon Castellano",
+  "pub_date": 1768779126,
+  "project_urls": {
+    "homepage": "https://www.dvr-scan.com/",
+    "repository": "https://github.com/Breakthrough/DVR-Scan",
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

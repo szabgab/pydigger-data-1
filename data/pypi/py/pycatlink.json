@@ -1,13 +1,13 @@
 {
   "name": "pycatlink",
-  "version": "1.0.0a4",
+  "version": "1.0.0a5",
   "summary": "CatLink API Library",
   "license": null,
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768770946,
+  "pub_date": 1768779221,
   "project_urls": {
     "homepage": null,
     "repository": null,

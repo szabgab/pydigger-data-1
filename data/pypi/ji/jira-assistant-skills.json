@@ -1,18 +1,19 @@
 {
   "name": "jira-assistant-skills",
-  "version": "3.0.0",
-  "summary": "A collection of CLI-based assistant skills for interacting with Jira.",
+  "version": "1.1.0",
+  "summary": "JIRA Assistant Skills library and CLI - HTTP client, configuration, error handling, and jira-as command for JIRA REST API automation",
   "license": null,
   "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": null,
-  "pub_date": 1768081043,
+  "pub_date": 1768778776,
   "project_urls": {
-    "homepage": null,
-    "repository": null,
+    "homepage": "https://github.com/grandcamel/jira-assistant-skills-lib",
+    "repository": "https://github.com/grandcamel/jira-assistant-skills-lib",
     "github": null
-  }
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

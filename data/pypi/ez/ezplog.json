@@ -1,17 +1,19 @@
 {
   "name": "ezplog",
-  "version": "1.2.1",
+  "version": "1.4.0",
   "summary": "Modern Python logging framework with Rich console output and loguru file logging, featuring advanced display capabilities, configuration management, and a simple typed API.",
   "license": "MIT",
+  "license_expression": null,
   "home_page": null,
   "maintainer": "Neuraaak",
-  "maintainer_email": null,
   "author": "Neuraaak",
-  "author_email": null,
-  "pub_date": 1767624616,
+  "pub_date": 1768779055,
   "project_urls": {
     "homepage": "https://github.com/neuraaak/ezplog",
     "repository": "https://github.com/neuraaak/ezplog",
     "github": null
-  }
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }
