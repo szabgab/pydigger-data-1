@@ -1,20 +1,19 @@
 {
   "name": "lybase",
-  "version": "1.0.142",
+  "version": "1.0.144",
   "summary": "lybase库，包括lybase和util两个包，适用于Django项目的基础功能与工具集。",
   "license": null,
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": "8mu <8mu@8mu.com.cn>",
-  "pub_date": 1768463188,
+  "pub_date": 1768804726,
   "project_urls": {
     "homepage": null,
     "repository": null,
     "github": null
   },
   "has_github_actions": null,
-  "has_gitlab_pipeline": null
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
 }

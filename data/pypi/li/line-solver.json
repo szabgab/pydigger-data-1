@@ -1,18 +1,19 @@
 {
   "name": "line-solver",
-  "version": "3.0.3.2",
+  "version": "3.0.3.3",
   "summary": "Open source queueing theory solvers",
   "license": "BSD-3",
   "license_expression": null,
   "home_page": "https://line-solver.sourceforge.net",
   "maintainer": null,
-  "maintainer_email": null,
   "author": "Giuliano Casale",
-  "author_email": "g.casale@imperial.ac.uk",
-  "pub_date": 1768048586,
+  "pub_date": 1768805034,
   "project_urls": {
     "homepage": "https://line-solver.sourceforge.net",
     "repository": null,
     "github": null
-  }
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
 }

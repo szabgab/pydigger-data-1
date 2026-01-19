@@ -1,19 +1,19 @@
 {
   "name": "lumibot",
-  "version": "4.4.33",
+  "version": "4.4.34",
   "summary": "Backtesting and Trading Library, Made by Lumiwealth",
   "license": "MIT",
   "license_expression": null,
   "home_page": "https://github.com/Lumiwealth/lumibot",
   "maintainer": null,
-  "maintainer_email": null,
   "author": "Robert Grzesik",
-  "author_email": "rob@lumiwealth.com",
-  "pub_date": 1768247577,
+  "pub_date": 1768805028,
   "project_urls": {
     "homepage": "https://github.com/Lumiwealth/lumibot",
     "repository": null,
     "github": null
   },
-  "has_github_actions": true
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

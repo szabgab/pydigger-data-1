@@ -1,0 +1,19 @@
+{
+  "name": "ralphy",
+  "version": "4.0.1",
+  "summary": "Autonomous AI Coding Loop",
+  "license": null,
+  "license_expression": "MIT",
+  "home_page": null,
+  "maintainer": null,
+  "author": "Michael Shimeles, Han Wang",
+  "pub_date": 1768803826,
+  "project_urls": {
+    "homepage": "https://github.com/hanw/ralphy",
+    "repository": "https://github.com/hanw/ralphy",
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

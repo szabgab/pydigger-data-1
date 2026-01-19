@@ -1,18 +1,19 @@
 {
   "name": "hikari-wave",
-  "version": "0.4.0a1",
+  "version": "0.5.0a1",
   "summary": "A lightweight, native voice implementation for hikari-based Discord bots",
   "license": null,
   "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": "WilDev Studios <wildevstudios@gmail.com>",
   "author": null,
-  "author_email": "WilDev Studios <wildevstudios@gmail.com>",
-  "pub_date": 1768086512,
+  "pub_date": 1768804516,
   "project_urls": {
     "homepage": "https://github.com/WilDev-Studios/hikari-wave",
     "repository": "https://github.com/WilDev-Studios/hikari-wave",
     "github": null
-  }
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

@@ -1,13 +1,13 @@
 {
   "name": "railway-framework",
-  "version": "0.8.0",
+  "version": "0.8.1",
   "summary": "Railway Oriented Programming framework for Python",
   "license": null,
   "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
   "author": "aoisakanana",
-  "pub_date": 1768798396,
+  "pub_date": 1768805057,
   "project_urls": {
     "homepage": null,
     "repository": null,

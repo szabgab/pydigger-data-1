@@ -1,13 +1,13 @@
 {
   "name": "omni-cortex",
-  "version": "1.17.0",
+  "version": "1.17.1",
   "summary": "Give Claude Code a perfect memory - auto-logs everything, searches smartly, and gets smarter over time",
   "license": null,
   "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
   "author": "Tony",
-  "pub_date": 1768801063,
+  "pub_date": 1768805189,
   "project_urls": {
     "homepage": "https://github.com/AllCytes/Omni-Cortex",
     "repository": "https://github.com/AllCytes/Omni-Cortex",

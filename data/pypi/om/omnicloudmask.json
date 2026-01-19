@@ -1,0 +1,19 @@
+{
+  "name": "omnicloudmask",
+  "version": "1.7.0",
+  "summary": "Python library for cloud and cloud shadow segmentation in high to moderate resolution satellite imagery",
+  "license": null,
+  "license_expression": "MIT",
+  "home_page": null,
+  "maintainer": null,
+  "author": null,
+  "pub_date": 1768803657,
+  "project_urls": {
+    "homepage": "https://github.com/DPIRD-DMA/OmniCloudMask",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

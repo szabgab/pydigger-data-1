@@ -1,13 +1,13 @@
 {
   "name": "claude-jacked",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "summary": "Cross-machine semantic search for Claude Code sessions",
   "license": null,
   "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768803399,
+  "pub_date": 1768804203,
   "project_urls": {
     "homepage": "https://github.com/jackneil/claude-jacked",
     "repository": "https://github.com/jackneil/claude-jacked",

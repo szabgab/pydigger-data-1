@@ -1,13 +1,13 @@
 {
   "name": "akshare",
-  "version": "1.18.13",
+  "version": "1.18.14",
   "summary": "AKShare is an elegant and simple financial data interface library for Python, built for human beings!",
   "license": "MIT",
   "license_expression": null,
   "home_page": "https://github.com/akfamily/akshare",
   "maintainer": null,
   "author": "AKFamily",
-  "pub_date": 1768715598,
+  "pub_date": 1768804706,
   "project_urls": {
     "homepage": "https://github.com/akfamily/akshare",
     "repository": null,

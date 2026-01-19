@@ -1,0 +1,19 @@
+{
+  "name": "stixpy",
+  "version": "0.2.0",
+  "summary": "An open-source Python analysis library for the Spectrometer Telescope for Imaging X-rays (STIX) instrument on Solar Obriter.",
+  "license": null,
+  "license_expression": "BSD-3-Clause",
+  "home_page": null,
+  "maintainer": null,
+  "author": null,
+  "pub_date": 1768803892,
+  "project_urls": {
+    "homepage": "https://stixpy.readthedocs.io",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
+}

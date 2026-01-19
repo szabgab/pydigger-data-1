@@ -1,13 +1,13 @@
 {
   "name": "fast-mcp-telegram",
-  "version": "0.10.1",
+  "version": "0.10.2",
   "summary": "MCP server with Telegram search and messaging capabilities",
   "license": null,
   "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768644383,
+  "pub_date": 1768803971,
   "project_urls": {
     "homepage": "https://github.com/leshchenko1979/fast-mcp-telegram",
     "repository": "https://github.com/leshchenko1979/fast-mcp-telegram",

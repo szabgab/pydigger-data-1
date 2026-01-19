@@ -1,12 +1,19 @@
 {
   "name": "infinity-sdk",
-  "version": "0.6.15",
+  "version": "0.7.0.dev1",
   "summary": "infinity",
   "license": null,
+  "license_expression": "Apache-2.0",
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": null,
-  "pub_date": 1766831949
+  "pub_date": 1768804500,
+  "project_urls": {
+    "homepage": null,
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
 }

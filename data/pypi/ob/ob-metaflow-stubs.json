@@ -1,13 +1,13 @@
 {
   "name": "ob-metaflow-stubs",
-  "version": "6.0.11.6",
+  "version": "6.0.11.7",
   "summary": "Metaflow Stubs: Stubs for the metaflow package",
   "license": "Apache License 2.0",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": "Netflix, Outerbounds & the Metaflow Community",
-  "pub_date": 1768798311,
+  "pub_date": 1768804945,
   "project_urls": {
     "homepage": null,
     "repository": null,

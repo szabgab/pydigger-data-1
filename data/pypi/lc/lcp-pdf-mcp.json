@@ -1,13 +1,13 @@
 {
   "name": "lcp-pdf-mcp",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "summary": "一個 MCP 伺服器，提供PDF分割與合併工具",
   "license": null,
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768802967,
+  "pub_date": 1768804337,
   "project_urls": {
     "homepage": null,
     "repository": null,

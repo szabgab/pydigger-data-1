@@ -1,13 +1,13 @@
 {
   "name": "dropbucket",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "summary": "Robust SNP-based demultiplexing tool",
   "license": "MIT",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768799299,
+  "pub_date": 1768803530,
   "project_urls": {
     "homepage": null,
     "repository": null,

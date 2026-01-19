@@ -1,0 +1,19 @@
+{
+  "name": "iflow-mcp_jensenloke_mssql-mcp-server",
+  "version": "1.0.0",
+  "summary": "A Model Context Protocol server for Microsoft SQL Server databases",
+  "license": null,
+  "license_expression": null,
+  "home_page": "https://github.com/your-username/mssql-mcp-server",
+  "maintainer": null,
+  "author": "MSSQL MCP Server",
+  "pub_date": 1768804077,
+  "project_urls": {
+    "homepage": "https://github.com/your-username/mssql-mcp-server",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

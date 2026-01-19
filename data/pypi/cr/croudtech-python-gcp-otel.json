@@ -1,0 +1,19 @@
+{
+  "name": "croudtech-python-gcp-otel",
+  "version": "0.3.0",
+  "summary": "OpenTelemetry configuration utilities for GCP Cloud Trace and Cloud Logging",
+  "license": null,
+  "license_expression": null,
+  "home_page": null,
+  "maintainer": null,
+  "author": "CroudTech",
+  "pub_date": 1768805017,
+  "project_urls": {
+    "homepage": null,
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
+}

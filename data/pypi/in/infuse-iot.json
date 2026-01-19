@@ -1,12 +1,19 @@
 {
   "name": "infuse-iot",
-  "version": "0.5.0",
+  "version": "0.6.0",
   "summary": "Infuse-IoT Platform python package",
   "license": null,
+  "license_expression": "LicenseRef-FSL-1.1-ALv2",
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": "Embeint Holdings Pty Ltd <support@embeint.com>",
-  "pub_date": 1764654518
+  "pub_date": 1768804341,
+  "project_urls": {
+    "homepage": "https://github.com/Embeint/python-tools",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }
