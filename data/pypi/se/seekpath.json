@@ -1,0 +1,20 @@
+{
+  "name": "seekpath",
+  "version": "2.2.0",
+  "summary": "A module to obtain and visualize k-vector coefficients and obtain band paths in the Brillouin zone of crystal structures",
+  "license": null,
+  "license_expression": null,
+  "home_page": "http://github.com/giovannipizzi/seekpath",
+  "maintainer": "Timo Reents",
+  "author": "Giovanni Pizzi",
+  "repository": "http://github.com/giovannipizzi/seekpath",
+  "repository_source": "project_urls.homepage",
+  "pub_date": 1768811236,
+  "project_urls": {
+    "Homepage": "http://github.com/giovannipizzi/seekpath",
+    "Downloads": "https://github.com/giovannipizzi/seekpath/archive/v2.2.0.tar.gz"
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

@@ -7,11 +7,11 @@
   "home_page": "https://gtsam.org/",
   "maintainer": null,
   "author": "Frank Dellaert et. al.",
+  "repository": "https://gtsam.org/",
+  "repository_source": "project_urls.homepage",
   "pub_date": 1768810353,
   "project_urls": {
-    "homepage": "https://gtsam.org/",
-    "repository": null,
-    "github": null
+    "Homepage": "https://gtsam.org/"
   },
   "has_github_actions": null,
   "has_gitlab_pipeline": null,

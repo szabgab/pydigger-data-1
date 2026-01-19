@@ -1,18 +1,16 @@
 {
   "name": "tp-shared",
-  "version": "0.2.438",
+  "version": "0.2.439",
   "summary": null,
   "license": null,
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": "Developer",
-  "pub_date": 1768804669,
-  "project_urls": {
-    "homepage": null,
-    "repository": null,
-    "github": null
-  },
+  "repository": null,
+  "repository_source": "home_page",
+  "pub_date": 1768810908,
+  "project_urls": {},
   "has_github_actions": null,
   "has_gitlab_pipeline": null,
   "has_dependabot": null

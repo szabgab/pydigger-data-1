@@ -1,12 +1,22 @@
 {
   "name": "ansys-units",
-  "version": "0.10.dev0",
+  "version": "0.10.0",
   "summary": "Pythonic interface for units, unit systems, and unit conversions.",
   "license": null,
+  "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": "\"ANSYS, Inc.\" <pyansys.core@ansys.com>",
   "author": null,
-  "author_email": "\"ANSYS, Inc.\" <pyansys.core@ansys.com>",
-  "pub_date": 1763541599
+  "repository": null,
+  "repository_source": null,
+  "pub_date": 1768811590,
+  "project_urls": {
+    "Documentation": "https://units.docs.pyansys.com/",
+    "Source": "https://github.com/ansys/pyansys-units",
+    "Issues": "https://github.com/ansys/pyansys-units/issues",
+    "Releases": "https://github.com/ansys/pyansys-units/releases"
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
 }

@@ -1,17 +1,18 @@
 {
   "name": "ximinf",
-  "version": "0.0.17",
+  "version": "0.0.18",
   "summary": "Simulation Based Inference of Cosmological parameters in Jax using type Ia supernovae. ",
   "license": "GPL-3.0-or-later",
   "license_expression": null,
-  "home_page": null,
+  "home_page": "https://github.com/a-trigui/ximinf",
   "maintainer": null,
   "author": null,
-  "pub_date": 1768575801,
+  "repository": "https://github.com/a-trigui/ximinf",
+  "repository_source": "project_urls.homepage",
+  "pub_date": 1768811267,
   "project_urls": {
-    "homepage": "https://github.com/a-trigui/ximinf",
-    "repository": null,
-    "github": null
+    "Documentation": "https://ximinf.readthedocs.io",
+    "Homepage": "https://github.com/a-trigui/ximinf"
   },
   "has_github_actions": true,
   "has_gitlab_pipeline": null,

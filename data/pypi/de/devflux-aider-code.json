@@ -1,17 +1,17 @@
 {
   "name": "devflux-aider-code",
-  "version": "0.86.2.post21",
+  "version": "0.86.2.post22",
   "summary": "Devflux Aider is AI pair programming in your terminal",
   "license": null,
   "license_expression": "Apache-2.0",
-  "home_page": null,
+  "home_page": "https://aider.devplus.co.kr/",
   "maintainer": null,
   "author": null,
-  "pub_date": 1768650754,
+  "repository": "https://aider.devplus.co.kr/",
+  "repository_source": "project_urls.homepage",
+  "pub_date": 1768810570,
   "project_urls": {
-    "homepage": "https://aider.devplus.co.kr/",
-    "repository": null,
-    "github": null
+    "Homepage": "https://aider.devplus.co.kr/"
   },
   "has_github_actions": null,
   "has_gitlab_pipeline": null,

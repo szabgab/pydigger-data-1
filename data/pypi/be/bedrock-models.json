@@ -1,17 +1,17 @@
 {
   "name": "bedrock-models",
-  "version": "0.1.17",
+  "version": "0.1.20",
   "summary": "A library that provides Bedrock models id",
   "license": "MIT-0",
+  "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": "Massimiliano Angelino",
-  "author_email": "massi.ang@gmail.com",
-  "pub_date": 1767662673,
-  "project_urls": {
-    "homepage": null,
-    "repository": null,
-    "github": null
-  }
+  "repository": null,
+  "repository_source": "home_page",
+  "pub_date": 1768810868,
+  "project_urls": {},
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
 }

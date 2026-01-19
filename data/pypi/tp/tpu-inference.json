@@ -1,18 +1,16 @@
 {
   "name": "tpu-inference",
-  "version": "0.13.2.dev20260118",
+  "version": "0.13.2.dev20260119",
   "summary": null,
   "license": null,
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": "tpu_inference Contributors",
-  "pub_date": 1768724020,
-  "project_urls": {
-    "homepage": null,
-    "repository": null,
-    "github": null
-  },
+  "repository": null,
+  "repository_source": "home_page",
+  "pub_date": 1768810701,
+  "project_urls": {},
   "has_github_actions": null,
   "has_gitlab_pipeline": null,
   "has_dependabot": null

@@ -1,17 +1,19 @@
 {
   "name": "term-wrapper",
-  "version": "0.3.3",
+  "version": "0.4.1",
   "summary": "PTY-based terminal emulator with web backend for running TUI applications via HTTP/WebSocket APIs",
   "license": "MIT",
   "license_expression": null,
-  "home_page": null,
+  "home_page": "https://github.com/rom1504/term-wrapper",
   "maintainer": null,
   "author": null,
-  "pub_date": 1768810054,
+  "repository": "https://github.com/rom1504/term-wrapper",
+  "repository_source": "project_urls.repository",
+  "pub_date": 1768811325,
   "project_urls": {
-    "homepage": "https://github.com/rom1504/term-wrapper",
-    "repository": "https://github.com/rom1504/term-wrapper",
-    "github": null
+    "Homepage": "https://github.com/rom1504/term-wrapper",
+    "Repository": "https://github.com/rom1504/term-wrapper",
+    "Issues": "https://github.com/rom1504/term-wrapper/issues"
   },
   "has_github_actions": true,
   "has_gitlab_pipeline": null,

@@ -1,0 +1,21 @@
+{
+  "name": "astrolabe-python",
+  "version": "0.1.2",
+  "summary": "LLM Pipeline SDK",
+  "license": "MIT",
+  "license_expression": null,
+  "home_page": "https://github.com/astrolabe/astrolabe-python",
+  "maintainer": null,
+  "author": "Astrolabe Team",
+  "repository": "https://github.com/astrolabe/astrolabe-python",
+  "repository_source": "project_urls.repository",
+  "pub_date": 1768811551,
+  "project_urls": {
+    "Documentation": "https://github.com/astrolabe/astrolabe-python#readme",
+    "Homepage": "https://github.com/astrolabe/astrolabe-python",
+    "Repository": "https://github.com/astrolabe/astrolabe-python"
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

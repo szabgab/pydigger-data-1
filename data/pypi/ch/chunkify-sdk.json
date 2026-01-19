@@ -1,20 +1,20 @@
 {
   "name": "chunkify-sdk",
-  "version": "0.8.0",
+  "version": "0.9.0",
   "summary": "The official Python library for the chunkify API",
   "license": "Apache-2.0",
   "license_expression": null,
-  "home_page": null,
+  "home_page": "https://github.com/chunkifydev/chunkify-python",
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": "Chunkify <support@chunkify.dev>",
-  "pub_date": 1768473470,
+  "repository": "https://github.com/chunkifydev/chunkify-python",
+  "repository_source": "project_urls.repository",
+  "pub_date": 1768810908,
   "project_urls": {
-    "homepage": "https://github.com/chunkifydev/chunkify-python",
-    "repository": "https://github.com/chunkifydev/chunkify-python",
-    "github": null
+    "Repository": "https://github.com/chunkifydev/chunkify-python",
+    "Homepage": "https://github.com/chunkifydev/chunkify-python"
   },
   "has_github_actions": true,
-  "has_gitlab_pipeline": null
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

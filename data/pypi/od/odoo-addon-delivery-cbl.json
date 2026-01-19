@@ -1,12 +1,19 @@
 {
   "name": "odoo-addon-delivery-cbl",
-  "version": "17.0.1.1.1.2",
+  "version": "17.0.2.0.0",
   "summary": "Integrate CBL webservice",
   "license": "AGPL-3",
+  "license_expression": null,
   "home_page": "https://github.com/OCA/delivery-carrier",
   "maintainer": null,
-  "maintainer_email": null,
   "author": "Sygel, Odoo Community Association (OCA)",
-  "author_email": "support@odoo-community.org",
-  "pub_date": 1763002479
+  "repository": "https://github.com/OCA/delivery-carrier",
+  "repository_source": "project_urls.homepage",
+  "pub_date": 1768811169,
+  "project_urls": {
+    "Homepage": "https://github.com/OCA/delivery-carrier"
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

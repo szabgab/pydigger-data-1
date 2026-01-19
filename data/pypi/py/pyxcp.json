@@ -1,17 +1,17 @@
 {
   "name": "pyxcp",
-  "version": "0.25.7",
+  "version": "0.25.8",
   "summary": "Universal Calibration Protocol for Python",
   "license": "LGPLv3",
   "license_expression": null,
-  "home_page": null,
+  "home_page": "https://github.com/christoph2/pyxcp",
   "maintainer": null,
   "author": "Christoph Schueler",
-  "pub_date": 1768630673,
+  "repository": "https://github.com/christoph2/pyxcp",
+  "repository_source": "project_urls.homepage",
+  "pub_date": 1768810677,
   "project_urls": {
-    "homepage": "https://github.com/christoph2/pyxcp",
-    "repository": null,
-    "github": null
+    "Homepage": "https://github.com/christoph2/pyxcp"
   },
   "has_github_actions": true,
   "has_gitlab_pipeline": null,

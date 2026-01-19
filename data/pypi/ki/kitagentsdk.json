@@ -1,18 +1,16 @@
 {
   "name": "kitagentsdk",
-  "version": "0.2.2",
+  "version": "0.2",
   "summary": "SDK and CLI for building Kit platform agents.",
   "license": null,
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768813835,
-  "project_urls": {
-    "homepage": null,
-    "repository": null,
-    "github": null
-  },
+  "repository": null,
+  "repository_source": "home_page",
+  "pub_date": 1768811437,
+  "project_urls": {},
   "has_github_actions": null,
   "has_gitlab_pipeline": null,
   "has_dependabot": null

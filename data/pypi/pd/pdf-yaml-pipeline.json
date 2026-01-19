@@ -1,0 +1,22 @@
+{
+  "name": "pdf-yaml-pipeline",
+  "version": "0.1.0",
+  "summary": "GPU-accelerated document processing: PDF/HWP → YAML for LLM training data",
+  "license": null,
+  "license_expression": "MIT",
+  "home_page": "https://github.com/seunghyuoffice-design/pdf-yaml-pipeline",
+  "maintainer": null,
+  "author": null,
+  "repository": "https://github.com/seunghyuoffice-design/pdf-yaml-pipeline.git",
+  "repository_source": "project_urls.repository",
+  "pub_date": 1768810540,
+  "project_urls": {
+    "Repository": "https://github.com/seunghyuoffice-design/pdf-yaml-pipeline.git",
+    "Homepage": "https://github.com/seunghyuoffice-design/pdf-yaml-pipeline",
+    "Documentation": "https://github.com/seunghyuoffice-design/pdf-yaml-pipeline#readme",
+    "Issues": "https://github.com/seunghyuoffice-design/pdf-yaml-pipeline/issues"
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

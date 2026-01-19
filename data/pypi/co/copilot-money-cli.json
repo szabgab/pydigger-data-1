@@ -1,17 +1,18 @@
 {
   "name": "copilot-money-cli",
-  "version": "0.1.2",
+  "version": "0.1.1",
   "summary": "CLI for Copilot Money personal finance",
   "license": null,
   "license_expression": "MIT",
-  "home_page": null,
+  "home_page": "https://github.com/jayhickey/copilot-money-cli",
   "maintainer": null,
   "author": null,
-  "pub_date": 1768813977,
+  "repository": "https://github.com/jayhickey/copilot-money-cli",
+  "repository_source": "project_urls.repository",
+  "pub_date": 1768811498,
   "project_urls": {
-    "homepage": "https://github.com/jayhickey/copilot-money-cli",
-    "repository": "https://github.com/jayhickey/copilot-money-cli",
-    "github": null
+    "Homepage": "https://github.com/jayhickey/copilot-money-cli",
+    "Repository": "https://github.com/jayhickey/copilot-money-cli"
   },
   "has_github_actions": true,
   "has_gitlab_pipeline": null,

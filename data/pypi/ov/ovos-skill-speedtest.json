@@ -1,12 +1,19 @@
 {
   "name": "ovos-skill-speedtest",
-  "version": "0.3.7a2",
+  "version": "0.3.7a3",
   "summary": "OVOS speedtest skill plugin",
   "license": "Apache-2.0",
+  "license_expression": null,
   "home_page": "https://github.com/OpenVoiceOS/ovos-skill-speedtest",
   "maintainer": null,
-  "maintainer_email": null,
   "author": "luke5sky",
-  "author_email": null,
-  "pub_date": 1763377838
+  "repository": "https://github.com/OpenVoiceOS/ovos-skill-speedtest",
+  "repository_source": "project_urls.homepage",
+  "pub_date": 1768810687,
+  "project_urls": {
+    "Homepage": "https://github.com/OpenVoiceOS/ovos-skill-speedtest"
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

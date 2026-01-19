@@ -1,12 +1,19 @@
 {
   "name": "ovos-skill-alerts",
-  "version": "0.1.28",
+  "version": "0.1.29a1",
   "summary": null,
   "license": "BSD-3-Clause",
+  "license_expression": null,
   "home_page": "https://github.com/OpenVoiceOS/ovos-skill-alerts",
   "maintainer": null,
-  "maintainer_email": null,
   "author": "Emphasize,OpenVoiceOS",
-  "author_email": null,
-  "pub_date": 1765757994
+  "repository": "https://github.com/OpenVoiceOS/ovos-skill-alerts",
+  "repository_source": "project_urls.homepage",
+  "pub_date": 1768811524,
+  "project_urls": {
+    "Homepage": "https://github.com/OpenVoiceOS/ovos-skill-alerts"
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

@@ -1,17 +1,19 @@
 {
   "name": "karaoke-gen",
-  "version": "0.106.1",
+  "version": "0.106.0",
   "summary": "Generate karaoke videos with synchronized lyrics. Handles the entire process from downloading audio and lyrics to creating the final video with title screens.",
   "license": "MIT",
   "license_expression": null,
-  "home_page": null,
+  "home_page": "https://github.com/nomadkaraoke/karaoke-gen",
   "maintainer": null,
   "author": "Andrew Beveridge",
-  "pub_date": 1768813001,
+  "repository": "https://github.com/nomadkaraoke/karaoke-gen",
+  "repository_source": "project_urls.repository",
+  "pub_date": 1768811406,
   "project_urls": {
-    "homepage": "https://github.com/nomadkaraoke/karaoke-gen",
-    "repository": "https://github.com/nomadkaraoke/karaoke-gen",
-    "github": null
+    "Documentation": "https://github.com/nomadkaraoke/karaoke-gen/blob/main/README.md",
+    "Homepage": "https://github.com/nomadkaraoke/karaoke-gen",
+    "Repository": "https://github.com/nomadkaraoke/karaoke-gen"
   },
   "has_github_actions": true,
   "has_gitlab_pipeline": null,

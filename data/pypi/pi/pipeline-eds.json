@@ -1,17 +1,18 @@
 {
   "name": "pipeline-eds",
-  "version": "0.4.19",
+  "version": "0.4.20",
   "summary": "A Python API pipeline library and CLI toolkit for Emerson Ovation EDS systems — built for engineers, control technicians, and wastewater SCADA teams.",
   "license": "MIT",
   "license_expression": null,
-  "home_page": null,
+  "home_page": "https://github.com/city-of-memphis-wastewater/pipeline_eds",
   "maintainer": null,
   "author": null,
-  "pub_date": 1768800055,
+  "repository": "https://github.com/city-of-memphis-wastewater/pipeline_eds",
+  "repository_source": "project_urls.repository",
+  "pub_date": 1768810787,
   "project_urls": {
-    "homepage": "https://github.com/city-of-memphis-wastewater/pipeline_eds",
-    "repository": "https://github.com/city-of-memphis-wastewater/pipeline_eds",
-    "github": null
+    "Repository": "https://github.com/city-of-memphis-wastewater/pipeline_eds",
+    "Homepage": "https://github.com/city-of-memphis-wastewater/pipeline_eds"
   },
   "has_github_actions": true,
   "has_gitlab_pipeline": null,

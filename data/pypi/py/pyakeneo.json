@@ -1,0 +1,19 @@
+{
+  "name": "pyakeneo",
+  "version": "1.1.0",
+  "summary": "Python client for the Akeneo API REST",
+  "license": "MIT",
+  "license_expression": null,
+  "home_page": "https://github.com/KaveTech/akeneo_api_client",
+  "maintainer": null,
+  "author": "Kave Tech",
+  "repository": "https://github.com/KaveTech/akeneo_api_client",
+  "repository_source": "project_urls.homepage",
+  "pub_date": 1768810940,
+  "project_urls": {
+    "Homepage": "https://github.com/KaveTech/akeneo_api_client"
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

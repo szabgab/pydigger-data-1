@@ -1,12 +1,19 @@
 {
   "name": "ovos-skill-wikihow",
-  "version": "0.3.4a2",
+  "version": "0.3.4a3",
   "summary": "search wikihow by voice",
   "license": "Apache2.0",
+  "license_expression": null,
   "home_page": "https://github.com/OpenVoiceOS/ovos-skill-wikihow",
   "maintainer": null,
-  "maintainer_email": null,
   "author": "OpenVoiceOS",
-  "author_email": "jarbasai@mailfence.com",
-  "pub_date": 1766289958
+  "repository": "https://github.com/OpenVoiceOS/ovos-skill-wikihow",
+  "repository_source": "project_urls.homepage",
+  "pub_date": 1768810577,
+  "project_urls": {
+    "Homepage": "https://github.com/OpenVoiceOS/ovos-skill-wikihow"
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

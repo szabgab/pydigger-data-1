@@ -1,17 +1,20 @@
 {
   "name": "multiplexer-llm",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "summary": "A multiplexer for Large Language Model APIs built on the OpenAI SDK. It combines quotas from multiple models and automatically uses fallback models when the primary models are rate limited.",
   "license": "MIT",
   "license_expression": null,
   "home_page": "https://github.com/Haven-hvn/multiplexer-llm",
   "maintainer": null,
   "author": "Havencto",
-  "pub_date": 1768779341,
+  "repository": "https://github.com/Haven-hvn/multiplexer-llm",
+  "repository_source": "project_urls.repository",
+  "pub_date": 1768811044,
   "project_urls": {
-    "homepage": "https://github.com/Haven-hvn/multiplexer-llm",
-    "repository": "https://github.com/Haven-hvn/multiplexer-llm",
-    "github": null
+    "Bug Reports": "https://github.com/Haven-hvn/multiplexer-llm/issues",
+    "Repository": "https://github.com/Haven-hvn/multiplexer-llm",
+    "Homepage": "https://github.com/Haven-hvn/multiplexer-llm",
+    "Documentation": "https://github.com/Haven-hvn/multiplexer-llm#readme"
   },
   "has_github_actions": true,
   "has_gitlab_pipeline": null,

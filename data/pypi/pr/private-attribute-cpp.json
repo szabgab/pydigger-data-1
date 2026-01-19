@@ -7,11 +7,11 @@
   "home_page": "https://github.com/Locked-chess-official/private_attribute_cpp",
   "maintainer": null,
   "author": "HuangHaoHua",
+  "repository": "https://github.com/Locked-chess-official/private_attribute_cpp",
+  "repository_source": "project_urls.homepage",
   "pub_date": 1768810259,
   "project_urls": {
-    "homepage": "https://github.com/Locked-chess-official/private_attribute_cpp",
-    "repository": null,
-    "github": null
+    "Homepage": "https://github.com/Locked-chess-official/private_attribute_cpp"
   },
   "has_github_actions": true,
   "has_gitlab_pipeline": null,

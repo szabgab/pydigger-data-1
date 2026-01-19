@@ -1,17 +1,17 @@
 {
   "name": "breez-sdk-spark",
-  "version": "0.7.6",
+  "version": "0.7.8",
   "summary": "Python language bindings for the Breez Spark SDK",
   "license": "MIT",
   "license_expression": null,
   "home_page": "https://github.com/breez/spark-sdk",
   "maintainer": null,
   "author": "Breez <contact@breez.technology>",
-  "pub_date": 1768757361,
+  "repository": "https://github.com/breez/spark-sdk",
+  "repository_source": "project_urls.homepage",
+  "pub_date": 1768810926,
   "project_urls": {
-    "homepage": "https://github.com/breez/spark-sdk",
-    "repository": null,
-    "github": null
+    "Homepage": "https://github.com/breez/spark-sdk"
   },
   "has_github_actions": true,
   "has_gitlab_pipeline": null,

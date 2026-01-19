@@ -1,17 +1,20 @@
 {
   "name": "janus-labs",
-  "version": "0.1.2",
+  "version": "0.2.0",
   "summary": "3DMark for AI Agents - Benchmark and measure AI coding agent reliability",
   "license": "Apache-2.0",
   "license_expression": null,
-  "home_page": null,
+  "home_page": "https://github.com/alexanderaperry-arch/janus-labs",
   "maintainer": null,
   "author": null,
-  "pub_date": 1768702924,
+  "repository": "https://github.com/alexanderaperry-arch/janus-labs.git",
+  "repository_source": "project_urls.repository",
+  "pub_date": 1768810967,
   "project_urls": {
-    "homepage": "https://github.com/alexanderaperry-arch/janus-labs",
-    "repository": "https://github.com/alexanderaperry-arch/janus-labs.git",
-    "github": null
+    "Documentation": "https://github.com/alexanderaperry-arch/janus-labs#readme",
+    "Repository": "https://github.com/alexanderaperry-arch/janus-labs.git",
+    "Homepage": "https://github.com/alexanderaperry-arch/janus-labs",
+    "Issues": "https://github.com/alexanderaperry-arch/janus-labs/issues"
   },
   "has_github_actions": false,
   "has_gitlab_pipeline": null,
