@@ -1,0 +1,19 @@
+{
+  "name": "mxupy",
+  "version": "1.0.18",
+  "summary": "An many/more extension/utils for python",
+  "license": null,
+  "license_expression": null,
+  "home_page": "http://www.xtbeiyi.com/",
+  "maintainer": null,
+  "author": "jerry1979",
+  "pub_date": 1768792342,
+  "project_urls": {
+    "homepage": "http://www.xtbeiyi.com/",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
+}

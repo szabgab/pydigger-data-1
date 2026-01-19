@@ -1,0 +1,19 @@
+{
+  "name": "ppft",
+  "version": "1.7.8",
+  "summary": "distributed and parallel Python",
+  "license": "BSD-3-Clause",
+  "license_expression": null,
+  "home_page": "https://github.com/uqfoundation/ppft",
+  "maintainer": "Mike McKerns",
+  "author": "Mike McKerns",
+  "pub_date": 1768791791,
+  "project_urls": {
+    "homepage": "https://github.com/uqfoundation/ppft",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

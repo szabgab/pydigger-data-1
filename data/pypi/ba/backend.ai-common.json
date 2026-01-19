@@ -1,18 +1,19 @@
 {
   "name": "backend.ai-common",
-  "version": "25.19.1",
+  "version": "25.19.2",
   "summary": "Backend.AI commons library",
   "license": "LGPLv3",
   "license_expression": null,
   "home_page": "https://github.com/lablup/backend.ai",
   "maintainer": null,
-  "maintainer_email": null,
   "author": "Lablup Inc. and contributors",
-  "author_email": null,
-  "pub_date": 1768200666,
+  "pub_date": 1768790697,
   "project_urls": {
     "homepage": "https://github.com/lablup/backend.ai",
     "repository": null,
     "github": null
-  }
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": true
 }

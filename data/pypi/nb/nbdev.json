@@ -1,15 +1,13 @@
 {
   "name": "nbdev",
-  "version": "2.4.11",
+  "version": "2.4.13",
   "summary": "Create delightful software with Jupyter Notebooks",
   "license": "Apache Software License 2.0",
   "license_expression": null,
   "home_page": "https://github.com/AnswerDotAI/nbdev",
   "maintainer": null,
-  "maintainer_email": null,
   "author": "Jeremy Howard and Hamel Husain",
-  "author_email": "j@fast.ai",
-  "pub_date": 1768555408,
+  "pub_date": 1768792343,
   "project_urls": {
     "homepage": "https://github.com/AnswerDotAI/nbdev",
     "repository": null,

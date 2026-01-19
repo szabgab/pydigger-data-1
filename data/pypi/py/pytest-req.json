@@ -1,12 +1,19 @@
 {
   "name": "pytest-req",
-  "version": "0.5.1",
+  "version": "0.5.2",
   "summary": "pytest requests plugin",
   "license": "Apache-2.0",
+  "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": "bugmaster",
-  "author_email": "defnngj@gmail.com",
-  "pub_date": 1765246981
+  "pub_date": 1768791192,
+  "project_urls": {
+    "homepage": "https://github.com/seldomqa/pytest-req",
+    "repository": "https://github.com/seldomqa/pytest-req",
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

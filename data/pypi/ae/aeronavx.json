@@ -1,13 +1,13 @@
 {
   "name": "aeronavx",
-  "version": "3.0.0",
+  "version": "3.0.1",
   "summary": "Production-grade AI aviation SDK for airport data and analytics",
   "license": "MIT",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768782777,
+  "pub_date": 1768792174,
   "project_urls": {
     "homepage": "https://github.com/teyfikoz/AeroNavX",
     "repository": "https://github.com/teyfikoz/AeroNavX",

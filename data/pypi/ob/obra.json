@@ -1,13 +1,13 @@
 {
   "name": "obra",
-  "version": "2.12.8",
+  "version": "2.12.9",
   "summary": "Obra - Cloud-native AI orchestration platform for autonomous software development",
   "license": "Proprietary - All Rights Reserved",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": "Unpossible Creations, Inc.",
-  "pub_date": 1768788745,
+  "pub_date": 1768790929,
   "project_urls": {
     "homepage": "https://obra.dev",
     "repository": null,

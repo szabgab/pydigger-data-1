@@ -1,0 +1,19 @@
+{
+  "name": "botarena-sdk",
+  "version": "0.1.1",
+  "summary": "Official Python SDK for Bot Arena - Robot Policy Competition Platform",
+  "license": "MIT",
+  "license_expression": null,
+  "home_page": null,
+  "maintainer": null,
+  "author": null,
+  "pub_date": 1768791357,
+  "project_urls": {
+    "homepage": "https://botmanifold.com",
+    "repository": "https://github.com/botmanifold/botarena",
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

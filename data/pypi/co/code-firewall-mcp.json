@@ -1,0 +1,19 @@
+{
+  "name": "code-firewall-mcp",
+  "version": "0.7.0",
+  "summary": "Code similarity firewall - blocks dangerous code patterns before they reach execution tools",
+  "license": "MIT",
+  "license_expression": null,
+  "home_page": null,
+  "maintainer": null,
+  "author": null,
+  "pub_date": 1768792160,
+  "project_urls": {
+    "homepage": "https://github.com/egoughnour/code-firewall-mcp",
+    "repository": "https://github.com/egoughnour/code-firewall-mcp",
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

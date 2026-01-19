@@ -1,12 +1,19 @@
 {
   "name": "sigilyph",
-  "version": "0.3.1",
+  "version": "0.4.1",
   "summary": "Text Front for TTS",
   "license": "MIT",
+  "license_expression": null,
   "home_page": "https://github.com/yixiangchen1995/python-Sigilyph",
   "maintainer": null,
-  "maintainer_email": null,
   "author": "Yixiang Chen",
-  "author_email": "<yixiangchen1995@gmail.com>",
-  "pub_date": 1762766472
+  "pub_date": 1768791562,
+  "project_urls": {
+    "homepage": "https://github.com/yixiangchen1995/python-Sigilyph",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

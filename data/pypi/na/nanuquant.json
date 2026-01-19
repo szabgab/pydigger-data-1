@@ -1,0 +1,19 @@
+{
+  "name": "nanuquant",
+  "version": "0.1.0",
+  "summary": "Institutional quantitative analytics at Polars speed.",
+  "license": null,
+  "license_expression": "MIT",
+  "home_page": null,
+  "maintainer": null,
+  "author": "Trade Conductor",
+  "pub_date": 1768791786,
+  "project_urls": {
+    "homepage": "https://github.com/launchstack-dev/nanuquant",
+    "repository": "https://github.com/launchstack-dev/nanuquant",
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

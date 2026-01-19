@@ -1,13 +1,13 @@
 {
   "name": "openubmc-bingo",
-  "version": "0.6.128",
+  "version": "0.6.129",
   "summary": "Tools provided by openubmc",
   "license": null,
   "license_expression": null,
   "home_page": "https://openubmc.cn",
   "maintainer": null,
   "author": null,
-  "pub_date": 1768641264,
+  "pub_date": 1768791215,
   "project_urls": {
     "homepage": "https://openubmc.cn",
     "repository": null,

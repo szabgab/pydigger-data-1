@@ -1,20 +1,19 @@
 {
   "name": "canns",
-  "version": "0.12.6",
+  "version": "0.12.7",
   "summary": "A Python Library for Continuous Attractor Neural Networks",
   "license": null,
   "license_expression": "Apache-2.0",
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": "Sichao He <sichaohe@outlook.com>",
-  "pub_date": 1768394037,
+  "pub_date": 1768791408,
   "project_urls": {
     "homepage": null,
     "repository": "https://github.com/routhleck/canns",
     "github": null
   },
   "has_github_actions": true,
-  "has_gitlab_pipeline": null
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

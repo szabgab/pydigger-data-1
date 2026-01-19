@@ -1,0 +1,19 @@
+{
+  "name": "mynitor",
+  "version": "0.1.1",
+  "summary": "Production safety and observability for AI systems.",
+  "license": "MIT",
+  "license_expression": null,
+  "home_page": null,
+  "maintainer": null,
+  "author": "MyNitor AI",
+  "pub_date": 1768791826,
+  "project_urls": {
+    "homepage": "https://mynitor.ai",
+    "repository": "https://github.com/mynitorai/mynitor-sdk",
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

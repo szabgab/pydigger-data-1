@@ -1,0 +1,19 @@
+{
+  "name": "klepto",
+  "version": "0.2.8",
+  "summary": "persistent caching to memory, disk, or database",
+  "license": "BSD-3-Clause",
+  "license_expression": null,
+  "home_page": "https://github.com/uqfoundation/klepto",
+  "maintainer": "Mike McKerns",
+  "author": "Mike McKerns",
+  "pub_date": 1768791106,
+  "project_urls": {
+    "homepage": "https://github.com/uqfoundation/klepto",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

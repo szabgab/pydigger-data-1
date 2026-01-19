@@ -1,13 +1,13 @@
 {
   "name": "torchpipe",
-  "version": "0.0.1.dev0",
+  "version": "0.1.19",
   "summary": "Serving inside Pytorch",
   "license": "Apache-2.0",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": "torchpipe team",
-  "pub_date": 1768745831,
+  "pub_date": 1768791483,
   "project_urls": {
     "homepage": null,
     "repository": null,

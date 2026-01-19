@@ -1,18 +1,19 @@
 {
   "name": "playlist2podcast",
-  "version": "2026.1.9",
+  "version": "2026.1.19",
   "summary": "Creates podcast feed from playlist URL",
   "license": "AGPL-3.0-or-later",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": "Marvin8",
-  "author_email": "Marvin8 <marvin8@tuta.io>",
-  "pub_date": 1767955741,
+  "pub_date": 1768791650,
   "project_urls": {
     "homepage": null,
     "repository": null,
     "github": null
-  }
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
 }

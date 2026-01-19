@@ -1,13 +1,13 @@
 {
   "name": "symclosestwannier",
-  "version": "2.0.1",
+  "version": "2.0.2",
   "summary": "A Python library for Symmetry-Adapted Closest Wannier (SymCW) Tight-Binding model based on Plane-Wave DFT calculation.",
   "license": "GPL",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768784214,
+  "pub_date": 1768791192,
   "project_urls": {
     "homepage": "https://github.com/CMT-MU/SymClosestWannier",
     "repository": null,

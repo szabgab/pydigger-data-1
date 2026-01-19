@@ -1,13 +1,13 @@
 {
   "name": "mcp-mesh-core",
-  "version": "0.8.0b6",
+  "version": "0.8.0b7",
   "summary": "Rust core runtime for MCP Mesh agents",
   "license": "MIT",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768678881,
+  "pub_date": 1768790793,
   "project_urls": {
     "homepage": "https://github.com/dhyansraj/mcp-mesh",
     "repository": "https://github.com/dhyansraj/mcp-mesh",

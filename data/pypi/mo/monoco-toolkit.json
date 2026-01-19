@@ -1,13 +1,13 @@
 {
   "name": "monoco-toolkit",
-  "version": "0.2.8",
+  "version": "0.3.0",
   "summary": "Agent Native Toolkit for Monoco - Task Management & Kanban for AI Agents",
   "license": null,
   "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768749734,
+  "pub_date": 1768791238,
   "project_urls": {
     "homepage": "https://monoco.io",
     "repository": "https://github.com/IndenScale/Monoco",

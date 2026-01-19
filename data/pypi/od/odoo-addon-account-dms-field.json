@@ -1,13 +1,13 @@
 {
   "name": "odoo-addon-account-dms-field",
-  "version": "16.0.1.0.2",
+  "version": "16.0.1.0.2.1",
   "summary": "Add dms field for account",
   "license": "LGPL-3",
   "license_expression": null,
   "home_page": "https://github.com/OCA/dms",
   "maintainer": null,
   "author": "Agent ERP GmbH, Odoo Community Association (OCA)",
-  "pub_date": 1768773877,
+  "pub_date": 1768791267,
   "project_urls": {
     "homepage": "https://github.com/OCA/dms",
     "repository": null,

@@ -1,12 +1,19 @@
 {
   "name": "modelscope",
-  "version": "1.33.0",
+  "version": "1.34.0",
   "summary": "ModelScope: bring the notion of Model-as-a-Service to life.",
   "license": null,
+  "license_expression": "Apache-2.0",
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": "ModelScope team",
-  "author_email": "contact@modelscope.cn",
-  "pub_date": 1765338598
+  "pub_date": 1768791020,
+  "project_urls": {
+    "homepage": "https://github.com/modelscope/modelscope",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }
