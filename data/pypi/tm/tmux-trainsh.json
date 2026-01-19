@@ -1,13 +1,13 @@
 {
   "name": "tmux-trainsh",
-  "version": "0.13.1",
+  "version": "0.15.0",
   "summary": "GPU training workflow automation with tmux",
   "license": null,
   "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768790915,
+  "pub_date": 1768796939,
   "project_urls": {
     "homepage": null,
     "repository": null,

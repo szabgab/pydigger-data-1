@@ -1,19 +1,19 @@
 {
   "name": "lexographer",
-  "version": "0.8.0",
+  "version": "0.8.1",
   "summary": "A Pure Python Lexer & Tokenizer Base Library",
   "license": null,
   "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": "Daniel Sissman",
-  "author_email": null,
-  "pub_date": 1768287380,
+  "pub_date": 1768797466,
   "project_urls": {
     "homepage": null,
     "repository": null,
     "github": null
   },
-  "has_github_actions": null
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
 }

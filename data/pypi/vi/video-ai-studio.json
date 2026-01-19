@@ -1,0 +1,19 @@
+{
+  "name": "video-ai-studio",
+  "version": "1.0.17",
+  "summary": "Comprehensive AI content generation suite with multiple providers and services",
+  "license": null,
+  "license_expression": null,
+  "home_page": "https://github.com/donghaozhang/veo3-fal-video-ai",
+  "maintainer": null,
+  "author": "donghao zhang",
+  "pub_date": 1768798121,
+  "project_urls": {
+    "homepage": "https://github.com/donghaozhang/veo3-fal-video-ai",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

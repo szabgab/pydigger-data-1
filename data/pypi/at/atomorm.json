@@ -1,12 +1,19 @@
 {
   "name": "atomorm",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "summary": "A lightweight ORM for SQLite in Python",
   "license": "MIT",
+  "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": "Chandra Dondeti <chandra.dondeti@outlook.com>",
-  "pub_date": 1763959505
+  "pub_date": 1768797286,
+  "project_urls": {
+    "homepage": "https://github.com/csreddy98/atomorm",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

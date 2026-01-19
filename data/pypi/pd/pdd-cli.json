@@ -1,13 +1,13 @@
 {
   "name": "pdd-cli",
-  "version": "0.0.119",
+  "version": "0.0.121",
   "summary": "PDD (Prompt-Driven Development) Command Line Interface",
   "license": "MIT",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": "Greg Tanaka",
-  "pub_date": 1768636774,
+  "pub_date": 1768797317,
   "project_urls": {
     "homepage": "https://github.com/promptdriven/pdd.git",
     "repository": "https://github.com/promptdriven/pdd.git",

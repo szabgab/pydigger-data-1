@@ -1,18 +1,19 @@
 {
   "name": "CityOfBinds",
-  "version": "0.5.7",
+  "version": "0.5.9",
   "summary": "Library to help create City of Heroes binds as simple or advanced as you'd like.",
   "license": "MIT",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": "brandon wade <bwade.dev@gmail.com>",
-  "pub_date": 1768107828,
+  "pub_date": 1768796148,
   "project_urls": {
     "homepage": "https://github.com/mockmoniker/city-of-binds",
     "repository": null,
     "github": null
-  }
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

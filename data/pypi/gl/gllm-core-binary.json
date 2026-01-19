@@ -1,20 +1,19 @@
 {
   "name": "gllm-core-binary",
-  "version": "0.4.12",
+  "version": "0.4.13",
   "summary": "A library containing core components for Gen AI applications.",
   "license": null,
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": "Dimitrij Ray <dimitrij.ray@gdplabs.id>, Henry Wicaksono <henry.wicaksono@gdplabs.id>, Resti Febriana <resti.febriana@gdplabs.id>",
-  "pub_date": 1768464561,
+  "pub_date": 1768798117,
   "project_urls": {
     "homepage": null,
     "repository": null,
     "github": null
   },
   "has_github_actions": null,
-  "has_gitlab_pipeline": null
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
 }

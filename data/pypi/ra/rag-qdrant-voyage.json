@@ -1,0 +1,19 @@
+{
+  "name": "rag-qdrant-voyage",
+  "version": "0.1.0",
+  "summary": "Agentic RAG SDK - MCP server for grounding AI coding agents with Voyage AI + Qdrant hybrid retrieval",
+  "license": null,
+  "license_expression": "MIT",
+  "home_page": null,
+  "maintainer": null,
+  "author": "MattMagg",
+  "pub_date": 1768798465,
+  "project_urls": {
+    "homepage": "https://github.com/MattMagg/agentic-rag-sdk",
+    "repository": "https://github.com/MattMagg/agentic-rag-sdk",
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

@@ -1,17 +1,19 @@
 {
   "name": "pyvesync",
-  "version": "3.4.0",
+  "version": "3.4.1",
   "summary": "pyvesync is a library to manage Etekcity Devices, Cosori Air Fryers, and Levoit Air Purifiers run on the VeSync app.",
   "license": "MIT",
+  "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": "Mark Perdue",
-  "author_email": "Joe Trabulsy <webdjoe@gmail.com>",
-  "pub_date": 1767761075,
+  "pub_date": 1768798000,
   "project_urls": {
     "homepage": null,
     "repository": null,
     "github": null
-  }
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
 }

@@ -1,12 +1,19 @@
 {
   "name": "zhmiscellany",
-  "version": "6.1.5",
+  "version": "6.1.6",
   "summary": "A collection of useful/interesting python libraries made by zh.",
   "license": null,
+  "license_expression": null,
   "home_page": "https://discord.gg/ThBBAuueVJ",
   "maintainer": null,
-  "maintainer_email": null,
   "author": "zh",
-  "author_email": "imnotgivingmyemailjustaddmeondiscordmydiscordisz_h_@zh.com",
-  "pub_date": 1767497963
+  "pub_date": 1768797508,
+  "project_urls": {
+    "homepage": "https://discord.gg/ThBBAuueVJ",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
 }

@@ -1,13 +1,13 @@
 {
   "name": "dslighting",
-  "version": "1.9.13",
-  "summary": "End-to-End Data Science Agent - Intelligent automation for data science tasks",
+  "version": "2.0.0",
+  "summary": "DSLighting 2.0 - Complete DSAT Inheritance + Custom Operator Support",
   "license": "AGPL-3.0",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": "DSLighting Team",
-  "pub_date": 1768735726,
+  "pub_date": 1768798327,
   "project_urls": {
     "homepage": "https://github.com/usail-hkust/dslighting",
     "repository": "https://github.com/usail-hkust/dslighting",

@@ -1,0 +1,19 @@
+{
+  "name": "rdf-starbase",
+  "version": "0.1.0",
+  "summary": "A blazingly fast RDF-Star database powered by Polars",
+  "license": "MIT",
+  "license_expression": null,
+  "home_page": null,
+  "maintainer": null,
+  "author": null,
+  "pub_date": 1768796480,
+  "project_urls": {
+    "homepage": "https://github.com/ontus/rdf-starbase",
+    "repository": "https://github.com/ontus/rdf-starbase",
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

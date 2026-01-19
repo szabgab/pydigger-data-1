@@ -1,13 +1,13 @@
 {
   "name": "keras-nightly",
-  "version": "3.14.0.dev2026011704",
+  "version": "3.14.0.dev2026011904",
   "summary": "Multi-backend Keras",
   "license": "Apache License 2.0",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768623676,
+  "pub_date": 1768796844,
   "project_urls": {
     "homepage": null,
     "repository": "https://github.com/keras-team/keras",

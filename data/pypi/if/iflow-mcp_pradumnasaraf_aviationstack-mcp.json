@@ -1,0 +1,19 @@
+{
+  "name": "iflow-mcp_pradumnasaraf_aviationstack-mcp",
+  "version": "1.4.0",
+  "summary": "An MCP server using the AviationStack API to fetch real-time flight data including airline flights, airport schedules, future flights and aircraft types",
+  "license": null,
+  "license_expression": null,
+  "home_page": null,
+  "maintainer": null,
+  "author": null,
+  "pub_date": 1768796569,
+  "project_urls": {
+    "homepage": "https://github.com/pradumnasaraf/aviationstack-mcp",
+    "repository": "https://github.com/pradumnasaraf/aviationstack-mcp",
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

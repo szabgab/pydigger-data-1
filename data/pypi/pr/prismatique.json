@@ -1,0 +1,19 @@
+{
+  "name": "prismatique",
+  "version": "0.0.3",
+  "summary": "A wrapper to the Python library `pyprismatic`, which is a library for simulating CBED, STEM, and HRTEM experiments using Multislice algorithms.",
+  "license": null,
+  "license_expression": null,
+  "home_page": null,
+  "maintainer": null,
+  "author": null,
+  "pub_date": 1768798002,
+  "project_urls": {
+    "homepage": "https://mrfitzpa.github.io/prismatique",
+    "repository": "https://github.com/mrfitzpa/prismatique",
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

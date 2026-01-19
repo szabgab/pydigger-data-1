@@ -1,13 +1,13 @@
 {
   "name": "nessus-file-analyzer",
-  "version": "0.12.0",
+  "version": "0.12.1",
   "summary": "nessus file analyzer (NFA) by LimberDuck is a GUI tool which enables you to parse nessus scan files from Nessus and Tenable.SC by (C) Tenable, Inc. and exports results to a spreadsheet file for effortless analysis.",
   "license": "GPLv3",
   "license_expression": null,
   "home_page": "https://github.com/LimberDuck/nessus-file-analyzer",
   "maintainer": null,
   "author": "Damian Krawczyk",
-  "pub_date": 1768762120,
+  "pub_date": 1768798074,
   "project_urls": {
     "homepage": "https://github.com/LimberDuck/nessus-file-analyzer",
     "repository": null,

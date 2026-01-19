@@ -1,13 +1,13 @@
 {
   "name": "eftoolkit",
-  "version": "2.5.0",
+  "version": "2.6.1",
   "summary": "A streamlined Python toolkit for everyday programming tasks and utilities",
   "license": null,
   "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768777752,
+  "pub_date": 1768797899,
   "project_urls": {
     "homepage": "https://github.com/ethanfuerst/eftoolkit",
     "repository": "https://github.com/ethanfuerst/eftoolkit",

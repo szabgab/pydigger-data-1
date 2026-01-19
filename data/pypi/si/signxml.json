@@ -1,0 +1,19 @@
+{
+  "name": "signxml",
+  "version": "4.2.1",
+  "summary": "Python XML Signature and XAdES library",
+  "license": "Apache Software License",
+  "license_expression": null,
+  "home_page": null,
+  "maintainer": "Andrey Kislyuk",
+  "author": "Andrey Kislyuk",
+  "pub_date": 1768798252,
+  "project_urls": {
+    "homepage": "https://github.com/XML-Security/signxml",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

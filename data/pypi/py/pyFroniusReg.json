@@ -1,0 +1,19 @@
+{
+  "name": "pyFroniusReg",
+  "version": "0.2.2",
+  "summary": "A library to make interacting with Fronius inverters and storage systems simpler",
+  "license": null,
+  "license_expression": null,
+  "home_page": null,
+  "maintainer": null,
+  "author": null,
+  "pub_date": 1768796417,
+  "project_urls": {
+    "homepage": "https://git.pwarren.id.au/pwarren/PyFroniusReg/",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
+}

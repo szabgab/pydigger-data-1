@@ -1,13 +1,13 @@
 {
   "name": "pytrilogy",
-  "version": "0.3.163",
+  "version": "0.3.165",
   "summary": "Declarative, typed query language that compiles to SQL.",
   "license": null,
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768668578,
+  "pub_date": 1768798013,
   "project_urls": {
     "homepage": null,
     "repository": null,

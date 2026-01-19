@@ -1,13 +1,13 @@
 {
   "name": "pyhabitat",
-  "version": "1.1.22",
+  "version": "1.1.23",
   "summary": "A lightweight library for detecting system environment, GUI, and build properties.",
   "license": null,
   "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768768774,
+  "pub_date": 1768796658,
   "project_urls": {
     "homepage": "https://github.com/city-of-memphis-wastewater/pyhabitat",
     "repository": "https://github.com/city-of-memphis-wastewater/pyhabitat",
