@@ -1,19 +1,19 @@
 {
   "name": "pyclearsky",
-  "version": "0.3.2",
+  "version": "0.3.6",
   "summary": "implements the equations from Ashrae Fundamentals 2009 for clear sky in Python",
-  "license": null,
+  "license": "MPL 2.0",
   "license_expression": null,
-  "home_page": "https://github.com/santoshphilip/pyclearsky",
+  "home_page": null,
   "maintainer": null,
-  "author": "Santosh Philip",
-  "pub_date": 1768756651,
+  "author": null,
+  "pub_date": 1768782901,
   "project_urls": {
     "homepage": "https://github.com/santoshphilip/pyclearsky",
-    "repository": null,
+    "repository": "https://github.com/santoshphilip/pyclearsky",
     "github": null
   },
-  "has_github_actions": false,
+  "has_github_actions": true,
   "has_gitlab_pipeline": null,
   "has_dependabot": false
 }

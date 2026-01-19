@@ -1,13 +1,13 @@
 {
   "name": "cdk-events-notify",
-  "version": "2.2.702",
+  "version": "2.2.704",
   "summary": "The Events Notify AWS Construct lib for AWS CDK",
   "license": "Apache-2.0",
   "license_expression": null,
   "home_page": "https://github.com/neilkuan/cdk-events-notify.git",
   "maintainer": null,
   "author": "Neil Kuan<guan840912@gmail.com>",
-  "pub_date": 1768608918,
+  "pub_date": 1768781840,
   "project_urls": {
     "homepage": "https://github.com/neilkuan/cdk-events-notify.git",
     "repository": null,

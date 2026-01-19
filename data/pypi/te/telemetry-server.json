@@ -1,12 +1,19 @@
 {
   "name": "telemetry-server",
-  "version": "4.3.0",
+  "version": "4.3.1",
   "summary": "Telemetry server for Autoboat",
   "license": null,
+  "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": null,
-  "pub_date": 1765612892
+  "pub_date": 1768782801,
+  "project_urls": {
+    "homepage": null,
+    "repository": null,
+    "github": "https://github.com/autoboat-vt/telemetry_server"
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

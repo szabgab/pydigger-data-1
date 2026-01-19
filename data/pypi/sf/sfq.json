@@ -1,12 +1,19 @@
 {
   "name": "sfq",
-  "version": "0.0.50",
+  "version": "0.0.51",
   "summary": "Python wrapper for the Salesforce's Query API.",
   "license": null,
+  "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": "David Moruzzi <sfq.pypi@dmoruzi.com>",
-  "pub_date": 1767513010
+  "pub_date": 1768783173,
+  "project_urls": {
+    "homepage": null,
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
 }

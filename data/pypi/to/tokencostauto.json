@@ -1,13 +1,13 @@
 {
   "name": "tokencostauto",
-  "version": "0.1.455",
+  "version": "0.1.456",
   "summary": "To calculate token and translated USD cost of string and message calls to OpenAI, for example when used by AI agents",
   "license": null,
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768696540,
+  "pub_date": 1768782895,
   "project_urls": {
     "homepage": "https://github.com/madpin/tokencostaudo",
     "repository": null,

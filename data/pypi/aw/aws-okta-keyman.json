@@ -1,0 +1,19 @@
+{
+  "name": "aws-okta-keyman",
+  "version": "0.10.0",
+  "summary": "AWS Okta Keyman",
+  "license": "Apache License, Version 2.0",
+  "license_expression": null,
+  "home_page": "https://github.com/nathan-v/aws_okta_keyman",
+  "maintainer": null,
+  "author": "Nathan V",
+  "pub_date": 1768781400,
+  "project_urls": {
+    "homepage": "https://github.com/nathan-v/aws_okta_keyman",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

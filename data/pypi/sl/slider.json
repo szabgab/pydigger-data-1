@@ -1,0 +1,19 @@
+{
+  "name": "slider",
+  "version": "0.8.4",
+  "summary": "Utilities for working with osu! files and data",
+  "license": "LGPLv3+",
+  "license_expression": null,
+  "home_page": "https://github.com/llllllllll/slider",
+  "maintainer": null,
+  "author": "Joe Jevnik",
+  "pub_date": 1768781049,
+  "project_urls": {
+    "homepage": "https://github.com/llllllllll/slider",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

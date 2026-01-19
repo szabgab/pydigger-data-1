@@ -1,20 +1,19 @@
 {
   "name": "caspian-utils",
-  "version": "0.0.25",
+  "version": "0.0.26",
   "summary": "A utility package for Caspian projects",
   "license": null,
   "license_expression": null,
   "home_page": "https://github.com/TheSteelNinjaCode/caspian_utils",
   "maintainer": null,
-  "maintainer_email": null,
   "author": "Jefferson Abraham",
-  "author_email": null,
-  "pub_date": 1768520195,
+  "pub_date": 1768782708,
   "project_urls": {
     "homepage": "https://github.com/TheSteelNinjaCode/caspian_utils",
     "repository": null,
     "github": null
   },
   "has_github_actions": false,
-  "has_gitlab_pipeline": null
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

@@ -1,0 +1,19 @@
+{
+  "name": "dpo-reader",
+  "version": "0.1.0",
+  "summary": "Convert Discourse threads to multi-voice audio using TTS",
+  "license": "MIT",
+  "license_expression": null,
+  "home_page": null,
+  "maintainer": null,
+  "author": "Jacob Coffee",
+  "pub_date": 1768781392,
+  "project_urls": {
+    "homepage": null,
+    "repository": "https://github.com/JacobCoffee/dpo-reader",
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

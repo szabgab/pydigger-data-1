@@ -1,12 +1,19 @@
 {
   "name": "aind-clabe",
-  "version": "0.9.1",
+  "version": "0.10.0rc1",
   "summary": "A library for a minimal framework that can be used to build experimental interfaces.",
   "license": null,
+  "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": "Bruno Cruz",
-  "author_email": "Bruno Cruz <bruno.cruz@alleninstitute.org>",
-  "pub_date": 1765494272
+  "pub_date": 1768782171,
+  "project_urls": {
+    "homepage": null,
+    "repository": "https://github.com/AllenNeuralDynamics/clabe/",
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

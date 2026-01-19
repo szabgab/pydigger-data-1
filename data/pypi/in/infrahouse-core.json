@@ -1,13 +1,13 @@
 {
   "name": "infrahouse-core",
-  "version": "0.18.0",
+  "version": "0.19.0",
   "summary": "Lightweight Python library with AWS and other general purpose classes.",
   "license": "Apache Software License 2.0",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768774609,
+  "pub_date": 1768782466,
   "project_urls": {
     "homepage": null,
     "repository": null,

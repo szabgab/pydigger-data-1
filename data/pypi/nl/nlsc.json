@@ -1,13 +1,13 @@
 {
   "name": "nlsc",
-  "version": "0.2.1",
+  "version": "0.2.4",
   "summary": "Natural Language Source Compiler - Compile .nl specs to executable code",
   "license": "MIT",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": "Vario (Mnehmos)",
-  "pub_date": 1768776919,
+  "pub_date": 1768781490,
   "project_urls": {
     "homepage": "https://github.com/Mnehmos/mnehmos.nls.lang",
     "repository": "https://github.com/Mnehmos/mnehmos.nls.lang",

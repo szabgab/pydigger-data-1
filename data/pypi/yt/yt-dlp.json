@@ -1,13 +1,13 @@
 {
   "name": "yt-dlp",
-  "version": "2026.1.16.233125.dev0",
+  "version": "2026.1.19.359.dev0",
   "summary": "A feature-rich command-line audio/video downloader",
   "license": null,
   "license_expression": "Unlicense",
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768606571,
+  "pub_date": 1768781341,
   "project_urls": {
     "homepage": null,
     "repository": "https://github.com/yt-dlp/yt-dlp",

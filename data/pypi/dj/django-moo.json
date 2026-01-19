@@ -1,0 +1,19 @@
+{
+  "name": "django-moo",
+  "version": "0.42.0",
+  "summary": "A game server for hosting text-based online MOO-like games.",
+  "license": "AGPL",
+  "license_expression": null,
+  "home_page": null,
+  "maintainer": null,
+  "author": "Phil Christensen",
+  "pub_date": 1768781922,
+  "project_urls": {
+    "homepage": null,
+    "repository": "https://gitlab.com/bubblehouse/django-moo",
+    "github": null
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": true,
+  "has_dependabot": null
+}

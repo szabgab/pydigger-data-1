@@ -1,13 +1,13 @@
 {
   "name": "coola",
-  "version": "0.10.0a0",
+  "version": "1.0.0",
   "summary": "Library to check equality between two complex/nested objects",
   "license": null,
   "license_expression": "BSD-3-Clause",
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768724257,
+  "pub_date": 1768781664,
   "project_urls": {
     "homepage": "https://github.com/durandtibo/coola",
     "repository": "https://github.com/durandtibo/coola",

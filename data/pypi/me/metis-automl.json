@@ -1,18 +1,19 @@
 {
   "name": "metis-automl",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "summary": "Quantum-Enhanced AutoML",
   "license": "MIT",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": "Deven Shah",
-  "author_email": null,
-  "pub_date": 1768106564,
+  "pub_date": 1768782260,
   "project_urls": {
     "homepage": null,
     "repository": null,
     "github": null
-  }
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
 }

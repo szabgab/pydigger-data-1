@@ -1,0 +1,19 @@
+{
+  "name": "agnostic-prompt-aps",
+  "version": "1.1.1",
+  "summary": "CLI to install and manage the Agnostic Prompt Standard (APS) skill and platform templates.",
+  "license": "Apache-2.0",
+  "license_expression": null,
+  "home_page": null,
+  "maintainer": null,
+  "author": "Agnostic Prompt Standard contributors",
+  "pub_date": 1768782742,
+  "project_urls": {
+    "homepage": "https://github.com/chris-buckley/agnostic-prompt-standard",
+    "repository": "https://github.com/chris-buckley/agnostic-prompt-standard.git",
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

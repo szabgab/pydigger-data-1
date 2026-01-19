@@ -1,0 +1,19 @@
+{
+  "name": "claude-codex-duo",
+  "version": "0.1.1",
+  "summary": "Duo peer programming between Claude Code and Codex - two AIs are better than one",
+  "license": null,
+  "license_expression": "MIT",
+  "home_page": null,
+  "maintainer": null,
+  "author": null,
+  "pub_date": 1768783180,
+  "project_urls": {
+    "homepage": "https://github.com/Sigma5C-Corp/claude-codex-duo",
+    "repository": "https://github.com/Sigma5C-Corp/claude-codex-duo",
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

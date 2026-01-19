@@ -1,0 +1,19 @@
+{
+  "name": "sdtp",
+  "version": "2026.1.18",
+  "summary": "Simple Data Transfer Protocol (SDTP) reference implementation",
+  "license": null,
+  "license_expression": "BSD-3-Clause",
+  "home_page": null,
+  "maintainer": null,
+  "author": null,
+  "pub_date": 1768781860,
+  "project_urls": {
+    "homepage": "https://global-data-plane.github.io/sdtp/",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
+}

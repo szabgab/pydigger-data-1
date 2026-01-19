@@ -1,13 +1,13 @@
 {
   "name": "cdxcore",
-  "version": "0.1.52",
+  "version": "0.1.53",
   "summary": "Basic Python Tools; upgraded cdxbasics",
   "license": null,
   "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768757462,
+  "pub_date": 1768782946,
   "project_urls": {
     "homepage": "https://github.com/hansbuehler/cdxcore",
     "repository": null,

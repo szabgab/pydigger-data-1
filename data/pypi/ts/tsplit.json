@@ -1,12 +1,19 @@
 {
   "name": "tsplit",
-  "version": "0.1.5",
+  "version": "0.2.0",
   "summary": "Extract terminal repeats from retrotransposons (LTRs) or DNA transposons (TIRs). Compose synthetic MITES from complete DNA transposons.",
-  "license": "MIT",
+  "license": "GPL-3.0-or-later",
+  "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": "Adam Taranto",
-  "author_email": null,
-  "pub_date": 1764671653
+  "pub_date": 1768782664,
+  "project_urls": {
+    "homepage": null,
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
 }

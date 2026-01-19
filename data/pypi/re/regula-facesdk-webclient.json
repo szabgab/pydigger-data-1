@@ -1,13 +1,13 @@
 {
   "name": "regula-facesdk-webclient",
-  "version": "8.1.497.dev0",
+  "version": "8.1.498.dev0",
   "summary": "Regula's FaceSDK web python client",
   "license": null,
   "license_expression": null,
   "home_page": "https://regulaforensics.com",
   "maintainer": null,
   "author": "Regula Forensics, Inc.",
-  "pub_date": 1768609277,
+  "pub_date": 1768782140,
   "project_urls": {
     "homepage": "https://regulaforensics.com",
     "repository": null,

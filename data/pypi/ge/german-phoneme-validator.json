@@ -1,0 +1,19 @@
+{
+  "name": "german-phoneme-validator",
+  "version": "1.1.0",
+  "summary": "A production-ready Python module for acoustic validation of German phoneme pronunciation",
+  "license": "MIT",
+  "license_expression": null,
+  "home_page": "https://github.com/SergejKurtasch/german-phoneme-validator",
+  "maintainer": null,
+  "author": "Sergej Kurtasch",
+  "pub_date": 1768782344,
+  "project_urls": {
+    "homepage": "https://github.com/SergejKurtasch/german-phoneme-validator",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": true
+}

@@ -1,0 +1,19 @@
+{
+  "name": "spheresmooth",
+  "version": "0.1.1",
+  "summary": "Geometry-aware spline smoothing and geodesic modeling for spherical data in Python",
+  "license": null,
+  "license_expression": "GPL-3.0-or-later",
+  "home_page": null,
+  "maintainer": null,
+  "author": null,
+  "pub_date": 1768781360,
+  "project_urls": {
+    "homepage": "https://github.com/seyoung-230/spheresmooth-python",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

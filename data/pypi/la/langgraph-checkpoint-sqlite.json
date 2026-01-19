@@ -1,19 +1,19 @@
 {
   "name": "langgraph-checkpoint-sqlite",
-  "version": "3.0.2",
+  "version": "3.0.3",
   "summary": "Library with a SQLite implementation of LangGraph checkpoint saver.",
   "license": null,
   "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": null,
-  "pub_date": 1768249911,
+  "pub_date": 1768783123,
   "project_urls": {
     "homepage": null,
     "repository": null,
     "github": null
   },
-  "has_github_actions": null
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
 }

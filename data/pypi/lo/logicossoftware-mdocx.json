@@ -1,0 +1,19 @@
+{
+  "name": "logicossoftware-mdocx",
+  "version": "0.1.0",
+  "summary": "Python implementation of the MDOCX (MarkDown Open Container eXchange) file format",
+  "license": "MIT",
+  "license_expression": null,
+  "home_page": null,
+  "maintainer": null,
+  "author": "MHJ Wiggers",
+  "pub_date": 1768783194,
+  "project_urls": {
+    "homepage": "https://github.com/logicossoftware/py-mdocx",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

@@ -1,18 +1,19 @@
 {
   "name": "silicon",
-  "version": "0.33.1",
-  "summary": "A command-line tool for managing cryptocurrency mnemonics using BIP39 and SLIP39 standards",
+  "version": "1.1.1",
+  "summary": "A Python CLI hello world template",
   "license": null,
   "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
-  "author": "interstellar contributors",
-  "author_email": null,
-  "pub_date": 1768172329,
+  "author": "Krish Suchak",
+  "pub_date": 1768782160,
   "project_urls": {
-    "homepage": "https://github.com/alkalescent/interstellar",
-    "repository": "https://github.com/alkalescent/interstellar",
+    "homepage": "https://github.com/alkalescent/silicon",
+    "repository": "https://github.com/alkalescent/silicon",
     "github": null
-  }
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

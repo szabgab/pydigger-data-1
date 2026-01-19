@@ -1,13 +1,13 @@
 {
   "name": "context-window-management",
-  "version": "1.5.2",
+  "version": "1.7.0",
   "summary": "Claude Code skill for extended context through swap-to-disk memory management",
   "license": null,
   "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
   "author": "Dennis Lattka",
-  "pub_date": 1768775125,
+  "pub_date": 1768782258,
   "project_urls": {
     "homepage": "https://github.com/Taderich73/context-window-management",
     "repository": "https://github.com/Taderich73/context-window-management",

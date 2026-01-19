@@ -1,12 +1,19 @@
 {
   "name": "covers",
-  "version": "0.0.5.dev202601041109",
+  "version": "0.0.5.dev202601181928",
   "summary": "Near Zero-Overhead Python Code Coverage",
   "license": null,
+  "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": null,
-  "pub_date": 1767543117
+  "pub_date": 1768782761,
+  "project_urls": {
+    "homepage": "https://github.com/amartani/covers",
+    "repository": "https://github.com/amartani/covers",
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": true
 }

@@ -1,13 +1,13 @@
 {
   "name": "jjrawlins-cdk-ami-builder",
-  "version": "0.0.133",
+  "version": "0.0.135",
   "summary": "Creates an EC2 AMI using an Image Builder Pipeline and returns the AMI ID.",
   "license": "Apache-2.0",
   "license_expression": null,
   "home_page": "https://github.com/JaysonRawlins/cdk-ami-builder.git",
   "maintainer": null,
   "author": "Jayson Rawlins<jayson.rawlins@gmail.com>",
-  "pub_date": 1768609082,
+  "pub_date": 1768781948,
   "project_urls": {
     "homepage": "https://github.com/JaysonRawlins/cdk-ami-builder.git",
     "repository": null,

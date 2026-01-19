@@ -1,12 +1,19 @@
 {
   "name": "aeronavx",
-  "version": "2.0.5",
-  "summary": "Production-grade aviation analytics library: 84k+ airports, network intelligence, synthetic routes, emissions analysis, jet lag prediction, and geo-spatial computations",
+  "version": "3.0.0",
+  "summary": "Production-grade AI aviation SDK for airport data and analytics",
   "license": "MIT",
+  "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": "Teyfik OZ <teyfikoz@example.com>",
-  "pub_date": 1766353538
+  "pub_date": 1768782777,
+  "project_urls": {
+    "homepage": "https://github.com/teyfikoz/AeroNavX",
+    "repository": "https://github.com/teyfikoz/AeroNavX",
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }
