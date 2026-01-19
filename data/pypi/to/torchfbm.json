@@ -1,12 +1,19 @@
 {
   "name": "torchfbm",
-  "version": "0.2.1",
-  "summary": "High-performance Fractional Brownian Motion toolkit for PyTorch with generators, processes, neural layers, and RL support",
-  "license": null,
+  "version": "0.3.0",
+  "summary": "High-performance Fractional Brownian Motion toolkit for PyTorch",
+  "license": "MIT",
+  "license_expression": null,
   "home_page": "https://github.com/i-habib/torchfbm",
   "maintainer": null,
-  "maintainer_email": null,
   "author": "Ivan Habib",
-  "author_email": "ivan.habib4@gmail.com",
-  "pub_date": 1766548649
+  "pub_date": 1768801441,
+  "project_urls": {
+    "homepage": "https://github.com/Coder9872/torchfbm",
+    "repository": "https://github.com/Coder9872/torchfbm",
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

@@ -1,13 +1,13 @@
 {
   "name": "anibridge-mal-provider",
-  "version": "0.1.1",
+  "version": "0.2.0b1",
   "summary": "MAL provider for the AniBridge project.",
   "license": null,
   "license_expression": null,
   "home_page": null,
   "maintainer": "Elias Benbourenane",
   "author": "Elias Benbourenane",
-  "pub_date": 1768632534,
+  "pub_date": 1768800929,
   "project_urls": {
     "homepage": null,
     "repository": null,

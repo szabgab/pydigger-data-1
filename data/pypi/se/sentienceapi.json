@@ -1,13 +1,13 @@
 {
   "name": "sentienceapi",
-  "version": "0.97.0",
+  "version": "0.98.0",
   "summary": "Python SDK for Sentience AI Agent Browser Automation",
   "license": "MIT OR Apache-2.0",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": "Sentience Team",
-  "pub_date": 1768757566,
+  "pub_date": 1768800382,
   "project_urls": {
     "homepage": "https://github.com/SentienceAPI/sentience-python",
     "repository": "https://github.com/SentienceAPI/sentience-python",

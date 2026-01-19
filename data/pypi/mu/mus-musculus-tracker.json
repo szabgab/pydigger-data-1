@@ -1,13 +1,13 @@
 {
   "name": "mus-musculus-tracker",
-  "version": "0.1.1",
+  "version": "0.1.3",
   "summary": "A YOLO-based tool for ROI cropping and movement tracking of Mus musculus.",
   "license": null,
   "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768778277,
+  "pub_date": 1768801282,
   "project_urls": {
     "homepage": "https://github.com/juancolonna/mouse-tracker",
     "repository": "https://github.com/juancolonna/mouse-tracker.git",

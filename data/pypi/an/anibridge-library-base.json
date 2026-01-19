@@ -1,17 +1,19 @@
 {
   "name": "anibridge-library-base",
-  "version": "0.1.1",
+  "version": "0.2.0b1",
   "summary": "Library provider base classes for the AniBridge project.",
   "license": "MIT",
+  "license_expression": null,
   "home_page": null,
   "maintainer": "Elias Benbourenane",
-  "maintainer_email": "Elias Benbourenane <eliasbenbourenane@gmail.com>",
   "author": "Elias Benbourenane",
-  "author_email": "Elias Benbourenane <eliasbenbourenane@gmail.com>",
-  "pub_date": 1767837160,
+  "pub_date": 1768800322,
   "project_urls": {
     "homepage": null,
     "repository": null,
     "github": null
-  }
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
 }

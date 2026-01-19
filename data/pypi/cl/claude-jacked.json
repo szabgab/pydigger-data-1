@@ -1,0 +1,19 @@
+{
+  "name": "claude-jacked",
+  "version": "0.1.0",
+  "summary": "Cross-machine semantic search for Claude Code sessions",
+  "license": null,
+  "license_expression": "MIT",
+  "home_page": null,
+  "maintainer": null,
+  "author": null,
+  "pub_date": 1768800411,
+  "project_urls": {
+    "homepage": "https://github.com/jackneil/claude-jacked",
+    "repository": "https://github.com/jackneil/claude-jacked",
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

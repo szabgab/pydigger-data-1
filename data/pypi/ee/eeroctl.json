@@ -1,0 +1,19 @@
+{
+  "name": "eeroctl",
+  "version": "1.2.0",
+  "summary": "Command-line interface for Eero network management",
+  "license": "MIT",
+  "license_expression": null,
+  "home_page": null,
+  "maintainer": null,
+  "author": "Eero CLI Contributors",
+  "pub_date": 1768800239,
+  "project_urls": {
+    "homepage": null,
+    "repository": "https://github.com/fulviofreitas/eeroctl",
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

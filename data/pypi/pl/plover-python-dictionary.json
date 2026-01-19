@@ -1,0 +1,19 @@
+{
+  "name": "plover-python-dictionary",
+  "version": "1.2.1",
+  "summary": "Python dictionaries support for Plover",
+  "license": "GNU General Public License v2 or later (GPLv2+)",
+  "license_expression": null,
+  "home_page": "https://github.com/benoit-pierre/plover_python_dictionary",
+  "maintainer": null,
+  "author": "Benoit Pierre",
+  "pub_date": 1768800974,
+  "project_urls": {
+    "homepage": "https://github.com/benoit-pierre/plover_python_dictionary",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

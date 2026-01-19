@@ -1,17 +1,19 @@
 {
   "name": "anibridge-anilist-provider",
-  "version": "0.1.2",
+  "version": "0.2.0b1",
   "summary": "AniList provider for the AniBridge project.",
   "license": null,
+  "license_expression": null,
   "home_page": null,
   "maintainer": "Elias Benbourenane",
-  "maintainer_email": "Elias Benbourenane <eliasbenbourenane@gmail.com>",
   "author": "Elias Benbourenane",
-  "author_email": "Elias Benbourenane <eliasbenbourenane@gmail.com>",
-  "pub_date": 1767884546,
+  "pub_date": 1768800942,
   "project_urls": {
     "homepage": null,
     "repository": null,
     "github": null
-  }
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
 }

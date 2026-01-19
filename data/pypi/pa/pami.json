@@ -1,0 +1,19 @@
+{
+  "name": "pami",
+  "version": "2026.1.19.1",
+  "summary": "This software is being developed at the University of Aizu, Aizu-Wakamatsu, Fukushima, Japan",
+  "license": "GPLv3",
+  "license_expression": null,
+  "home_page": "https://github.com/udayLab/PAMI",
+  "maintainer": null,
+  "author": "Rage Uday Kiran",
+  "pub_date": 1768799723,
+  "project_urls": {
+    "homepage": "https://github.com/udayLab/PAMI",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": true
+}

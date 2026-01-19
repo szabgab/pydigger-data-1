@@ -1,12 +1,19 @@
 {
   "name": "palisade",
-  "version": "0.1.0",
+  "version": "0.1.2",
   "summary": "Comprehensive LLM security scanner - Palisade",
   "license": "HIGHFLAME COMMERCIAL LICENSE",
+  "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": "Sharath Rajasekar <sharath@highflame.com>",
-  "pub_date": 1766132613
+  "pub_date": 1768800437,
+  "project_urls": {
+    "homepage": null,
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
 }

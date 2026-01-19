@@ -1,0 +1,19 @@
+{
+  "name": "django-hookflow",
+  "version": "0.0.2",
+  "summary": "Durable workflows for Django.",
+  "license": null,
+  "license_expression": null,
+  "home_page": null,
+  "maintainer": null,
+  "author": null,
+  "pub_date": 1768801452,
+  "project_urls": {
+    "homepage": null,
+    "repository": "https://github.com/jmitchel3/django-hookflow",
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

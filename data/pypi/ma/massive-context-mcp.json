@@ -1,13 +1,13 @@
 {
   "name": "massive-context-mcp",
-  "version": "2.0.9",
+  "version": "3.0.1",
   "summary": "Handle 10M+ token contexts with chunking, sub-queries, and local Ollama inference",
   "license": "MIT",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768779219,
+  "pub_date": 1768800575,
   "project_urls": {
     "homepage": "https://github.com/egoughnour/massive-context-mcp",
     "repository": "https://github.com/egoughnour/massive-context-mcp",

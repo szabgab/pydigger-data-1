@@ -1,12 +1,19 @@
 {
   "name": "ezsnmp",
-  "version": "2.1.0",
+  "version": "2.2.0a0",
   "summary": "A blazingly fast and Pythonic SNMP library based on the official Net-SNMP bindings. We use SWIG to generate the wrapper code for us.",
-  "license": null,
+  "license": "BSD-3-Clause",
+  "license_expression": null,
   "home_page": "https://github.com/carlkidcrypto/ezsnmp",
   "maintainer": null,
-  "maintainer_email": null,
   "author": "Carlos Santos",
-  "author_email": "dose.lucky.sake@cloak.id",
-  "pub_date": 1767205924
+  "pub_date": 1768800353,
+  "project_urls": {
+    "homepage": "https://github.com/carlkidcrypto/ezsnmp",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": true
 }

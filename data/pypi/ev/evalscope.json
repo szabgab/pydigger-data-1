@@ -1,12 +1,19 @@
 {
   "name": "evalscope",
-  "version": "1.4.1",
+  "version": "1.4.2",
   "summary": "EvalScope: Lightweight LLMs Evaluation Framework",
   "license": "Apache License 2.0",
+  "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": "ModelScope team",
-  "author_email": "contact@modelscope.cn",
-  "pub_date": 1767598192
+  "pub_date": 1768801601,
+  "project_urls": {
+    "homepage": "https://github.com/modelscope/evalscope",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

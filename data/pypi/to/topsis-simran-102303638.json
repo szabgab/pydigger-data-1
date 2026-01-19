@@ -1,0 +1,19 @@
+{
+  "name": "topsis-simran-102303638",
+  "version": "0.0.2",
+  "summary": "TOPSIS implementation as a CLI tool",
+  "license": null,
+  "license_expression": null,
+  "home_page": null,
+  "maintainer": null,
+  "author": "Simran Kaur",
+  "pub_date": 1768800056,
+  "project_urls": {
+    "homepage": null,
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
+}

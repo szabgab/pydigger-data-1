@@ -1,13 +1,13 @@
 {
   "name": "kailash-kaizen",
-  "version": "0.9.4",
+  "version": "0.9.5",
   "summary": "Advanced AI agent framework built on Kailash SDK",
   "license": "Apache-2.0 WITH Additional-Terms",
   "license_expression": null,
   "home_page": "https://github.com/Integrum-Global/kailash_python_sdk",
   "maintainer": null,
   "author": "Kailash Team",
-  "pub_date": 1768620481,
+  "pub_date": 1768801540,
   "project_urls": {
     "homepage": "https://github.com/Integrum-Global/kailash_python_sdk",
     "repository": "https://github.com/Integrum-Global/kailash_python_sdk",

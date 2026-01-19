@@ -1,13 +1,13 @@
 {
   "name": "emdash-core",
-  "version": "0.1.68",
+  "version": "0.1.71",
   "summary": "EmDash Core - FastAPI server for code intelligence",
   "license": null,
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": "Em Dash Team",
-  "pub_date": 1768797827,
+  "pub_date": 1768800159,
   "project_urls": {
     "homepage": null,
     "repository": null,

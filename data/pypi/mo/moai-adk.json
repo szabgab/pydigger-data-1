@@ -1,13 +1,13 @@
 {
   "name": "moai-adk",
-  "version": "1.4.0",
+  "version": "1.4.1",
   "summary": "MoAI Agentic Development Kit - SPEC-First DDD with Alfred SuperAgent & Unified moai-core-* Skills",
   "license": "COPYLEFT-3.0",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768724847,
+  "pub_date": 1768801116,
   "project_urls": {
     "homepage": "https://github.com/modu-ai/moai-adk",
     "repository": "https://github.com/modu-ai/moai-adk",

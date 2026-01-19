@@ -1,0 +1,19 @@
+{
+  "name": "geoanalytics",
+  "version": "2026.1.19.1",
+  "summary": "This software is being developed at the University of Aizu, Aizu-Wakamatsu, Fukushima, Japan",
+  "license": "GPLv3",
+  "license_expression": null,
+  "home_page": null,
+  "maintainer": null,
+  "author": null,
+  "pub_date": 1768799465,
+  "project_urls": {
+    "homepage": "https://github.com/UdayLab/geoanalytics",
+    "repository": "https://github.com/UdayLab/geoanalytics",
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}
