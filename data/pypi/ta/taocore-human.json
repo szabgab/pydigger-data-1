@@ -1,13 +1,13 @@
 {
   "name": "taocore-human",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "summary": "Image & video pipelines for human behavior and emotion signals using TaoCore",
   "license": "MIT",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": "Xianglong Tao",
-  "pub_date": 1768705811,
+  "pub_date": 1768785193,
   "project_urls": {
     "homepage": "https://github.com/daidaitaotao/taocore-human",
     "repository": "https://github.com/daidaitaotao/taocore-human",

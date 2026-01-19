@@ -1,18 +1,19 @@
 {
   "name": "a2a-handler",
-  "version": "0.1.14",
+  "version": "0.1.15",
   "summary": "An A2A Protocol client TUI and CLI.",
   "license": null,
   "license_expression": "GPL-3.0-or-later",
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": "Al Duncanson",
-  "author_email": "Al Duncanson <alDuncanson@proton.me>",
-  "pub_date": 1767996542,
+  "pub_date": 1768783382,
   "project_urls": {
     "homepage": "https://github.com/alDuncanson/handler",
     "repository": "https://github.com/alDuncanson/handler",
     "github": null
-  }
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

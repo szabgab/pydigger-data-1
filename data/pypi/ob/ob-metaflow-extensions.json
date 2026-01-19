@@ -1,13 +1,13 @@
 {
   "name": "ob-metaflow-extensions",
-  "version": "1.5.2",
+  "version": "1.5.3",
   "summary": "Outerbounds Platform Extensions for Metaflow",
   "license": "Commercial",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": "Outerbounds, Inc.",
-  "pub_date": 1768742784,
+  "pub_date": 1768783578,
   "project_urls": {
     "homepage": null,
     "repository": null,

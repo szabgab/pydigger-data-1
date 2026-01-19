@@ -1,13 +1,13 @@
 {
   "name": "deployml-core",
-  "version": "0.0.43",
+  "version": "0.0.47",
   "summary": "Infra for academia",
   "license": null,
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": "Drew Hoang",
-  "pub_date": 1768781643,
+  "pub_date": 1768785050,
   "project_urls": {
     "homepage": null,
     "repository": null,

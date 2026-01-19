@@ -1,13 +1,13 @@
 {
   "name": "cdk-certbot-dns-route53",
-  "version": "1.2.712",
+  "version": "2.4.701",
   "summary": "Create Cron Job Via Lambda, to update certificate and put it to S3 Bucket.",
   "license": "Apache-2.0",
   "license_expression": null,
   "home_page": "https://github.com/neilkuan/cdk-certbot-dns-route53.git",
   "maintainer": null,
   "author": "Neil Kuan<guan840912@gmail.com>",
-  "pub_date": 1768783074,
+  "pub_date": 1768783397,
   "project_urls": {
     "homepage": "https://github.com/neilkuan/cdk-certbot-dns-route53.git",
     "repository": null,

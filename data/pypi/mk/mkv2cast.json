@@ -1,19 +1,19 @@
 {
   "name": "mkv2cast",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "summary": "Smart MKV to Chromecast-compatible converter with hardware acceleration",
   "license": null,
   "license_expression": "GPL-3.0-or-later",
   "home_page": null,
   "maintainer": null,
   "author": "voldardard",
-  "pub_date": 1768767674,
+  "pub_date": 1768785267,
   "project_urls": {
     "homepage": "https://github.com/voldardard/mkv2cast",
     "repository": "https://github.com/voldardard/mkv2cast",
     "github": null
   },
-  "has_github_actions": false,
+  "has_github_actions": true,
   "has_gitlab_pipeline": null,
   "has_dependabot": false
 }

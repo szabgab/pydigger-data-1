@@ -1,0 +1,19 @@
+{
+  "name": "wsp-cheval",
+  "version": "0.3.1",
+  "summary": "High-performance discrete-choice (logit) travel demand model evaluation",
+  "license": null,
+  "license_expression": "BSD-3-Clause",
+  "home_page": null,
+  "maintainer": null,
+  "author": null,
+  "pub_date": 1768784005,
+  "project_urls": {
+    "homepage": "https://github.com/wsp-sag/cheval",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

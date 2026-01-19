@@ -1,0 +1,19 @@
+{
+  "name": "immich-lib",
+  "version": "0.2.0",
+  "summary": "A Python library and CLI tool for interacting with Immich",
+  "license": "MIT",
+  "license_expression": null,
+  "home_page": null,
+  "maintainer": null,
+  "author": "guanana",
+  "pub_date": 1768783971,
+  "project_urls": {
+    "homepage": "https://github.com/guanana/immich-lib",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

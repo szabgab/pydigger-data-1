@@ -1,18 +1,19 @@
 {
   "name": "clm-core",
-  "version": "0.0.2",
+  "version": "0.0.3a0",
   "summary": "Natural Language compressor for LLMs (Compressed Language Model).",
   "license": null,
   "license_expression": "BSD-3-Clause",
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": "Yanick Andrade <yanick.jair.ta@gmail.com>",
-  "pub_date": 1768169087,
+  "pub_date": 1768783970,
   "project_urls": {
     "homepage": null,
     "repository": null,
     "github": null
-  }
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
 }

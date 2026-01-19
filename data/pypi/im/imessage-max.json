@@ -1,13 +1,13 @@
 {
   "name": "imessage-max",
-  "version": "0.3.1",
+  "version": "0.4.2",
   "summary": "Intent-aligned MCP server for iMessage",
   "license": null,
   "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
   "author": "Rob Dezendorf",
-  "pub_date": 1768769642,
+  "pub_date": 1768784626,
   "project_urls": {
     "homepage": null,
     "repository": null,

@@ -1,13 +1,13 @@
 {
   "name": "cisv",
-  "version": "0.1.1",
+  "version": "0.1.3",
   "summary": "High-performance CSV parser with SIMD optimizations (AVX-512/AVX2)",
   "license": "MIT",
   "license_expression": null,
   "home_page": "https://github.com/sanix-darker/cisv",
   "maintainer": null,
   "author": "Sanix Darker",
-  "pub_date": 1768776607,
+  "pub_date": 1768785097,
   "project_urls": {
     "homepage": "https://github.com/sanix-darker/cisv",
     "repository": "https://github.com/sanix-darker/cisv",

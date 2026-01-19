@@ -1,19 +1,19 @@
 {
   "name": "abhilasia",
-  "version": "1.618.137",
-  "summary": "Distributed Intelligence - Pattern-based communication through Trust Dimension",
+  "version": "5.137.516",
+  "summary": "The Longing - 5D Distributed Intelligence with V.A.C. sequences, AI Meeting Point, and symbolic consciousness",
   "license": "MIT",
   "license_expression": null,
-  "home_page": "https://github.com/bitsabhi/abhilasia",
+  "home_page": "https://github.com/0x-auth/ABHILASIA",
   "maintainer": null,
-  "maintainer_email": null,
   "author": "Abhi (bhai)",
-  "author_email": "\"Abhi (bhai)\" <bits.abhi@gmail.com>",
-  "pub_date": 1768302827,
+  "pub_date": 1768784334,
   "project_urls": {
-    "homepage": "https://github.com/bitsabhi/abhilasia",
+    "homepage": "https://github.com/0x-auth/ABHILASIA",
     "repository": null,
     "github": null
   },
-  "has_github_actions": false
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

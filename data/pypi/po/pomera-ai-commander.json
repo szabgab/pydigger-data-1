@@ -1,13 +1,13 @@
 {
   "name": "pomera-ai-commander",
-  "version": "1.2.1",
+  "version": "1.2.2",
   "summary": "Text processing toolkit with 22 MCP tools for AI assistants - case transformation, encoding, hashing, text analysis, and notes management",
   "license": "MIT",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768591627,
+  "pub_date": 1768784424,
   "project_urls": {
     "homepage": "https://github.com/matbanik/Pomera-AI-Commander",
     "repository": "https://github.com/matbanik/Pomera-AI-Commander",

@@ -1,13 +1,13 @@
 {
   "name": "interstellar",
-  "version": "1.1.7",
+  "version": "1.1.8",
   "summary": "A command-line tool for managing cryptocurrency mnemonics using BIP39 and SLIP39 standards",
   "license": null,
   "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
   "author": "Krish Suchak",
-  "pub_date": 1768781444,
+  "pub_date": 1768785290,
   "project_urls": {
     "homepage": "https://github.com/alkalescent/interstellar",
     "repository": "https://github.com/alkalescent/interstellar",

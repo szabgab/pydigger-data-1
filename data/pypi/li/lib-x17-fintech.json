@@ -1,12 +1,19 @@
 {
   "name": "lib-x17-fintech",
-  "version": "0.2.1",
+  "version": "2.1.1",
   "summary": "fintech module for x17 echosystem",
   "license": null,
+  "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": "Xing Xing <x.xing.work@gmail.com>",
-  "pub_date": 1764989930
+  "pub_date": 1768784637,
+  "project_urls": {
+    "homepage": null,
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
 }

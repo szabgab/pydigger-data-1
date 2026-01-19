@@ -1,13 +1,13 @@
 {
   "name": "app-config",
-  "version": "2.1.1.dev1",
+  "version": "2.1.1.dev2",
   "summary": "Read a config file and create a config module from the config variables which can be passed throughout an application. Reading and writing of the config file are based on configparser.",
   "license": null,
   "license_expression": "Apache-2.0",
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768782372,
+  "pub_date": 1768783332,
   "project_urls": {
     "homepage": null,
     "repository": "https://gitlab.com/tpgllc/app_config",

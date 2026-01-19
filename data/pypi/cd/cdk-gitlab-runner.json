@@ -1,13 +1,13 @@
 {
   "name": "cdk-gitlab-runner",
-  "version": "2.3.345",
+  "version": "1.115.1526",
   "summary": "Use AWS CDK to create a gitlab runner, and use gitlab runner to help you execute your Gitlab pipeline job.",
   "license": "Apache-2.0",
   "license_expression": null,
   "home_page": "https://github.com/neilkuan/cdk-gitlab-runner.git",
   "maintainer": null,
   "author": "Neil Kuan<guan840912@gmail.com>",
-  "pub_date": 1768782399,
+  "pub_date": 1768783416,
   "project_urls": {
     "homepage": "https://github.com/neilkuan/cdk-gitlab-runner.git",
     "repository": null,

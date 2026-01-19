@@ -1,0 +1,19 @@
+{
+  "name": "queryguard-cli",
+  "version": "0.1.0",
+  "summary": "A BigQuery Cost Analysis CLI Tool",
+  "license": null,
+  "license_expression": null,
+  "home_page": null,
+  "maintainer": null,
+  "author": "Mark de Haan",
+  "pub_date": 1768783678,
+  "project_urls": {
+    "homepage": null,
+    "repository": "https://github.com/mark-de-haan/query-guard-cli",
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

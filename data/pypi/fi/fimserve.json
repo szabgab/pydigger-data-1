@@ -1,13 +1,13 @@
 {
   "name": "fimserve",
-  "version": "0.1.90",
+  "version": "0.1.91",
   "summary": "Framework which is developed with the purpose of quickly generating Flood Inundation Maps (FIM) for emergency response and risk assessment. It is developed under Surface Dynamics Modeling Lab (SDML).",
   "license": "GPL-3.0",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768708420,
+  "pub_date": 1768785268,
   "project_urls": {
     "homepage": "https://github.com/sdmlua/FIMserv",
     "repository": "https://github.com/sdmlua/FIMserv",

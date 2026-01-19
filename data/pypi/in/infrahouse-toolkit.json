@@ -1,0 +1,19 @@
+{
+  "name": "infrahouse-toolkit",
+  "version": "2.56.0",
+  "summary": "A collection of tools for building infrastructure.",
+  "license": "Apache Software License 2.0",
+  "license_expression": null,
+  "home_page": "https://github.com/infrahouse/infrahouse-toolkit",
+  "maintainer": null,
+  "author": "Oleksandr Kuzminskyi",
+  "pub_date": 1768784582,
+  "project_urls": {
+    "homepage": "https://github.com/infrahouse/infrahouse-toolkit",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}
