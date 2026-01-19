@@ -1,13 +1,13 @@
 {
   "name": "deepx-dock",
-  "version": "0.9.6.post1",
-  "summary": "DeepH-pack dock that designed for DeepH-pack data preparation.",
+  "version": "0.9.6.post2",
+  "summary": "DeepH-dock seamlessly integrates deep learning with first-principles calculations. It serves as a modular and extensible bridge, functioning both as the dedicated interface for the DeepH-pack suite and as a standalone tool for coupling deep learning models with computational materials science workflows.",
   "license": null,
   "license_expression": "GPL-3.0-or-later",
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768557873,
+  "pub_date": 1768803406,
   "project_urls": {
     "homepage": null,
     "repository": "https://github.com/kYangLi/DeepH-dock.git",

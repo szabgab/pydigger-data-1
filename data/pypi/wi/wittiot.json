@@ -1,0 +1,19 @@
+{
+  "name": "wittiot",
+  "version": "1.0.32",
+  "summary": "WSView Plus support",
+  "license": null,
+  "license_expression": null,
+  "home_page": "https://github.com/PPw096/wittiot",
+  "maintainer": null,
+  "author": "PPw096",
+  "pub_date": 1768801911,
+  "project_urls": {
+    "homepage": "https://github.com/PPw096/wittiot",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

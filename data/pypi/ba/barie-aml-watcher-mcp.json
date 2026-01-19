@@ -1,13 +1,13 @@
 {
   "name": "barie-aml-watcher-mcp",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "summary": "AML Watcher MCP Server for performing sanctions and PEP screening via the Model Context Protocol",
   "license": "MIT",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768800752,
+  "pub_date": 1768802874,
   "project_urls": {
     "homepage": null,
     "repository": null,

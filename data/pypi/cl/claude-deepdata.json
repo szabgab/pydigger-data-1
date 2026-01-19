@@ -1,0 +1,19 @@
+{
+  "name": "claude-deepdata",
+  "version": "0.1.0",
+  "summary": "An agent framework built on Claude SDK for data analysis, visualization, and ML automation",
+  "license": null,
+  "license_expression": "MIT",
+  "home_page": null,
+  "maintainer": null,
+  "author": "Deep Data Team",
+  "pub_date": 1768801705,
+  "project_urls": {
+    "homepage": "https://github.com/YiyangLu/Deep-Data",
+    "repository": "https://github.com/YiyangLu/Deep-Data",
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

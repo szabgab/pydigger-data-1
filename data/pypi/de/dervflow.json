@@ -1,0 +1,19 @@
+{
+  "name": "dervflow",
+  "version": "0.1.1",
+  "summary": "A Lightweight, High-Performance Mathematics & Quantitative Finance Toolkit",
+  "license": "Apache-2.0",
+  "license_expression": null,
+  "home_page": null,
+  "maintainer": null,
+  "author": null,
+  "pub_date": 1768802577,
+  "project_urls": {
+    "homepage": "https://github.com/alphavelocity/dervflow",
+    "repository": "https://github.com/alphavelocity/dervflow",
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": true
+}

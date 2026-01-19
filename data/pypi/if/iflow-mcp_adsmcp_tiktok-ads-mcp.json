@@ -1,0 +1,19 @@
+{
+  "name": "iflow-mcp_adsmcp_tiktok-ads-mcp",
+  "version": "0.1.0",
+  "summary": "Model Context Protocol server for TikTok Ads API integration",
+  "license": "MIT",
+  "license_expression": null,
+  "home_page": null,
+  "maintainer": null,
+  "author": null,
+  "pub_date": 1768802352,
+  "project_urls": {
+    "homepage": "https://github.com/adsmcp/tiktok-ads-mcp",
+    "repository": "https://github.com/adsmcp/tiktok-ads-mcp",
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

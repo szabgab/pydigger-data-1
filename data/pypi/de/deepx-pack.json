@@ -1,13 +1,13 @@
 {
   "name": "deepx-pack",
-  "version": "1.0.6.post2",
-  "summary": "DeepH-pack, the latest iteration of DeepH, unites all the preceding DeepH methodologies into a cohesive package. This advanced version has been meticulously rewritten with JAX, enhancing its efficiency and capabilities.",
+  "version": "1.0.6.post3",
+  "summary": "DeepH-pack is a general-purpose neural network package for deep-learning electronic structure calculations. As the latest evolution of the DeepH framework, it integrates all prior methodologies into a unified, cohesive toolkit. This enhanced version has been fully rebuilt using JAX, delivering greater computational efficiency and expanded functionality.",
   "license": null,
   "license_expression": "GPL-3.0-or-later",
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768557832,
+  "pub_date": 1768802826,
   "project_urls": {
     "homepage": null,
     "repository": "https://github.com/kYangLi/DeepH-pack-docs.git",

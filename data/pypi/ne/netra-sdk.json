@@ -1,20 +1,19 @@
 {
   "name": "netra-sdk",
-  "version": "0.1.61",
+  "version": "0.1.62",
   "summary": "A Python SDK for AI application observability that provides OpenTelemetry-based monitoring, tracing, and PII protection for LLM and vector database applications. Enables easy instrumentation, session tracking, and privacy-focused data collection for AI systems in production environments.",
   "license": null,
   "license_expression": "Apache-2.0",
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": "Sooraj Thomas",
-  "author_email": "sooraj@keyvalue.systems",
-  "pub_date": 1768392326,
+  "pub_date": 1768802830,
   "project_urls": {
     "homepage": "https://getnetra.ai/",
     "repository": "https://github.com/KeyValueSoftwareSystems/netra-sdk-py",
     "github": null
   },
   "has_github_actions": false,
-  "has_gitlab_pipeline": null
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

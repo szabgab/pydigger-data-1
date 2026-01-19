@@ -1,19 +1,19 @@
 {
   "name": "mtopencv",
-  "version": "1.11.11",
+  "version": "1.11.12",
   "summary": "Minh-Tri Pham's extra modules using OpenCV",
   "license": null,
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
-  "author": "['Minh-Tri Pham']",
-  "author_email": null,
-  "pub_date": 1768251154,
+  "author": "Minh-Tri Pham",
+  "pub_date": 1768802870,
   "project_urls": {
     "homepage": null,
     "repository": null,
     "github": null
   },
-  "has_github_actions": null
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
 }

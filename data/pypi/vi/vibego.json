@@ -1,20 +1,19 @@
 {
   "name": "vibego",
-  "version": "1.3.52",
+  "version": "1.3.53",
   "summary": "vibego CLI：用于初始化与管理 Telegram Master Bot 的工具",
   "license": null,
   "license_expression": "LicenseRef-Proprietary",
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": "Hypha",
-  "author_email": null,
-  "pub_date": 1768378846,
+  "pub_date": 1768803438,
   "project_urls": {
     "homepage": null,
     "repository": null,
     "github": null
   },
   "has_github_actions": null,
-  "has_gitlab_pipeline": null
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
 }

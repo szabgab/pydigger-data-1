@@ -1,13 +1,13 @@
 {
   "name": "letta-nightly",
-  "version": "0.16.2.dev20260118104215",
+  "version": "0.15.2.dev20260119060949",
   "summary": "Create LLM agents with long-term memory and custom tools",
   "license": "Apache License",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768732940,
+  "pub_date": 1768803000,
   "project_urls": {
     "homepage": null,
     "repository": null,

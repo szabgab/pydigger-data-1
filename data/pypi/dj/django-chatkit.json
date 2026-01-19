@@ -1,0 +1,19 @@
+{
+  "name": "django-chatkit",
+  "version": "0.1.0",
+  "summary": "A pluggable real-time chat app for Django (Channels) with multi-file uploads and light/dark UI.",
+  "license": "BSD-3-Clause",
+  "license_expression": null,
+  "home_page": null,
+  "maintainer": null,
+  "author": null,
+  "pub_date": 1768802811,
+  "project_urls": {
+    "homepage": "https://github.com/iamfoysal/django-chatkit",
+    "repository": "https://github.com/iamfoysal/django-chatkit",
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

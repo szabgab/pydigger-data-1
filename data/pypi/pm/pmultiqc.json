@@ -1,12 +1,19 @@
 {
   "name": "pmultiqc",
-  "version": "0.0.39",
+  "version": "0.0.40",
   "summary": "Python package for quality control of proteomics datasets, based on multiqc package",
   "license": "MIT",
+  "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": "Yasset Perez-Riverol",
-  "author_email": "ypriverol@gmail.com",
-  "pub_date": 1764266056
+  "pub_date": 1768802958,
+  "project_urls": {
+    "homepage": null,
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
 }

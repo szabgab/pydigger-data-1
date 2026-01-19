@@ -1,0 +1,19 @@
+{
+  "name": "sibal",
+  "version": "1.0.0",
+  "summary": "A package that turns Python errors into a state of emergency with rainbow terminal madness and siren sounds.",
+  "license": "MIT",
+  "license_expression": null,
+  "home_page": null,
+  "maintainer": null,
+  "author": null,
+  "pub_date": 1768801731,
+  "project_urls": {
+    "homepage": "https://rheehose.com",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
+}

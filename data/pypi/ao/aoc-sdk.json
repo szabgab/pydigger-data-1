@@ -1,0 +1,19 @@
+{
+  "name": "aoc-sdk",
+  "version": "1.0.0",
+  "summary": "AOC APIs",
+  "license": null,
+  "license_expression": null,
+  "home_page": "https://github.com/arcfraofficial/aoc-python-sdk",
+  "maintainer": null,
+  "author": "AOC developers",
+  "pub_date": 1768802734,
+  "project_urls": {
+    "homepage": "https://github.com/arcfraofficial/aoc-python-sdk",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

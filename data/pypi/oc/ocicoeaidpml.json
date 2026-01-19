@@ -1,13 +1,13 @@
 {
   "name": "ocicoeaidpml",
-  "version": "0.1.2",
+  "version": "0.1.4",
   "summary": "Spark schema analysis & ML use-case suggestion tool using OCI LLM",
   "license": "MIT",
   "license_expression": null,
   "home_page": "https://github.com/yourusername/coeaidpml",
   "maintainer": null,
   "author": "Your Name",
-  "pub_date": 1768723699,
+  "pub_date": 1768803247,
   "project_urls": {
     "homepage": "https://github.com/yourusername/coeaidpml",
     "repository": null,

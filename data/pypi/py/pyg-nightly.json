@@ -1,13 +1,13 @@
 {
   "name": "pyg-nightly",
-  "version": "2.8.0.dev20260118",
+  "version": "2.8.0.dev20260119",
   "summary": "Graph Neural Network Library for PyTorch",
   "license": null,
   "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768716545,
+  "pub_date": 1768803156,
   "project_urls": {
     "homepage": null,
     "repository": null,

@@ -1,13 +1,13 @@
 {
   "name": "phantomwright",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "summary": "Bridging playwright-core patch + extending playwright API for stealth injection & user simulation",
   "license": null,
   "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768795276,
+  "pub_date": 1768801892,
   "project_urls": {
     "homepage": null,
     "repository": null,

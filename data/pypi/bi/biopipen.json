@@ -1,13 +1,13 @@
 {
   "name": "biopipen",
-  "version": "1.1.5",
+  "version": "1.1.6",
   "summary": "Bioinformatics processes/pipelines that can be run from `pipen run`",
   "license": "MIT",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": "pwwang",
-  "pub_date": 1768636627,
+  "pub_date": 1768801928,
   "project_urls": {
     "homepage": null,
     "repository": null,

@@ -1,20 +1,19 @@
 {
   "name": "uipath-dev",
-  "version": "0.0.16",
+  "version": "0.0.17",
   "summary": "UiPath Developer Console",
   "license": null,
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": "Cristian Pufu <cristian.pufu@uipath.com>",
   "author": null,
-  "author_email": null,
-  "pub_date": 1768461488,
+  "pub_date": 1768802081,
   "project_urls": {
     "homepage": "https://uipath.com",
     "repository": "https://github.com/UiPath/uipath-dev-python",
     "github": null
   },
   "has_github_actions": true,
-  "has_gitlab_pipeline": null
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

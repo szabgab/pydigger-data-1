@@ -1,13 +1,13 @@
 {
   "name": "httpgo-cli",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "summary": "A powerful HTTP CLI that supports .http files, variables, and multiple authentication methods",
   "license": "MIT",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768795899,
+  "pub_date": 1768802670,
   "project_urls": {
     "homepage": "https://github.com/feesec/httpgo",
     "repository": "https://github.com/feesec/httpgo",

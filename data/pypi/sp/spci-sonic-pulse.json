@@ -1,13 +1,13 @@
 {
   "name": "spci-sonic-pulse",
-  "version": "2.0.12",
+  "version": "2.1.1",
   "summary": "A CLI music player with YouTube streaming and offline support",
   "license": "MIT",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768782137,
+  "pub_date": 1768803300,
   "project_urls": {
     "homepage": null,
     "repository": "https://github.com/ojaswi1234/music_player_cli.git",

@@ -1,13 +1,13 @@
 {
   "name": "datajunction-server",
-  "version": "0.0.35",
+  "version": "0.0.36",
   "summary": "DataJunction server library for running to a DataJunction server",
   "license": "MIT",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768799453,
+  "pub_date": 1768802478,
   "project_urls": {
     "homepage": "https://datajunction.io",
     "repository": "https://github.com/DataJunction/dj",

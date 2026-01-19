@@ -1,12 +1,19 @@
 {
   "name": "ipa-python-kit",
-  "version": "0.0.7",
+  "version": "0.0.8",
   "summary": "kit for python",
   "license": null,
+  "license_expression": null,
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": "xdewx <present150608@sina.com>",
-  "pub_date": 1767607231
+  "pub_date": 1768803426,
+  "project_urls": {
+    "homepage": null,
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
 }
