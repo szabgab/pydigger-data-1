@@ -1,0 +1,19 @@
+{
+  "name": "odoo-addon-website-debranding",
+  "version": "19.0.1.0.0.3",
+  "summary": "Remove Odoo Branding from Website",
+  "license": "LGPL-3",
+  "license_expression": null,
+  "home_page": "https://github.com/OCA/server-brand",
+  "maintainer": null,
+  "author": "Tecnativa, Odoo Community Association (OCA)",
+  "pub_date": 1768795471,
+  "project_urls": {
+    "homepage": "https://github.com/OCA/server-brand",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

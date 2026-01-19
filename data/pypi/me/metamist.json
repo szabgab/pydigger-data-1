@@ -1,12 +1,19 @@
 {
   "name": "metamist",
-  "version": "7.13.3",
+  "version": "7.13.4",
   "summary": "Python API for interacting with the Sample API system",
-  "license": "MIT",
-  "home_page": "https://github.com/populationgenomics/metamist",
+  "license": null,
+  "license_expression": "MIT",
+  "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": null,
-  "author_email": null,
-  "pub_date": 1765344094
+  "pub_date": 1768795715,
+  "project_urls": {
+    "homepage": "https://github.com/populationgenomics/metamist",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

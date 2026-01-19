@@ -1,0 +1,19 @@
+{
+  "name": "token2wav-cosyvoice-stepaudio2",
+  "version": "0.1.2",
+  "summary": "StepAudio2: Audio tokenizer and TTS model",
+  "license": null,
+  "license_expression": "Apache-2.0",
+  "home_page": "https://github.com/stepfun-ai/Step-Audio2",
+  "maintainer": null,
+  "author": "StepFun AI",
+  "pub_date": 1768795462,
+  "project_urls": {
+    "homepage": "https://github.com/stepfun-ai/Step-Audio2",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

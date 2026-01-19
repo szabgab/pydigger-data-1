@@ -1,5 +1,5 @@
 {
-  "total": 75677,
+  "total": 75683,
   "projects": [
     {
       "name": "rag-qdrant-voyage",
@@ -304,82 +304,82 @@
   ],
   "license": {
     "licenses": {
-      "LGPL-2.1-or-later": 24,
-      "Apache License 2.0": 815,
-      "GPL3": 33,
+      "AGPLv3": 28,
+      "AGPL-3.0-or-later": 168,
+      "GPL-3": 184,
+      "LGPL-3.0-or-later": 95,
+      "BSD-3": 38,
+      "EUPL-1.2-or-later": 2,
+      "AGPL": 36,
+      "GPLv3+": 65,
       "GPL-3.0-or-later": 666,
+      "GPL-2.0-only": 42,
       "GPLv2+": 31,
-      "Apache-2.0 license": 23,
+      "Mulan PSL v2": 1,
+      "GPL": 129,
+      "Proprietary": 388,
+      "AGPL 3.0": 16,
+      "Apache License 2.0": 815,
+      "BSD": 240,
+      "ELv2": 14,
+      "BSD-2-Clause": 102,
+      "AFL-3.0": 3,
+      "GPL-3.0-only": 173,
+      "GPL-2.0-or-later": 147,
+      "LGPL-3": 172,
+      "gpl": 10,
+      "MPL-2.0": 181,
+      "AGPL-3": 1292,
+      "Apache 2.0 license": 1,
+      "LGPL-2.1-or-later": 24,
+      "Apache-2": 16,
+      "LGPL-3.0-only": 31,
       "EUPL-1.2": 45,
       "Apache 2": 37,
-      "BSD-3": 38,
-      "BSD License": 67,
-      "BSD 2-CLAUSE": 2,
-      "GPL-2.0-only": 42,
-      "GPL-3.0": 259,
-      "MIT License": 700,
+      "BSD-3-Clause": 874,
+      "LGPLv3": 69,
+      "GPL-2+": 2,
+      "GNU GPL v3.0": 4,
       "Apache": 107,
       "Artistic-2.0": 2,
-      "GPL-3": 184,
-      "GPL-2.0": 17,
       "AGPL-3.0": 164,
-      "Mulan PSL v2": 1,
-      "AGPL-3.0-only": 107,
-      "BSD-3-clause": 4,
-      "AGPL 3.0": 16,
-      "AGPL-3.0-or-later": 168,
-      "GPL-3.0-only": 173,
-      "Apache v2.0": 8,
-      "Elastic License 2.0": 8,
-      "GPL-2+": 2,
-      "GPL 3.0": 6,
-      "GPLv3+": 65,
-      "ISC": 56,
-      "AGPLv3": 28,
-      "MPL": 5,
-      "Apache 2.0 license": 1,
-      "FreeBSD": 3,
-      "BSD (3-clause)": 10,
-      "GPL License": 22,
-      "GPL version 2": 93,
-      "BSD-3-Clause-Clear": 13,
-      "BSD": 240,
-      "Proprietary": 388,
-      "LGPL-3.0-only": 31,
       "ASL": 3,
-      "GPL": 129,
-      "AGPL-3": 1292,
-      "GPLv3": 263,
-      "Apache 2.0": 730,
-      "BSD-2-Clause": 102,
-      "GPL-2.0-or-later": 147,
-      "GNU GPL v3.0": 4,
-      "GNU": 15,
-      "Apache 2.0 License": 20,
-      "EUPL 1.1+": 2,
-      "Apache-2.0": 4464,
-      "AFL-3.0": 3,
-      "EUPL-1.2-or-later": 2,
-      "LGPL-3.0-or-later": 95,
-      "MIT": 19089,
-      "Apache-2": 16,
-      "LGPLv3": 69,
-      "ELv2": 14,
-      "CC BY-NC-SA 4.0": 16,
+      "Elastic License 2.0": 8,
+      "BSD-3-clause": 4,
+      "GPL 3.0": 6,
       "Elastic-2.0": 41,
+      "MIT License": 700,
+      "Apache-2.0 license": 23,
+      "Apache 2.0": 730,
+      "BSD License": 67,
+      "MIT": 19091,
+      "EUPL 1.1+": 2,
+      "GPL License": 22,
+      "BSD (3-clause)": 10,
+      "BSD-3-Clause-Clear": 13,
+      "GPL version 2": 93,
       "MIT license": 82,
-      "MPL-2.0": 181,
-      "gpl": 10,
-      "Apache License": 20,
+      "GPL3": 33,
+      "AGPL-3.0-only": 107,
+      "Apache-2.0": 4468,
+      "CC BY-NC-SA 4.0": 16,
+      "GPL-2.0": 17,
+      "GPL-3.0": 259,
+      "Apache v2.0": 8,
       "MIT OR Apache-2.0": 114,
-      "BSD 3-Clause": 68,
-      "BSD-3-Clause": 874,
-      "LGPL-3": 171,
-      "LGPL 3.0": 3,
+      "Apache 2.0 License": 20,
       "BSD-Clause-2": 2,
-      "AGPL": 36
+      "FreeBSD": 3,
+      "MPL": 5,
+      "GNU": 15,
+      "GPLv3": 263,
+      "Apache License": 20,
+      "BSD 3-Clause": 68,
+      "ISC": 56,
+      "BSD 2-CLAUSE": 2,
+      "LGPL 3.0": 3
     },
-    "no_license_count": 32803,
+    "no_license_count": 32802,
     "no_license": [
       {
         "name": "Nanoinstaller",
@@ -1018,6 +1018,18 @@
         "pub_date": 1768796047
       },
       {
+        "name": "fbuild",
+        "version": "1.2.10",
+        "summary": "Modern replacement for PlatformIO with URL-based platform/toolchain management and bug-free architecture",
+        "pub_date": 1768795722
+      },
+      {
+        "name": "http-message-signatures",
+        "version": "2.0.1",
+        "summary": "An implementation of the IETF HTTP Message Signatures draft standard",
+        "pub_date": 1768795265
+      },
+      {
         "name": "nbdev",
         "version": "2.4.13",
         "summary": "Create delightful software with Jupyter Notebooks",
@@ -1124,12 +1136,6 @@
         "version": "0.0.1a2",
         "summary": "Transpiler from Python to GLua",
         "pub_date": 1768784057
-      },
-      {
-        "name": "fbuild",
-        "version": "1.2.9",
-        "summary": "Modern replacement for PlatformIO with URL-based platform/toolchain management and bug-free architecture",
-        "pub_date": 1768783844
       },
       {
         "name": "pyqt-liquidglass",
@@ -1280,22 +1286,16 @@
         "version": "0.9.5",
         "summary": "material-ui for fasthtml",
         "pub_date": 1768777620
-      },
-      {
-        "name": "ViennaPS",
-        "version": "4.2.1",
-        "summary": "Topography simulation library for microelectronic fabrication processes",
-        "pub_date": 1768777428
       }
     ]
   },
   "vcs": {
     "hosts": {
       "gitlab": 360,
-      "github": 23015,
+      "github": 23022,
       "other": 113
     },
-    "no_vcs_count": 47881,
+    "no_vcs_count": 47880,
     "no_vcs": [
       {
         "name": "viperx",
@@ -1472,6 +1472,24 @@
         "pub_date": 1768796320
       },
       {
+        "name": "aegis-core",
+        "version": "1.11.2",
+        "summary": "A library to manipulate Mecha for language server usage",
+        "pub_date": 1768795732
+      },
+      {
+        "name": "plato-sdk-v2",
+        "version": "2.1.16",
+        "summary": "Python SDK for the Plato API",
+        "pub_date": 1768795294
+      },
+      {
+        "name": "phantomwright",
+        "version": "0.1.2",
+        "summary": "Bridging playwright-core patch + extending playwright API for stealth injection & user simulation",
+        "pub_date": 1768795276
+      },
+      {
         "name": "iflow-mcp-automateyournetwork-aci-mcp",
         "version": "0.1.2",
         "summary": "A Model Context Protocol (MCP) server that provides full CRUD access to the Cisco ACI API",
@@ -1578,24 +1596,6 @@
         "version": "0.3.3",
         "summary": "This project allows to create composite functions from given callables.",
         "pub_date": 1768788839
-      },
-      {
-        "name": "pdfsplicer",
-        "version": "0.0.1",
-        "summary": "A simple CLI to edit PDFs",
-        "pub_date": 1768788802
-      },
-      {
-        "name": "keble-helpers",
-        "version": "1.0.2",
-        "summary": null,
-        "pub_date": 1768788799
-      },
-      {
-        "name": "kpihx-pypro",
-        "version": "0.7.0",
-        "summary": "Professional Python Project Initializer with uv, ml/dl support, and embedded config.",
-        "pub_date": 1768788581
       }
     ],
     "bad_vcs_count": 4308,
@@ -1617,6 +1617,12 @@
         "version": "2.9.0",
         "summary": "NPU bridge for PyTorch",
         "pub_date": 1768795905
+      },
+      {
+        "name": "bandit",
+        "version": "1.9.3",
+        "summary": "Security oriented static analyser for python code.",
+        "pub_date": 1768795520
       },
       {
         "name": "pycommons",
@@ -1893,15 +1899,9 @@
         "version": "0.1.3",
         "summary": "Official Python SDK for Notifox alerting API",
         "pub_date": 1768765452
-      },
-      {
-        "name": "kuma-sentinel",
-        "version": "0.0.1",
-        "summary": "Extensible monitoring agent with Uptime Kuma integration. Includes port scanning with heartbeat monitoring.",
-        "pub_date": 1768764954
       }
     ],
-    "github_count": 23015,
+    "github_count": 23022,
     "github_projects": [
       {
         "name": "rag-qdrant-voyage",
@@ -2120,12 +2120,6 @@
         "pub_date": 1768796180
       },
       {
-        "name": "CityOfBinds",
-        "version": "0.5.9",
-        "summary": "Library to help create City of Heroes binds as simple or advanced as you'd like.",
-        "pub_date": 1768796148
-      },
-      {
         "name": "pulumi-gitlab",
         "version": "9.8.1",
         "summary": "A Pulumi package for creating and managing GitLab resources.",
@@ -2168,40 +2162,46 @@
         "pub_date": 1768795808
       },
       {
-        "name": "vllm-sr",
-        "version": "0.1.0b2.dev20260119031436",
-        "summary": "vLLM Semantic Router - Intelligent routing for Mixture-of-Models",
-        "pub_date": 1768792489
+        "name": "CityOfBinds",
+        "version": "0.5.8",
+        "summary": "Library to help create City of Heroes binds as simple or advanced as you'd like.",
+        "pub_date": 1768795741
       },
       {
-        "name": "arc-deploy",
+        "name": "fbuild",
+        "version": "1.2.10",
+        "summary": "Modern replacement for PlatformIO with URL-based platform/toolchain management and bug-free architecture",
+        "pub_date": 1768795722
+      },
+      {
+        "name": "metamist",
+        "version": "7.13.4",
+        "summary": "Python API for interacting with the Sample API system",
+        "pub_date": 1768795715
+      },
+      {
+        "name": "token2wav-cosyvoice",
         "version": "0.1.0",
-        "summary": "Unified deployment CLI tool for Docker Swarm with monorepo support",
-        "pub_date": 1768792453
+        "summary": "CosyVoice: Text-to-Speech with Large Language Model",
+        "pub_date": 1768795707
       },
       {
-        "name": "nbdev",
-        "version": "2.4.13",
-        "summary": "Create delightful software with Jupyter Notebooks",
-        "pub_date": 1768792343
+        "name": "agnostic-prompt-aps",
+        "version": "1.1.3",
+        "summary": "CLI to install and manage the Agnostic Prompt Standard (APS) skill and platform templates.",
+        "pub_date": 1768795679
       },
       {
-        "name": "comfy-env",
-        "version": "0.0.32",
-        "summary": "Environment management for ComfyUI custom nodes - CUDA wheel resolution and process isolation",
-        "pub_date": 1768792337
+        "name": "stabilize",
+        "version": "0.13.3",
+        "summary": "Highway Workflow Engine - Stabilize execution layer",
+        "pub_date": 1768795676
       },
       {
-        "name": "watchdock",
-        "version": "0.1.2",
-        "summary": "A local, self-hosted file monitoring and organization tool using AI",
-        "pub_date": 1768792191
-      },
-      {
-        "name": "aeronavx",
-        "version": "3.0.1",
-        "summary": "Production-grade AI aviation SDK for airport data and analytics",
-        "pub_date": 1768792174
+        "name": "hashtrade",
+        "version": "1.0.3",
+        "summary": "A real-time cryptocurrency trading dashboard powered by AI agents with multi-exchange support",
+        "pub_date": 1768795673
       }
     ],
     "gitlab_count": 360,
@@ -2507,7 +2507,7 @@
         "pub_date": 1768507424
       }
     ],
-    "no_github_actions_count": 2945,
+    "no_github_actions_count": 2948,
     "no_github_actions": [
       {
         "name": "dslighting",
@@ -2600,12 +2600,6 @@
         "pub_date": 1768796180
       },
       {
-        "name": "CityOfBinds",
-        "version": "0.5.9",
-        "summary": "Library to help create City of Heroes binds as simple or advanced as you'd like.",
-        "pub_date": 1768796148
-      },
-      {
         "name": "SURE-tools",
         "version": "3.4.22",
         "summary": "Succinct Representation of Single Cells",
@@ -2616,6 +2610,48 @@
         "version": "0.1.0",
         "summary": "A powerful HTTP CLI that supports .http files, variables, and multiple authentication methods",
         "pub_date": 1768795899
+      },
+      {
+        "name": "CityOfBinds",
+        "version": "0.5.8",
+        "summary": "Library to help create City of Heroes binds as simple or advanced as you'd like.",
+        "pub_date": 1768795741
+      },
+      {
+        "name": "agnostic-prompt-aps",
+        "version": "1.1.3",
+        "summary": "CLI to install and manage the Agnostic Prompt Standard (APS) skill and platform templates.",
+        "pub_date": 1768795679
+      },
+      {
+        "name": "stabilize",
+        "version": "0.13.3",
+        "summary": "Highway Workflow Engine - Stabilize execution layer",
+        "pub_date": 1768795676
+      },
+      {
+        "name": "vllm-playground",
+        "version": "0.1.2",
+        "summary": "A web interface for managing and interacting with vLLM servers",
+        "pub_date": 1768795561
+      },
+      {
+        "name": "chromedriver-binary",
+        "version": "146.0.7642.0.0",
+        "summary": "Installer for chromedriver.",
+        "pub_date": 1768795487
+      },
+      {
+        "name": "token2wav-cosyvoice-stepaudio2",
+        "version": "0.1.2",
+        "summary": "StepAudio2: Audio tokenizer and TTS model",
+        "pub_date": 1768795462
+      },
+      {
+        "name": "gitsl",
+        "version": "1.0.0",
+        "summary": "Git to Sapling CLI shim",
+        "pub_date": 1768795247
       },
       {
         "name": "vllm-sr",
@@ -2688,12 +2724,6 @@
         "version": "0.1.1",
         "summary": "Official Python SDK for Bot Arena - Robot Policy Competition Platform",
         "pub_date": 1768791357
-      },
-      {
-        "name": "agnostic-prompt-aps",
-        "version": "1.1.2",
-        "summary": "CLI to install and manage the Agnostic Prompt Standard (APS) skill and platform templates.",
-        "pub_date": 1768791317
       },
       {
         "name": "monoco-toolkit",
@@ -2778,39 +2808,9 @@
         "version": "1.0.4",
         "summary": "Mine and extract complete package lists from RubyGems registry",
         "pub_date": 1768787870
-      },
-      {
-        "name": "php-miner",
-        "version": "1.0.4",
-        "summary": "Mine and extract complete package lists from Packagist/Composer registry",
-        "pub_date": 1768787867
-      },
-      {
-        "name": "go-miner",
-        "version": "1.0.4",
-        "summary": "Mine and extract complete package lists from Go modules registry",
-        "pub_date": 1768787862
-      },
-      {
-        "name": "pypi-miner",
-        "version": "1.0.4",
-        "summary": "Mine and extract complete package lists from PyPI registry",
-        "pub_date": 1768787858
-      },
-      {
-        "name": "npm-miner",
-        "version": "1.0.4",
-        "summary": "Mine and extract complete package lists from NPM registry",
-        "pub_date": 1768787854
-      },
-      {
-        "name": "crates-miner",
-        "version": "1.0.4",
-        "summary": "Mine and extract complete package lists from crates.io registry",
-        "pub_date": 1768787849
       }
     ],
-    "has_github_actions_count": 4766,
+    "has_github_actions_count": 4776,
     "has_github_actions": [
       {
         "name": "rag-qdrant-voyage",
@@ -2969,6 +2969,102 @@
         "pub_date": 1768795808
       },
       {
+        "name": "fbuild",
+        "version": "1.2.10",
+        "summary": "Modern replacement for PlatformIO with URL-based platform/toolchain management and bug-free architecture",
+        "pub_date": 1768795722
+      },
+      {
+        "name": "metamist",
+        "version": "7.13.4",
+        "summary": "Python API for interacting with the Sample API system",
+        "pub_date": 1768795715
+      },
+      {
+        "name": "token2wav-cosyvoice",
+        "version": "0.1.0",
+        "summary": "CosyVoice: Text-to-Speech with Large Language Model",
+        "pub_date": 1768795707
+      },
+      {
+        "name": "hashtrade",
+        "version": "1.0.3",
+        "summary": "A real-time cryptocurrency trading dashboard powered by AI agents with multi-exchange support",
+        "pub_date": 1768795673
+      },
+      {
+        "name": "subscriptions-to-csv",
+        "version": "1.8.1",
+        "summary": "Convert subscription lists to CSV with EUR conversion",
+        "pub_date": 1768795651
+      },
+      {
+        "name": "aind-clabe",
+        "version": "0.10.0rc2",
+        "summary": "A library for a minimal framework that can be used to build experimental interfaces.",
+        "pub_date": 1768795590
+      },
+      {
+        "name": "fastyaml-rs",
+        "version": "0.5.0",
+        "summary": "A fast YAML parser and linter for Python, powered by Rust",
+        "pub_date": 1768795547
+      },
+      {
+        "name": "spongebobify",
+        "version": "1.0.0",
+        "summary": "Are ya ready kids? aYE AyE! You can now make your text...sARcaStiC!",
+        "pub_date": 1768795478
+      },
+      {
+        "name": "odoo-addon-mail-debranding",
+        "version": "19.0.1.0.0.3",
+        "summary": "Remove Odoo branding in sent emails Removes anchor <a href odoo.com togheder with it's parent ( for powerd by) form all the templates removes any 'odoo' that are in tempalte texts > 20characters",
+        "pub_date": 1768795475
+      },
+      {
+        "name": "odoo-addon-remove-odoo-enterprise",
+        "version": "19.0.1.0.0.4",
+        "summary": "Remove enterprise modules and setting items",
+        "pub_date": 1768795473
+      },
+      {
+        "name": "odoo-addon-website-debranding",
+        "version": "19.0.1.0.0.3",
+        "summary": "Remove Odoo Branding from Website",
+        "pub_date": 1768795471
+      },
+      {
+        "name": "odoo-addon-portal-debranding",
+        "version": "19.0.1.0.0.8",
+        "summary": "Remove Odoo Branding from Portal",
+        "pub_date": 1768795467
+      },
+      {
+        "name": "llms-py",
+        "version": "3.0.9",
+        "summary": "A lightweight CLI tool and OpenAI-compatible server for querying multiple Large Language Model (LLM) providers",
+        "pub_date": 1768795379
+      },
+      {
+        "name": "http-message-signatures",
+        "version": "2.0.1",
+        "summary": "An implementation of the IETF HTTP Message Signatures draft standard",
+        "pub_date": 1768795265
+      },
+      {
+        "name": "arifos",
+        "version": "49.0.0",
+        "summary": "Constitutional AI governance with 13 immutable floors (F1-F13). Trinity architecture (AGI·ASI·APEX) with 25 MCP servers mapped to constitutional enforcement. Thermodynamic physics (Delta_S->0, Peace_squared>=1, Omega_0 in [0.03,0.05]), tri-witness consensus (>=0.95), zkPC cryptographic sealing. Production-hardened 000-999 metabolic loop. Works with ChatGPT, Claude, Gemini, and any LLM.",
+        "pub_date": 1768795182
+      },
+      {
+        "name": "mirix",
+        "version": "0.1.6.post1",
+        "summary": "Mirix Client - Lightweight Python client for Mirix server",
+        "pub_date": 1768795111
+      },
+      {
         "name": "nbdev",
         "version": "2.4.13",
         "summary": "Create delightful software with Jupyter Notebooks",
@@ -3015,105 +3111,9 @@
         "version": "3.0.0",
         "summary": "This certbot plugin for dns-01 challenge for Hetzner.",
         "pub_date": 1768791920
-      },
-      {
-        "name": "pypepp",
-        "version": "0.0.1",
-        "summary": "Python bindings for the Pepp assembler and simulator",
-        "pub_date": 1768791839
-      },
-      {
-        "name": "mynitor",
-        "version": "0.1.1",
-        "summary": "Production safety and observability for AI systems.",
-        "pub_date": 1768791826
-      },
-      {
-        "name": "bakong-khqr",
-        "version": "0.5.1",
-        "summary": "A Python package for generating payment transactions compliant with the Bakong KHQR standard. (Unofficial NBC)",
-        "pub_date": 1768791754
-      },
-      {
-        "name": "subscriptions-to-csv",
-        "version": "1.7.3",
-        "summary": "Convert subscription lists to CSV with EUR conversion",
-        "pub_date": 1768791741
-      },
-      {
-        "name": "open-science-assistant",
-        "version": "0.4.0.dev0",
-        "summary": "Open Science Assistant - An extensible AI assistant platform for open science projects",
-        "pub_date": 1768791726
-      },
-      {
-        "name": "canns",
-        "version": "0.12.7",
-        "summary": "A Python Library for Continuous Attractor Neural Networks",
-        "pub_date": 1768791408
-      },
-      {
-        "name": "gemini-gen-mcp",
-        "version": "0.0.3",
-        "summary": "MCP Server for Gemini Image and Audio generation",
-        "pub_date": 1768791351
-      },
-      {
-        "name": "odoo-addon-account-dms-field",
-        "version": "16.0.1.0.2.1",
-        "summary": "Add dms field for account",
-        "pub_date": 1768791267
-      },
-      {
-        "name": "ai4pa-opencode-sdk",
-        "version": "0.11.0",
-        "summary": "The official Python library for the opencode-sdk API",
-        "pub_date": 1768791166
-      },
-      {
-        "name": "larsql",
-        "version": "2.2.26",
-        "summary": "LARS: Declarative agent framework with first class SQL integration",
-        "pub_date": 1768791129
-      },
-      {
-        "name": "modelscope",
-        "version": "1.34.0",
-        "summary": "ModelScope: bring the notion of Model-as-a-Service to life.",
-        "pub_date": 1768791020
-      },
-      {
-        "name": "mcp-mesh",
-        "version": "0.8.0b7",
-        "summary": "Kubernetes-native platform for distributed MCP applications",
-        "pub_date": 1768790823
-      },
-      {
-        "name": "mcp-mesh-core",
-        "version": "0.8.0b7",
-        "summary": "Rust core runtime for MCP Mesh agents",
-        "pub_date": 1768790793
-      },
-      {
-        "name": "backend.ai-webserver",
-        "version": "25.19.2",
-        "summary": "Backend.AI WebUI Host",
-        "pub_date": 1768790715
-      },
-      {
-        "name": "backend.ai-test",
-        "version": "25.19.2",
-        "summary": "Backend.AI Integration Test Suite",
-        "pub_date": 1768790713
-      },
-      {
-        "name": "backend.ai-storage-proxy",
-        "version": "25.19.2",
-        "summary": "Backend.AI Storage Proxy",
-        "pub_date": 1768790711
       }
     ],
-    "no_dependabot_count": 2902,
+    "no_dependabot_count": 2915,
     "no_dependabot": [
       {
         "name": "rag-qdrant-voyage",
@@ -3296,12 +3296,6 @@
         "pub_date": 1768796180
       },
       {
-        "name": "CityOfBinds",
-        "version": "0.5.9",
-        "summary": "Library to help create City of Heroes binds as simple or advanced as you'd like.",
-        "pub_date": 1768796148
-      },
-      {
         "name": "pulumi-gitlab",
         "version": "9.8.1",
         "summary": "A Pulumi package for creating and managing GitLab resources.",
@@ -3332,91 +3326,97 @@
         "pub_date": 1768795845
       },
       {
-        "name": "vllm-sr",
-        "version": "0.1.0b2.dev20260119031436",
-        "summary": "vLLM Semantic Router - Intelligent routing for Mixture-of-Models",
-        "pub_date": 1768792489
+        "name": "CityOfBinds",
+        "version": "0.5.8",
+        "summary": "Library to help create City of Heroes binds as simple or advanced as you'd like.",
+        "pub_date": 1768795741
       },
       {
-        "name": "arc-deploy",
+        "name": "fbuild",
+        "version": "1.2.10",
+        "summary": "Modern replacement for PlatformIO with URL-based platform/toolchain management and bug-free architecture",
+        "pub_date": 1768795722
+      },
+      {
+        "name": "metamist",
+        "version": "7.13.4",
+        "summary": "Python API for interacting with the Sample API system",
+        "pub_date": 1768795715
+      },
+      {
+        "name": "token2wav-cosyvoice",
         "version": "0.1.0",
-        "summary": "Unified deployment CLI tool for Docker Swarm with monorepo support",
-        "pub_date": 1768792453
+        "summary": "CosyVoice: Text-to-Speech with Large Language Model",
+        "pub_date": 1768795707
       },
       {
-        "name": "nbdev",
-        "version": "2.4.13",
-        "summary": "Create delightful software with Jupyter Notebooks",
-        "pub_date": 1768792343
+        "name": "agnostic-prompt-aps",
+        "version": "1.1.3",
+        "summary": "CLI to install and manage the Agnostic Prompt Standard (APS) skill and platform templates.",
+        "pub_date": 1768795679
       },
       {
-        "name": "comfy-env",
-        "version": "0.0.32",
-        "summary": "Environment management for ComfyUI custom nodes - CUDA wheel resolution and process isolation",
-        "pub_date": 1768792337
+        "name": "stabilize",
+        "version": "0.13.3",
+        "summary": "Highway Workflow Engine - Stabilize execution layer",
+        "pub_date": 1768795676
       },
       {
-        "name": "watchdock",
+        "name": "hashtrade",
+        "version": "1.0.3",
+        "summary": "A real-time cryptocurrency trading dashboard powered by AI agents with multi-exchange support",
+        "pub_date": 1768795673
+      },
+      {
+        "name": "subscriptions-to-csv",
+        "version": "1.8.1",
+        "summary": "Convert subscription lists to CSV with EUR conversion",
+        "pub_date": 1768795651
+      },
+      {
+        "name": "aind-clabe",
+        "version": "0.10.0rc2",
+        "summary": "A library for a minimal framework that can be used to build experimental interfaces.",
+        "pub_date": 1768795590
+      },
+      {
+        "name": "vllm-playground",
         "version": "0.1.2",
-        "summary": "A local, self-hosted file monitoring and organization tool using AI",
-        "pub_date": 1768792191
+        "summary": "A web interface for managing and interacting with vLLM servers",
+        "pub_date": 1768795561
       },
       {
-        "name": "aeronavx",
-        "version": "3.0.1",
-        "summary": "Production-grade AI aviation SDK for airport data and analytics",
-        "pub_date": 1768792174
+        "name": "chromedriver-binary",
+        "version": "146.0.7642.0.0",
+        "summary": "Installer for chromedriver.",
+        "pub_date": 1768795487
       },
       {
-        "name": "code-firewall-mcp",
-        "version": "0.7.0",
-        "summary": "Code similarity firewall - blocks dangerous code patterns before they reach execution tools",
-        "pub_date": 1768792160
+        "name": "spongebobify",
+        "version": "1.0.0",
+        "summary": "Are ya ready kids? aYE AyE! You can now make your text...sARcaStiC!",
+        "pub_date": 1768795478
       },
       {
-        "name": "dc-securex",
-        "version": "2.29.9",
-        "summary": "Backend-only Discord anti-nuke protection SDK",
-        "pub_date": 1768792159
+        "name": "odoo-addon-mail-debranding",
+        "version": "19.0.1.0.0.3",
+        "summary": "Remove Odoo branding in sent emails Removes anchor <a href odoo.com togheder with it's parent ( for powerd by) form all the templates removes any 'odoo' that are in tempalte texts > 20characters",
+        "pub_date": 1768795475
       },
       {
-        "name": "aenvironment",
-        "version": "0.1.2.post1",
-        "summary": "AEnvironment Python SDK - Production-grade environment for AI agent tools",
-        "pub_date": 1768792105
+        "name": "odoo-addon-remove-odoo-enterprise",
+        "version": "19.0.1.0.0.4",
+        "summary": "Remove enterprise modules and setting items",
+        "pub_date": 1768795473
       },
       {
-        "name": "hossam",
-        "version": "0.4.6",
-        "summary": "Hossam Data Helper",
-        "pub_date": 1768792050
-      },
-      {
-        "name": "dominus-sdk-python",
-        "version": "2.6.0",
-        "summary": "Python SDK for the Dominus Orchestrator Platform",
-        "pub_date": 1768791967
-      },
-      {
-        "name": "sensor-sdk",
-        "version": "0.0.36",
-        "summary": "Python sdk for Synchroni",
-        "pub_date": 1768791929
-      },
-      {
-        "name": "certbot-dns-hetzner",
-        "version": "3.0.0",
-        "summary": "This certbot plugin for dns-01 challenge for Hetzner.",
-        "pub_date": 1768791920
-      },
-      {
-        "name": "securevault-pqc",
-        "version": "0.1.0",
-        "summary": "Post-quantum file encryption using ML-KEM-768 + X25519",
-        "pub_date": 1768791908
+        "name": "odoo-addon-website-debranding",
+        "version": "19.0.1.0.0.3",
+        "summary": "Remove Odoo Branding from Website",
+        "pub_date": 1768795471
       }
     ],
-    "has_dependabot_count": 353,
+    "has_dependabot_count": 354,
     "has_dependabot": [
       {
         "name": "BrainX",
@@ -3465,6 +3465,18 @@
         "version": "2025.12.12",
         "summary": "Implementation of example parser plugins for advent-of-code-data",
         "pub_date": 1768795808
+      },
+      {
+        "name": "fastyaml-rs",
+        "version": "0.5.0",
+        "summary": "A fast YAML parser and linter for Python, powered by Rust",
+        "pub_date": 1768795547
+      },
+      {
+        "name": "arifos",
+        "version": "49.0.0",
+        "summary": "Constitutional AI governance with 13 immutable floors (F1-F13). Trinity architecture (AGI·ASI·APEX) with 25 MCP servers mapped to constitutional enforcement. Thermodynamic physics (Delta_S->0, Peace_squared>=1, Omega_0 in [0.03,0.05]), tri-witness consensus (>=0.95), zkPC cryptographic sealing. Production-hardened 000-999 metabolic loop. Works with ChatGPT, Claude, Gemini, and any LLM.",
+        "pub_date": 1768795182
       },
       {
         "name": "backend.ai-webserver",
@@ -3705,18 +3717,6 @@
         "version": "0.1.1",
         "summary": "A lazily awaited container for async operations - Schrödinger's box for futures",
         "pub_date": 1768774790
-      },
-      {
-        "name": "ods-exd-api-box",
-        "version": "1.2.0",
-        "summary": "Helper package to build ASAM ODS EXD API grpc plugins.",
-        "pub_date": 1768773208
-      },
-      {
-        "name": "gukebox",
-        "version": "0.5.3",
-        "summary": "A Jukebox to play music on speakers using 'CD' with NFC tag",
-        "pub_date": 1768772090
       }
     ],
     "has_gitlab_pipeline_count": 42,

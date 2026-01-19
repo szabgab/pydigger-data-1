@@ -1,13 +1,13 @@
 {
   "name": "chromedriver-binary",
-  "version": "146.0.7640.0.0",
+  "version": "146.0.7642.0.0",
   "summary": "Installer for chromedriver.",
   "license": "MIT",
   "license_expression": null,
   "home_page": "https://github.com/danielkaiser/python-chromedriver-binary",
   "maintainer": null,
   "author": "Daniel Kaiser",
-  "pub_date": 1768709100,
+  "pub_date": 1768795487,
   "project_urls": {
     "homepage": "https://github.com/danielkaiser/python-chromedriver-binary",
     "repository": null,

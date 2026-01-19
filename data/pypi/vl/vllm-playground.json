@@ -1,17 +1,19 @@
 {
   "name": "vllm-playground",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "summary": "A web interface for managing and interacting with vLLM servers",
   "license": null,
+  "license_expression": "Apache-2.0",
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": null,
   "author": "micytao",
-  "author_email": null,
-  "pub_date": 1767845142,
+  "pub_date": 1768795561,
   "project_urls": {
     "homepage": "https://github.com/micytao/vllm-playground",
     "repository": "https://github.com/micytao/vllm-playground",
     "github": null
-  }
+  },
+  "has_github_actions": false,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

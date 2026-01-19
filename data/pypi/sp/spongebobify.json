@@ -1,0 +1,19 @@
+{
+  "name": "spongebobify",
+  "version": "1.0.0",
+  "summary": "Are ya ready kids? aYE AyE! You can now make your text...sARcaStiC!",
+  "license": "MIT",
+  "license_expression": null,
+  "home_page": "https://github.com/mikejgray/spongebobify",
+  "maintainer": null,
+  "author": "Michael Gray",
+  "pub_date": 1768795478,
+  "project_urls": {
+    "homepage": "https://github.com/mikejgray/spongebobify",
+    "repository": "https://github.com/mikejgray/spongebobify",
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

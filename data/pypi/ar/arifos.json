@@ -1,20 +1,19 @@
 {
   "name": "arifos",
-  "version": "47.0.0",
-  "summary": "Constitutional AI governance with 12 immutable floors. Integrates Agent Zero exploration (000 VOID) with constitutional validation (111-999). Real async parallel execution. Works with ChatGPT, Claude, Gemini, and any LLM.",
+  "version": "49.0.0",
+  "summary": "Constitutional AI governance with 13 immutable floors (F1-F13). Trinity architecture (AGI·ASI·APEX) with 25 MCP servers mapped to constitutional enforcement. Thermodynamic physics (Delta_S->0, Peace_squared>=1, Omega_0 in [0.03,0.05]), tri-witness consensus (>=0.95), zkPC cryptographic sealing. Production-hardened 000-999 metabolic loop. Works with ChatGPT, Claude, Gemini, and any LLM.",
   "license": null,
   "license_expression": "AGPL-3.0-only",
   "home_page": null,
   "maintainer": null,
-  "maintainer_email": "Muhammad Arif bin Fazil <arifbfazil@gmail.com>",
   "author": null,
-  "author_email": "Muhammad Arif bin Fazil <arifbfazil@gmail.com>",
-  "pub_date": 1768548273,
+  "pub_date": 1768795182,
   "project_urls": {
     "homepage": "https://github.com/ariffazil/arifOS",
     "repository": "https://github.com/ariffazil/arifOS",
     "github": null
   },
   "has_github_actions": true,
-  "has_gitlab_pipeline": null
+  "has_gitlab_pipeline": null,
+  "has_dependabot": true
 }

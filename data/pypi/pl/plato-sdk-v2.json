@@ -1,13 +1,13 @@
 {
   "name": "plato-sdk-v2",
-  "version": "2.1.14",
+  "version": "2.1.16",
   "summary": "Python SDK for the Plato API",
   "license": null,
   "license_expression": "MIT",
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768770407,
+  "pub_date": 1768795294,
   "project_urls": {
     "homepage": null,
     "repository": null,

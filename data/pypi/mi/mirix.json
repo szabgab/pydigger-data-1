@@ -1,12 +1,19 @@
 {
   "name": "mirix",
-  "version": "0.1.6",
+  "version": "0.1.6.post1",
   "summary": "Mirix Client - Lightweight Python client for Mirix server",
   "license": "Apache License 2.0",
+  "license_expression": null,
   "home_page": "https://github.com/Mirix-AI/MIRIX",
   "maintainer": null,
-  "maintainer_email": null,
   "author": "Mirix AI",
-  "author_email": "yuwang@mirix.io",
-  "pub_date": 1766654286
+  "pub_date": 1768795111,
+  "project_urls": {
+    "homepage": "https://github.com/Mirix-AI/MIRIX",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
 }

@@ -1,0 +1,19 @@
+{
+  "name": "hashtrade",
+  "version": "1.0.3",
+  "summary": "A real-time cryptocurrency trading dashboard powered by AI agents with multi-exchange support",
+  "license": "Apache-2.0",
+  "license_expression": null,
+  "home_page": null,
+  "maintainer": null,
+  "author": null,
+  "pub_date": 1768795673,
+  "project_urls": {
+    "homepage": "https://mertozbas.github.io/hashtrade/",
+    "repository": "https://github.com/mertozbas/hashtrade",
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

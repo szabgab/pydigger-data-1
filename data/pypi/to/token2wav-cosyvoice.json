@@ -1,0 +1,19 @@
+{
+  "name": "token2wav-cosyvoice",
+  "version": "0.1.0",
+  "summary": "CosyVoice: Text-to-Speech with Large Language Model",
+  "license": null,
+  "license_expression": "Apache-2.0",
+  "home_page": "https://github.com/FunAudioLLM/CosyVoice",
+  "maintainer": null,
+  "author": "Alibaba Inc",
+  "pub_date": 1768795707,
+  "project_urls": {
+    "homepage": "https://github.com/FunAudioLLM/CosyVoice",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false
+}

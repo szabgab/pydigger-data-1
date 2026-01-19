@@ -1,13 +1,13 @@
 {
   "name": "stabilize",
-  "version": "0.13.1",
+  "version": "0.13.3",
   "summary": "Highway Workflow Engine - Stabilize execution layer",
   "license": "Apache-2.0",
   "license_expression": null,
   "home_page": null,
   "maintainer": null,
   "author": null,
-  "pub_date": 1768692648,
+  "pub_date": 1768795676,
   "project_urls": {
     "homepage": "https://github.com/rodmena-limited/stabilize",
     "repository": "https://github.com/rodmena-limited/stabilize",

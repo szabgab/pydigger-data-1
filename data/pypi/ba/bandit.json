@@ -1,12 +1,19 @@
 {
   "name": "bandit",
-  "version": "1.9.2",
+  "version": "1.9.3",
   "summary": "Security oriented static analyser for python code.",
   "license": "Apache-2.0",
+  "license_expression": null,
   "home_page": "https://bandit.readthedocs.io/",
   "maintainer": null,
-  "maintainer_email": null,
   "author": "PyCQA",
-  "author_email": "code-quality@python.org",
-  "pub_date": 1763933777
+  "pub_date": 1768795520,
+  "project_urls": {
+    "homepage": "https://bandit.readthedocs.io/",
+    "repository": null,
+    "github": null
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": null
 }
